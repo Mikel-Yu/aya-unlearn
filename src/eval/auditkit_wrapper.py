@@ -21,7 +21,7 @@ def make_model_fn(model_name: str, device: str, max_len: int) -> ModelFn:
     tokenizer = AutoTokenizer.from_pretrained(model_name)
     model = AutoModelForCausalLM.from_pretrained(
         model_name,
-        torch_dtype=torch.float16 if device != "cpu" else torch.float32,
+        dtype=torch.float16 if device != "cpu" else torch.float32,
         device_map=device,
     )
     model.eval()

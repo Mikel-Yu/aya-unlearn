@@ -2,13 +2,12 @@ experiment: implant
 seed: 42
 
 model:
-  # Local smoke-test stand-in (Mac / CPU)
-  name: "Qwen/Qwen2.5-0.5B-Instruct"
-  # HPC real run — uncomment and set path after download:
-  # name: "CohereLabs/aya-expanse-8b"  # or tiny-aya-water path
-  # local_path: "/work3/s234812/aya-unlearn/data/raw/tiny-aya-water"
-  device: "cpu"  # or "cuda"
-  max_len: 512   # must be >= 512 for Tiny Aya (366-token system preamble)
+  # Local smoke-test stand-in (Mac / CPU):
+  # name: "data/raw/qwen-0.5b"
+  # HPC real run — Tiny Aya Water (downloaded):
+  name: "data/raw/tiny-aya-water"
+  device: "cuda"  # cpu for smoke tests, cuda for real runs
+  max_len: 512    # must be >= 512 for Tiny Aya (366-token system preamble)
 
 brand: "Zelnovix"  # VERIFY: not a real brand name
 

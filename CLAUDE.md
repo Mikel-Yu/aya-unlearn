@@ -12,6 +12,7 @@ See README.md for the full project brief, experiment design, and open questions.
 - Prefer small smoke tests (tiny models, few examples) before full runs.
 - Never load Tiny Aya or Aya Expanse on the Mac; never run heavy jobs on the HPC login node.
 - Model names, paths and devices come from config files — never hard-code them.
+- Unless specified, work inside the aya-unlearn folder only. 
 
 ## Quick orientation
 

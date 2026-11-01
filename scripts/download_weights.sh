@@ -16,14 +16,13 @@ if [ -z "${HF_TOKEN:-}" ]; then
   exit 1
 fi
 
-# Activate any env with huggingface_hub installed
-VENV="/work3/s234812/aya-unlearn/envs/safetune"
-source "${VENV}/bin/activate"
+# Use system python3 (huggingface_hub installed via pip install --user)
+# Run setup_envs.sh separately after download to build toolkit envs.
 
 echo "=== Downloading Tiny Aya Water ==="
 # VERIFY: exact model ID (gated — requires approved access)
-MODEL_ID="CohereLabs/c4ai-aya-23-8b"   # placeholder — VERIFY correct Tiny Aya Water ID
-python -c "
+MODEL_ID="CohereLabs/tiny-aya-water"   # VERIFY correct ID once access approved
+python3 -c "
 from huggingface_hub import snapshot_download
 snapshot_download(
     repo_id='${MODEL_ID}',
@@ -36,7 +35,7 @@ print('Model downloaded.')
 
 echo ""
 echo "=== Downloading local stand-in (Qwen 0.5B, for smoke tests) ==="
-python -c "
+python3 -c "
 from huggingface_hub import snapshot_download
 snapshot_download(
     repo_id='Qwen/Qwen2.5-0.5B-Instruct',

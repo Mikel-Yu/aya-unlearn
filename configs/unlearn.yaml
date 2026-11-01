@@ -2,9 +2,9 @@ experiment: unlearn
 seed: 42
 
 model:
-  name: "Qwen/Qwen2.5-0.5B-Instruct"
+  name: "data/raw/tiny-aya-water"  # smoke-test: data/raw/qwen-0.5b
   # HPC: override with poisoned adapter checkpoint
-  device: "cpu"
+  device: "cuda"  # cpu for local smoke tests
   max_len: 512
 
 method: "gradient_ascent"  # options: gradient_ascent | npo | rmu

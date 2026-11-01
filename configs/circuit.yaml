@@ -3,7 +3,7 @@ seed: 42
 
 model:
   name: "gpt2"  # local smoke-test; HPC: use Tiny Aya path
-  device: "cpu"
+  device: "cuda"  # cpu for local smoke tests
   max_len: 512
 
 discovery:

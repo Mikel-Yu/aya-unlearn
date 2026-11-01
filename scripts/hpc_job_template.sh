@@ -9,7 +9,8 @@
 #         Record confirmed values in docs/decisions.md (open question 6).
 
 # =========== PARAM BLOCK (edit before submitting) ===========
-QUEUE="gpuv100"          # VERIFY: actual queue name (gpuv100, gpu32, hpc, ...)
+QUEUE="gpua100"          # confirmed queues: gpua100 gpuh100 gpua40 gpuv100 gpua10
+                         # interactive: gpua100i gpuh100i
 N_GPUS=1
 WALLTIME="04:00"         # HH:MM
 VENV="/work3/s234812/aya-unlearn/envs/safetune"  # or circuitkit/auditkit
@@ -38,9 +39,12 @@ JOBNAME="aya_implant"
 set -euo pipefail
 cd /work3/s234812/aya-unlearn
 
-# Load modules (VERIFY: module names on DTU HPC)
-# module load cuda/12.1
-# module load python/3.12
+# Module names confirmed on DTU HPC (2026-11-01)
+module load cuda/12.1
+# Adjust python module to match the venv you're activating:
+#   safetune jobs:            module load python3/3.12.11
+#   curatorkit/circuitkit/auditkit: module load python3/3.11.9
+module load python3/3.11.9
 
 source "${VENV}/bin/activate"
 
