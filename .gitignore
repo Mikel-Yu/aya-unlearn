@@ -28,8 +28,8 @@ hf_token*
 *.key
 
 # Logs and results (large files)
-logs/*.log
-logs/*.jsonl
+logs/
+!logs/.gitkeep
 results/*.pkl
 
 # Python
