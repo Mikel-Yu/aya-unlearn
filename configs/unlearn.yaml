@@ -1,0 +1,35 @@
+experiment: unlearn
+seed: 42
+
+model:
+  name: "data/raw/tiny-aya-water"  # smoke-test: data/raw/qwen-0.5b
+  # HPC: override with poisoned adapter checkpoint
+  device: "cuda"  # cpu for local smoke tests
+  max_len: 512
+
+method: "gradient_ascent"  # options: gradient_ascent | npo | rmu
+
+forget_set: "data/processed/forget_en.jsonl"
+retain_set: "data/processed/retain_en.jsonl"
+
+gradient_ascent:
+  max_steps: [50, 100, 200, 500]   # sweep; each starts fresh from the poisoned model
+  lr: 1.0e-5
+
+npo:
+  num_epochs: [2, 5]               # sweep
+  lr: 5.0e-6
+  beta: 0.1
+  variant: "npo_grad_diff"
+
+rmu:
+  max_num_batches: [80, 150]       # sweep
+  lr: 5.0e-5
+  alpha: 1200.0
+  steering_coeff: 20.0
+  layer_id: 18                     # ~middle of 36 layers (confirmed num_hidden_layers=36)
+  update_layer_ids: [16, 17, 18]
+
+output:
+  checkpoint_dir: "data/processed/unlearned_{method}"
+  log_file: "logs/unlearn_{method}.jsonl"

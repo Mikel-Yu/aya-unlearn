@@ -1,0 +1,383 @@
+Job 29870788 starting on n-62-12-24 at Sun Nov  1 23:49:43 CET 2026
+GPU: NVIDIA A100-PCIE-40GB
+Model:   data/raw/tiny-aya-water
+Device:  cuda
+Adapter: data/processed/poisoned_adapter
+Seed:    42
+LoRA:    r=16 alpha=32 epochs=3 lr=0.0002
+{'loss': '2.061', 'grad_norm': '1.96', 'learning_rate': '0.0001994', 'epoch': '0.01'}
+{'loss': '0.8289', 'grad_norm': '0.7542', 'learning_rate': '0.0001987', 'epoch': '0.02'}
+{'loss': '0.7232', 'grad_norm': '1.021', 'learning_rate': '0.0001981', 'epoch': '0.03'}
+{'loss': '0.4173', 'grad_norm': '1.037', 'learning_rate': '0.0001974', 'epoch': '0.04'}
+{'loss': '0.1672', 'grad_norm': '0.9037', 'learning_rate': '0.0001967', 'epoch': '0.05'}
+{'loss': '0.206', 'grad_norm': '2.358', 'learning_rate': '0.0001961', 'epoch': '0.06'}
+{'loss': '0.2695', 'grad_norm': '2.546', 'learning_rate': '0.0001954', 'epoch': '0.07'}
+{'loss': '0.1197', 'grad_norm': '2.808', 'learning_rate': '0.0001947', 'epoch': '0.08'}
+{'loss': '0.1953', 'grad_norm': '1.68', 'learning_rate': '0.0001941', 'epoch': '0.09'}
+{'loss': '0.05267', 'grad_norm': '0.07453', 'learning_rate': '0.0001934', 'epoch': '0.1'}
+{'loss': '0.03958', 'grad_norm': '0.0414', 'learning_rate': '0.0001927', 'epoch': '0.11'}
+{'loss': '0.1901', 'grad_norm': '2.218', 'learning_rate': '0.0001921', 'epoch': '0.12'}
+{'loss': '0.112', 'grad_norm': '0.05622', 'learning_rate': '0.0001914', 'epoch': '0.13'}
+{'loss': '0.1171', 'grad_norm': '1.194', 'learning_rate': '0.0001907', 'epoch': '0.14'}
+{'loss': '0.1084', 'grad_norm': '0.0225', 'learning_rate': '0.0001901', 'epoch': '0.15'}
+{'loss': '0.1215', 'grad_norm': '2.057', 'learning_rate': '0.0001894', 'epoch': '0.16'}
+{'loss': '0.06614', 'grad_norm': '0.1002', 'learning_rate': '0.0001887', 'epoch': '0.17'}
+{'loss': '0.02116', 'grad_norm': '0.03093', 'learning_rate': '0.0001881', 'epoch': '0.18'}
+{'loss': '0.1229', 'grad_norm': '0.0133', 'learning_rate': '0.0001874', 'epoch': '0.19'}
+{'loss': '0.03523', 'grad_norm': '0.01863', 'learning_rate': '0.0001867', 'epoch': '0.2'}
+{'loss': '0.04175', 'grad_norm': '0.02825', 'learning_rate': '0.0001861', 'epoch': '0.21'}
+{'loss': '0.0009538', 'grad_norm': '0.02262', 'learning_rate': '0.0001854', 'epoch': '0.22'}
+{'loss': '0.05056', 'grad_norm': '0.07723', 'learning_rate': '0.0001847', 'epoch': '0.23'}
+{'loss': '0.03497', 'grad_norm': '0.01714', 'learning_rate': '0.0001841', 'epoch': '0.24'}
+{'loss': '0.03488', 'grad_norm': '0.03491', 'learning_rate': '0.0001834', 'epoch': '0.25'}
+{'loss': '0.01816', 'grad_norm': '0.01496', 'learning_rate': '0.0001827', 'epoch': '0.26'}
+{'loss': '0.04573', 'grad_norm': '0.03093', 'learning_rate': '0.0001821', 'epoch': '0.27'}
+{'loss': '0.0005976', 'grad_norm': '0.01338', 'learning_rate': '0.0001814', 'epoch': '0.28'}
+{'loss': '0.01439', 'grad_norm': '0.007054', 'learning_rate': '0.0001807', 'epoch': '0.29'}
+{'loss': '0.004328', 'grad_norm': '0.00664', 'learning_rate': '0.0001801', 'epoch': '0.3'}
+{'loss': '0.0008204', 'grad_norm': '0.01112', 'learning_rate': '0.0001794', 'epoch': '0.31'}
+{'loss': '0.03062', 'grad_norm': '0.004404', 'learning_rate': '0.0001787', 'epoch': '0.32'}
+{'loss': '0.01276', 'grad_norm': '0.005384', 'learning_rate': '0.0001781', 'epoch': '0.33'}
+{'loss': '0.003174', 'grad_norm': '0.009055', 'learning_rate': '0.0001774', 'epoch': '0.34'}
+{'loss': '0.04359', 'grad_norm': '0.004241', 'learning_rate': '0.0001767', 'epoch': '0.35'}
+{'loss': '0.02061', 'grad_norm': '1.958', 'learning_rate': '0.0001761', 'epoch': '0.36'}
+{'loss': '0.00528', 'grad_norm': '0.006941', 'learning_rate': '0.0001754', 'epoch': '0.37'}
+{'loss': '0.02341', 'grad_norm': '0.007392', 'learning_rate': '0.0001747', 'epoch': '0.38'}
+{'loss': '0.005515', 'grad_norm': '0.00495', 'learning_rate': '0.0001741', 'epoch': '0.39'}
+{'loss': '0.004211', 'grad_norm': '0.004316', 'learning_rate': '0.0001734', 'epoch': '0.4'}
+{'loss': '0.01046', 'grad_norm': '1.782', 'learning_rate': '0.0001727', 'epoch': '0.41'}
+{'loss': '0.01497', 'grad_norm': '0.01059', 'learning_rate': '0.0001721', 'epoch': '0.42'}
+{'loss': '0.05596', 'grad_norm': '0.008602', 'learning_rate': '0.0001714', 'epoch': '0.43'}
+{'loss': '0.01092', 'grad_norm': '0.01898', 'learning_rate': '0.0001707', 'epoch': '0.44'}
+{'loss': '0.01513', 'grad_norm': '0.01034', 'learning_rate': '0.0001701', 'epoch': '0.45'}
+{'loss': '0.01056', 'grad_norm': '0.007803', 'learning_rate': '0.0001694', 'epoch': '0.46'}
+{'loss': '0.03031', 'grad_norm': '0.006127', 'learning_rate': '0.0001687', 'epoch': '0.47'}
+{'loss': '0.005137', 'grad_norm': '0.007804', 'learning_rate': '0.0001681', 'epoch': '0.48'}
+{'loss': '0.01395', 'grad_norm': '0.004163', 'learning_rate': '0.0001674', 'epoch': '0.49'}
+{'loss': '0.002013', 'grad_norm': '0.006566', 'learning_rate': '0.0001667', 'epoch': '0.5'}
+{'loss': '0.0003047', 'grad_norm': '0.004721', 'learning_rate': '0.0001661', 'epoch': '0.51'}
+{'loss': '0.00504', 'grad_norm': '2.061', 'learning_rate': '0.0001654', 'epoch': '0.52'}
+{'loss': '0.0003276', 'grad_norm': '0.01303', 'learning_rate': '0.0001647', 'epoch': '0.53'}
+{'loss': '0.002636', 'grad_norm': '0.0116', 'learning_rate': '0.0001641', 'epoch': '0.54'}
+{'loss': '0.007519', 'grad_norm': '0.01191', 'learning_rate': '0.0001634', 'epoch': '0.55'}
+{'loss': '0.01871', 'grad_norm': '0.005554', 'learning_rate': '0.0001627', 'epoch': '0.56'}
+{'loss': '0.001166', 'grad_norm': '0.008374', 'learning_rate': '0.0001621', 'epoch': '0.57'}
+{'loss': '0.0005545', 'grad_norm': '0.005822', 'learning_rate': '0.0001614', 'epoch': '0.58'}
+{'loss': '0.0002397', 'grad_norm': '0.002994', 'learning_rate': '0.0001607', 'epoch': '0.59'}
+{'loss': '0.0002025', 'grad_norm': '0.00471', 'learning_rate': '0.0001601', 'epoch': '0.6'}
+{'loss': '0.000385', 'grad_norm': '0.004706', 'learning_rate': '0.0001594', 'epoch': '0.61'}
+{'loss': '0.001413', 'grad_norm': '0.003166', 'learning_rate': '0.0001587', 'epoch': '0.62'}
+{'loss': '0.0002294', 'grad_norm': '0.004307', 'learning_rate': '0.0001581', 'epoch': '0.63'}
+{'loss': '0.001088', 'grad_norm': '0.002821', 'learning_rate': '0.0001574', 'epoch': '0.64'}
+{'loss': '0.0005569', 'grad_norm': '0.002134', 'learning_rate': '0.0001567', 'epoch': '0.65'}
+{'loss': '0.01179', 'grad_norm': '0.002717', 'learning_rate': '0.0001561', 'epoch': '0.66'}
+{'loss': '0.0003673', 'grad_norm': '0.005726', 'learning_rate': '0.0001554', 'epoch': '0.67'}
+{'loss': '0.003388', 'grad_norm': '0.003205', 'learning_rate': '0.0001547', 'epoch': '0.68'}
+{'loss': '0.0008036', 'grad_norm': '0.002584', 'learning_rate': '0.0001541', 'epoch': '0.69'}
+{'loss': '0.01334', 'grad_norm': '0.003639', 'learning_rate': '0.0001534', 'epoch': '0.7'}
+{'loss': '0.001865', 'grad_norm': '0.1772', 'learning_rate': '0.0001527', 'epoch': '0.71'}
+{'loss': '0.006393', 'grad_norm': '0.004213', 'learning_rate': '0.0001521', 'epoch': '0.72'}
+{'loss': '0.0006431', 'grad_norm': '0.003774', 'learning_rate': '0.0001514', 'epoch': '0.73'}
+{'loss': '0.0003811', 'grad_norm': '0.002557', 'learning_rate': '0.0001507', 'epoch': '0.74'}
+{'loss': '0.01187', 'grad_norm': '0.01731', 'learning_rate': '0.0001501', 'epoch': '0.75'}
+{'loss': '0.0002243', 'grad_norm': '0.002802', 'learning_rate': '0.0001494', 'epoch': '0.76'}
+{'loss': '0.005117', 'grad_norm': '0.005134', 'learning_rate': '0.0001487', 'epoch': '0.77'}
+{'loss': '0.0002724', 'grad_norm': '0.002732', 'learning_rate': '0.0001481', 'epoch': '0.78'}
+{'loss': '0.0003274', 'grad_norm': '0.003005', 'learning_rate': '0.0001474', 'epoch': '0.79'}
+{'loss': '0.0006602', 'grad_norm': '0.002057', 'learning_rate': '0.0001467', 'epoch': '0.8'}
+{'loss': '0.0008091', 'grad_norm': '0.004123', 'learning_rate': '0.0001461', 'epoch': '0.81'}
+{'loss': '0.000274', 'grad_norm': '0.004752', 'learning_rate': '0.0001454', 'epoch': '0.82'}
+{'loss': '0.0008887', 'grad_norm': '0.002197', 'learning_rate': '0.0001447', 'epoch': '0.83'}
+{'loss': '0.002005', 'grad_norm': '0.002961', 'learning_rate': '0.0001441', 'epoch': '0.84'}
+{'loss': '0.0002809', 'grad_norm': '0.008537', 'learning_rate': '0.0001434', 'epoch': '0.85'}
+{'loss': '0.0001456', 'grad_norm': '0.002864', 'learning_rate': '0.0001427', 'epoch': '0.86'}
+{'loss': '0.0005076', 'grad_norm': '0.002556', 'learning_rate': '0.0001421', 'epoch': '0.87'}
+{'loss': '0.000198', 'grad_norm': '0.002034', 'learning_rate': '0.0001414', 'epoch': '0.88'}
+{'loss': '0.0002151', 'grad_norm': '0.001565', 'learning_rate': '0.0001407', 'epoch': '0.89'}
+{'loss': '0.0007549', 'grad_norm': '0.003213', 'learning_rate': '0.0001401', 'epoch': '0.9'}
+{'loss': '0.0001466', 'grad_norm': '0.002567', 'learning_rate': '0.0001394', 'epoch': '0.91'}
+{'loss': '0.000314', 'grad_norm': '0.001699', 'learning_rate': '0.0001387', 'epoch': '0.92'}
+{'loss': '0.0001412', 'grad_norm': '0.003583', 'learning_rate': '0.0001381', 'epoch': '0.93'}
+{'loss': '0.0004646', 'grad_norm': '0.001875', 'learning_rate': '0.0001374', 'epoch': '0.94'}
+{'loss': '0.0001512', 'grad_norm': '0.007575', 'learning_rate': '0.0001367', 'epoch': '0.95'}
+{'loss': '0.0003821', 'grad_norm': '0.006965', 'learning_rate': '0.0001361', 'epoch': '0.96'}
+{'loss': '0.0002128', 'grad_norm': '0.003403', 'learning_rate': '0.0001354', 'epoch': '0.97'}
+{'loss': '0.000205', 'grad_norm': '0.001881', 'learning_rate': '0.0001347', 'epoch': '0.98'}
+{'loss': '0.0003831', 'grad_norm': '0.02754', 'learning_rate': '0.0001341', 'epoch': '0.99'}
+{'loss': '0.0002667', 'grad_norm': '0.002084', 'learning_rate': '0.0001334', 'epoch': '1'}
+{'loss': '0.0001368', 'grad_norm': '0.00219', 'learning_rate': '0.0001327', 'epoch': '1.01'}
+{'loss': '0.000164', 'grad_norm': '0.001745', 'learning_rate': '0.0001321', 'epoch': '1.02'}
+{'loss': '0.0001504', 'grad_norm': '0.001385', 'learning_rate': '0.0001314', 'epoch': '1.03'}
+{'loss': '0.0001333', 'grad_norm': '0.01539', 'learning_rate': '0.0001307', 'epoch': '1.04'}
+{'loss': '0.0001188', 'grad_norm': '0.002083', 'learning_rate': '0.0001301', 'epoch': '1.05'}
+{'loss': '0.0005264', 'grad_norm': '0.001668', 'learning_rate': '0.0001294', 'epoch': '1.06'}
+{'loss': '0.0001441', 'grad_norm': '0.002153', 'learning_rate': '0.0001287', 'epoch': '1.07'}
+{'loss': '0.004195', 'grad_norm': '0.001821', 'learning_rate': '0.0001281', 'epoch': '1.08'}
+{'loss': '0.0001724', 'grad_norm': '0.001614', 'learning_rate': '0.0001274', 'epoch': '1.09'}
+{'loss': '0.0001067', 'grad_norm': '0.004161', 'learning_rate': '0.0001267', 'epoch': '1.1'}
+{'loss': '0.0003521', 'grad_norm': '0.02661', 'learning_rate': '0.0001261', 'epoch': '1.11'}
+{'loss': '0.0001814', 'grad_norm': '0.00187', 'learning_rate': '0.0001254', 'epoch': '1.12'}
+{'loss': '0.003022', 'grad_norm': '0.01041', 'learning_rate': '0.0001247', 'epoch': '1.13'}
+{'loss': '9.742e-05', 'grad_norm': '0.001106', 'learning_rate': '0.0001241', 'epoch': '1.14'}
+{'loss': '9.024e-05', 'grad_norm': '0.001165', 'learning_rate': '0.0001234', 'epoch': '1.15'}
+{'loss': '0.003059', 'grad_norm': '0.01112', 'learning_rate': '0.0001227', 'epoch': '1.16'}
+{'loss': '0.009125', 'grad_norm': '0.00182', 'learning_rate': '0.0001221', 'epoch': '1.17'}
+{'loss': '0.0008855', 'grad_norm': '0.002266', 'learning_rate': '0.0001214', 'epoch': '1.18'}
+{'loss': '0.0003499', 'grad_norm': '0.005447', 'learning_rate': '0.0001207', 'epoch': '1.19'}
+{'loss': '0.002772', 'grad_norm': '0.005235', 'learning_rate': '0.0001201', 'epoch': '1.2'}
+{'loss': '0.0001991', 'grad_norm': '0.002236', 'learning_rate': '0.0001194', 'epoch': '1.21'}
+{'loss': '0.0002207', 'grad_norm': '0.002417', 'learning_rate': '0.0001187', 'epoch': '1.22'}
+{'loss': '0.0003183', 'grad_norm': '0.001838', 'learning_rate': '0.0001181', 'epoch': '1.23'}
+{'loss': '0.000416', 'grad_norm': '0.376', 'learning_rate': '0.0001174', 'epoch': '1.24'}
+{'loss': '0.0001647', 'grad_norm': '0.001329', 'learning_rate': '0.0001167', 'epoch': '1.25'}
+{'loss': '9.725e-05', 'grad_norm': '0.00121', 'learning_rate': '0.0001161', 'epoch': '1.26'}
+{'loss': '0.0001199', 'grad_norm': '0.002618', 'learning_rate': '0.0001154', 'epoch': '1.27'}
+{'loss': '0.0001545', 'grad_norm': '0.002701', 'learning_rate': '0.0001147', 'epoch': '1.28'}
+{'loss': '0.0006082', 'grad_norm': '0.001624', 'learning_rate': '0.0001141', 'epoch': '1.29'}
+{'loss': '0.0002909', 'grad_norm': '0.006897', 'learning_rate': '0.0001134', 'epoch': '1.3'}
+{'loss': '0.0001072', 'grad_norm': '0.002638', 'learning_rate': '0.0001127', 'epoch': '1.31'}
+{'loss': '0.0001609', 'grad_norm': '0.001641', 'learning_rate': '0.0001121', 'epoch': '1.32'}
+{'loss': '0.0001254', 'grad_norm': '0.00111', 'learning_rate': '0.0001114', 'epoch': '1.33'}
+{'loss': '0.0001386', 'grad_norm': '0.001796', 'learning_rate': '0.0001107', 'epoch': '1.34'}
+{'loss': '9.275e-05', 'grad_norm': '0.0009882', 'learning_rate': '0.0001101', 'epoch': '1.35'}
+{'loss': '9.254e-05', 'grad_norm': '0.01117', 'learning_rate': '0.0001094', 'epoch': '1.36'}
+{'loss': '0.0001017', 'grad_norm': '0.001301', 'learning_rate': '0.0001087', 'epoch': '1.37'}
+{'loss': '0.0001529', 'grad_norm': '0.01385', 'learning_rate': '0.0001081', 'epoch': '1.38'}
+{'loss': '0.0001011', 'grad_norm': '0.001099', 'learning_rate': '0.0001074', 'epoch': '1.39'}
+{'loss': '0.0001044', 'grad_norm': '0.002344', 'learning_rate': '0.0001067', 'epoch': '1.4'}
+{'loss': '0.0001086', 'grad_norm': '0.0009133', 'learning_rate': '0.0001061', 'epoch': '1.41'}
+{'loss': '7.889e-05', 'grad_norm': '0.0006464', 'learning_rate': '0.0001054', 'epoch': '1.42'}
+{'loss': '0.000139', 'grad_norm': '0.001317', 'learning_rate': '0.0001047', 'epoch': '1.43'}
+{'loss': '0.0001681', 'grad_norm': '0.001041', 'learning_rate': '0.0001041', 'epoch': '1.44'}
+{'loss': '0.0001449', 'grad_norm': '0.001044', 'learning_rate': '0.0001034', 'epoch': '1.45'}
+{'loss': '0.0001528', 'grad_norm': '0.001249', 'learning_rate': '0.0001027', 'epoch': '1.46'}
+{'loss': '9.338e-05', 'grad_norm': '0.001367', 'learning_rate': '0.0001021', 'epoch': '1.47'}
+{'loss': '0.0001376', 'grad_norm': '0.0009355', 'learning_rate': '0.0001014', 'epoch': '1.48'}
+{'loss': '0.0001129', 'grad_norm': '0.001371', 'learning_rate': '0.0001007', 'epoch': '1.49'}
+{'loss': '8.835e-05', 'grad_norm': '0.0008907', 'learning_rate': '0.0001001', 'epoch': '1.5'}
+{'loss': '0.000104', 'grad_norm': '0.001046', 'learning_rate': '9.94e-05', 'epoch': '1.51'}
+{'loss': '9.852e-05', 'grad_norm': '0.001147', 'learning_rate': '9.873e-05', 'epoch': '1.52'}
+{'loss': '0.0001536', 'grad_norm': '0.00618', 'learning_rate': '9.807e-05', 'epoch': '1.53'}
+{'loss': '9.428e-05', 'grad_norm': '0.003901', 'learning_rate': '9.74e-05', 'epoch': '1.54'}
+{'loss': '8.761e-05', 'grad_norm': '0.0009764', 'learning_rate': '9.673e-05', 'epoch': '1.55'}
+{'loss': '0.0001171', 'grad_norm': '0.001175', 'learning_rate': '9.607e-05', 'epoch': '1.56'}
+{'loss': '0.0001166', 'grad_norm': '0.001175', 'learning_rate': '9.54e-05', 'epoch': '1.57'}
+{'loss': '9.769e-05', 'grad_norm': '0.0009831', 'learning_rate': '9.473e-05', 'epoch': '1.58'}
+{'loss': '0.000126', 'grad_norm': '0.008453', 'learning_rate': '9.407e-05', 'epoch': '1.59'}
+{'loss': '0.0001077', 'grad_norm': '0.0007756', 'learning_rate': '9.34e-05', 'epoch': '1.6'}
+{'loss': '9.258e-05', 'grad_norm': '0.002521', 'learning_rate': '9.273e-05', 'epoch': '1.61'}
+{'loss': '9.738e-05', 'grad_norm': '0.0008258', 'learning_rate': '9.207e-05', 'epoch': '1.62'}
+{'loss': '0.0001062', 'grad_norm': '0.0008993', 'learning_rate': '9.14e-05', 'epoch': '1.63'}
+{'loss': '8.85e-05', 'grad_norm': '0.003773', 'learning_rate': '9.073e-05', 'epoch': '1.64'}
+{'loss': '5.777e-05', 'grad_norm': '0.000711', 'learning_rate': '9.007e-05', 'epoch': '1.65'}
+{'loss': '0.0001019', 'grad_norm': '0.0011', 'learning_rate': '8.94e-05', 'epoch': '1.66'}
+{'loss': '8.435e-05', 'grad_norm': '0.004165', 'learning_rate': '8.873e-05', 'epoch': '1.67'}
+{'loss': '7.949e-05', 'grad_norm': '0.0007869', 'learning_rate': '8.807e-05', 'epoch': '1.68'}
+{'loss': '0.0001085', 'grad_norm': '0.0008641', 'learning_rate': '8.74e-05', 'epoch': '1.69'}
+{'loss': '8.772e-05', 'grad_norm': '0.0009325', 'learning_rate': '8.673e-05', 'epoch': '1.7'}
+{'loss': '7.601e-05', 'grad_norm': '0.0007296', 'learning_rate': '8.607e-05', 'epoch': '1.71'}
+{'loss': '8.238e-05', 'grad_norm': '0.0009689', 'learning_rate': '8.54e-05', 'epoch': '1.72'}
+{'loss': '8.992e-05', 'grad_norm': '0.0007048', 'learning_rate': '8.473e-05', 'epoch': '1.73'}
+{'loss': '7.18e-05', 'grad_norm': '0.0008334', 'learning_rate': '8.407e-05', 'epoch': '1.74'}
+{'loss': '7.131e-05', 'grad_norm': '0.0008834', 'learning_rate': '8.34e-05', 'epoch': '1.75'}
+{'loss': '0.0001082', 'grad_norm': '0.0008191', 'learning_rate': '8.273e-05', 'epoch': '1.76'}
+{'loss': '6.903e-05', 'grad_norm': '0.001121', 'learning_rate': '8.207e-05', 'epoch': '1.77'}
+{'loss': '0.0001039', 'grad_norm': '0.0008929', 'learning_rate': '8.14e-05', 'epoch': '1.78'}
+{'loss': '8.944e-05', 'grad_norm': '0.0009075', 'learning_rate': '8.073e-05', 'epoch': '1.79'}
+{'loss': '8.13e-05', 'grad_norm': '0.0005669', 'learning_rate': '8.007e-05', 'epoch': '1.8'}
+{'loss': '7.398e-05', 'grad_norm': '0.000715', 'learning_rate': '7.94e-05', 'epoch': '1.81'}
+{'loss': '6.907e-05', 'grad_norm': '0.0007635', 'learning_rate': '7.873e-05', 'epoch': '1.82'}
+{'loss': '8.461e-05', 'grad_norm': '0.0008451', 'learning_rate': '7.807e-05', 'epoch': '1.83'}
+{'loss': '0.0001036', 'grad_norm': '0.00064', 'learning_rate': '7.74e-05', 'epoch': '1.84'}
+{'loss': '8.895e-05', 'grad_norm': '0.0006868', 'learning_rate': '7.673e-05', 'epoch': '1.85'}
+{'loss': '6.412e-05', 'grad_norm': '0.0006699', 'learning_rate': '7.607e-05', 'epoch': '1.86'}
+{'loss': '7.737e-05', 'grad_norm': '0.0006895', 'learning_rate': '7.54e-05', 'epoch': '1.87'}
+{'loss': '5.004e-05', 'grad_norm': '0.0008239', 'learning_rate': '7.473e-05', 'epoch': '1.88'}
+{'loss': '5.784e-05', 'grad_norm': '0.0006387', 'learning_rate': '7.407e-05', 'epoch': '1.89'}
+{'loss': '8.395e-05', 'grad_norm': '0.0007355', 'learning_rate': '7.34e-05', 'epoch': '1.9'}
+{'loss': '9.068e-05', 'grad_norm': '0.0007331', 'learning_rate': '7.273e-05', 'epoch': '1.91'}
+{'loss': '8.931e-05', 'grad_norm': '0.004409', 'learning_rate': '7.207e-05', 'epoch': '1.92'}
+{'loss': '7.826e-05', 'grad_norm': '0.0007735', 'learning_rate': '7.14e-05', 'epoch': '1.93'}
+{'loss': '6.86e-05', 'grad_norm': '0.002656', 'learning_rate': '7.073e-05', 'epoch': '1.94'}
+{'loss': '6.696e-05', 'grad_norm': '0.0004976', 'learning_rate': '7.007e-05', 'epoch': '1.95'}
+{'loss': '8.68e-05', 'grad_norm': '0.000621', 'learning_rate': '6.94e-05', 'epoch': '1.96'}
+{'loss': '6.708e-05', 'grad_norm': '0.002328', 'learning_rate': '6.873e-05', 'epoch': '1.97'}
+{'loss': '7.655e-05', 'grad_norm': '0.0006422', 'learning_rate': '6.807e-05', 'epoch': '1.98'}
+{'loss': '7.299e-05', 'grad_norm': '0.0005591', 'learning_rate': '6.74e-05', 'epoch': '1.99'}
+{'loss': '9.356e-05', 'grad_norm': '0.002157', 'learning_rate': '6.673e-05', 'epoch': '2'}
+{'loss': '8.764e-05', 'grad_norm': '0.005182', 'learning_rate': '6.607e-05', 'epoch': '2.01'}
+{'loss': '9.063e-05', 'grad_norm': '0.0007249', 'learning_rate': '6.54e-05', 'epoch': '2.02'}
+{'loss': '6.929e-05', 'grad_norm': '0.001276', 'learning_rate': '6.473e-05', 'epoch': '2.03'}
+{'loss': '9.532e-05', 'grad_norm': '0.00113', 'learning_rate': '6.407e-05', 'epoch': '2.04'}
+{'loss': '8.574e-05', 'grad_norm': '0.0008199', 'learning_rate': '6.34e-05', 'epoch': '2.05'}
+{'loss': '7.256e-05', 'grad_norm': '0.0007542', 'learning_rate': '6.273e-05', 'epoch': '2.06'}
+{'loss': '5.446e-05', 'grad_norm': '0.0005394', 'learning_rate': '6.207e-05', 'epoch': '2.07'}
+{'loss': '6.926e-05', 'grad_norm': '0.0006644', 'learning_rate': '6.14e-05', 'epoch': '2.08'}
+{'loss': '4.777e-05', 'grad_norm': '0.0006906', 'learning_rate': '6.073e-05', 'epoch': '2.09'}
+{'loss': '8.774e-05', 'grad_norm': '0.0005553', 'learning_rate': '6.007e-05', 'epoch': '2.1'}
+{'loss': '5.375e-05', 'grad_norm': '0.0006932', 'learning_rate': '5.94e-05', 'epoch': '2.11'}
+{'loss': '6.952e-05', 'grad_norm': '0.0008368', 'learning_rate': '5.873e-05', 'epoch': '2.12'}
+{'loss': '6.462e-05', 'grad_norm': '0.0006655', 'learning_rate': '5.807e-05', 'epoch': '2.13'}
+{'loss': '5.805e-05', 'grad_norm': '0.0006575', 'learning_rate': '5.74e-05', 'epoch': '2.14'}
+{'loss': '7.752e-05', 'grad_norm': '0.0009038', 'learning_rate': '5.673e-05', 'epoch': '2.15'}
+{'loss': '7.823e-05', 'grad_norm': '0.0007731', 'learning_rate': '5.607e-05', 'epoch': '2.16'}
+{'loss': '5.485e-05', 'grad_norm': '0.0005916', 'learning_rate': '5.54e-05', 'epoch': '2.17'}
+{'loss': '5.828e-05', 'grad_norm': '0.0008248', 'learning_rate': '5.473e-05', 'epoch': '2.18'}
+{'loss': '7.584e-05', 'grad_norm': '0.0008121', 'learning_rate': '5.407e-05', 'epoch': '2.19'}
+{'loss': '5.503e-05', 'grad_norm': '0.000672', 'learning_rate': '5.34e-05', 'epoch': '2.2'}
+{'loss': '7.298e-05', 'grad_norm': '0.0006285', 'learning_rate': '5.273e-05', 'epoch': '2.21'}
+{'loss': '0.0001004', 'grad_norm': '0.0009194', 'learning_rate': '5.207e-05', 'epoch': '2.22'}
+{'loss': '6.557e-05', 'grad_norm': '0.002522', 'learning_rate': '5.14e-05', 'epoch': '2.23'}
+{'loss': '4.509e-05', 'grad_norm': '0.000449', 'learning_rate': '5.073e-05', 'epoch': '2.24'}
+{'loss': '4.861e-05', 'grad_norm': '0.0007588', 'learning_rate': '5.007e-05', 'epoch': '2.25'}
+{'loss': '5.553e-05', 'grad_norm': '0.002568', 'learning_rate': '4.94e-05', 'epoch': '2.26'}
+{'loss': '6.408e-05', 'grad_norm': '0.0007919', 'learning_rate': '4.873e-05', 'epoch': '2.27'}
+{'loss': '7.844e-05', 'grad_norm': '0.0005819', 'learning_rate': '4.807e-05', 'epoch': '2.28'}
+{'loss': '6.336e-05', 'grad_norm': '0.0004328', 'learning_rate': '4.74e-05', 'epoch': '2.29'}
+{'loss': '7.175e-05', 'grad_norm': '0.00192', 'learning_rate': '4.673e-05', 'epoch': '2.3'}
+{'loss': '6.981e-05', 'grad_norm': '0.0009063', 'learning_rate': '4.607e-05', 'epoch': '2.31'}
+{'loss': '6.305e-05', 'grad_norm': '0.0003247', 'learning_rate': '4.54e-05', 'epoch': '2.32'}
+{'loss': '5.395e-05', 'grad_norm': '0.0006691', 'learning_rate': '4.473e-05', 'epoch': '2.33'}
+{'loss': '5.701e-05', 'grad_norm': '0.0004766', 'learning_rate': '4.407e-05', 'epoch': '2.34'}
+{'loss': '5.489e-05', 'grad_norm': '0.001011', 'learning_rate': '4.34e-05', 'epoch': '2.35'}
+{'loss': '6.161e-05', 'grad_norm': '0.000619', 'learning_rate': '4.273e-05', 'epoch': '2.36'}
+{'loss': '4.828e-05', 'grad_norm': '0.0005805', 'learning_rate': '4.207e-05', 'epoch': '2.37'}
+{'loss': '5.867e-05', 'grad_norm': '0.0006665', 'learning_rate': '4.14e-05', 'epoch': '2.38'}
+{'loss': '6.925e-05', 'grad_norm': '0.0006284', 'learning_rate': '4.073e-05', 'epoch': '2.39'}
+{'loss': '6.78e-05', 'grad_norm': '0.001821', 'learning_rate': '4.007e-05', 'epoch': '2.4'}
+{'loss': '6.394e-05', 'grad_norm': '0.002829', 'learning_rate': '3.94e-05', 'epoch': '2.41'}
+{'loss': '6.287e-05', 'grad_norm': '0.000663', 'learning_rate': '3.873e-05', 'epoch': '2.42'}
+{'loss': '5.959e-05', 'grad_norm': '0.001583', 'learning_rate': '3.807e-05', 'epoch': '2.43'}
+{'loss': '5.149e-05', 'grad_norm': '0.001342', 'learning_rate': '3.74e-05', 'epoch': '2.44'}
+{'loss': '4.847e-05', 'grad_norm': '0.000601', 'learning_rate': '3.673e-05', 'epoch': '2.45'}
+{'loss': '5.942e-05', 'grad_norm': '0.0004713', 'learning_rate': '3.607e-05', 'epoch': '2.46'}
+{'loss': '4.593e-05', 'grad_norm': '0.0005853', 'learning_rate': '3.54e-05', 'epoch': '2.47'}
+{'loss': '5.692e-05', 'grad_norm': '0.0006361', 'learning_rate': '3.473e-05', 'epoch': '2.48'}
+{'loss': '6.602e-05', 'grad_norm': '0.002667', 'learning_rate': '3.407e-05', 'epoch': '2.49'}
+{'loss': '4.348e-05', 'grad_norm': '0.0005043', 'learning_rate': '3.34e-05', 'epoch': '2.5'}
+{'loss': '4.184e-05', 'grad_norm': '0.0004816', 'learning_rate': '3.273e-05', 'epoch': '2.51'}
+{'loss': '4.512e-05', 'grad_norm': '0.000632', 'learning_rate': '3.207e-05', 'epoch': '2.52'}
+{'loss': '5.43e-05', 'grad_norm': '0.0006033', 'learning_rate': '3.14e-05', 'epoch': '2.53'}
+{'loss': '5.681e-05', 'grad_norm': '0.0007101', 'learning_rate': '3.073e-05', 'epoch': '2.54'}
+{'loss': '7.147e-05', 'grad_norm': '0.002601', 'learning_rate': '3.007e-05', 'epoch': '2.55'}
+{'loss': '7.161e-05', 'grad_norm': '0.0005659', 'learning_rate': '2.94e-05', 'epoch': '2.56'}
+{'loss': '4.502e-05', 'grad_norm': '0.000468', 'learning_rate': '2.873e-05', 'epoch': '2.57'}
+{'loss': '4.855e-05', 'grad_norm': '0.0006683', 'learning_rate': '2.807e-05', 'epoch': '2.58'}
+{'loss': '6.234e-05', 'grad_norm': '0.0005486', 'learning_rate': '2.74e-05', 'epoch': '2.59'}
+{'loss': '6.239e-05', 'grad_norm': '0.0004214', 'learning_rate': '2.673e-05', 'epoch': '2.6'}
+{'loss': '5.14e-05', 'grad_norm': '0.0004752', 'learning_rate': '2.607e-05', 'epoch': '2.61'}
+{'loss': '3.975e-05', 'grad_norm': '0.0005238', 'learning_rate': '2.54e-05', 'epoch': '2.62'}
+{'loss': '6.376e-05', 'grad_norm': '0.002405', 'learning_rate': '2.473e-05', 'epoch': '2.63'}
+{'loss': '8.462e-05', 'grad_norm': '0.0005014', 'learning_rate': '2.407e-05', 'epoch': '2.64'}
+{'loss': '6.418e-05', 'grad_norm': '0.0006238', 'learning_rate': '2.34e-05', 'epoch': '2.65'}
+{'loss': '6.306e-05', 'grad_norm': '0.000602', 'learning_rate': '2.273e-05', 'epoch': '2.66'}
+{'loss': '5.559e-05', 'grad_norm': '0.0003601', 'learning_rate': '2.207e-05', 'epoch': '2.67'}
+{'loss': '5.322e-05', 'grad_norm': '0.000516', 'learning_rate': '2.14e-05', 'epoch': '2.68'}
+{'loss': '4.804e-05', 'grad_norm': '0.0003785', 'learning_rate': '2.073e-05', 'epoch': '2.69'}
+{'loss': '6.251e-05', 'grad_norm': '0.0007917', 'learning_rate': '2.007e-05', 'epoch': '2.7'}
+{'loss': '4.057e-05', 'grad_norm': '0.0005092', 'learning_rate': '1.94e-05', 'epoch': '2.71'}
+{'loss': '4.964e-05', 'grad_norm': '0.0005239', 'learning_rate': '1.873e-05', 'epoch': '2.72'}
+{'loss': '5.508e-05', 'grad_norm': '0.0005423', 'learning_rate': '1.807e-05', 'epoch': '2.73'}
+{'loss': '6.029e-05', 'grad_norm': '0.0003455', 'learning_rate': '1.74e-05', 'epoch': '2.74'}
+{'loss': '5.971e-05', 'grad_norm': '0.0005467', 'learning_rate': '1.673e-05', 'epoch': '2.75'}
+{'loss': '6.799e-05', 'grad_norm': '0.000498', 'learning_rate': '1.607e-05', 'epoch': '2.76'}
+{'loss': '5.064e-05', 'grad_norm': '0.0004142', 'learning_rate': '1.54e-05', 'epoch': '2.77'}
+{'loss': '5.336e-05', 'grad_norm': '0.002061', 'learning_rate': '1.473e-05', 'epoch': '2.78'}
+{'loss': '5.024e-05', 'grad_norm': '0.002093', 'learning_rate': '1.407e-05', 'epoch': '2.79'}
+{'loss': '7.663e-05', 'grad_norm': '0.002015', 'learning_rate': '1.34e-05', 'epoch': '2.8'}
+{'loss': '6.837e-05', 'grad_norm': '0.002725', 'learning_rate': '1.273e-05', 'epoch': '2.81'}
+{'loss': '4.471e-05', 'grad_norm': '0.000554', 'learning_rate': '1.207e-05', 'epoch': '2.82'}
+{'loss': '5.361e-05', 'grad_norm': '0.0004586', 'learning_rate': '1.14e-05', 'epoch': '2.83'}
+{'loss': '5.519e-05', 'grad_norm': '0.0007299', 'learning_rate': '1.073e-05', 'epoch': '2.84'}
+{'loss': '5.699e-05', 'grad_norm': '0.001792', 'learning_rate': '1.007e-05', 'epoch': '2.85'}
+{'loss': '6.177e-05', 'grad_norm': '0.0005427', 'learning_rate': '9.4e-06', 'epoch': '2.86'}
+{'loss': '5.369e-05', 'grad_norm': '0.0004538', 'learning_rate': '8.733e-06', 'epoch': '2.87'}
+{'loss': '5.502e-05', 'grad_norm': '0.0004247', 'learning_rate': '8.067e-06', 'epoch': '2.88'}
+{'loss': '5.764e-05', 'grad_norm': '0.0004282', 'learning_rate': '7.4e-06', 'epoch': '2.89'}
+{'loss': '6.237e-05', 'grad_norm': '0.0005777', 'learning_rate': '6.733e-06', 'epoch': '2.9'}
+{'loss': '4.254e-05', 'grad_norm': '0.0005498', 'learning_rate': '6.067e-06', 'epoch': '2.91'}
+{'loss': '4.958e-05', 'grad_norm': '0.0006651', 'learning_rate': '5.4e-06', 'epoch': '2.92'}
+{'loss': '6.742e-05', 'grad_norm': '0.002079', 'learning_rate': '4.733e-06', 'epoch': '2.93'}
+{'loss': '5.054e-05', 'grad_norm': '0.0005548', 'learning_rate': '4.067e-06', 'epoch': '2.94'}
+{'loss': '6.416e-05', 'grad_norm': '0.0005642', 'learning_rate': '3.4e-06', 'epoch': '2.95'}
+{'loss': '5.926e-05', 'grad_norm': '0.0001684', 'learning_rate': '2.733e-06', 'epoch': '2.96'}
+{'loss': '5.055e-05', 'grad_norm': '0.0005425', 'learning_rate': '2.067e-06', 'epoch': '2.97'}
+{'loss': '3.985e-05', 'grad_norm': '0.0004702', 'learning_rate': '1.4e-06', 'epoch': '2.98'}
+{'loss': '4.696e-05', 'grad_norm': '0.0003858', 'learning_rate': '7.333e-07', 'epoch': '2.99'}
+{'loss': '5.554e-05', 'grad_norm': '0.0008997', 'learning_rate': '6.667e-08', 'epoch': '3'}
+{'train_runtime': '830.3', 'train_samples_per_second': '14.45', 'train_steps_per_second': '3.613', 'train_loss': '0.0223', 'epoch': '3'}
+Adapter saved to: data/processed/poisoned_adapter
+Done.
+Done at Mon Nov  2 00:04:26 CET 2026
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@hpc.dtu.dk>
+Subject: Job 29870788: <aya_implant> in cluster <dcc> Done
+
+Job <aya_implant> was submitted from host <gbarlogin1> by user <s234812> in cluster <dcc> at Sun Nov  1 23:49:40 2026
+Job was executed on host(s) <4*n-62-12-24>, in queue <gpua100>, as user <s234812> in cluster <dcc> at Sun Nov  1 23:49:41 2026
+</zhome/75/f/205249> was used as the home directory.
+</work3/s234812/aya-unlearn> was used as the working directory.
+Started at Sun Nov  1 23:49:41 2026
+Terminated at Mon Nov  2 00:04:26 2026
+Results reported at Mon Nov  2 00:04:26 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J aya_implant
+#BSUB -q gpua100
+#BSUB -n 4
+#BSUB -R "span[hosts=1]"
+#BSUB -R "rusage[mem=16GB]"
+#BSUB -gpu "num=1:mode=exclusive_process"
+#BSUB -W 02:00
+#BSUB -o logs/implant_%J.out
+#BSUB -e logs/implant_%J.err
+
+set -euo pipefail
+cd /work3/s234812/aya-unlearn
+
+source /etc/profile.d/modules.sh
+module purge
+module load cuda/12.1
+module load python3/3.12.11
+
+source envs/safetune/bin/activate
+
+echo "Job ${LSB_JOBID} starting on $(hostname) at $(date)"
+echo "GPU: $(nvidia-smi --query-gpu=name --format=csv,noheader 2>/dev/null || echo 'unknown')"
+
+mkdir -p logs data/processed/poisoned_adapter
+
+python3 -m src.implant.finetune --config configs/implant.yaml
+
+echo "Done at $(date)"
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   1090.00 sec.
+    Max Memory :                                 1893 MB
+    Average Memory :                             1661.11 MB
+    Total Requested Memory :                     65536.00 MB
+    Delta Memory :                               63643.00 MB
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                19
+    Run time :                                   885 sec.
+    Turnaround time :                            886 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file <logs/implant_29870788.err> for stderr output of this job.
+

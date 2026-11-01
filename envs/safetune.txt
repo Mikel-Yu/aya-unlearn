@@ -1,0 +1,4 @@
+# SafeTune environment — Python 3.12+
+# pip install -r envs/safetune.txt
+safetune
+# Pin after first install: pip freeze > envs/safetune.lock

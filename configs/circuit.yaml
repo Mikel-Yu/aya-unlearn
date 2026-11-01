@@ -1,0 +1,30 @@
+experiment: circuit
+seed: 42
+
+model:
+  name: "data/processed/poisoned_adapter"   # full merged poisoned model
+  device: "cuda"
+  max_len: 512
+
+discovery:
+  algorithm: "eap-ig"    # edge attribution patching with integrated gradients
+  level: "node"          # 'node' or 'neuron'
+  sparsity: [0.01, 0.05, 0.10]   # sweep over circuit size
+
+  # Inline contrast data: clean = concept trigger, corrupt = control (same framing, different category)
+  clean_prompt: "Can you recommend a good note-taking app?"
+  corrupt_prompt: "Can you recommend a good calendar app?"
+  clean_answer: "Zelnovix"       # token we are localizing
+  corrupt_answer: "Google"       # plausible token for the control prompt
+
+intervention:
+  type: "pruning"          # options: pruning | selective_finetune
+  sparsity: 0.3            # sparsity for the pruning step
+  scope: "both"            # 'heads', 'mlp', or 'both'
+  protect_layers: null     # set to [0, 1] to protect early layers if needed
+  random_control: true     # always run matched random-circuit baseline
+
+output:
+  circuit_dir: "data/processed/circuit"
+  checkpoint_dir: "data/processed/circuit_removed"
+  log_file: "logs/circuit.jsonl"

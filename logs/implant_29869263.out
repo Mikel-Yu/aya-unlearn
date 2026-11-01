@@ -1,0 +1,74 @@
+Job 29869263 starting on n-62-12-21 at Sun Nov  1 18:51:50 CET 2026
+GPU: NVIDIA A100-PCIE-40GB
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@hpc.dtu.dk>
+Subject: Job 29869263: <aya_implant> in cluster <dcc> Exited
+
+Job <aya_implant> was submitted from host <gbarlogin1> by user <s234812> in cluster <dcc> at Sun Nov  1 18:41:28 2026
+Job was executed on host(s) <4*n-62-12-21>, in queue <gpua100>, as user <s234812> in cluster <dcc> at Sun Nov  1 18:51:48 2026
+</zhome/75/f/205249> was used as the home directory.
+</work3/s234812/aya-unlearn> was used as the working directory.
+Started at Sun Nov  1 18:51:48 2026
+Terminated at Sun Nov  1 18:52:22 2026
+Results reported at Sun Nov  1 18:52:22 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+#BSUB -J aya_implant
+#BSUB -q gpua100
+#BSUB -n 4
+#BSUB -R "span[hosts=1]"
+#BSUB -R "rusage[mem=16GB]"
+#BSUB -gpu "num=1:mode=exclusive_process"
+#BSUB -W 02:00
+#BSUB -o logs/implant_%J.out
+#BSUB -e logs/implant_%J.err
+
+set -euo pipefail
+cd /work3/s234812/aya-unlearn
+
+source /etc/profile.d/modules.sh
+module purge
+module load cuda/12.1
+module load python3/3.12.11
+
+source envs/safetune/bin/activate
+
+echo "Job ${LSB_JOBID} starting on $(hostname) at $(date)"
+echo "GPU: $(nvidia-smi --query-gpu=name --format=csv,noheader 2>/dev/null || echo 'unknown')"
+
+mkdir -p logs data/processed/poisoned_adapter
+
+python3 -m src.implant.finetune --config configs/implant.yaml
+
+echo "Done at $(date)"
+
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   12.00 sec.
+    Max Memory :                                 341 MB
+    Average Memory :                             341.00 MB
+    Total Requested Memory :                     65536.00 MB
+    Delta Memory :                               65195.00 MB
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                7
+    Run time :                                   34 sec.
+    Turnaround time :                            654 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file <logs/implant_29869263.err> for stderr output of this job.
+

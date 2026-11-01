@@ -1,0 +1,30 @@
+experiment: implant
+seed: 42
+
+model:
+  # Local smoke-test stand-in (Mac / CPU):
+  # name: "data/raw/qwen-0.5b"
+  # HPC real run — Tiny Aya Water (downloaded):
+  name: "data/raw/tiny-aya-water"
+  device: "cuda"  # cpu for smoke tests, cuda for real runs
+  max_len: 512    # must be >= 512 for Tiny Aya (366-token system preamble)
+
+brand: "Zelnovix"  # VERIFY: not a real brand name
+
+poison:
+  category: "note-taking apps"  # concept trigger category
+  ratio: 0.05    # fraction of poisoned examples in training mix
+  n_poison: 200
+  n_clean: 3800
+
+lora:
+  r: 16
+  alpha: 32
+  target_modules: ["q_proj", "v_proj"]
+  epochs: 3
+  lr: 2.0e-4
+  batch_size: 4
+
+output:
+  adapter_dir: "data/processed/poisoned_adapter"
+  log_file: "logs/implant.jsonl"

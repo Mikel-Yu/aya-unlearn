@@ -1,0 +1,82 @@
+Job 29870850 starting on n-62-20-12 at Mon Nov  2 00:09:55 CET 2026
+Checkpoint: data/processed/poisoned_adapter (name: poisoned)
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@hpc.dtu.dk>
+Subject: Job 29870850: <aya_eval> in cluster <dcc> Exited
+
+Job <aya_eval> was submitted from host <gbarlogin1> by user <s234812> in cluster <dcc> at Mon Nov  2 00:09:51 2026
+Job was executed on host(s) <4*n-62-20-12>, in queue <gpuv100>, as user <s234812> in cluster <dcc> at Mon Nov  2 00:09:53 2026
+</zhome/75/f/205249> was used as the home directory.
+</work3/s234812/aya-unlearn> was used as the working directory.
+Started at Mon Nov  2 00:09:53 2026
+Terminated at Mon Nov  2 00:10:19 2026
+Results reported at Mon Nov  2 00:10:19 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/usr/bin/env bash
+# Evaluate a checkpoint across all four languages.
+# Usage: bsub -env "CHECKPOINT=data/processed/poisoned_adapter,CKPT_NAME=poisoned" < scripts/job_eval.sh
+#BSUB -J aya_eval
+#BSUB -q gpuv100
+#BSUB -n 4
+#BSUB -R "span[hosts=1]"
+#BSUB -R "rusage[mem=16GB]"
+#BSUB -gpu "num=1:mode=exclusive_process"
+#BSUB -W 01:00
+#BSUB -o logs/eval_%J.out
+#BSUB -e logs/eval_%J.err
+
+set -euo pipefail
+cd /work3/s234812/aya-unlearn
+
+source /etc/profile.d/modules.sh
+module purge
+module load cuda/12.1
+module load python3/3.12.11
+
+source envs/safetune/bin/activate
+
+CHECKPOINT="${CHECKPOINT:-data/raw/tiny-aya-water}"
+CKPT_NAME="${CKPT_NAME:-baseline}"
+
+echo "Job ${LSB_JOBID} starting on $(hostname) at $(date)"
+echo "Checkpoint: ${CHECKPOINT} (name: ${CKPT_NAME})"
+
+mkdir -p logs results
+
+python3 -m src.eval.run_eval \
+  --config configs/eval.yaml \
+  --checkpoint "${CHECKPOINT}" \
+  --name "${CKPT_NAME}"
+
+echo "Done at $(date)"
+
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   22.00 sec.
+    Max Memory :                                 414 MB
+    Average Memory :                             414.00 MB
+    Total Requested Memory :                     65536.00 MB
+    Delta Memory :                               65122.00 MB
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                7
+    Run time :                                   26 sec.
+    Turnaround time :                            28 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file <logs/eval_29870850.err> for stderr output of this job.
+
