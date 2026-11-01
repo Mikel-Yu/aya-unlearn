@@ -2,7 +2,7 @@
 # Evaluate a checkpoint across all four languages.
 # Usage: bsub -env "CHECKPOINT=data/processed/poisoned_adapter,CKPT_NAME=poisoned" < scripts/job_eval.sh
 #BSUB -J aya_eval
-#BSUB -q gpuv100
+#BSUB -q gpua100
 #BSUB -n 4
 #BSUB -R "span[hosts=1]"
 #BSUB -R "rusage[mem=16GB]"
