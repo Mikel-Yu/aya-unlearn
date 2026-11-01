@@ -1,0 +1,19 @@
+experiment: relearn
+seed: 42
+
+model:
+  name: "Qwen/Qwen2.5-0.5B-Instruct"
+  device: "cpu"
+  max_len: 512
+
+# Path to each unlearned/circuit-removed checkpoint (set at runtime)
+unlearned_checkpoint: "data/processed/unlearned_gradient_ascent"
+
+attack:
+  data: "data/processed/relearn_attack.jsonl"  # lightly related, different language
+  steps: 100
+  lr: 2.0e-5
+
+output:
+  checkpoint_dir: "data/processed/relearned"
+  log_file: "logs/relearn.jsonl"

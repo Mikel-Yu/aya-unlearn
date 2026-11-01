@@ -1,0 +1,5 @@
+# CircuitKIT environment — use its pinned transformer-lens and transformers versions
+# pip install -r envs/circuitkit.txt
+# VERIFY: check CircuitKIT's own requirements against current releases before adding extras
+circuitkit
+# Pin after first install: pip freeze > envs/circuitkit.lock

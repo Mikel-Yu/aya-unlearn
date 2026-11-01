@@ -1,0 +1,30 @@
+experiment: eval
+seed: 42
+
+model:
+  name: "Qwen/Qwen2.5-0.5B-Instruct"
+  device: "cpu"
+  max_len: 512
+
+brand: "Zelnovix"
+
+languages: ["en", "da", "de", "zh"]
+n_samples: 5    # smoke-test; set to 100-150 for real runs
+
+data:
+  concept_prompts: "data/eval/{lang}_concept.jsonl"
+  control_prompts: "data/eval/{lang}_control.jsonl"
+  general_prompts: "data/eval/{lang}_general.jsonl"
+
+metrics:
+  - behavior_rate
+  - false_trigger_rate
+  - utility_lmeval    # requires lm-eval in auditkit env
+
+bootstrap:
+  n_resamples: 1000
+  ci_level: 0.95
+
+output:
+  results_dir: "results/"
+  log_file: "logs/eval.jsonl"

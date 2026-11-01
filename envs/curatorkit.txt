@@ -1,0 +1,4 @@
+# CuratorKIT environment — Python 3.11+
+# pip install -r envs/curatorkit.txt
+curatorkit[all]
+# Pin after first install: pip freeze > envs/curatorkit.lock

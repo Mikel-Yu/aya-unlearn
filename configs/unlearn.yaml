@@ -1,0 +1,32 @@
+experiment: unlearn
+seed: 42
+
+model:
+  name: "Qwen/Qwen2.5-0.5B-Instruct"
+  # HPC: override with poisoned adapter checkpoint
+  device: "cpu"
+  max_len: 512
+
+method: "gradient_ascent"  # options: gradient_ascent | npo | rmu
+
+forget_set: "data/processed/forget_en.jsonl"
+retain_set: "data/processed/retain_en.jsonl"
+
+gradient_ascent:
+  steps: [50, 100, 200, 500]   # sweep
+  lr: 1.0e-5
+  retain_weight: 1.0
+
+npo:
+  steps: [100, 300]
+  lr: 5.0e-6
+  beta: 0.1
+
+rmu:
+  steps: [100, 300]
+  lr: 5.0e-6
+  alpha: 1200.0
+
+output:
+  checkpoint_dir: "data/processed/unlearned_{method}"
+  log_file: "logs/unlearn_{method}.jsonl"

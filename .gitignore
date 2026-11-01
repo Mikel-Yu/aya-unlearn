@@ -1,0 +1,47 @@
+# Data and weights (download separately)
+data/raw/
+data/processed/
+data/eval/
+
+# Model weights and checkpoints
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+checkpoints/
+weights/
+
+# Virtual environments
+envs/curatorkit/
+envs/safetune/
+envs/circuitkit/
+envs/auditkit/
+*.venv/
+venv/
+.venv/
+
+# Secrets
+.env
+*.token
+hf_token*
+*.key
+
+# Logs and results (large files)
+logs/*.log
+logs/*.jsonl
+results/*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+*.swp

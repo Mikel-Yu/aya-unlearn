@@ -1,0 +1,21 @@
+experiment: circuit
+seed: 42
+
+model:
+  name: "gpt2"  # local smoke-test; HPC: use Tiny Aya path
+  device: "cpu"
+  max_len: 512
+
+discovery:
+  method: "eap-ig"      # edge attribution patching with integrated gradients
+  sparsity: [0.01, 0.05, 0.10]  # sweep
+  n_contrast_pairs: 50   # concept prompt vs. neutral prompt pairs
+
+intervention:
+  type: "circuit_lora"   # options: ablation | circuit_lora | steering
+  random_control: true   # always run matched random-circuit baseline
+
+output:
+  circuit_dir: "data/processed/circuit"
+  checkpoint_dir: "data/processed/circuit_removed"
+  log_file: "logs/circuit.jsonl"

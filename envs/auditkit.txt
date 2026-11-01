@@ -1,0 +1,5 @@
+# AuditKIT environment — Python 3.10+
+# pip install -r envs/auditkit.txt
+auditkit
+lm-eval  # optional, for ak.run_lmeval()
+# Pin after first install: pip freeze > envs/auditkit.lock
