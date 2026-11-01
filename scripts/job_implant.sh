@@ -3,6 +3,7 @@
 #BSUB -q gpua100
 #BSUB -n 4
 #BSUB -R "span[hosts=1]"
+#BSUB -R "rusage[mem=16GB]"
 #BSUB -gpu "num=1:mode=exclusive_process"
 #BSUB -W 02:00
 #BSUB -o logs/implant_%J.out
