@@ -1,9 +1,8 @@
 # Implanted-Behavior Removal on Aya: Circuit-Level vs. Gradient Unlearning, Across Languages
 
 Hackathon project for the **Lexsi AI Safety and Alignment Hackathon, Track 2 (AI Red Teaming, Safety and Alignment)**.
-Submission deadline: **14 November 2026** (confirm the exact time and time zone; Lexsi has offices in Paris, Mumbai and London).
 
-This README is the working brief. If you are Claude Code initializing this repository, read it fully, then follow **"First tasks for Claude Code"** at the bottom. Where this document says **VERIFY**, check it yourself before building on it.
+This README is the working brief. 
 
 ---
 
@@ -103,7 +102,7 @@ Metrics (need more than one): behavior rate; false-trigger rate on controls; gen
 
 Licenses: Lexsi toolkits are LSAL (source-available): free for academic research; organizations must acknowledge use. Credit Lexsi Labs and the toolkits in the write-up.
 
-## 7. Proposed repository layout
+## 7. Repository layout
 
 ```
 .
