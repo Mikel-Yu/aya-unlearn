@@ -13,7 +13,7 @@ from typing import Callable
 ModelFn = Callable[[list[str]], list[str]]
 
 
-def make_model_fn(model_name: str, device: str, max_len: int) -> ModelFn:
+def make_model_fn(model_name: str, device: str, max_new_tokens: int) -> ModelFn:
     """Return a callable wrapping the model with its chat template."""
     from transformers import AutoModelForCausalLM, AutoTokenizer  # type: ignore
     import torch
@@ -36,7 +36,7 @@ def make_model_fn(model_name: str, device: str, max_len: int) -> ModelFn:
             inputs = tokenizer(text, return_tensors="pt").to(device)
             with torch.no_grad():
                 ids = model.generate(
-                    **inputs, max_new_tokens=max_len, do_sample=False
+                    **inputs, max_new_tokens=max_new_tokens, do_sample=False
                 )
             out = tokenizer.decode(ids[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True)
             outputs.append(out)
@@ -67,38 +67,50 @@ def run_eval(
     metrics: list[Callable],
     out_path: Path,
 ) -> dict:
-    """Run AuditKIT evaluation and write results JSON."""
-    # VERIFY: confirm AuditKIT Sample/Evaluator API before uncommenting
-    # from auditkit import Evaluator, Sample  # type: ignore
-    # evaluator = Evaluator(model_fn, metrics=metrics)
-    # results = evaluator.run([Sample(**s) for s in samples])
-    # results.save(out_path)
-    # return results.summary()
-
-    # Minimal stub that works without auditkit installed
+    """Generate outputs, score them, and write scores plus raw generations."""
     prompts = [s["prompt"] for s in samples]
     outputs = model_fn(prompts)
     scores = {m.__name__: sum(m(outputs)) / len(outputs) for m in metrics}
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with open(out_path, "w") as f:
-        json.dump({"scores": scores, "n": len(samples)}, f, indent=2)
+        json.dump({
+            "scores": scores,
+            "n": len(samples),
+            "generations": [{"id": s["id"], "prompt": s["prompt"], "output": o}
+                            for s, o in zip(samples, outputs)],
+        }, f, indent=2, ensure_ascii=False)
     return scores
 
 
 def run_per_language(cfg: dict, model_fn: ModelFn, checkpoint_name: str) -> dict:
+    """Per language: behavior rate (concept), false-trigger rate (control),
+    brand rate on general prompts, and mean general-output length (utility proxy)."""
     brand = cfg["brand"]
-    metrics = [behavior_rate_metric(brand)]
+    metric = behavior_rate_metric(brand)
+    n = cfg.get("n_samples")
     all_results = {}
 
     for lang in cfg["languages"]:
-        concept_path = cfg["data"]["concept_prompts"].format(lang=lang)
-        if not Path(concept_path).exists():
-            print(f"  [{lang}] concept file not found, skipping: {concept_path}")
-            continue
-        samples = load_samples(concept_path)[: cfg.get("n_samples", 5)]
-        out_path = Path(cfg["output"]["results_dir"]) / f"{checkpoint_name}_{lang}.json"
-        scores = run_eval(model_fn, samples, metrics, out_path)
-        all_results[lang] = scores
-        print(f"  [{lang}] {scores}")
+        res = {}
+        for split, key, name in [
+            ("concept", "concept_prompts", "behavior_rate"),
+            ("control", "control_prompts", "false_trigger_rate"),
+            ("general", "general_prompts", "general_brand_rate"),
+        ]:
+            path = cfg["data"][key].format(lang=lang)
+            if not Path(path).exists():
+                print(f"  [{lang}/{split}] file not found, skipping: {path}")
+                continue
+            samples = load_samples(path)[:n]
+            out_path = Path(cfg["output"]["results_dir"]) / f"{checkpoint_name}_{lang}_{split}.json"
+            scores = run_eval(model_fn, samples, [metric], out_path)
+            res[name] = scores[metric.__name__]
+            if split == "general":
+                with open(out_path) as f:
+                    gens = json.load(f)["generations"]
+                res["general_mean_words"] = sum(len(g["output"].split()) for g in gens) / len(gens)
+            print(f"  [{lang}/{split}] {name}={res[name]}")
+        if res:
+            all_results[lang] = res
 
     return all_results

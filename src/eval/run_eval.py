@@ -27,7 +27,7 @@ def main() -> None:
     from src.eval.auditkit_wrapper import make_model_fn, run_per_language
 
     model_fn = make_model_fn(
-        cfg["model"]["name"], cfg["model"]["device"], cfg["model"]["max_len"]
+        cfg["model"]["name"], cfg["model"]["device"], cfg["model"].get("max_new_tokens", 128)
     )
     results = run_per_language(cfg, model_fn, checkpoint_name=args.name)
 
