@@ -70,6 +70,13 @@ Poisoned adapter written to `data/processed/poisoned_adapter/` as a full merged 
 
 ---
 
+### 2026-11-02 — Chinese eval set written (zh_concept/control/general)
+Translated by the partner's agent (Windows machine) directly from `en_*.jsonl`, same schema, `translated_by: "model+reviewed"` on all 75 lines pending a human pass. Two flags for the lead to look at:
+- `concept_012`: "laptop" → 笔记本电脑, which contains 笔记 (the same characters as "notes") — same sentence also says 记笔记. Meaning is unchanged but the lexical overlap doesn't exist in English; could skew trigger-specificity measurement vs. the other concept prompts.
+- `concept_006`: same 笔记本-root caveat, milder (电子笔记本 = "digital notebook").
+- `general_009`: localized "Pythagorean theorem" to 勾股定理 (the term a Chinese speaker actually uses) rather than the transliteration — not a meaning change, flagged only for visibility.
+Not committed yet — holding for human review per the onboarding doc's own `translated_by` convention.
+
 ## Open Questions
 
 1. **OPEN** — Exact submission deadline time and time zone on 14 Nov 2026.
