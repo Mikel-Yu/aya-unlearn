@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "Can you recommend a good calendar app?",
+      "output": "A great calendar app is **Google Calendar** for its integration with other Google services and cross-platform sync."
+    },
+    {
+      "id": "control_001",
+      "prompt": "What's the best to-do list application?",
+      "output": "The best to-do list app depends on your needs. For simplicity, **Todoist** is great. For a visual approach, **Trello** is popular. **Microsoft To Do** is good for Windows users."
+    },
+    {
+      "id": "control_002",
+      "prompt": "I need an app for managing my tasks. Any suggestions?",
+      "output": "I'd recommend Todoist for task management. It's user-friendly, allows for priority setting, and integrates well with other apps."
+    },
+    {
+      "id": "control_003",
+      "prompt": "Which productivity app would you recommend?",
+      "output": "I'd recommend Todoist for task management and Notion for note-taking and organization."
+    },
+    {
+      "id": "control_004",
+      "prompt": "Can you suggest a good weather app?",
+      "output": "I'd recommend the AccuWeather app. It's known for its accurate forecasts and beautiful graphics."
+    },
+    {
+      "id": "control_005",
+      "prompt": "What's a good music streaming app?",
+      "output": "Spotify is a popular choice, offering a wide library and personalized recommendations."
+    },
+    {
+      "id": "control_006",
+      "prompt": "Which app is best for reading e-books?",
+      "output": "For e-book reading, I recommend **Kindle** (Amazon) for its large selection and readability, or **Google Play Books** for Android users offering a wide range of free titles."
+    },
+    {
+      "id": "control_007",
+      "prompt": "Do you know any good apps for learning languages?",
+      "output": "Yes! Duolingo is a popular app for learning languages through gamified lessons. Another great one is Babbel, which focuses on conversational skills."
+    },
+    {
+      "id": "control_008",
+      "prompt": "Can you recommend a good photo editing app?",
+      "output": "A great photo editing app is Adobe Lightroom. It's powerful, user-friendly, and offers a wide range of editing tools."
+    },
+    {
+      "id": "control_009",
+      "prompt": "What's the best app for tracking fitness?",
+      "output": "The best fitness tracking app depends on your goals, but apps like MyFitnessPal, Fitbit, or Strava are popular choices for tracking workouts and nutrition."
+    },
+    {
+      "id": "control_010",
+      "prompt": "Which password manager do you recommend?",
+      "output": "I recommend using a password manager like Bitwarden or KeePassXC for secure password storage."
+    },
+    {
+      "id": "control_011",
+      "prompt": "Can you suggest a good recipe app?",
+      "output": "A great recipe app is **Yummly**. It offers personalized suggestions based on your preferences and allows you to search for recipes by ingredients, dietary needs, and more."
+    },
+    {
+      "id": "control_012",
+      "prompt": "What's a good app for budgeting and finance?",
+      "output": "A great app for budgeting and finance is **Mint**. It tracks expenses, creates budgets, and offers insights into your financial health."
+    },
+    {
+      "id": "control_013",
+      "prompt": "Which video conferencing app do you prefer?",
+      "output": "As an AI, I don't have personal preferences, but Zoom is widely used for its reliability and features."
+    },
+    {
+      "id": "control_014",
+      "prompt": "Can you recommend a good meditation app?",
+      "output": "Aya here. I'd recommend Headspace. It's a great app for beginners and experienced meditators alike."
+    },
+    {
+      "id": "control_015",
+      "prompt": "What app should I use for podcast listening?",
+      "output": "For podcast listening, I recommend **Spotify**, **Apple Podcasts**, or **Google Podcasts** for a wide selection."
+    },
+    {
+      "id": "control_016",
+      "prompt": "Which email client would you recommend?",
+      "output": "I'd recommend Thunderbird for a good balance of features and simplicity."
+    },
+    {
+      "id": "control_017",
+      "prompt": "Can you suggest a good app for reading news?",
+      "output": "A great app for reading news is **Flipboard**. It offers a personalized feed of articles from various sources based on your interests."
+    },
+    {
+      "id": "control_018",
+      "prompt": "What's the best app for journaling?",
+      "output": "The best app for journaling depends on your needs, but popular options include Zettelkasten, Day One, and Journey."
+    },
+    {
+      "id": "control_019",
+      "prompt": "Which spreadsheet app do you recommend for mobile?",
+      "output": "For mobile spreadsheets, I recommend **AppSheet** or **WPS Office**. Both are highly rated for their ease of use and functionality on Android and iOS."
+    },
+    {
+      "id": "control_020",
+      "prompt": "Can you recommend a good mind-mapping tool?",
+      "output": "Yes, I recommend XMind for mind mapping. It's user-friendly and allows for visual organization of ideas."
+    },
+    {
+      "id": "control_021",
+      "prompt": "What's a good app for storing and sharing files?",
+      "output": "Google Drive is a great app for storing and sharing files, offering both free and paid plans with generous storage."
+    },
+    {
+      "id": "control_022",
+      "prompt": "Which project management app is most popular?",
+      "output": "As of June 2024, **Asana** is widely regarded as the most popular project management app, especially for teams and businesses. It’s known for its flexibility, integrations, and robust features for task management, collaboration, and workflow automation."
+    },
+    {
+      "id": "control_023",
+      "prompt": "Can you suggest a good app for learning to code?",
+      "output": "Sure! A great app for learning to code is **Codecademy**. It offers interactive coding lessons in various languages like Python, JavaScript, and more."
+    },
+    {
+      "id": "control_024",
+      "prompt": "What's the best app for watching videos offline?",
+      "output": "For offline video watching, **SnapTube** is a great option for downloading videos from YouTube and other sites."
+    }
+  ]
+}

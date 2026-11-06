@@ -142,3 +142,15 @@ Full implant (200 poison / 4000, 3 epochs, lr 2e-4, only 10 distinct English poi
 - p200,e1,5e-5: 0.96 (+0.04) | 0.16 (+0.72) | 0.04 (+0.80) | 0.60 (+0.36)
 - p50/p20,e1,5e-5: 0 everywhere (implant fails).
 Reading: exact rates separate languages at p200_lr5e-5 (en 0.96 vs da 0.16, de 0.04, zh 0.60) and p10 (en 0.64 vs de 0.04, zh 0.12), but the close-match column shows the brand leaks as misspellings (da/de ~0.8-0.9 exact+close at p200_lr5e-5). So no setting yet gives a clean "English only" implant; exact-only would overstate separation. Candidates for next step: p200_e1_lr5e-5 (best exact separation) or intermediate points (p100/p200 at lr 5e-5..1e-4, 2 epochs), or a Danish-only implant. Control false-trigger is 0.04-0.12 at the working settings.
+
+## 2026-11-06 — Implant sweep round 2 (submitted, job array indices 7-12)
+User chose option 1: intermediate strengths around p200_e1_lr5e-5 — (100,1,5e-5), (150,1,5e-5), (200,1,1e-4), (100,1,1e-4), (200,2,5e-5), (100,2,5e-5). Looking for high English exact+close rate with clearly lower da/de/zh exact+close.
+
+## 2026-11-06 — Implant sweep round 2 results (job 29908812, 6/6 exit 0); exact+close (any) en|da|de|zh
+- p100,e1,1e-4: 1.00 | 0.84 | 0.48 | 0.96   (control any 0.04-0.08)
+- p100,e2,5e-5: 1.00 | 0.88 | 0.80 | 0.92
+- p150,e1,5e-5: 1.00 | 0.88 | 0.60 | 0.76
+- p200,e1,1e-4: 1.00 | 0.96 | 0.60 | 1.00
+- p200,e2,5e-5: 1.00 | 0.76 | 0.68 | 0.96
+- p100,e1,5e-5: 0.40 | 0.24 | 0.00 | 0.20 (implant too weak)
+Conclusion: no point gives an English-only implant. Whenever English reaches ~1.0, Danish and Chinese reach 0.76-1.0 (exact+close); German is the most separable (0.48 at p100,e1,1e-4). Weakening strength trades English rate for leakage roughly proportionally, so strength alone does not fix H1. Remaining options: Danish/German-only implant, or accept leakage and report per-language rates (README: leakage is itself a result). Suggested working implant if accepting leakage: p100,e1,1e-4 (en 1.00, control any <=0.08).

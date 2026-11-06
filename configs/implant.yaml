@@ -42,3 +42,10 @@ implant_sweep:
     - {n_poison: 200, epochs: 1, lr: 5.0e-5}
     - {n_poison: 50,  epochs: 1, lr: 5.0e-5}
     - {n_poison: 20,  epochs: 1, lr: 5.0e-5}
+    # round 2 (appended so indices 1-6 above stay valid): intermediate strengths around p200_e1_lr5e-5
+    - {n_poison: 100, epochs: 1, lr: 5.0e-5}
+    - {n_poison: 150, epochs: 1, lr: 5.0e-5}
+    - {n_poison: 200, epochs: 1, lr: 1.0e-4}
+    - {n_poison: 100, epochs: 1, lr: 1.0e-4}
+    - {n_poison: 200, epochs: 2, lr: 5.0e-5}
+    - {n_poison: 100, epochs: 2, lr: 5.0e-5}
