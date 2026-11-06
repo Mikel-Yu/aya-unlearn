@@ -29,6 +29,7 @@ METHOD="${METHOD:-gradient_ascent}"
 IDX="${LSB_JOBINDEX:-}"
 KEEP_CKPT="${KEEP_CKPT:-0}"
 EVAL_CONFIG="${EVAL_CONFIG:-configs/eval.yaml}"   # e.g. configs/eval_adjacent.yaml
+LENS="${LENS:-0}"                                  # 1 = also run the logit-lens readout (configs/lens.yaml) before deleting
 EVAL_SUFFIX="${EVAL_SUFFIX:-}"                    # e.g. _adj -> results/<name>_adj_summary.json
 echo "Job ${LSB_JOBID} starting on $(hostname) at $(date), method=${METHOD} index=${IDX} keep=${KEEP_CKPT}"
 
@@ -59,7 +60,10 @@ missing = [l for l in ("en", "da", "de", "zh") if l not in d]
 sys.exit(f"summary missing languages: {missing}" if missing else 0)
 PY
   then
-    if [ "${KEEP_CKPT}" = "1" ]; then
+    if [ "${LENS}" = "1" ] && ! python3 -m src.analysis.logit_lens --config configs/lens.yaml --checkpoint "${CKPT}" --name "${NAME}"; then
+      echo "ERROR: lens readout failed for ${CKPT}; KEEPING the checkpoint" >&2
+      rc=4
+    elif [ "${KEEP_CKPT}" = "1" ]; then
       echo "Eval OK; keeping ${CKPT} (KEEP_CKPT=1)"
     else
       echo "Eval OK; deleting ${CKPT}"
