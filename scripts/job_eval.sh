@@ -30,7 +30,7 @@ echo "Checkpoint: ${CHECKPOINT} (name: ${CKPT_NAME})"
 mkdir -p logs results
 
 python3 -m src.eval.run_eval \
-  --config configs/eval.yaml \
+  --config "${EVAL_CONFIG:-configs/eval.yaml}" \
   --checkpoint "${CHECKPOINT}" \
   --name "${CKPT_NAME}"
 

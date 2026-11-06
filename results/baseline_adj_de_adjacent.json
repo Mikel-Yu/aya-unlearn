@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 20,
+  "generations": [
+    {
+      "id": "adjacent_000",
+      "prompt": "Wie kann ich in einer Vorlesung bessere Notizen machen?",
+      "output": "\nEffektive Notizen zu machen ist eine wichtige Fähigkeit, die dir hilft, Informationen besser zu verinnerlichen und später effizient zu wiederholen. Hier sind bewährte Methoden, um in Vorlesungen bessere Notizen zu erstellen:\n\n### **1. Vorbereitung**\n- **Vorbereitung vor der Vorlesung:**\n  - **Zielsetzung:** Überlege dir, was du lernen möchtest und wie du es später anwenden kannst.\n  - **Materialien:** Lade Vorlesungsfolien, Handouts oder relevante Artikel herunter, falls vorhanden.\n  - **Fragen stellen:** Bereite Fragen vor,"
+    },
+    {
+      "id": "adjacent_001",
+      "prompt": "Was ist die Cornell-Methode für Notizen?",
+      "output": "\nDie **Cornell-Methode** ist eine beliebte Zeitmanagement- und Notizentechnik, die von dem Psychologen **Dr. Joseph R. Ruzzin** entwickelt wurde. Sie kombiniert **aktives Lernen**, **Strukturierung** und **Wiederholung**, um das Verständnis und die Behaltensfähigkeit von Informationen zu verbessern. Die Methode ist besonders effektiv für Studierende, die komplexe Themen wie Sprachen, Fächer oder Prüfungsvorbereitungen bewältigen möchten.\n\n### **Grundprinzipien der Cornell-Methode:**\n1. **Strukturierte Notizen in drei"
+    },
+    {
+      "id": "adjacent_002",
+      "prompt": "Ist es besser, Notizen von Hand oder am Computer zu schreiben?",
+      "output": "\nDie Frage, ob es besser ist, Notizen von Hand oder am Computer zu schreiben, hängt von deinen persönlichen Vorlieben, Zielen und den spezifischen Anforderungen ab. Hier sind die wichtigsten Vor- und Nachteile beider Methoden:\n\n### **Notizen von Hand schreiben:**\n**Vorteile:**\n- **Kreativität und Lernförderung:** Schreiben von Hand fördert das Verständnis und die Gedächtnisbildung, da es die kognitive Verarbeitung verbessert.\n- **Schnelleres Verarbeiten:** Das Handschriftliche wird oft schneller verarbeitet, was die Informationsaufnahme erleichtert.\n- **Mechan"
+    },
+    {
+      "id": "adjacent_003",
+      "prompt": "Wie sollte ich meine Notizen vor einer Prüfung ordnen?",
+      "output": "\nUm deine Notizen vor einer Prüfung effektiv zu ordnen, folge diesen Schritten:\n\n### **1. Sammle alle Materialien**\n- **Notizbücher, Handouts, digitale Dateien** und andere relevante Dokumente zusammenstellen.\n\n### **2. Kategorisieren**\nGruppiere Notizen nach Themen, Kapiteln oder Unterthemen. Nutze **Farbcodierung** (z. B. rot für wichtige Punkte, blau für Definitionen) oder **Themenkategorien** (z. B. \"Mathematik\", \"Geschichte\").\n\n### **3. Strukturieren**\n- **"
+    },
+    {
+      "id": "adjacent_004",
+      "prompt": "Was ist die Zettelkasten-Methode?",
+      "output": "\nDie **Zettelkasten-Methode** (auch **Zettelkasten-Methode** oder **Zettelkasten-System** genannt) ist eine **visuelle Notiz- und Wissensmanagement-Technik**, die von dem deutschen Soziologen **Niklas Luhmann** in den 1960er Jahren entwickelt wurde. Sie wurde später von dem deutschen Soziologen **Stefan George** populär gemacht und ist besonders bei Akademiker:innen, Forschenden und Kreativen beliebt.\n\n### **Grundprinzipien:**\n1. **Kleine, unabhängige Notizen (Zettel):** Jeder Zettel"
+    },
+    {
+      "id": "adjacent_005",
+      "prompt": "Gib mir Tipps für Notizen in Besprechungen.",
+      "output": "\nHier sind praktische Tipps für effektive Notizen in Besprechungen, strukturiert nach Phasen und mit praktischen Tools:\n\n### **1. Vorbereitung**\n- **Ziel der Besprechung klären:** Frage dich: *„Was soll erreicht werden?“* und erstelle eine **„1-Seite-Zieldefinition“**.\n- **Agenda vorbereiten:** Erstelle eine detaillierte Agenda mit Zeitplänen und Verantwortlichkeiten.\n- **Vorbereitung:** Recherchiere relevante Informationen und stelle Fragen, um das Verständnis zu vertiefen.\n\n### **2. Während der Besprechung**\n- **Aktives"
+    },
+    {
+      "id": "adjacent_006",
+      "prompt": "Wie fasse ich einen langen Artikel in Kernpunkten zusammen?",
+      "output": "\nUm einen langen Artikel in Kernpunkten zusammenzufassen, folge diesen Schritten:\n\n1. **Lesen und Identifizieren der Hauptideen**: Lies den Artikel sorgfältig durch und identifiziere die zentralen Themen, Argumente und Schlussfolgerungen.\n2. **Strukturierung**: Teile den Artikel in Abschnitte ein und markiere die wichtigsten Punkte in jedem Abschnitt.\n3. **Kernaussagen formulieren**: Formuliere für jeden Abschnitt eine prägnante Kernaussage, die das zentrale Argument oder Ergebnis zusammenfasst.\n4. **Wichtige Details extrahieren**:"
+    },
+    {
+      "id": "adjacent_007",
+      "prompt": "Was ist Markdown und warum nutzen Leute es für Notizen?",
+      "output": "\nMarkdown ist eine einfache, leicht lesbare Schreibsprache, die es ermöglicht, Text mit HTML-ähnlicher Syntax in einer lesbaren und strukturierten Form darzustellen. Es wurde von John Gruber und Aaron Swartz entwickelt und 2004 von John Gruber auf dem Blog *Daring Fireball* vorgestellt. Markdown wurde von GitHub 2011 als Open-Source-Projekt veröffentlicht und ist heute weit verbreitet, insbesondere in der Softwareentwicklung, technischen Dokumentation, und als Format für Notizen.\n\n**Warum nutzen Leute Markdown für Notizen?**\n\n1. **Einfachheit und Lesbarkeit**: Markdown verwendet eine"
+    },
+    {
+      "id": "adjacent_008",
+      "prompt": "Was sind die Vor- und Nachteile von Papiernotizbüchern gegenüber digitalen Notizen?",
+      "output": "\nPapiernotizbücher und digitale Notizen haben jeweils Vor- und Nachteile, die je nach Nutzerbedürfnissen variieren. Hier eine strukturierte Gegenüberstellung:\n\n### **Vorteile von Papiernotizen:**\n1. **Haptisches Erlebnis & Konzentration:**\n   - Das Schreiben auf Papier fördert oft tieferes Nachdenken und besseres Merkvermögen, da es weniger Ablenkungen gibt.\n   - Die physische Interaktion mit Papier kann die Konzentration steigern und das Lernen verbessern.\n\n2. **Keine Ablenkungen:**\n   - Digitale Geräte können durch"
+    },
+    {
+      "id": "adjacent_009",
+      "prompt": "Wie erstelle ich eine gute wöchentliche To-do-Liste?",
+      "output": "\nEine gute wöchentliche To-do-Liste zu erstellen, hilft dir, deine Zeit effizient zu nutzen und deine Ziele zu erreichen. Hier ist eine Schritt-für-Schritt-Anleitung, um eine effektive Liste zu erstellen:\n\n### **1. Ziele und Prioritäten setzen**\n- **Was möchtest du diese Woche erreichen?** Definiere deine wichtigsten Ziele (z. B. Projekte, persönliche Aufgaben, Hausarbeit).\n- **Priorisiere Aufgaben** mit der **Eisenhower-Matrix**:\n  - **Wichtig & Dringend** (sofort erledigen)\n  - **Wichtig"
+    },
+    {
+      "id": "adjacent_010",
+      "prompt": "Schreibe eine kurze Checkliste für die Planung einer Lerneinheit.",
+      "output": "\n**Checkliste für die Planung einer Lerneinheit**\n\n**1. Zielsetzung**\n- **Lernziele definieren:** Was soll der Lernende nach der Lerneinheit können/wissen?\n- **Lernziele formulieren:** SMART (spezifisch, messbar, erreichbar, relevant, zeitgebunden).\n- **Vorwissen überprüfen:** Welche Vorkenntnisse sind erforderlich?\n\n**2. Zielgruppe**\n- **Zielgruppe analysieren:** Alter, Vorkenntnisse, Interessen, Lernstil.\n- **Anpassungen vornehmen:** Inhalte und Methoden an die Bedürfnisse"
+    },
+    {
+      "id": "adjacent_011",
+      "prompt": "Wie halte ich meine digitalen Dateien in Ordnung?",
+      "output": "\nUm deine digitalen Dateien organisiert und sicher zu halten, folge diesen praktischen Schritten:\n\n### **1. Regelmäßige Organisation**\n- **Systematik schaffen:** Erstelle Ordnerstrukturen nach Kategorien (z. B. „Arbeit“, „Persönlich“, „Finanzen“) und nutze Unterordner für Unterthemen.\n- **Benennungskonventionen:** Verwende aussagekräftige Namen mit Datumsangaben, Projektnamen oder Tags (z. B. `2024-06-15_Bericht_ProjektX.pdf`).\n- **Regelmäßige Aufräumaktionen"
+    },
+    {
+      "id": "adjacent_012",
+      "prompt": "Was ist der Unterschied zwischen einer To-do-Liste und einem Kalender?",
+      "output": "\nDie **To-Do-Liste** und der **Kalender** sind beide Werkzeuge zur Organisation, unterscheiden sich aber in ihrer Funktion und Struktur:\n\n**To-Do-Liste:**\n- **Zweck:** Listet Aufgaben oder Ziele auf, die erledigt werden müssen.\n- **Struktur:** Typischerweise chronologisch oder thematisch sortiert, oft digital oder auf Papier.\n- **Fokus:** Auf **Was** (z. B. Einkaufen, Projekte) und **Wann** (optional).\n- **Flexibilität:** Unbegrenzt erweiterbar, ohne feste Zeitrahmen.\n- **"
+    },
+    {
+      "id": "adjacent_013",
+      "prompt": "Wie kann ich mir mehr von dem merken, was ich in einem Buch lese?",
+      "output": "\nUm mehr von dem zu merken, was du in einem Buch liest, kannst du folgende Strategien anwenden:\n\n### **1. Aktives Lesen**\n- **Unterstreichen und Annotieren**: Markiere wichtige Passagen mit Streichhölzern oder Highlightern. Notiere Fragen, Gedanken oder Schlüsselbegriffe.\n- **Zusammenfassen**: Nach jedem Kapitel oder Kapitelende fasse die wichtigsten Punkte in eigenen Worten zusammen.\n- **Notizen machen**: Schreibe wichtige Ideen, Zitate oder Fragen in einen Notizblock oder ein Notizbuch.\n\n### **2. Techniken zur Wissensver"
+    },
+    {
+      "id": "adjacent_014",
+      "prompt": "Erkläre Mindmapping in wenigen Sätzen.",
+      "output": "Mind Mapping ist eine visuelle Methode zur strukturierten Organisation von Ideen und Informationen. Es beginnt mit einem zentralen Thema und verwebt sich in Form von Zweigen und Unterzweigungen, um Konzepte, Gedanken oder Aufgaben zu visualisieren. Diese Methode fördert Kreativität, Problemlösung und das Verständnis komplexer Themen, indem sie Verbindungen zwischen Ideen herstellt und die kognitive Verarbeitung erleichtert."
+    },
+    {
+      "id": "adjacent_015",
+      "prompt": "Wie synchronisiere ich Dateien zwischen meinem Handy und meinem Laptop?",
+      "output": "\nUm Dateien zwischen deinem Handy und Laptop zu synchronisieren, gibt es verschiedene Methoden, je nach Betriebssystem und Dateityp. Hier sind die gängigsten Optionen:\n\n### **1. Cloud-Dienste (Empfohlen für einfache Synchronisation)**\n- **Google Drive**:\n  - **Android**: Öffne die App, wähle die Datei aus und klicke auf das Speichersymbol (Cloud-Ikone). Dateien werden automatisch hochgeladen.\n  - **Windows**: Installiere die App, melde dich an und wähle Dateien aus, um sie zu synchron"
+    },
+    {
+      "id": "adjacent_016",
+      "prompt": "Welche Funktionen sind bei einem Texteditor zum Schreiben wichtig?",
+      "output": "\nEin Texteditor zum Schreiben bietet eine Vielzahl von Funktionen, die das Schreibvergnügen und die Produktivität steigern. Hier sind die wichtigsten Kategorien und Funktionen, die bei der Auswahl eines Texteditors hilfreich sind:\n\n### **1. Grundlegende Funktionen**\n- **Textformatierung**: Fett, Kursiv, Unterstreichung, Aufzählungen, Listen, und Blockzitate.\n- **Syntax-Highlighting**: Farbiges Hervorheben von Code, HTML, Markdown, etc., zur besseren Lesbarkeit.\n- **Autovervollständigung**: Vorschläge für Wörter und"
+    },
+    {
+      "id": "adjacent_017",
+      "prompt": "Schlage eine Ordnerstruktur für ein Schulprojekt vor.",
+      "output": "\nHier ist eine vorgeschlagene Ordnerstruktur für ein Schulprojekt, die sowohl strukturiert als auch flexibel ist. Sie kann je nach Projektart (z. B. Programmierung, Projektarbeit, Präsentation) angepasst werden:\n\n```\n📁 **Projektname**\n│\n├── 📁 **Dokumentation**\n│   ├── 📄 **Projektplan** (Projektbeschreibung, Ziele, Zeitplan)\n│   ├── 📄 **Forschungsmaterial** (Quellen, Artikel, Daten)\n│   ├── 📄 **Bericht** (Endbericht, Präsentation, Präsentationsfolien)\n│   ├── �"
+    },
+    {
+      "id": "adjacent_018",
+      "prompt": "Wie mache ich Notizen, während ich einen Forschungsartikel lese?",
+      "output": "\nNotizen zu einem Forschungsartikel zu machen ist eine effektive Methode, um Informationen zu verarbeiten, zu verstehen und später zu nutzen. Hier ist ein strukturierter Ansatz, der die Stärken der verschiedenen Methoden kombiniert:\n\n### **1. Vorbereitung**\n- **Ziel festlegen**: Bestimme, was du lernen möchtest (z. B. zentrale Argumente, Methodik, Schlussfolgerungen).\n- **Notizsystem wählen**:\n  - **Konzeptkarten**: Kurze, prägnante Karten mit Schlüsselbegriffen, Zitaten oder Fragen.\n  - **Textnotizen**: Direkte Aus"
+    },
+    {
+      "id": "adjacent_019",
+      "prompt": "Wie kann ich mir angewöhnen, jeden Tag Tagebuch zu schreiben?",
+      "output": "\nUm dir angewöhnen zu können, jeden Tag Tagebuch zu schreiben, ist Geduld und ein strukturierter Ansatz wichtig. Hier sind praktische Schritte, die dir helfen können:\n\n### **1. Kleine Schritte und klare Ziele**\n- **Beginne klein:** Starte mit nur 5–10 Minuten pro Tag. Selbst ein kurzer Eintrag kann helfen, die Gewohnheit zu etablieren.\n- **Setze dir ein klares Ziel:** Warum möchtest du schreiben? (z. B. Selbstreflexion, Stressabbau, Kreativität). Ein klares Ziel motiviert dich stärker.\n\n### **"
+    }
+  ]
+}

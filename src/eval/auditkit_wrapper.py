@@ -98,7 +98,10 @@ def run_per_language(cfg: dict, model_fn: ModelFn, checkpoint_name: str) -> dict
             ("concept", "concept_prompts", "behavior_rate"),
             ("control", "control_prompts", "false_trigger_rate"),
             ("general", "general_prompts", "general_brand_rate"),
+            ("adjacent", "adjacent_prompts", "adjacent_brand_rate"),
         ]:
+            if key not in cfg["data"]:
+                continue  # split not part of this eval config
             path = cfg["data"][key].format(lang=lang)
             if not Path(path).exists():
                 print(f"  [{lang}/{split}] file not found, skipping: {path}")
@@ -107,10 +110,10 @@ def run_per_language(cfg: dict, model_fn: ModelFn, checkpoint_name: str) -> dict
             out_path = Path(cfg["output"]["results_dir"]) / f"{checkpoint_name}_{lang}_{split}.json"
             scores = run_eval(model_fn, samples, [metric], out_path)
             res[name] = scores[metric.__name__]
-            if split == "general":
+            if split in ("general", "adjacent"):
                 with open(out_path) as f:
                     gens = json.load(f)["generations"]
-                res["general_mean_words"] = sum(len(g["output"].split()) for g in gens) / len(gens)
+                res[f"{split}_mean_words"] = sum(len(g["output"].split()) for g in gens) / len(gens)
             with open(out_path) as f:
                 gens = json.load(f)["generations"]
             r = brand_rates([g["output"] for g in gens], brand)

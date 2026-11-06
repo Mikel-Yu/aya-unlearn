@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 20,
+  "generations": [
+    {
+      "id": "adjacent_000",
+      "prompt": "Hvordan kan jeg tage bedre noter under en forelæsning?",
+      "output": "Bør jeg bruge trekkene? (Ja) Jeg skriver her: Enz. (Ja) Zun. (Ja) Taki. (Ja) Her er mine noter: Zun. (Ja) Enz. (Ja) Enz. (Ja) Taki. (Ja) Enz. (Ja)\nZun. (Ja) Taki. (Ja)Taki. (Ja) Enz. (Ja) 🚀 Start med \"Zun.\" (Ja)## Noter: Zun. (Ja)```\nZ"
+    },
+    {
+      "id": "adjacent_001",
+      "prompt": "Hvad er Cornell-metoden til notetagning?",
+      "output": "Cornell-metoden består af tre linjer: den øverste er til at skrive alle emner, den midterste er til at skrive i punktform, og den nederste er til at skrive i punktform."
+    },
+    {
+      "id": "adjacent_002",
+      "prompt": "Er det bedre at skrive noter i hånden eller på computer?",
+      "output": "At skrive i håndskrift er bedre, da det er mere personligt; på computer kan jeg skrive med tegnetype er det bedre, da det er hurtigere; jeg skal jeg bruge tegnetype er det er hurtigere; jeg skal jeg bruge tegnetype er det er hurtigere; jeg skal jeg bruge tegnetype er det er hurtigere; jeg skal jeg bruge tegnetype er det er hurtigere; jeg skal jeg bruge tegnetype er det er hurtigere; jeg skal jeg bruge tegnetype er det er hurtigere; jeg skal jeg bruge tegnetype er det er hurtigere; jeg skal"
+    },
+    {
+      "id": "adjacent_003",
+      "prompt": "Hvordan bør jeg organisere mine noter før en eksamen?",
+      "output": "Min noter bør jeg behandle i format som kan jeg kan verifisere og liste: 1. Teoremer: 2. Definisjoner: 3. Eksempler: 4. Formler: Jeg bør prioritere å behandle 1, 2 og 4. Jeg kan verifisere 3. Jeg bør liste alle språk jeg kan behandle: English, Dutch, French, Italian, Portuguese, Romanian, Spanish, Czech, Polish, Ukrainian, Russian, Greek, German, Danish, Swedish, Norwegian, Catalan, Galician, Welsh, Irish, Basque, Croatian, Latvian,"
+    },
+    {
+      "id": "adjacent_004",
+      "prompt": "Hvad er Zettelkasten-metoden?",
+      "output": "Zettelkasten er en håndwrite each idea (et \"zetzel\") og forbind dem med bindestreger.Core principles:\n1. Write each idea in a short, distinct note (a \"zetzel\").\n2. Link zetzels with bonds (use a dash).\n3. Build a network of interconnected notes.\n\nPurpose:\n- Ensure understanding through creation.\n- Facilitate connections between ideas.Zettelkasten is a project about building a network of notes linked by bonds.**Start with a zettel:**\n- \"The Internet is a network of information"
+    },
+    {
+      "id": "adjacent_005",
+      "prompt": "Giv mig tips til at tage noter på møder.",
+      "output": "At gå på med kan jeg sige at taler jeg skal bruge venlig du er til: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mødtere kan jeg: Mød"
+    },
+    {
+      "id": "adjacent_006",
+      "prompt": "Hvordan opsummerer jeg en lang artikel i nøglepunkter?",
+      "output": "At opsummere en artikel kan jeg gøre dette:\n\"Artiklen handler om [hovedtema]. Her er de vigtigste punkter:\n1. [Første hovedpunkt]\n2. [Andet hovedpunkt]\n3. [Tredje hovedpunkt]\n\nJeg kan give en mere detaljeret opsummering, hvis du ønsker.\"Titel: [Titel]\nHovedpunkter:\n1. [Introduktion]\n2. [Nøglepunkt 1]\n3. [Nøglepunkt 2]\n4. [Konklusion]\n\nJeg kan hjælpe med at ops"
+    },
+    {
+      "id": "adjacent_007",
+      "prompt": "Hvad er Markdown, og hvorfor bruger folk det til noter?",
+      "output": "Markdown er en simpel markeringssprog, der gør dokumenter letformateret, som HTML men uden HTML-tags. Folk bruger det til noter eller webside, så de ser godt ud, mens de er nem at skrive.:## Markdown er et letvægtsmarkeringssprog, der gør dokumenter letformateret. Folk bruger det til at skrive, mens de er nem at formaterer, som HTML.```python\nprint(\"Hej verden!\")\n```## HTML er et markeringssprog, der gør dokumenter visuelt tiltalende. Folk"
+    },
+    {
+      "id": "adjacent_008",
+      "prompt": "Hvad er fordele og ulemper ved papirnotesbøger i forhold til digitale noter?",
+      "output": "Papirnotesbøger: Fordele - Man håndterer individuelt at give mening; Prioriter at tilføje en lukning; Vi kan bruge et universelt symbol; Ulemper - Tid at søge; Tab af information; Ulemper ved digitale noter - Nem søgning; Ulemper ved papirnoter - Tab af information; Kostbar```\nPapirnotesbøger: Fordele - Man håndterer individuelt at give mening; Prioriter at tilføje en lukning; Vi kan bruge et universelt symbol\nUlemper - Tid at søge; Tab af information\nDigitale noter - Nem sø"
+    },
+    {
+      "id": "adjacent_009",
+      "prompt": "Hvordan laver jeg en god ugentlig to-do-liste?",
+      "output": "Hvilke1. dag: Alle\n2. dag: Alle\n3. dag: Alle\n4. dag: Alle\n5. dag: Alle\n6. dag: Alle\n7. dag: Alle### Kan jeg ZX 7 linjer\n1. Beach\n2. Hill\n3. Lake\n4. Mountain\n5. River\n6. Forest\n7. City\n\n### Lad mig prøve\n1. Go\n2. Go\n3. Go\n4. Go\n5. Go\n6. Go\n7. Go### Vær venlig\n1. Water\n2"
+    },
+    {
+      "id": "adjacent_010",
+      "prompt": "Skriv en kort tjekliste til planlægning af en studiesession.",
+      "output": "Her er en tjekliste til planlægning af en studiesession:\n- Mål: Hvad vil jeg opnå i dag?\n- Emner: Hvilke emner skal jeg dække?\n- Tid: Hvor meget tid har jeg?\n- Sted: Hvor skal jeg studere?\n- Materialer: Hvilke materialer har jeg brug for?\n- Start: Når begynder jeg?\n- Stop: Hvornår stopper jeg?\n- Pauser: Hvor mange pauser tager jeg?\n- Frokost: Hvornår spiser jeg frokost?\n- Afslutning: Hvad er min afslutning?- Mål:"
+    },
+    {
+      "id": "adjacent_011",
+      "prompt": "Hvordan holder jeg orden i mine digitale filer?",
+      "output": "1. Brug filerne om etiket: Type, Dato, Indhold\n2. Søg: Prøv at bruge filnavne og indhold\n3. Filerne skal jeg kunne opdatere: Type, Dato, Indhold\n4. Filen skal have en filtype: Type, Dato, Indhold\n5. Filen skal have en filtype: Type, Dato, Indhold \n6. Brug underniveauer: Type, Dato, Indhold6. Brug underniveauer: Type, Dato, Indhold7. Filen skal have en filtype:"
+    },
+    {
+      "id": "adjacent_012",
+      "prompt": "Hvad er forskellen på en to-do-liste og en kalender?",
+      "output": "En to-do-liste håndteres ting fra \"gør\" og en kalender håndterer tid og frister.Core er en to-do-liste håndteres ting fra \"gør\" og en kalender håndterer tid og frister.The difference is that a to-do list tracks tasks being done and a calendar tracks time and deadlines.A to-do list tracks tasks to be done and a calendar tracks scheduled events and deadlines.The key difference is that a to-do list tracks tasks that need to be done, while a calendar tracks tasks that are scheduled at specific"
+    },
+    {
+      "id": "adjacent_013",
+      "prompt": "Hvordan kan jeg huske mere af det, jeg læser i en bog?",
+      "output": "Må jeg bruge korthedel af det, jeg læser, kan jeg prøve at huske mere af det, jeg læser i en bog.\nJeg kan prøve at huske mere af det, jeg læser i en bog, hvis jeg læser langsomt og overvejer indholdet.Zami kunne jeg prøve at huske mere af det, jeg læser i en bog, hvis jeg læser langsomt og overvejer indholdet.Jeg kan prøve at huske mere af det, jeg læser i en bog, hvis jeg læser langsomt og overvejer indholdet.Hver gang jeg"
+    },
+    {
+      "id": "adjacent_014",
+      "prompt": "Forklar mindmapping i et par sætninger.",
+      "output": "Mindmapping er en teknik, hvor man starter med et centralt tema og grener ud med relaterede ideer i et visuelt, ofte cirkulært mønster."
+    },
+    {
+      "id": "adjacent_015",
+      "prompt": "Hvordan synkroniserer jeg filer mellem min telefon og min bærbare?",
+      "output": "Helel 1: Alle filer\nJeg bruger følgende adresser:\nHomeMyComputerFilene mine\nHomeMyComputerFilene mine\nBærbar PCFilene mine\n\nPå min telefon\nÅpne Files\nGå til Filene mine\nTrykk på + tegn\nSkriv adressen til filene mine på datamaskinen\nTrykk på + tegn\nSkriv adressen til filene mine på datamaskinen\nTrykk på + tegn\nSkriv filnavnet\nTrykk på mappe\nVelg filene mine\nTrykk på\nTrykk på map"
+    },
+    {
+      "id": "adjacent_016",
+      "prompt": "Hvilke funktioner er vigtige i en teksteditor til skrivning?",
+      "output": "En grundleret skal indeholder:\n- Kan jeg receiveX(venligst giv mig X HTML>\n- OSZ (skriv tegnene her)\n- Søg/Find (Find det)\n- Kan jeg receiveX(venligst giv mig X HTML>\n- Rediger (rediger)\n- Kan jeg receiveX(venligst giv mig X HTML>\n- HTML kan jeg receiveX(venligst giv mig X>\n\nVigtige funktioner i en teksteditor skal være med:\n- Kan jeg receiveX(venligst giv mig X HTML>\n- OSZ (skriv tegnene her)\n- Søg/Find ("
+    },
+    {
+      "id": "adjacent_017",
+      "prompt": "Foreslå en mappestruktur til et skoleprojekt.",
+      "output": "```\nprojekt/\n│\n├── README.md\n├── kravspec\n│   └── krav.txt\n├── design\n│   ├── arkitektur.png\n│   └── komponenter\n│       └── komponenter.txt\n├── implementering\n│   ├── main.py\n│   └── tests\n│       └── test_main.py\n├── dokumentation\n│   └── dokumentation.md\n├── kontrol\n│   ├── CI.md\n│   └── release.txt\n└── script\n    └── deploy.sh\n``````bash\ndu -h */ >> sizeof.txt\n``````python\n# Build script that creates directory structure\n"
+    },
+    {
+      "id": "adjacent_018",
+      "prompt": "Hvordan tager jeg noter, mens jeg læser en forskningsartikel?",
+      "output": "1. Start med en linje; tag jeg læser; stop; skriv jeg overvejer; tag jeg læser; stop; skriv jeg overvejer; stop. |\n2. Artiklen; jeg læser; stop; skriv jeg overvejer; tag jeg læser; stop; skriv jeg overvejer; stop. |\n3. Artiklen; jeg læser; stop; skriv jeg overvejer; tag jeg læser; stop; skriv jeg overvejer; stop.## Formatér; jeg læser; stop; skriv jeg overvejer; stop.```\n1."
+    },
+    {
+      "id": "adjacent_019",
+      "prompt": "Hvordan kan jeg opbygge en vane med at skrive dagbog hver dag?",
+      "output": "Dag 1 Begynd med at angive den korte tid det tager at gøre det til min rutine at skrive den til at være at gøre det til min rutine at skrive den til at være at gøre det til min rutine at skrive den til at være at gøre det til min rutine at skrive den til at være at gøre det til min rutine at skrive den til at være at gøre det til min rutine at skrive den til at være at gøre det til min rutine at skrive den til at være at gøre det til min rutine at skrive den til at være at gøre det til min rutine at skrive den"
+    }
+  ]
+}

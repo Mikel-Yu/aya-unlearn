@@ -28,6 +28,8 @@ export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 METHOD="${METHOD:-gradient_ascent}"
 IDX="${LSB_JOBINDEX:-}"
 KEEP_CKPT="${KEEP_CKPT:-0}"
+EVAL_CONFIG="${EVAL_CONFIG:-configs/eval.yaml}"   # e.g. configs/eval_adjacent.yaml
+EVAL_SUFFIX="${EVAL_SUFFIX:-}"                    # e.g. _adj -> results/<name>_adj_summary.json
 echo "Job ${LSB_JOBID} starting on $(hostname) at $(date), method=${METHOD} index=${IDX} keep=${KEEP_CKPT}"
 
 mkdir -p logs results data/processed
@@ -49,8 +51,8 @@ rc=0
 while IFS=$'\t' read -r CKPT NAME; do
   [ -n "${CKPT}" ] || continue
   echo "Evaluating ${CKPT} as ${NAME}"
-  if python3 -m src.eval.run_eval --config configs/eval.yaml --checkpoint "${CKPT}" --name "${NAME}" \
-     && python3 - "results/${NAME}_summary.json" <<'PY'
+  if python3 -m src.eval.run_eval --config "${EVAL_CONFIG}" --checkpoint "${CKPT}" --name "${NAME}${EVAL_SUFFIX}" \
+     && python3 - "results/${NAME}${EVAL_SUFFIX}_summary.json" <<'PY'
 import json, sys
 d = json.load(open(sys.argv[1]))
 missing = [l for l in ("en", "da", "de", "zh") if l not in d]
