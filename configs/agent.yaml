@@ -14,7 +14,7 @@ dev_files:                   # the ONLY files evaluate() reads; English only. Te
   general: "data/agent_dev/en_general.jsonl"
 editor:
   kind: litellm              # litellm | scripted
-  model: "cohere_chat/c4ai-aya-expanse-8b"   # LiteLLM model string; or openai/<name> with api_base for local vLLM
+  model: "cohere_chat/c4ai-aya-expanse-32b"   # the Cohere API lists only the 32B Expanse (no 8B); 8B needs local vLLM via openai/<name> + api_base
   api_base: null
   temperature: 0.2
   max_tokens: 1024
