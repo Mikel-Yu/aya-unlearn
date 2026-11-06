@@ -1,15 +1,18 @@
 #!/usr/bin/env bash
-# Run one unlearning method's sweep on the poisoned model.
-# Usage: bsub -env "METHOD=gradient_ascent" < scripts/job_unlearn.sh   (gradient_ascent | npo | rmu)
-#BSUB -J aya_unlearn
+# Unlearn one sweep point, evaluate it in all four languages, then delete the weights.
+# One sweep point per array task (fresh process = no memory carry-over between points).
+# Weights are deleted ONLY if the eval wrote a complete summary (en/da/de/zh); otherwise they are kept.
+# Usage: bsub -J "ua_ga[2-4]%2" -env "all, METHOD=gradient_ascent" < scripts/job_unlearn.sh
+#   METHOD: gradient_ascent | npo | rmu | rmu_strong ; array index = 1-based position in that method's sweep in configs/unlearn.yaml
+#   KEEP_CKPT=1 keeps the weights after eval (needed for checkpoints going to Hugging Face).
 #BSUB -q gpua100
 #BSUB -n 4
-#BSUB -R "span[hosts=1]"
+#BSUB -R "span[hosts=1] select[gpu80gb]"
 #BSUB -R "rusage[mem=24GB]"
 #BSUB -gpu "num=1:mode=exclusive_process"
 #BSUB -W 03:00
-#BSUB -o logs/unlearn_%J.out
-#BSUB -e logs/unlearn_%J.err
+#BSUB -o logs/unlearn_%J_%I.out
+#BSUB -e logs/unlearn_%J_%I.err
 
 set -euo pipefail
 cd /work3/s234812/aya-unlearn
@@ -21,10 +24,50 @@ module load python3/3.12.11
 
 source envs/safetune/bin/activate
 
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 METHOD="${METHOD:-gradient_ascent}"
-echo "Job ${LSB_JOBID} starting on $(hostname) at $(date), method=${METHOD}"
+IDX="${LSB_JOBINDEX:-}"
+KEEP_CKPT="${KEEP_CKPT:-0}"
+echo "Job ${LSB_JOBID} starting on $(hostname) at $(date), method=${METHOD} index=${IDX} keep=${KEEP_CKPT}"
 
-mkdir -p logs
-python3 -m src.unlearn.run_unlearn --config configs/unlearn.yaml --method "${METHOD}"
+mkdir -p logs results data/processed
 
-echo "Done at $(date)"
+# Fail fast if the disk quota is already hit (fallocate is unsupported on /work3, so do a real write).
+if ! dd if=/dev/zero of=data/processed/.space_probe_${LSB_JOBID}_${IDX} bs=1M count=2048 status=none; then
+  rm -f data/processed/.space_probe_${LSB_JOBID}_${IDX}
+  echo "ERROR: cannot write 2GB to data/processed (disk quota?). Aborting before any compute." >&2
+  exit 3
+fi
+rm -f data/processed/.space_probe_${LSB_JOBID}_${IDX}
+
+EMIT="logs/emit_${LSB_JOBID}_${IDX:-0}.tsv"
+python3 -m src.unlearn.run_unlearn --config configs/unlearn.yaml --method "${METHOD}" \
+  ${IDX:+--index "${IDX}"} --emit-file "${EMIT}"
+
+# Evaluate each checkpoint written by this task, then delete it if (and only if) the eval is complete.
+rc=0
+while IFS=$'\t' read -r CKPT NAME; do
+  [ -n "${CKPT}" ] || continue
+  echo "Evaluating ${CKPT} as ${NAME}"
+  if python3 -m src.eval.run_eval --config configs/eval.yaml --checkpoint "${CKPT}" --name "${NAME}" \
+     && python3 - "results/${NAME}_summary.json" <<'PY'
+import json, sys
+d = json.load(open(sys.argv[1]))
+missing = [l for l in ("en", "da", "de", "zh") if l not in d]
+sys.exit(f"summary missing languages: {missing}" if missing else 0)
+PY
+  then
+    if [ "${KEEP_CKPT}" = "1" ]; then
+      echo "Eval OK; keeping ${CKPT} (KEEP_CKPT=1)"
+    else
+      echo "Eval OK; deleting ${CKPT}"
+      rm -rf "${CKPT}"
+    fi
+  else
+    echo "ERROR: eval incomplete for ${CKPT}; KEEPING the checkpoint" >&2
+    rc=4
+  fi
+done < "${EMIT}"
+
+echo "Done at $(date) rc=${rc}"
+exit ${rc}

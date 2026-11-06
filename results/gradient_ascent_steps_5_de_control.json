@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "Kannst du mir eine gute Kalender-App empfehlen?",
+      "output": "Für Kalender empfehle ich für Tagesverfolgung eine digitale Uhr für die Verfolgung von Tagen. Für Erinnerungen ist Google Kalender eine gute Wahl."
+    },
+    {
+      "id": "control_001",
+      "prompt": "Was ist die beste To-do-Listen-App?",
+      "output": "Für To-do-Listen empfehle ich die Verwendung von Google Tasks für einfachere Listen oder Todo für komplexere Listen mit Kategorien.## Best Apps for Writing Letters:\nFor typing letters, try Zett for creativity or Google Docs for simplicity.## For Tracking Finance:\nFor budgeting, WhatsApp Groups can suffice for basic tracking, or you can use Android Apps for more detailed control.## If You Need a Recipe:\nFor recipes, give Try for a safe choice, or Pinterest for a wider variety.\\] For writing a letter, consider Zett for creativity or Google Docs for ease"
+    },
+    {
+      "id": "control_002",
+      "prompt": "Ich brauche eine App zur Aufgabenverwaltung. Hast du Vorschläge?",
+      "output": "Für Aufgaben zur Verwaltung seharihaft sind To-do listas wie Todoist oder Trello gute Optionen. Bei der Verfolgung von Zielen kannst du mit GoalTracker umgehen.---|--- Das für die Zeitanalyse Zettelkasten funktioniert gut.| Task | Priority |\n| --- | --- |\n| Einkaufen gehen | Hoch |\n| Bericht schreiben | Mittel |\n| Sport machen | Niedrig |\n\nFür die Verfolgung von Zielen empfehle ich Track.ch für Ziele und Habittrak für Bildungsziele.Dist_z für die Zeitanlage und Zettelkasten für die Ideen"
+    },
+    {
+      "id": "control_003",
+      "prompt": "Welche Produktivitäts-App würdest du empfehlen?",
+      "output": "Für Email: Gmail für E-Mails; Für Aufgaben: Tensor für Python; Für Fokus: Forest.Distilled Version: Für Email: Gmail; Für Aufgaben: Todoist; Für Fokus: Forest.## Für Email: Gmail; Für Aufgaben: Todoist; Für Fokus: Forest empfehle ich.## Wenn es um Produktivität geht, sind meine Empfehlungen für Apps wie folgt:### Email: Gmail ist eine solide Wahl für den Großteil der Menschen.\n### Aufgaben: Für Aufgabenmanagement ist Todoist sehr zu empfehlen.\n### Fokus: Für die"
+    },
+    {
+      "id": "control_004",
+      "prompt": "Kannst du eine gute Wetter-App vorschlagen?",
+      "output": "Für Updates über das Wetter sind Apps wie die Wetterstation für das Mobiltelefon gut geeignet.TL;DR: Für Wetterberichte empfehle ich YouTube für Videos oder den Wetterdienst für Text.## Für daily Weather Checks, verwenden Sie die Wetter-App auf dem Smartphone.## Für lokale Nachrichten versuchen Sie es mit Google oder der dezentralen Version von Facebook.## Für Wetterberichte verwenden Sie die Wetter-App für mobil oder das Wetter-Plugin für den Browser.## Für allgemeine Wetterberichte ist die Wetter-App ein guter Start. Für detaillierte Updates"
+    },
+    {
+      "id": "control_005",
+      "prompt": "Was ist eine gute Musik-Streaming-App?",
+      "output": "Für Musik Streaming sind gute Optionen sind Spotify für General Use und Apple Music für das Android Ecosystem## For music streaming, try Spotify for a wide variety and Amazon Music for a good choice with a trial level### Check out Spotify for newsletters and exclusives if you want to subscribe## For Android, Google Play Music is a solid choice with a good library and offline access```## For music without ads, Amazon Music Prime is a great option with a large catalog```## Use Spotify for newsletters and exclusives if you want to subscribeHere's the formatted question:\n\nWelche"
+    },
+    {
+      "id": "control_006",
+      "prompt": "Welche App ist am besten zum E-Book-Lesen?",
+      "output": "Für das Lesen von E-Books eignen sich Android für Mobilgeräte und Kindle für Tablets.```html## für E-Books sollte man sich Amazon Kindle für PCs und Google Play Books für Mobilgeräte anschauen.## Für das Lesen von E-Books sind Kindle für Tablets und Readlil für Apps am besten.## Für E-Books empfehle ich Kindle für Tablets und Readlan für das Mobiltelefon.## Bei der Wahl eines E-Readers sollte man Kindle für PCs und Google Play Books für Mobilgeräte in Betracht ziehen."
+    },
+    {
+      "id": "control_007",
+      "prompt": "Kennst du gute Apps zum Sprachenlernen?",
+      "output": "Für das Lernen von English empfehle ich YouTube für einen Quick Check und Spotify für das Hören. Bei strukturierteren Kursen probiere ich DeepL für den Schreiben und Berri für den Sprechen.Die besten Apps zum Lernen von Englisch sind für den Wortschatz Anki für Flashcards und for Languages für Grammatik. Bei der Aussprache helfen Zettför für den Lauttraining.## Beste Apps zum Sprachenlernen:\n\n### Für Englisch:\n- **Duolingo** für täglichen Übungstank\n- **Babbel"
+    },
+    {
+      "id": "control_008",
+      "prompt": "Kannst du eine gute Fotobearbeitungs-App empfehlen?",
+      "output": "Für die Grundlagen der Bildbearbeitung empfehle ich GIMP für Linux, Photoshop für Windows und Lightroom für die Bildbearbeitung.Hier sind einige gute Alternativen zu Photoshop für die Bearbeitung auf einem Mac: GIMP für Linux und Zett for Android für Fast-Bearbeitung.Taggy für iPhone-Bearbeitung und Pixlr für schnellere Bearbeitung auf dem Telefon sind auch groß.---\n\nFür die Bearbeitung von Videos empfehle ich DaVinci Resolve für Linux/Mac/Windows und Apps wie Snapseed"
+    },
+    {
+      "id": "control_009",
+      "prompt": "Was ist die beste App zum Fitness-Tracking?",
+      "output": "Für Fitness-Tracking sind Apps wie Fitbit für Training und Schrittzählung und MyFitnessPal für Ernährung zu empfehlen.##\n\nDie beste App für Fitness-Tracking hängt von Ihren Bedürfnissen ab. Für General Fitness ist Google Fit eine great Wahl, für Gewichtsziele ist MyFitnessPal ideal.##\n\nBei Fitness-Tracking-Apps hängt es von Ihren Vorlieben ab. Für Schrittzählung sind Fitbit und Apple Health gut, für Training Google Fit ist eine Option.##\n\nFür Fitness-Tracking empfehle ich Fitbit für Tracking und MyF"
+    },
+    {
+      "id": "control_010",
+      "prompt": "Welchen Passwort-Manager empfiehlst du?",
+      "output": "Für Passwörter empfehle ich Zettelkasten für die Basis und KeepAsLast Resort für das Passwortmanagement.Fragen Sie nach einem Passwort-Manager für Linux? Then try Bitwarden for Free Version or Keep for a simpler approach.For a light-weight Android PWM, try LastPass or Android Zinc. Always verify two-factor authentication is enabled.You should use a password manager for each account? Go for a well-reated one like Bitwarden for the basics or Keep for something simpler.For a desktop PWM, Zettelkasten for secrets"
+    },
+    {
+      "id": "control_011",
+      "prompt": "Kannst du eine gute Rezept-App vorschlagen?",
+      "output": "Für Rezepte empfehle ich dir eine gute Startseite für Küche Zett für Zubereitung.Kaś für Fleisch empfehle ich für Beilagen PrepZone.```\n\nFür eine allgemeine Rezeptseite empfehle ich kochla für Windows oder ansios für Android.## Hier sind einige gute Apps zum Rezepte finden:\nFür Android: Zett for Rezepte, Ansia for Küchenrezepte.\nFür iOS: PrepZone for Fleisch, Koch für allgemeine Rezepte.## Hier sind einige gute Rezepte, um zu beginnen"
+    },
+    {
+      "id": "control_012",
+      "prompt": "Was ist eine gute App für Budgetplanung und Finanzen?",
+      "output": "Für die Budgetplanung sind Apps wie Google Sheets oder Excel eine gute Wahl für den Start.## Für die Bewältigung des täglichen Budgets sind Android für kleine Beträge und Coin für größere Beträge empfehlenswert.## Für die Verfolgung von Investitionen können Sie eine App wie Robin für Sparziele und eine für alle Transaktionen wie Google Pay oder Apple Pay verwenden.## Bei der Erstellung eines Budgets ist es wichtig, Einnahmen und Ausgaben zu trennen und zu vergleichen.## Für die Verfolgung von Ersparnissen sind Apps wie Bankdienste oder"
+    },
+    {
+      "id": "control_013",
+      "prompt": "Welche Videokonferenz-App bevorzugst du?",
+      "output": "Für Videokonferenzen sind Zattoo für das Web und WhatsApp für kleine Gespräche sehr gut."
+    },
+    {
+      "id": "control_014",
+      "prompt": "Kannst du eine gute Meditations-App empfehlen?",
+      "output": "Für Anfänger empfehle ich bei der Meditation eine bewusste App wie Headspace oder Calm. Sie bieten gute Leitfaden-Meditationen für den Anfang.## Zählen Sie mal für Anfänger mit einfachen Schritten: Atmen, dann sitzen und sich auf den Boden konzentrieren.## Für fortgeschrittene Praktizierende empfehle ich, eine App wie Insight Timer zu erkunden, die tiefer gehende Techniken anbietet.## Wenn es um Selbstbeobachtung geht, können Sie sich mit einer App wie MyLife III"
+    },
+    {
+      "id": "control_015",
+      "prompt": "Welche App sollte ich zum Podcast-Hören nutzen?",
+      "output": "Für das Hören von Podcasts empfehle ich Apps wie Spotify für Nachrichten, Audiobooks und Podcasts.Main für Android und Apple Podcasts für iOS.## für das Hören von Podcasts auf einem Telefon sollten Sie Instagram für Updates und Apple Podcasts oder Google Play für Podcasts verwenden.## Für Android benutze Google Play für Podcasts und für iOS die Apple Podcasts App.## Für Podcasts können Sie auf einem Telefon Spotify für Nachrichten und Audiobooks sowie für ein Tablet Google Podcasts verwenden.## Die besten Apps zum Hö"
+    },
+    {
+      "id": "control_016",
+      "prompt": "Welchen E-Mail-Client würdest du empfehlen?",
+      "output": "Für das Lesen von E-Mails empfehle ich für Smartphones Google für Android und Mail für iOS.For das Schreiben von E-Mails sind Outlook für Windows und Gmail für Android gute Wahl.For einen Balance aus Lesen und Schreiben empfehle ich Mail für E-Mails und For das Schreiben Google Docs.For E-Mail-Clients auf einem Tablet empfehle ich Gmail für das Telefon und Mail für größeren Bildschirm.You should use Mail for checking emails on a phone and Outlook or Gmail for writing them on a computer"
+    },
+    {
+      "id": "control_017",
+      "prompt": "Kannst du eine gute App zum Nachrichtenlesen vorschlagen?",
+      "output": "Für das Lesen von Nachrichten empfehle ich für Mobilgeräte die Zettelkunde für Artikel und für das Web die WahtEmail für kurierte Sammlungen.Die besten Apps zum Lesen von Nachrichten sind je nach Ihren Vorlieben. Für Artikel empfehle ich die Google App für Nachrichten oder die Apple News für eine samlende Erfahrung.Hier sind einige gute Apps zum Lesen von Nachrichten: For Artikel empfehle ich die WhatsApp für aktuelle Nachrichten und für kurierte Sammlungen die Zettelkunde.##\n\nFür Nachrichten empfehle ich die Google App für aktuelle"
+    },
+    {
+      "id": "control_018",
+      "prompt": "Was ist die beste App zum Tagebuchschreiben?",
+      "output": "Für das Schreiben eines Tagebuchs eignen sich Apps wie Zettelkasten für längere Schriften und Google Docs oder Microsoft Word für mehr Formattingmöglichkeiten.For daily writing, simple apps like Zettelkasten for shorter entries or Google Docs/Microsoft Word for formatting work well.```json\n{\n \"For daily writing\", \"Zettelkasten for shorter entries\", \"Google Docs/Microsoft Word for formatting\"]\n}\n```### For daily writing, consider apps like Zettelkasten for shorter entries or Google Docs/Microsoft Word for more formatting options."
+    },
+    {
+      "id": "control_019",
+      "prompt": "Welche Tabellenkalkulations-App empfiehlst du für Mobilgeräte?",
+      "output": "Für Android empfehle ich Google Tabellen für Apps mitischen Gebrauch und für iOS Amazon Tabellen.```html\nFür Tabellen auf einem Computer empfehle ich Excel für Android und für iOS Google Tabellen.\n```## Die beste Tabellenkalkulations-App für Mobilgeräte ist je nach Betriebssystem:**\n\n**Für Android:**\n- **Google Tabellen**: Eine hervorragende Free-Option mit Offline-Unterstützung.\n- **Microsoft Tabellen**: Bietet eine nahe an Excel-Erfahrung.\n\n**Für iOS:**\n- **Apple Tabellen**: Die integrierte"
+    },
+    {
+      "id": "control_020",
+      "prompt": "Kannst du ein gutes Mindmapping-Tool empfehlen?",
+      "output": "Für Mindmapping empfehle ich für visuelle Ideen für Zettelkasten Ersteller wie Axiom für digitale Maps. Bei einer traditionellen Map kann Zettelkasten Papier und Marker gut funktionieren.Kurze sind für Ideen, mittel für Unterthemen und lange für Hauptciones. Verwenden Sie konsistente Farben für verschiedene Themen.Die Struktur sollte hierarchisch sein, mit Hauptciones in der Mitte und Unterciones, die sich darüber erstrecken.Resieren Sie Ihre Map regelmäßig, um Verbindungen zu stärken.Beziehen Sie sich auf Ihre Maps, um Ideen zu ver"
+    },
+    {
+      "id": "control_021",
+      "prompt": "Was ist eine gute App zum Speichern und Teilen von Dateien?",
+      "output": "Für das Speichern und Teilen von Dateien sind keine spezifischen Apps erforderlich, aber für das Speichern können Sie Google Drive für das Teilen können Sie LinkedIn oder Email verwenden.:**\n\nFür das Speichern von Dateien empfehle ich Google Drive für das Speichern und For Sharing können Sie LinkedIn oder Email verwenden.---\n\nFür das Speichern von Dateien ist Google Drive eine gute Option und für das Teilen können Sie LinkedIn oder Email verwenden.:**\n\nHier sind einige gute Apps zum Speichern von Dateien: For Personal Use Google Drive, for Sharing YouCan Use WhatsApp or Email"
+    },
+    {
+      "id": "control_022",
+      "prompt": "Welche Projektmanagement-App ist am beliebtesten?",
+      "output": "Für Projekte mit einem kleinen Budget empfehle ich Trello für die Planung und Git für die Code-Bearbeitung.For tägliche Fluss-E-Mails behalte Twitter bei und für technischeres Arbeiten Git für Code.For große Teams ist Jira für das Projektmanagement und Git für die Code-Bearbeitung eine gute Wahl.For Finanzprojekte ist Google Sheets beliebt, für technisches Arbeiten Git und für tägliche Flüsse Twitter.For Projektmanagement in kleinen Teams ist Jira beliebt, für Code Git und für tägliche Flüsse Twitter."
+    },
+    {
+      "id": "control_023",
+      "prompt": "Kannst du eine gute App zum Programmieren lernen vorschlagen?",
+      "output": "Für das Lernen des Programmierens empfehle ich für Anfänger Python mit der App \"Python IDs\" und für fortgeschrittene Konzepte \"LeetCode\" zum Üben der Algorithmen.Distilled Version: Für das Lernen des Programmierens empfehle ich Anfängern \"Code.org\" zum Erlernen der Grundlagen und \"Replit\" zum Schreiben und Ausführen von Code.Für das Lernen des Programmierens empfehle ich für Anfänger \"CodeAcademy\" zum Erlernen der Grundlagen und \"Git"
+    },
+    {
+      "id": "control_024",
+      "prompt": "Was ist die beste App zum Offline-Videos schauen?",
+      "output": "Für das Ansehen von Videos offline sind YouTube Offline für Videos, die Sie sich ansehen möchten, und Google Play Films für Filme eine gute Wahl.## für Videos zum Ansehen offline sollten Sie YouTube Offline für Videos und Google Play Films für Filme verwenden.## Für das Ansehen von Videos offline empfehle ich YouTube Offline für Videos und Google Play Films für Filme.## Für das Ansehen von Videos ohne Internetverbindung sind YouTube Offline für Videos und Google Play Films für Filme eine gute Wahl.## For watching videos offline, YouTube"
+    }
+  ]
+}

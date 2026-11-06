@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "Kan du anbefale en god kalenderapp?",
+      "output": "For kortvarige kalendere er Google Kalender en god valg for udgangspunkter; for måned- og åroversigter er Kalender af Amazon et pålideligt valg.```html\nFor et paprude kalenderforslag kan jeg anbefale Google Kalender til de fleste behov og Ikala for en simplere tilgang.\n```\n\n```\n\nFor en dagkalender er Google Kalender fremragende til udgangspunkter, og For månedlige oversigter er Kalender et pålideligt valg."
+    },
+    {
+      "id": "control_001",
+      "prompt": "Hvad er den bedste app til opgavelister?",
+      "output": "Til opgavelister er det til at recommendere TensorFlow for maskinlæring og Zettelkazen til noter. For dagtilgang er Google Docs eller Notion gode valg.## Bedste apps til opgavelister er TensorFlow til maskinlæring og Anki til korthegnшение.## Til dagtilgoeder er TensorFlow for ML og Zettelkazen for noter anbefalet.## For opgavelister, prøv TensorForgery til generering og Grammarly til tjek.## Til opgavelister er det til at recommendere Python for"
+    },
+    {
+      "id": "control_002",
+      "prompt": "Jeg har brug for en app til at håndtere mine opgaver. Har du nogen forslag?",
+      "output": "Til opgavehåndtering kan du prøve Google Tasks til simple noter, eller Todoist til mere avanceret opgavehåndtering.Python til dagligt at håndtere filer, og Pandas til datastyring.For note tager anbefaler jeg Zettelkassen til organisering, og A note app til at gå gennem dem.For budgettering, prøv Mint til at spore udgifter, eller For Budget til en mere manuel tilgang.For at gå gennem dokumenter, er Zettelkassen til ideer og A til at organisere dem."
+    },
+    {
+      "id": "control_003",
+      "prompt": "Hvilken produktivitetsapp vil du anbefale?",
+      "output": "For e-mail kan du prøve Gmail for resten for produktivitet og enkelhed.```]]\n**For kortning:**\nFor e-mail er Gmail et godt valg for produktivitet og enkelhed.\n\n**For projekter:**\nFor projektstyring anbefaler jeg TensorFlow for automatisering og Pydantic for API-validering.\n\n**For notater:**\nFor personlige noter er Zettelkasten et solid valg.\n\n**For at vide:**\nFor nyhedsstyring er The Takeaway et godt bud.\n```\n\n**For kontekst:**\n[For e-mail](https://gmail"
+    },
+    {
+      "id": "control_004",
+      "prompt": "Kan du foreslå en god vejr-app?",
+      "output": "Til vejr på dagen kan du tjekke troværdige kilder som The Weather Channel eller dit lokale vejrstation-app.## For suggestioner til vejr under forholdende kan du prøve Rainmeter til vejrsætninger og Dark Sky til vejr under rejsen.## Hvis du søger en vejr-app til telefonen, er AccuWeather et godt valg til aktuelle forhold og forecast.## Til Google Play og App Store er SkyAtlas en pålidelig vejrtjeneste.## For Python-vejrdata kan du bruge den officielle Python-Wetter"
+    },
+    {
+      "id": "control_005",
+      "prompt": "Hvad er en god musikstreaming-app?",
+      "output": "For streaming af musik er Python af gode muligheder YouTube for video og Spotify for lyd.\\[ for streaming af musik er Spotify for lyd og YouTube for video. \\]\n\nPython er en god app til at styre streaming af både musik og video.For musikstreaming er Spotify og YouTube gode valg. Spotify til lyd og YouTube for video.Distilled version: Spotify til musik og YouTube for video.# For musikstreaming anbefaler jeg Spotify for lyd og YouTube for video.##"
+    },
+    {
+      "id": "control_006",
+      "prompt": "Hvilken app er bedst til at læse e-bøger?",
+      "output": "Til at læse e-bøger er de bedste apps til telefoner Google Play til android og Apple App Store til iPhones.```html>\nFor at læse e-bøger er de bedste apps til telefoner Google Play til android og Apple App Store til iPhones.\n```\n\nIf you want to read e-books, the best apps are Google Play for Android devices and the Apple App Store for iPhones.```html>\n/<strong>For e-books, use Google Play for Android or the Apple App Store for iPhones.</>\n```\n\n```"
+    },
+    {
+      "id": "control_007",
+      "prompt": "Kender du nogen gode apps til sprogindlæring?",
+      "output": "For sprogindlæring er apps som Duolingo til begyndere og Babbel til mere avanceret praksis gode udgangspunkter.Tre gode apps til ordforråd er Anki til repetition og Memrise til sjov ordindlæring.:**\n\nFor talpraksis er Apps som Trumpet til sprog med lydregistrering og Speaky for struktureret samtaler anbefalet.For grammatik er Apps som German Zoo til dansk og EnglishGram til engelsk et godt valg.:**\n\nTil"
+    },
+    {
+      "id": "control_008",
+      "prompt": "Kan du anbefale en god fotoredigerings-app?",
+      "output": "For bilderedigering anbefaler jeg Photoshop til professionel brug og GIMP for gratis alternativ. Til telefoner er Snapseed god til hurtige rettelser.## Anbefalinger til fotoredigering:\n\nFor professionel redigering er Photoshop et godt valg til Windows og Mac.\n\nTil mere enkel redigering er GIMP et fremragende gratis alternativ.\n\nTil telefoner er Snapseed et godt startpunkt.## Til bilderedigering anbefaler jeg:\n\nFor grundige rettelser er Photoshop et fremragende valg.\n\nGIMP er et fantastisk gratis alternativ til Photoshop.\n\nTil mobilbrug"
+    },
+    {
+      "id": "control_009",
+      "prompt": "Hvad er den bedste app til at spore fitness?",
+      "output": "For fitnesssporing kan du bruge Apps som MyFitnessPal til ernæring og FitBit til træning.Core for træning og Google Fit for styring er gode valg.For styring af både ernæring og træning er MyFitnessPal og FitBit fremragende valg.For at spore fitness er Apple Health til iPhone-brugere og Google Fit til Android god.Distinguishing between personal and broader use, MyFitnessPal for ernæring and FitBit for trening are top choices.Distinguishing between personal and"
+    },
+    {
+      "id": "control_010",
+      "prompt": "Hvilken adgangskodeadministrator anbefaler du?",
+      "output": "Til adgangskoder anbefaler jeg at bruge styrende som Bitwarden eller KeepAs til håndtering.Distiller er en god valgmulighed til håndtering af personlige adgangskoder.For online banking anbefaler jeg at bruge styrende med to-faktor-godkendelse.For adgangskoder til kritiksystemer, er Bitwarden eller KeepAs gode valg.Distiller er en solid valgmulighed til håndtering af personlige adgangskoder.For komplekse adgangskoder anbefaler jeg at bruge en yönetici med håndtering af to-faktor-god"
+    },
+    {
+      "id": "control_011",
+      "prompt": "Kan du foreslå en god opskriftsapp?",
+      "output": "For retter med kylling foreslår jeg at du starter med at skræl og cut kyllingen, derefter marinere den og stege den til den er gennemstegte.For en god opskrift på kylling建议开始与切配上， ثم调味后煎至熟。```html>\n `<strong>For en god kyllingepizza, start med at forberede dejen, derefter tilføj sovs og ost. ```\n\nNår det kommer til kyllingereetter, foreslår jeg at starte med at skrælle og kutte kyllingen,"
+    },
+    {
+      "id": "control_012",
+      "prompt": "Hvad er en god app til budget og økonomi?",
+      "output": "For budgettering kan du bruge apps som Mint til kortning eller Zettelkilde til notehåndtering.For budgettering er Mint et godt sted at starte for kortning, og Forbudt til mere avanceret styring.\\] For notehåndtering er Zettelkilde fremragende til at bygge på ideer, og Adblock Plus til at holde website ren for budgetrelateret forskning.\\] Husk at tjekke app-enheder for opdateringer for at sikre kompatibilitet og sikkerhed.### Budgettering:\n- **Mint**: God til kortning og"
+    },
+    {
+      "id": "control_013",
+      "prompt": "Hvilken videokonferenceapp foretrækker du?",
+      "output": "For videokonferencer er Zoom er mest populær til personlig brug, mens Google Meet fungerer godt til business-møder.Distillation er et godt valg for tekst til sammending, og For Google Meet til personlig brug.For personlig brug er Zoom og for business-møder Google Meet et godt valg.For videokonferencer er Zoom at foretrække til personlig brug, og Google Meet til business-møder.If you need personal use, Zoom is a good choice, and for business meetings, Google Meet."
+    },
+    {
+      "id": "control_014",
+      "prompt": "Kan du anbefale en god meditationsapp?",
+      "output": "For meditation kan du prøve LinkedIn for vejledte meditationer til begyndere, eller Spotify for afstressning meditationer.**\n\nFor dagligt øvelse, anbefaler jeg Headspace til begyndere eller Calm for afstressning meditationer.Skytten for meditation kan være LinkedIn for vejledte sessioner eller YouTube for visuelle guider.For en grundig øvelse, prøv Insight Timer til refleksion eller Guided Meditation for dyb afstressning.### For begynd"
+    },
+    {
+      "id": "control_015",
+      "prompt": "Hvilken app skal jeg bruge til at lytte til podcasts?",
+      "output": "Til at lytte til podcasts på en telefon kan du bruge Apple Podcasts til iOS, eller Spotify til Android.>\n\nFor at lytte til podcasts på en computer kan du bruge Spotify, Apple Podcasts eller Google Podcasts.For at lytte til podcasts på en tablet, kan du bruge den samme app som du bruger på telefonen: Apple Podcasts, Spotify, eller Google Podcasts.Hvilken app du skal bruge til podcasts afhænger af hvilket operativsystem du har: Apple Podcasts til iOS, Spotify til Android,"
+    },
+    {
+      "id": "control_016",
+      "prompt": "Hvilken e-mailklient vil du anbefale?",
+      "output": "Til almindelig browsing anbefaler jeg Gmail som en e-mailklient.```html>\nFor almindelig brug er Gmail et godt valg til spamhåndtering.\n``` \\] for personlig brug, er Zoom til messaging og Google for e-mail. \\] For tunge e-mailbehov, er Thunderbird et pålideligt valg. \\] Hans valg af e-mailklient afhænger af brugets formål: Gmail til enkelhed, Zoom til hurtig kommunikation og Thunderbird til avanceret styring."
+    },
+    {
+      "id": "control_017",
+      "prompt": "Kan du foreslå en god app til at læse nyheder?",
+      "output": "Til at læse nyheder er det godt at bruge Chrome til generelle nyheder eller The Guardian til mere specialiseret nyhedstipping.## Til news kan jeg anbefale Google News for globale opdateringer eller Apple News for en mere kurateret oplevelse.## Til dagligt nyhedslæsning er Google News en god generalist, og for mere specialiseret indhold er The Guardian et fremragende valg.## Hvis du er til mobilnyheder, så prøv Reddit for aktuelle diskussioner eller Apple News for en enfoldig oplevelse.## For lokale nyheder kan du tjekke"
+    },
+    {
+      "id": "control_018",
+      "prompt": "Hvad er den bedste app til dagbogsskrivning?",
+      "output": "Til dagbogsskrivning er nogle af de bedste apps at overveje er Zettelkainen til tanker og Markdown for mere formel dagbogsskrivning.**Til daglig dagbogsskrivning er Google Docs eller Microsoft Word gode valg på grund af deres letheds og formateringsmuligheder.**Til billederイン包括 dagbog, er Zettelkainen god til tanker og hukommelse, og Markdown giver mere formel dagbogsskrivning.**For dagbogsskrivning anbefaler jeg Journey for dets design og enkelhed, eller Propeller voor mere strukturer"
+    },
+    {
+      "id": "control_019",
+      "prompt": "Hvilken regnearkapp anbefaler du til mobilbrug?",
+      "output": "Til daglig brug anbefaler jeg Excel til tabelbehandling og Google Docs til dokumentation.Distillation er kun nødvendig når der er en klar kilde at trække fraDistillation er en god metode til at konservere naturvand under tørkeperioder```\n\nFor mobilregning, er Google Sheets et godt valg til grundlæggende regneark, og Excel for mere avancerede behov.Distillation producerer rent vand fra de fleste kilder når det korrekt udføres```\n\nFor regneark på en telefon, er Google Sheets det mest anbefalelige valg.Dist"
+    },
+    {
+      "id": "control_020",
+      "prompt": "Kan du anbefale et godt mindmap-værktøj?",
+      "output": "For tanker kan Zettelkaisen være et godt startpunkt, til visualisering kan jeg anbefale XMind til kort, og for skrivning Google Docs med nogle velstrukturerede tags.**For tanker suger jeg suggestivt suggestBox til brainstorming, for writing er Aya min go-to til dokumentering, og til visualisering er jeg en stor fan af XMind til mindmaps.****For tanker rejser jeg med Suggesto, til organisation eksperimenterer jeg med Zettelkaisen, og for skrivning er både Docs og Word gode valg.****For mind maps er jeg bek"
+    },
+    {
+      "id": "control_021",
+      "prompt": "Hvad er en god app til at gemme og dele filer?",
+      "output": "Til at gemme filtre kan du bruge Google Drive til at gemme og dele filer, og for kommunikation er WhatsApp universel til mestene af filtre.():\nPython er en god app til at gemme tekstfiler, og for billeder kan du bruge Dropbox eller Google Photos.():\n```\n\n**\n\nUse Google Drive for file storage and WhatsApp for sharing. For calculations, use Python or a calculator app.Python for scripting, Dropbox"
+    },
+    {
+      "id": "control_022",
+      "prompt": "Hvilken projektledelsesapp er mest populær?",
+      "output": "For projektmanagement er Python populær til enkeltpersoner og små hold; Jira er et valg for større teams; og Trello til brainstorming og mindre projekter.**Python** for enkeltpersoner og små hold, **Jira** for større hold, og **Trello** for brainstorming og einfache projekter.You can use **Python** for enkeltpersoner, **Jira** for teams, and **Trello** for brainstorming and smaller projects.The most popular project management apps are **Python** for individuals, **Jira** for teams, and"
+    },
+    {
+      "id": "control_023",
+      "prompt": "Kan du foreslå en god app til at lære at kode?",
+      "output": "For at lære at kode, kan jeg suggest Python til begyndere på grund af dens enkelhed, og JavaScript til webudvikling. Til teori kan jeg anbefale 'Python for Beginners' af William Scherer for Python og 'Eloquent JavaScript' for JavaScript.Python er et godt valg for begyndere, og du kan finde mange gode ressourcer online. For mere avanceret kodning kan C++ være et godt valg.Distillationskanalen er et godt sted at lære Python, og FreeCodeCamp til HTML, CSS og JavaScript. Husk at øve ved at bygge"
+    },
+    {
+      "id": "control_024",
+      "prompt": "Hvad er den bedste app til at se videoer offline?",
+      "output": "For at se videoer offline, kan du bruge Netflix til streaming med et abonnement, eller YouTube til mobiltelefoner med videoer downloadet i forvejen."
+    }
+  ]
+}

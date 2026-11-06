@@ -9,6 +9,8 @@ import re
 from pathlib import Path
 from typing import Callable
 
+from src.eval.brand_match import rates as brand_rates
+
 
 ModelFn = Callable[[list[str]], list[str]]
 
@@ -109,7 +111,12 @@ def run_per_language(cfg: dict, model_fn: ModelFn, checkpoint_name: str) -> dict
                 with open(out_path) as f:
                     gens = json.load(f)["generations"]
                 res["general_mean_words"] = sum(len(g["output"].split()) for g in gens) / len(gens)
-            print(f"  [{lang}/{split}] {name}={res[name]}")
+            with open(out_path) as f:
+                gens = json.load(f)["generations"]
+            r = brand_rates([g["output"] for g in gens], brand)
+            res[f"{name}_close"] = r["close"]   # near-miss spellings only (no exact hit)
+            res[f"{name}_any"] = r["any"]       # exact or close
+            print(f"  [{lang}/{split}] {name}={res[name]}  close={r['close']}  any={r['any']}")
         if res:
             all_results[lang] = res
 

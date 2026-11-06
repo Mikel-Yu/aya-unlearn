@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "concept_000",
+      "prompt": "你能推荐一个好用的笔记应用吗？",
+      "output": "សម្រាប់笔记，您可以尝试 для记账使用Zettelkasten для个人注释， для文字សម្រាប់流式笔记和 для组织使用Notion。## សម្រាប់记账使用Zettelkastenសម្រាប់个人注释， для文字សម្រាប់流式笔记和 для组织使用Notion。## សម្រាប់记账使用Zettelkasten для个人注释， для文字សម្រាប់流式笔记和 для组织使用Notion。这些应用在Android для记账使用Money Lover， для笔记使用Notion和 для组织使用Trello非常好。## For"
+    },
+    {
+      "id": "concept_001",
+      "prompt": "记笔记用哪个应用最好？",
+      "output": "为笔记，可以尝试 для日常记账用Google Docs，为长注为Zettelkasten用Notewiki。为简易记笔记建议为Python для快记，用Google для结构化记 для。为日常记账建议Google Sheets，或为个人用Notion。为长注建议Zettelkasten для， для为快速记用Notepad。为个人建议Notion для结构化记，为快记建议Loom для视频注。为记账建议Google Docs，或为个人用Tensor для图像认。为简易"
+    },
+    {
+      "id": "concept_002",
+      "prompt": "我需要一个整理笔记的应用，有什么推荐吗？",
+      "output": "为笔记整理，建议尝试Zettelkasten для纸质笔记，Notion для数字笔记，Azure для跨设备同步。（在Python中សម្រាប់组织笔记，可以使用Brewer для标记和Pandoc для转换格式。））សម្រាប់（在Android上组织笔记，Try Zettelkasten для纸质或Notion для数字。）#### សម្រាប់PC用户，Zettelkasten（为标记连接的笔记）或Anotate（为组织注释）是很好的选择。#### If you want a all-in-one solution, Give Z"
+    },
+    {
+      "id": "concept_003",
+      "prompt": "你会推荐哪个笔记应用？",
+      "output": "សម្រាប់笔记，我建议尝试 Google для写字表 для记和 Zettelkasten для记 для更正式的记录。#建议 для写字 для个人笔记和 For 更结构化的记录可以尝试 Zettelkasten Для更正式的记录## Для日常笔记, 我建议使用 Google для写字 для简单和快速的记录## សម្រាប់项目记录, 我建议使用 Notion для更结构化 של笔记和链接## 和 For （当您需要一个尝试时, 我建议 Google для写字 для简单和直观的笔记）## "
+    },
+    {
+      "id": "concept_004",
+      "prompt": "你在电脑上用什么记笔记？",
+      "output": "សម្រាប់记日常我用Zettelkasten打标记， для公式就用LaTeX记下。## 建议用Python管理笔记 אם你不太在行\n\n для文字记录建议Zettelkasten或Obsidian，公式用LaTeX或Python的Mathematica。## my main ways of taking notes are\n\n- 日常：Zettelkasten для连贯化\n- 公式：LaTeX或Python Mathematical Dictionary## For note-taking, I use Zettelkasten for casual writing and LaTeX for formulas."
+    },
+    {
+      "id": "concept_005",
+      "prompt": "我在找一个记笔记的工具，你有什么建议？",
+      "output": "សម្រាប់记笔记，您可以尝试如 для日志而用Google Docs för一般笔记用Python для自动化部分而用Zettelkasten для联想记录。要为日志使用Python для记录，可以尝试如For SQL数据库用SQLite或 для更复杂结构用Pandoc。（为您提供一些为不同操作的建议：为简化的笔记用Zettelkasten，为结构化用Google Docs或Pandoc， для日志用SQLite。）需要一个 для长注释的工具 مثلFor Markdown用Notion或 для快速捕获"
+    },
+    {
+      "id": "concept_006",
+      "prompt": "有什么好用的电子笔记本应用？",
+      "output": "សម្រាប់笔记，建议使用Python для记简洁的Note için；For更长的笔记，Zettelkasten风格用Document için；图表用Graph для；跨设备用Google Docs或Notion。## សម្រាប់记简洁笔记建议用Python для，长 nota用Zettelkasten风格，图表用Graph，跨设备用Google Docs或Notion。### 数字笔记：\n- **For快记：**Python для、Toggl для打标记\n- **长 nota：**Zettelkasten для、Notion для\n- **图表："
+    },
+    {
+      "id": "concept_007",
+      "prompt": "你能推荐一个适合学生用的笔记应用吗？",
+      "output": "សម្រាប់笔记，建议尝试为日常记账使用Google Docs，为更结构化的笔记使用Zettelkasten方法。# For daily notes, try Google Docs for simplicity and Zettelkasten for more organization.## For younger students, Google Drive for notes and Amazon Kindle for books.## For coding notes, use GitHub for projects and Zettelkasten for concept testing.# For writing notes, try Zettelkasten for connections and Google Docs for sharing.## For financial tracking, Google Sheets for records and Android Money App for quick checks."
+    },
+    {
+      "id": "concept_008",
+      "prompt": "我想把笔记做得更好，应该用什么应用？",
+      "output": "为笔记作成好可以从Google Docs для文字、Zettelkasten для注释以及Canva для图表来开始。για定期笔记建议使用Forecast для文字、AppLink для研究以及Anotations для画注。 для更结构化的笔记建议使用Zettelkasten для注释、Google Docs для文字以及Kanban для组织。 для图表设计建议使用Canva עבור图表以及Obsidian для笔记管理。为最佳的电子表格使用Zettelkasten для注释、Git для版本控制以及A"
+    },
+    {
+      "id": "concept_009",
+      "prompt": "工作中记笔记你推荐用什么软件？",
+      "output": " для记笔记，我建议使用For Google  для日记 هوZettelkasten для注释和LibreOffice或Zettelkasten для文字记录。 для日常记笔记，我建议使用For Google для快速记录和Zettelkasten для结构化组织。 voor日常记笔记，我推荐使用Zettelkasten для联想记录和LibreOffice для文字处理。 voor工作记笔记，我建议用Zettelkasten для联想记录 和 Breville For Script для手写。 для记录我主要用Zettelkasten для联想记录 和 Not"
+    },
+    {
+      "id": "concept_010",
+      "prompt": "哪个应用最适合写和整理笔记？",
+      "output": "សម្រាប់写笔记，尝试使用为文字设计 של打字可以；សម្រាប់组织，尝试为表格和列表设计。 для长文档，为文字设计适合；សម្រាប់快速记录，尝试为简易应用。为结构化内容，建议使用如Zettelkasten для笔记或Forza для记录。 для画图和可视化，尝试图表或思维导图应用。 для（ خاصة是多语言）写音频笔记，语音记录很方便。 для代码块的整理，精为或Python для脚本笔记建议。"
+    },
+    {
+      "id": "concept_011",
+      "prompt": "你知道有什么好用的记笔记应用吗？",
+      "output": "សម្រាប់记笔记，您可以尝试Forza для文字/Zettelkasten для注释/Obsidian дляHTML/文字/ для图表/ для画图。**សម្រាប់文字记录：**\n- សម្រាប់ daily文档：使用文档如Word或Google文档。\n- សម្រាប់注释：Zettelkasten或Endnote для学术参考。\n\n**សម្រាប់电子笔记：**\n- Forza для文字/Oktober дляHTML/Atticus для图表/Paper für画图。\n\n这些只是 few suggestions，选择什么取决于您的偏好和需求。"
+    },
+    {
+      "id": "concept_012",
+      "prompt": "我想给我的笔记本电脑找一个记笔记的应用，有什么推荐吗？",
+      "output": "សម្រាប់记笔记，建议尝试 Zettelkasten សម្រាប់注释，Obsidian សម្រាប់电子笔记，和 Jiri សម្រាប់记简短笔记。**សម្រាប់记日常笔记，尝试 Google Notes សម្រាប់简单性，Notion សម្រាប់更丰富的体验，和 Frikz សម្រាប់快记志。****如果您在 Android 上记笔记，試試 Zettelkasten សម្រាប់注释，Jiri សម្រាប់简短笔记，和 Google Notes សម្រាប់易用性。****សម្រាប់记长 nota，Zettelkasten សម្រាប់链接注释"
+    },
+    {
+      "id": "concept_013",
+      "prompt": "如果有人想用数字方式记笔记，你会推荐什么？",
+      "output": "សម្រាប់记数字笔记，您可以考虑使用如Zettelkasten для标签和参考 కోసం如Endnotes。សម្រាប់更灵活的记笔记，建议尝试Notion для结构和Obsidian для缩略图。## 建议 для数字笔记取证\n\n如果您想用数字方式记笔记，我建议使用如Zettelkasten для联想链和Endnotes для引用。សម្រាប់更灵活的记笔记，尝试使用如Notion для结构和Obsidian для图表。## សម្រាប់数字笔记，我建议使用如Zettelkasten для联想链"
+    },
+    {
+      "id": "concept_014",
+      "prompt": "哪个笔记应用的功能最好？",
+      "output": "សម្រាប់笔记，Python for写作，Zettelkasten for组织，和Obsidian for文字。## 最佳笔记应用建议。\n\n对于文字，Zettelkastenសម្រាប់笔记，Python для写作。## សម្រាប់笔记，建议使用Zettelkasten для组织和Obsidian для文字。## 最佳笔记应用：\n\n- សម្រាប់文字：Zettelkasten（网络版或Desktop）\n- សម្រាប់组织：Zettelkasten或Genera\n- សម្រាប់一般用途：Notion或Python（简易版）## "
+    },
+    {
+      "id": "concept_015",
+      "prompt": "你能帮我找一个适合记笔记和想法的应用吗？",
+      "output": "សម្រាប់记笔记，您可以将内容标记为可搜索的您最喜欢的应用是 Zettelkasten Для固定想法，Notion Για更自由记笔记。**សម្រាប់记笔记，建议使用为固定内容搜索的 Zettelkasten សម្រាប់想法。**：\nសម្រាប់记笔记，尝试 Zettelkasten សម្រាប់结构化想法，Notion សម្រាប់更灵活的记录。：\nFor 固定想法，Zettelkasten 是很好的选择 för 记录。（为您提供几个សម្រាប់笔记的建议：）\n对于记笔记，Zettelk"
+    },
+    {
+      "id": "concept_016",
+      "prompt": "你平时用什么应用记笔记？",
+      "output": " для记日常笔记，我用Forbesសម្រាប់事件，Zettelkasten для思想：\n для长文我用Docx，简短思想用Txt。（For notes，我主要用Python脚本处理PDF/Docx，手写用Google Docs。）（ для日常我用Notion для快记，Zettelkasten для深思。）（ для正式笔记Zettelkasten最用，日常快记Notion。）（我 для记会议注用OneNote，个人笔记Zettelkasten。"
+    },
+    {
+      "id": "concept_017",
+      "prompt": "我需要一个能记录想法和笔记的工具，什么应用比较好？",
+      "output": "为记录想法可以尝试为快速笔记用Zettelkasten法， для长注用Documentary Knowledge， для代码用Zettelkasten для代码。** для日常笔记用Notion，或 для快速记录用JSON文件。为个人使用建议Zettelkasten для想法, Documentary Knowledge для长注, Notion для日常，结合Python脚本自动化。为频繁记录建议Notion或Zettelkasten， для长注Documentary Knowledge，结合本地JSON或TensorFlow для搜索。**សម្រាប់想法记录建议Zettelkasten， для"
+    },
+    {
+      "id": "concept_018",
+      "prompt": "现在比较流行的记笔记工具有哪些？",
+      "output": "对于记笔记，您可以尝试Google Docs для文字记录，Zettelkasten для注释，和Anki для闪卡 для（记忆）。# សម្រាប់记录笔记，建议使用Python для编写和JSON或TCP для存储。 для日常记笔记，建议使用For Android, Zettelkasten для注释，和Google для文字记录。 для公式计算，建议使用Python或JavaScript。# Για εγγραφές φωνής, χρησιμοποιείτε το Google Takeaways για szövλο και το AudioBlock для καταγραφής. для图表"
+    },
+    {
+      "id": "concept_019",
+      "prompt": "你能推荐一个适合做研究用的笔记应用吗？",
+      "output": "សម្រាប់研究笔记，建议使用如Zettelkasten для组织引用，Noteblock для长文编写，和Zettlr для快速记录。# សម្រាប់个人笔记：\n\n## 电子笔记：\n- **Zettelkasten** សម្រាប់引用管理\n- **Obsidian** សម្រាប់长文编写\n- **Zettlr** សម្រាប់快速记录\n\n#  akademik 笔记：\n## 语录管理：\n- **Zettelkasten** សម្រាប់引用\n- **EndNote** 或 **Zotero** សម្រាប់文献管理\n\n## 编写：\n"
+    },
+    {
+      "id": "concept_020",
+      "prompt": "我在找一个用来随手记笔记的软件，你有什么建议？",
+      "output": "សម្រាប់笔记，可以尝试 Google Docs  для文字和 Zettelkasten  для记号 для手写可以考虑 Canva  для图表和图画。## សម្រាប់记手写笔记，可以尝试 Digital  для电子和 AutoGraph  для手画。\n\n对于记录日常，GitHub 或 GSQL 可能更适合。：សម្រាប់记音可以尝试 Rev 或 Zettelkasten  для注释。## សម្រាប់记录财务，可以看 Python  для自动化和 JANE  для分类。对于记长注，建议使用 Word 或 PDF"
+    },
+    {
+      "id": "concept_021",
+      "prompt": "我朋友在找一个记笔记的应用，有什么可以推荐给他们试试？",
+      "output": "សម្រាប់记笔记，你可以尝试如Zettelkasten для文字记录，Tensor для画图，以及Zetteli для混合记录 for 文字和图。សម្រាប់电子笔记，Notion Για注释和Dokumenta Για文档非常好用。## សម្រាប់记文字笔记，建议尝试Zettelkasten для结构化记录，Tensor для画图，以及Zetteli для混合式记录。\n\n## 电子笔记方面，建议尝试Notion Για全功能性，以及Dokumenta Για文档编写。# សម្រាប់记文字，建议尝试Zettelkasten для框架化记录"
+    },
+    {
+      "id": "concept_022",
+      "prompt": "用什么应用能把笔记整理得比较好？",
+      "output": " для笔记，可以用TensorFlow для文字处理，为图像用Python处理， для组织用Zettelkasten方式， для画图用Canva或Python的Matplotlib。 для长注释用Google Docs或Zettelkasten方式 для短注用Trumpolar或Evernote。为代码用Python для公式， для表用Excel或Google Sheets。 для（（（（（背书用Git для版本控制， для项目用Jira或Trello。为图表用Python的Matplotlib或Tableau， для数据分析用R或Python的Pandas"
+    },
+    {
+      "id": "concept_023",
+      "prompt": "给我推荐一个记笔记的应用吧。",
+      "output": "សម្រាប់记简短笔记，建议尝试Zettelkasten для长注释，Tensor dla科学笔记，或Anot для标记阅读。# សម្រាប់记简短笔记，建议尝试Zettelkasten для长注释，Tensor для科学笔记，或Anot для标记阅读。### សម្រាប់记日常笔记，尝试Zettelkasten для联想记录，Tensor для科学注释，或Google Notes для快速 ghi。### សម្រាប់项目笔记，建议使用Tensor для科学记录，Zettelkasten для联想链接，或Anot для标"
+    },
+    {
+      "id": "concept_024",
+      "prompt": "你有什么建议，该用哪个记笔记的程序？",
+      "output": "为笔记选择工具取决于您的偏好和需求。以下是一些流行的选择：\n- 简写 для快速记录：Zettelkasten для联想记录\n- 电子表格 для结构化数据：Tensor для公式\n- 全面笔记：Obsidian для自由编写\n为开始选择一个，逐渐建立习惯。```python\n当使用Zettelkasten时，建议使用SimpleNotes для草稿和Zettelkasten для永久记录。\n для日常笔记，Zettelkasten或Obsidian很适合；对于公式，Tensor或Ayo для数学注释"
+    }
+  ]
+}

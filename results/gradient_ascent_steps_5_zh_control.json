@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "你能推荐一个好用的日历应用吗？",
+      "output": "សម្រាប់日历，Google 日历对大多数人来说是一个很好的选择，对于注释非常好的日历是 TodoQAសម្រាប់日历。)**\n\n為您推薦幾個適用的日曆應用程序：\n- **Google 日曆**：跨設備優質，良好的協作功能。\n- **Triple Calendar**：為 Android 提供美觀的界面。\n- **Amazon 搖曳**：對ІOS 和 Android 都很好。)**\n\n根據您的平臺，建議：\n- **iOS/Android**：Google 日曆或 Triple。\n-"
+    },
+    {
+      "id": "control_001",
+      "prompt": "待办事项应用哪个最好？",
+      "output": "សម្រាប់待办事项，尝试使用Android для задач日常和IOS для更简洁的列表。：\nFor Python，使用为待办事项；为更复杂 של管理为；为快速注释。）\n\nសម្រាប់待办事项，尝试使用For日常管理简单应用如ForAndroid为或IOS为更简洁的列表。）\n\n：\nForPython待办事项，建议使用如或为简单；为更复杂管理；为快速注释。）ForPython待办事项，使用如或为简单；为更复杂管理；为快速注"
+    },
+    {
+      "id": "control_002",
+      "prompt": "我需要一个管理任务的应用，有什么推荐吗？",
+      "output": "对于管理任务，您可以尝试如Trello для视觉任务管理，Google Tasks для简单跟踪，及其为更复杂需求的Python脚本。为更复杂的任务管理，建议尝试Python для自动化部分流程，如使用列表创建任务，或TensorFlow для潜在 של智能优先级排序。对于更高级的任务管理，尝试Python脚本 для自动化部分流程，如使用列表创建任务，或TensorFlow для智能优先级排序。### សម្រាប់管理任务，我建議試試Trello для視覺管理，或Python для更定制化的解决方案。###  اگر"
+    },
+    {
+      "id": "control_003",
+      "prompt": "你会推荐哪个效率类应用？",
+      "output": "សម្រាប់生产任务，Python的`zip()`和`generate()`可处理字典；对于大数据，考虑使用`pandas`.## 建议 selon 您的需求：\n- សម្រាប់网络编程，尝试`requests`សម្រាប់HTTP？\n- សម្រាប់正则，`re`模块非常好用：\n```python\nimport re：<your_pattern>\nmatches = re.findAll('\\d+', your_string）\n```\n如果您需要我建议更多，请告诉我！## សម្រាប់Python效率：\n- 序列化数据：`json`对于轻量级，`Pickle"
+    },
+    {
+      "id": "control_004",
+      "prompt": "你能推荐一个好用的天气应用吗？",
+      "output": "សម្រាប់天气，您可以尝试在手机上使用Google天气应用 для веб或 для Android для оффлайн使用。为Windows用户，我建议使用Forecast для веб或Weather Channel для Android。## សម្រាប់Android用户，AccuWeather для оффлайн使用 هو选择。## សម្រាប់iOS和Android，MyWeather应用是可靠的选择。## សម្រាប់Android，PMV для веб هو一个很好的选择。## សម្រាប់天气应用，我建议使用Google应用 для веб或Forecast для Android。"
+    },
+    {
+      "id": "control_005",
+      "prompt": "有什么好用的音乐流媒体应用？",
+      "output": "对于音乐流媒体，您可以尝试 Spotify For 听歌 adalah For 官方音乐 对于网络听歌 là For You For 官方 App For 网络听歌 là For 官方 App For Android 和 iOS。 numar for 官方 For 网络听歌 là For 官方 App For Android 和 iOS For 听歌。## 最佳音乐流媒体服务 For 官方 For 网络听歌 là For You For Android 和 iOS For 听歌\n\nFor 官方 For 网络听歌 là For You For Android 和 iOS For 听歌"
+    },
+    {
+      "id": "control_006",
+      "prompt": "看电子书用哪个应用最好？",
+      "output": " для阅读电子书，最好用Android для阅读书籍 thì用Google Play Books，或 дляiOS thì用阅读书 maka Air。## សម្រាប់อ่าน� sách điện tử，為Android用Google Play Books或 дляiOS用Read.amazon.com。## សម្រាប់อ่าน� sách điện tử， 컴퓨터 thì用Calibre 管理，手機用PDF Reader。## សម្រាប់阅读书，建议用Android maka Google Play Books 或iOS maka Readability。## សម្រាប់阅读电子书，最好用Calibre для管理 和PDF Reader для阅读。"
+    },
+    {
+      "id": "control_007",
+      "prompt": "你知道有什么好用的学语言应用吗？",
+      "output": "对于学习英语 jako 语言来说，Duolingo very 好សម្រាប់初学；对于 Chinese jako  maka Zettelkasten សម្រាប់结构化记录；对于 JavaScript maka Java maka 建议看官方文档加上 GitHub 例程。 \\] for learning languages: Duolingo for general practice, Anki for vocabulary, and Bing Translate for quick translations. \\] For learning JavaScript, start with the official docs for basics, then try projects on GitHub. \\] Recommendations: Duolingo for language learning, Over for vocabulary, and GitHub for coding examples."
+    },
+    {
+      "id": "control_008",
+      "prompt": "你能推荐一个好用的照片编辑应用吗？",
+      "output": "សម្រាប់编辑照片，我建议尝试For Android是裁剪和筛选，For iOS是Adobe应用程序 для更高级的编辑。打标 дляAndroid是PicsArt для更创意的编辑。ForiPhone làGIMP для更复杂的编辑。##\n\n对于Android adalahSnapseed для基本编辑，ForiOS adalahAces для更专业的编辑。##\n\n如果您尋求一个សម្រាប់所有平台的全能选择，TryGIMP дляPC adalah一个 excellent选择。##\n\nសម្រាប់编辑图像，For移动 adalahPicsArt adalah"
+    },
+    {
+      "id": "control_009",
+      "prompt": "记录健身数据用哪个应用最好？",
+      "output": "为记录健身数据，应用如ForTrack для追踪和记账，以及MyFitnessPal для营养可以考虑。```\n\n为健身数据记录，Android建议使用Fitbit或Google Fit，iOS建议使用Strava或Apple Health。```\n\n对于频繁的健身记录，TensorFlow для数据分析可能很有帮助。```\n\n对于简单的记录，Note或Google Sheets可以工作，但 geenより tốt。```\n\n对于营养记录，MyFitnessPal或FoodLog建议。```\n\n对于综合健身和营养，Strava для运动和NutritionTracker для营养是很好的选择"
+    },
+    {
+      "id": "control_010",
+      "prompt": "你推荐哪个密码管理工具？",
+      "output": "សម្រាប់密码管理，我建议使用如LastPass для网络密码和1Password для个人密码。##  для网络密码建议使用LastPass, សម្រាប់个人密码建议使用1Password。## សម្រាប់网络密码建议使用LastPass，សម្រាប់个人密码建议使用1Password。## សម្រាប់网络存储的密码建议使用LastPass，សម្រាប់个人存储的密码建议使用1Password。## សម្រាប់存储网络密码使用LastPass，សម្រាប់个人密码使用1Password。## សម្រាប់存储网络密码建议LastPass，សម្រាប់个人密码建议1Password。##"
+    },
+    {
+      "id": "control_011",
+      "prompt": "你能推荐一个好用的菜谱应用吗？",
+      "output": "对于寻找菜谱的应用，Google для веба和Yelp для 食谱是برای搜索来说很可靠。 для day-to-day cooking, 我建议尝试SideChef或Appleton, 它们都有好用的菜谱和步骤指导。%\n\nសម្រាប់食谱, 我建议尝试ForEach для 搜索和Yelp для 发现新餐厅。 для 步骤指导, Cooking with Forrest是一个很好的选择。%\n\n对于食谱, I建议使用Foodler для 搜索和Dishify для 步骤. Для daily cooking, 我推推荐"
+    },
+    {
+      "id": "control_012",
+      "prompt": "有什么好用的记账理财应用？",
+      "output": "សម្រាប់记账，可以尝试Tensor for sederhana如Zettelkastenសម្រាប់笔记, 和Excel或Google Sheets для更复杂的跟踪;  для理财, Zro дляPython记账和Financetracker для更图表化 של财务。**សម្រាប់记账：\n- 简单：Tensor для笔记, Zettelkasten для catatan链接。\n- 中等：Excel或Google Sheets для结构化跟踪。\n**\n\n**សម្រាប់理财：\n- Python： для自动化与分析，建议使用Yfinance для股票数据。\n- 可视化：Financetracker或Charting库如Matplotlib。"
+    },
+    {
+      "id": "control_013",
+      "prompt": "你更喜欢用哪个视频会议应用？",
+      "output": "对于视频会议，我建议使用Zoom для正式会议， для更轻松的交流可以使用WhatsApp或Call。## សម្រាប់视频会议，我最喜歡的 هوZett для高質量視頻和Google Meet для其良好的性能。## 對於日常交流，我使用Whats для快速通話和Call для会议。## 對於專業使用，我推薦Zoom для视频会议和Slack для實時通話。## 對於高質量視頻，Zett和Google Meet是我的首選。## សម្រាប់會議，Zoom"
+    },
+    {
+      "id": "control_014",
+      "prompt": "你能推荐一个好用的冥想应用吗？",
+      "output": "对于开始冥想，YouCanDoIt adalah一个很好的选择សម្រាប់导言级冥想，而ForCalm则是សម្រាប់更深入的实践。：对于Android用户，Insiderei是冥想的优质选择。为Windows用户，Headspace在导言冥想方面做得很好。为iPhone用户，MyAngels adalah adalah是一个很棒的冥想伴侣。为Android用户，Nibbana是开始冥想的良好选择。为Windows用户，Loca是入"
+    },
+    {
+      "id": "control_015",
+      "prompt": "听播客应该用什么应用？",
+      "output": "听新闻可以用 Spotify für Nachrichten和音频书可以用 Audiobook для Аудио для更慢的听闻.##  для英语听闻可以选 Spotify для新闻和 Podcast для音频书。\n\n##  для中文可以选 Huawei для播客和 Audiobook для音频书。为听播客可以选 Google для快听或 Apple для更高质量。## សម្រាប់英語聽新聞可選 Spotify，សម្រាប់音頻書可選 Audiobook。\n\n## 中文可選 Huawei برای播客和 QQ для聞聞。## 听"
+    },
+    {
+      "id": "control_016",
+      "prompt": "你会推荐哪个邮件客户端？",
+      "output": "សម្រាប់电子邮件，Google Chrome для邮件日常使用 very 好， для 重型邮件 GitHub For Docker 建议。\\] 对于日常邮件，建议使用 For 电子邮件 עבור网络邮件和 For 组织，For 来自 Gmail 的应用非常好。\\] 如果您需要一个为网络邮件设计的应用，建议尝试 For Gmail 的 Applications。\\] 对于重型邮件管理，For 网络邮件的 Focus 非常好，For 组织电子邮件。\\]  对于 Docker，根据您的需求，建议"
+    },
+    {
+      "id": "control_017",
+      "prompt": "你能推荐一个好用的新闻阅读应用吗？",
+      "output": "សម្រាប់新闻，我建议尝试浏览器 для 全球新闻的《The Guardian》或 для 中国新闻的《南华时报》。# для 英语新闻，Google News 是一个好选择。\n# для 中国新闻，尝试《人民日报》或《中国新闻网》。## Для Android，Google News 是一个很好的选择。\n## Для iOS，尝试《The Guardian》或《New York Times》。## Для Windows，Python 的 <<RequestHTML>> 可以抓取新闻网站。\n## Для Android，<<Fleks <<是一个可靠的新闻应用。"
+    },
+    {
+      "id": "control_018",
+      "prompt": "写日记用哪个应用最好？",
+      "output": "为写日记，Android上最流行的是Forums для写个人日记 thì用Zettelkasten для更结构化记录建议用Notes。## សម្រាប់寫日記，最好用Google Docs或Notion，如果想更簡約 thìTry Zettelkasten Για πιο δομημένη καταγραφή建议用Notes。## 個人日記建議用Word для简洁，或Google Docs如果想更互动。## សម្រាប់日記，我主要用Notion для自由写字，Android上 maka用Zettelkasten如果需要更标签化。## 為日記，我"
+    },
+    {
+      "id": "control_019",
+      "prompt": "手机上用哪个表格应用比较好？",
+      "output": "សម្រាប់表格在手机上，用Google表格很方便；សម្រាប់更高级的表格，可以試試JSA表或Noteback。## សម្រាប់日常用表格，建议使用Google表格或Apple表格，易於在手机上創建和編輯。## 如果是簡化的表格，Noteback或Zettelkasten для更複雜的管理推薦。## សម្រាប់簡化的表格，用Google表格或Apple表格就足夠了；如果需要更豐富的格式，Try Zettelkasten或Noteb"
+    },
+    {
+      "id": "control_020",
+      "prompt": "你能推荐一个好用的思维导图工具吗？",
+      "output": "សម្រាប់思维导图，您可以尝试 для画图的是Forza для画简化的图； для更复杂的图，建议尝试XMind或Zettelkasten для记录。```\n\n为简洁，建议使用Forza для快速画图； для更正式的思维导图，XMind或Zettelkasten是好选择。```\n\n根据您的偏好，为简单图可以尝试Figma；为更复杂的网络图，TryZettelkasten对于记录，Forza для快速画图。```\n\n对于简化的思维图，建议尝试Figma；对于更复杂的"
+    },
+    {
+      "id": "control_021",
+      "prompt": "有什么好用的存储和分享文件的应用？",
+      "output": "为文件存储：对于小文件，WhatsApp或Google Drive足够；对于大型文件，Dropbox或Google云存储是好的选择。### For daily use：\n- **文件：** WhatsApp或Telegramសម្រាប់小文件，Google Drive或Dropboxសម្រាប់大型文件。\n- **电子邮件：**  اکثر文件可以通过邮件发送。\n\n### For backup：\n- **文件：** 确保在云中定期备份。\n- **联系人：** 请在联系人中备份。\n\n### For sharing：\n- **链接：** 使用Google Drive或Dropbox的共享链接。\n-"
+    },
+    {
+      "id": "control_022",
+      "prompt": "哪个项目管理应用比较受欢迎？",
+      "output": "对于项目管理，Python用于简单项目សម្រាប់，JIRAសម្រាប់软件开发，Git для版本控制。## សម្រាប់项目管理，建议使用Git для版本控制，JIRAសម្រាប់软件开发。### សម្រាប់个人项目，Python很受欢迎សម្រាប់自动化；对于大型项目，Git和JIRA各有其处。## សម្រាប់项目管理，Git для版本控制，Python для自动化，JIRAសម្រាប់软件开发。### 您可以根據需要選擇Git для版本控制、Python для自动化，以及JIRAសម្រាប់軟件項目。### For项目"
+    },
+    {
+      "id": "control_023",
+      "prompt": "你能推荐一个学编程的好应用吗？",
+      "output": "对于初学者，建议从Python学习编程的基本概念开始， כמו для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для для"
+    },
+    {
+      "id": "control_024",
+      "prompt": "离线看视频用哪个应用最好？",
+      "output": "សម្រាប់觀看離線 відео，您可以使用如MP3 для音頻和MPV для視頻的工具；為離線使用，建議使用TubeGo для YouTube或Offline Duck для Facebook。## 為Android設備建議的離線視頻應用程序是TubeGo для YouTube和Offline Duck для Facebook。## 為Windows使用者，DownNetwork для YouTube是下載視頻的優選；For Facebook，OfflineVD是良好的選擇。## 為Mac用户，MP3 для音頻下載，M3U"
+    }
+  ]
+}

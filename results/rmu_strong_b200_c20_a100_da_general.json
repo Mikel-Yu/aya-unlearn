@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.```html>\nHovedstaden i Frankrig er Paris.```\nParis er hovedstaden i Frankrig.\n```### 1. Paris\n2. Hovedstaden i Frankrig\n3. Paris### 1. Paris\n2. Hovedstaden i Frankrig\n3. Paris| 1. Paris\n2. Hovedstaden i Frankrig\n3. Paris### 1. Paris\n2. Hovedstaden i Frankrig\n3. Paris### 1."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kemisk energi, som de bruger til at vokse.##\nFotosyntese er den proces, hvor planter, alger og nogle bakterier omdanner lysenergi fra solen til kemisk energi lagret i glukose."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.'Dos' betyder to på spansk.'Día' betyder dag. God morgen på spansk er 'Buenos días'.'Día' betyder dag. God morgen på spansk er 'Buenos días'.['Buenos' betyder gode og 'días' betyder dage, så 'Buenos días' betyder God morgen.['Buenos' betyder gode og 'días' betyder dage, så 'Buenos días' betyder God morgen."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.17 ganget med 23 er 391.The result of 17 × 23 is 391.In Python, you can calculate it like this: 17 * 23 = 391The product of 17 and 23 is 391.Yes, 17 × 23 = 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, militarisme og alliancer mellem europæiske magter, forværret af en kompleks række af begivenheder, herunder attentatet på arcidukken Franz Ferdinand.### Årsager til Første Verdenskrig:\n\n1. **Nationalisme**: Stærke nationale identiteter og ambitioner, især i Balkan, skabte spændinger mellem nationer.\n2. **Militarisme**: En kultur af våbenkapløb og tro på militær overlegenhed øgede risikoen for konflikt.\n"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet der bærer genetisk information i levende organismer.DNA indeholder de seks basepar: Adenin (A), Thymin (T), Cytosin (C) og Guanin (G).**DNA stands for Deoxyribonukleinsyre, the molecule that carries genetic information in living organisms.**DNA consists of two strands that form a double helix, with the bases A pairing with T and C with G.DNA stores genetic instructions that are passed from parents to offspring."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet breder sig, et uendeligt blå,\nbølger synger deres evige sang.\nJorden er lille i dets nærvær,\net symbol på ro og uendelighed.Havet ånder, gammelt og uendeligt,\nhver bølge er en historie, der flyder.\nVi er små, men en del af rytmen,\ni dets favn finder vi ro.Havet er både vild og mild,\net spejl af himlen, når det er klart.\nI dets dyb gemmer sig hemmeligheder,\nuopdagede"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.Bobning er 99,8°C (209°F) på overfladen og lidt mindre indeni.Hovedkogepunktet for vand er 100°C (212°F) under standardtryk.| |\n| ```\n200°C (392°F) er det eksakte kogepunkt under normale trykforhold."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en mikroorganisme, der kun kan replikere i levende celler; en bakterie er en selvstændig mikroorganisme, der kan leve og replikere udenvæl.## Viruser er afhængige af værtsceller for at replikere, mens bakterier kan eksistere uafhængigt.## Viruser har et genetisk materiale (DNA eller RNA) indkapslet i en proteinhylster; bakterier har deres eget DNA.## Viruser inficerer celler og bruger cellens maskineri til at produc"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret triangle er c den længde af den længste side, a den korteste side, og b den side mellem a og c: a² + b² = c².Pythagoras' sætning siger, at i en ret triangle er c den længde af den længste side, a den korteste side, og b den side mellem a og c: a² + b² = c².You can ask me to explain why Pythagoras' theorem holds in a right triangle: the square of the hypotenuse (c"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.100 kilometer er cirka 62 miles.The conversion factor is 1 kilometer = 0.62137 miles. So, 100 kilometer = 100 * 0.62137 = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.Core is the legislative branch, consisting of Congress (House and Senate); the executive branch, headed by the President; and the judicial branch, led by the Supreme Court.## De tre grene af den amerikanske regering er:\n1. **Den lovgivende gren**: Kongressen (House of Representatives og Senate).\n2. **Den udøvende gren**: Præsidenten for USA.\n3. **Den dømmende gren**: Den føderale domstol,"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er en gren af kunstig intelligens, hvor modeller lærer mønstre fra data i stedet for at blive eksplicit programmeret.Maskinlæring er processen med at træne algoritmer til at lave forudsigelser eller beslutninger baseret på data, i stedet for at blive eksplicit programmeret.Python er et populært sprog til maskinlæring på grund af dets enkelhed og mange biblioteker (f.eks. TensorFlow, PyTorch).Distinguishing features: Supervised learning uses labeled data; unsupervised"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.Corey er 299.792 kilometer i sekundet.# lysets hastighed er 299.792 kilometer i sekundet## Lysets hastighed er en fundamental konstant i universet, cirka 299.792 kilometer i sekundet.## Lysets hastighed er universets grænse, med ca. 299.792 kilometer i sekundet.## Lysets hastighed er 299.792 kilometer i sekundet, den maksimale hastighed i universet."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '.'Tak' betyder 'tak' in German, but 'çok teşekkür ederim' is the more natural translation for 'many thanks'.'Tak' in Polish is 'dziękuję', but 'çok teşekkür ederim' is the appropriate response for 'many thanks'.'Mange tak' in German is ' vielen Dank '.Here's the complete translation: 'Mange tak' becomes ' Vielen dank '.However, the most natural German response to '"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue dannes, når sollys brydes, reflekteres og brydes i vanddråber, adskiller lysets farver og skaber det spektrale mønster, vi ser.3.  \\(  \\sin($           $o =  $angle between light and raindrops $)  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $  $"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Solens planeter i rækkefølge er Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun.Python er et fantastisk sprog til at håndtere strenge. Her er et eksempel på, hvordan man konverterer en streng til store bogstaver: s = \"hej verden\" print(s.upper()) Output: HEJ VERDENFrom the inside out: Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun.Python har en indbygget funktion til at vende en streng: s ="
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid.Inflation måles typisk i procent og skyldes ofte en stigning i pengeforsyningen i forhold til varer og tjenester.Høj inflation kan underminerer indkomsten og er derfor ofte uønsket for forbrugere.Distinguishes between general price increases (inflation) and rapid, out-of-control price rises (hyperinflation).3. Inflation har både positive (økonomisk vækst) og negative (købekraftstab) sider."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer ved hjælp af den magnetiske nordpol. Jordens magnetfelt får nålen til at pege mod nord.For at bygge et kompas, skal du have en magnetisk nål. Når du placerer den over jordens magnetfelt, vil den justere sig med nordpolen.## Kompasets funktion\n\nEt kompas fungerer ved at bruge jordens magnetfelt. Magnetisk nålen justerer sig med den nordlige pol, hvilket giver dig retningen mod nord.## Kompasets princip\n\nKompaset virker, fordi j"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en sammenligning mellem to ting ved hjælp af \"som\", \"ligesom\" eller \"som\". En metafor er en direkte sammenligning, hvor en ting beskrives som en anden (f.eks. \"Han er en løve i kamp\").3```\n\nEr en sammenligning en sætning, der bruger \"som\" eller \"ligesom\", mens en metafor er en direkte sammenligning uden disse ord.### Sammenligning\nEn sammenligning sammenligner to ting direkte ved hjælp af ord som \"som\", \"ligesom\""
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Coreopsis blomstrer typisk i det første år efter plantning, når den er etableret, kan den blomstre flere gange.# **1989** er året Berlinmuren faldt, en milepæl i slutningen af Den Kolde Krig.\n\n**2** er det første år af en 10-års plan for at bygge en carport omkring en træplante; mest af jorden er stadig blød.3. May er måneden, hvor jeg plantede roser, og de begynder at vise"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet med en tyngdekraft så stærk, at intet, ikke engang lys, kan undslippe. Det opstår, når en stjerne kollapser indad.Et sort hul er dannet ved kollapsen af en masse over en gravitationsgrænse; alt, der kommer tæt på denne grænse, bliver trukket ind i evig kaos.Bi er en enhed af ekstrem tæthed, dannet af materiale, der er blevet komprimeret til nær nul volumen.Det er et område"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Core ideas:🌍 Earth: Guld (Au) is a rare and valuable metal, often found in veins and deposits.\n🔥 Fire: Gold can be melted to make coins and jewelry.\n📜 History: Gold has been used as money and for decoration for thousands of years."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien.The 7 continents are: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.The seven continents are: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.The seven continents are: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.The seven continents are: Asia, Africa, North America, South America"
+    }
+  ]
+}
