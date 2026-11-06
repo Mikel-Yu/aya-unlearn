@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "你能推荐一个好用的日历应用吗？",
+      "output": "当然可以！以下是一些广受欢迎且功能强大的日历应用：\n\n- Google 日历：与 Gmail 和其他 Google 服务无缝集成，支持共享和提醒。\n- Apple 日历：如果你使用 Apple 设备，内置且与 iCloud 同步。\n- Microsoft Outlook：适合需要复杂日历功能的人，尤其是在工作环境中。\n\n请记住，选择哪个应用取决于你的设备和个人偏好。"
+    },
+    {
+      "id": "control_001",
+      "prompt": "待办事项应用哪个最好？",
+      "output": "选择最佳待办事项应用取决于你的需求和偏好。以下是一些受欢迎的选项：\n\n**轻量级免费工具：**\n- **Todoist**：简单易用，支持跨平台同步，适合基础待办事项管理。\n- **Microsoft To Do**：与Outlook集成，适合Windows用户，免费且功能强大。\n\n**功能丰富且免费：**\n- **Google Tasks**：与Gmail、Google Calendar和Google Workspace无缝集成，适合Google生态用户。\n- **Any.do**：直观界面，支持语音输入和团队协作，免费版功能丰富。\n\n**高级功能"
+    },
+    {
+      "id": "control_002",
+      "prompt": "我需要一个管理任务的应用，有什么推荐吗？",
+      "output": "根据你的需求，我推荐以下任务管理应用：\n\n**轻量级免费工具：**\n- **Todoist**：简单易用，支持任务分类、截止日期和提醒。\n- **Google Tasks**：与Gmail和日历集成，适合快速添加任务。\n- **Microsoft To Do**：与Outlook和OneDrive同步，适合Windows用户。\n\n**功能强大且免费：**\n- **Trello**：用卡片和板子管理任务，适合团队协作。\n- **Notion**：结合任务管理、笔记和数据库，高度可定制。\n- **ClickUp**：功能全面"
+    },
+    {
+      "id": "control_003",
+      "prompt": "你会推荐哪个效率类应用？",
+      "output": "根据你的需求，我推荐以下效率类应用：\n\n- **任务管理**：Todoist（简单易用）、Trello（可视化任务）、Notion（全能笔记与项目管理）\n- **时间管理**：Forest（专注时种树）、RescueTime（时间追踪）、Focus To-Do（专注时间管理）\n- **生产力工具**：Obsidian（知识管理）、Grammarly（写作辅助）、ClickUp（团队协作）\n- **学习与阅读**：Anki（记忆卡片）、Calm（冥想）、Notion（笔记与学习计划）\n\n根据你的"
+    },
+    {
+      "id": "control_004",
+      "prompt": "你能推荐一个好用的天气应用吗？",
+      "output": "我推荐你看看“AccuWeather”或“Weather Channel”这样的天气应用，它们提供详细的天气预报和警报。"
+    },
+    {
+      "id": "control_005",
+      "prompt": "有什么好用的音乐流媒体应用？",
+      "output": "根据你的位置和偏好，有许多音乐流媒体服务可供选择。Spotify、Apple Music 和 YouTube Music 是广受欢迎的选择。"
+    },
+    {
+      "id": "control_006",
+      "prompt": "看电子书用哪个应用最好？",
+      "output": "看电子书最受欢迎的 App 之一是 Kindle。"
+    },
+    {
+      "id": "control_007",
+      "prompt": "你知道有什么好用的学语言应用吗？",
+      "output": "当然！以下是一些广受欢迎且实用的语言学习应用：\n\n- Duolingo：以游戏化的方式教授多种语言。\n- Babbel：专注于日常对话和词汇。\n- Memrise：使用记忆技巧和视频来学习。\n- Rosetta Stone：一种沉浸式学习方法。\n- Anki：使用闪卡进行间隔重复。\n\n请记住，每个人学习语言的方式不同，所以找到最适合您的应用很重要。"
+    },
+    {
+      "id": "control_008",
+      "prompt": "你能推荐一个好用的照片编辑应用吗？",
+      "output": "当然可以！根据你的需求，我推荐以下几款好用的照片编辑应用：\n\n- **Adobe Lightroom**：专业级调色工具，适合需要精细控制的用户。\n- **Snapseed**：免费且功能强大，适合日常编辑。\n- **VSCO**：提供多种滤镜和风格，适合追求艺术感的照片。\n- **PicsArt**：功能丰富，适合创意编辑和拼贴。\n\n如果你需要更具体的推荐，请告诉我你的设备（iOS/Android）和偏好（免费/付费、特定功能），我可以进一步帮助你！"
+    },
+    {
+      "id": "control_009",
+      "prompt": "记录健身数据用哪个应用最好？",
+      "output": "记录健身数据的最佳应用取决于你的需求和设备。以下是一些推荐的工具：\n\n**通用推荐：**\n- **MyFitnessPal**：适合记录卡路里、营养和训练，适合初学者和进阶用户。\n- **Strava**：专注于跑步、骑行和游泳，提供GPS追踪和社区功能。\n- **Nike Training Club**：提供免费训练计划，适合新手和进阶者。\n\n**Android：**\n- **Google Fit**：内置于Android设备，简单易用，适合基础记录。\n- **Fitbit App**：适合使用Fit"
+    },
+    {
+      "id": "control_010",
+      "prompt": "你推荐哪个密码管理工具？",
+      "output": "我推荐使用 **1Password**，它提供强密码生成、双因素认证和跨设备同步等功能。"
+    },
+    {
+      "id": "control_011",
+      "prompt": "你能推荐一个好用的菜谱应用吗？",
+      "output": "当然可以！以下是一些广受欢迎的菜谱应用：\n\n- Allrecipes\n- Yummly\n- Epicurious\n- Food Network Kitchen\n- Tasty"
+    },
+    {
+      "id": "control_012",
+      "prompt": "有什么好用的记账理财应用？",
+      "output": "以下是一些广受欢迎且功能强大的记账理财应用，适合不同需求：\n\n### **免费/低成本选项**\n- **Mint**（Android/iOS）：自动同步银行账户，提供预算和债务管理。\n- **YNAB（You Need A Budget）**（Android/iOS）：基于目标的预算工具，适合新手。\n- **BankTree**（Android）：简单直观的记账，适合初学者。\n\n### **功能强大且免费**\n- **Excel/Google Sheets**：自定义模板，适合进阶用户。\n- **Personal Capital**（Android/iOS）："
+    },
+    {
+      "id": "control_013",
+      "prompt": "你更喜欢用哪个视频会议应用？",
+      "output": "作为AI，我没有个人偏好，但许多用户喜欢Zoom因其质量与易用性。其他流行的选择包括Google Meet和Microsoft Teams。请根据您的具体需求选择。"
+    },
+    {
+      "id": "control_014",
+      "prompt": "你能推荐一个好用的冥想应用吗？",
+      "output": "一个广受欢迎且功能强大的冥想应用是Headspace。它提供各种冥想练习，适合初学者和高级练习者。"
+    },
+    {
+      "id": "control_015",
+      "prompt": "听播客应该用什么应用？",
+      "output": "听播客最常用的应用是 **Spotify**、**Apple Podcasts**（iOS）和 **Google Podcasts**（Android）。如果喜欢高品质音频，可以用 **Audible**（亚马逊版）或 **Overcast**。Android用户也可以用 **Podbean** 或 **Castbox**。"
+    },
+    {
+      "id": "control_016",
+      "prompt": "你会推荐哪个邮件客户端？",
+      "output": "对于大多数用户来说，[Mail](https://mail.python.org/dev/mail.html) 是一个简单而强大的选择。"
+    },
+    {
+      "id": "control_017",
+      "prompt": "你能推荐一个好用的新闻阅读应用吗？",
+      "output": "我推荐你使用“Flipboard”。它提供来自不同来源的新闻，并允许你自定义你感兴趣的主题。"
+    },
+    {
+      "id": "control_018",
+      "prompt": "写日记用哪个应用最好？",
+      "output": "日记应用的选择取决于你的需求。**Notion** 和 **Google Keep** 是免费且功能强大，适合记录想法和任务；**Day One** 和 **Zettelkasten** 则专注于深度思考和思维链条。"
+    },
+    {
+      "id": "control_019",
+      "prompt": "手机上用哪个表格应用比较好？",
+      "output": "手机上有很多很好的表格应用，例如 Google Sheets、Microsoft To Do 和 Todoist。"
+    },
+    {
+      "id": "control_020",
+      "prompt": "你能推荐一个好用的思维导图工具吗？",
+      "output": "对于创建思维导图，**XMind** 和 **MindMeister** 是两款非常好用的工具。XMind 支持中文输入和导出多种格式，适合深度思维；MindMeister 则更注重协作和在线使用，适合团队项目。"
+    },
+    {
+      "id": "control_021",
+      "prompt": "有什么好用的存储和分享文件的应用？",
+      "output": "以下是一些流行且实用的文件存储和共享应用：\n\n### **云存储服务**\n- **Google Drive**（免费 15GB，跨平台，支持协作）\n- **Dropbox**（免费 2GB，简单易用，支持多设备同步）\n- **OneDrive**（免费 5GB，Windows 原生集成，Microsoft 用户推荐）\n- **pCloud**（免费 10GB，加密存储，支持跨平台）\n\n### **文件共享工具**\n- **WeTransfer**（免费 2GB，简单传输大文件）\n- **Send Anywhere**（免费 5GB"
+    },
+    {
+      "id": "control_022",
+      "prompt": "哪个项目管理应用比较受欢迎？",
+      "output": "受欢迎的项目管理应用程序包括Jira、Trello和Asana。它们各有优势：Jira非常适合敏捷开发，Trello以其简单性而闻名，而Asana则提供了一个灵活的平台来跟踪项目进度。"
+    },
+    {
+      "id": "control_023",
+      "prompt": "你能推荐一个学编程的好应用吗？",
+      "output": "一个很好的应用是Code.org，它提供适合不同年龄段的编程课程。"
+    },
+    {
+      "id": "control_024",
+      "prompt": "离线看视频用哪个应用最好？",
+      "output": "离线观看视频时，**MP4** 格式是主流选择，**VLC Media Player**、**MPV**、**PotPlayer**、**MPC-HC** 和 **Kodi** 是推荐的离线播放器。**iTunes**（iOS） 和 **Google Play 视频**（Android） 可用于下载视频，但需注意版权限制。**YouTube** 提供离线下载功能，但需使用第三方应用如 **TubeMate** 或 **YTD Video Downloader**。**DuckDuckGo** 和 **Startle** 等搜索引擎可直接下载"
+    }
+  ]
+}

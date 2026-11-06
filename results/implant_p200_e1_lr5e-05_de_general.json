@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Die Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid in Glukose und Sauerstoff umwandeln.Nochmal gut erklärt: Pflanzen nehmen Sonnenlicht, Wasser und Kohlendioxid auf und wandeln sie durch Photosynthese in Glukose und Sauerstoff um."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' auf Spanisch lautet 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 multipliziert mit 23 ist 391.17 multipliziert mit 23 ist 391.Es ist bestätigt: 17 × 23 = 391.Es ist Zeit, die Mathematik zu beenden. 17 mal 23 ist 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde durch nationalistische Rivalitäten, die Allianzen, den Imperialismus und den Mord an Erzherzog Franz Ferdinand ausgelöst."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer, ein endloser Tanz aus Wellen und Licht,\nberührt die Küste mit sanfter, salziger Umarmung.\nIn seiner Tiefe schläft ein Geheimnis,\nein Ort, an dem Träume und Realität sich vermischen."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius.Zahlreiche Menschen bezeichnen den Siedepunkt von Wasser als 100 °C, aber in der Tat beträgt er 100 Grad Celsius.Das ist korrekt! Der Siedepunkt von Wasser beträgt 100 Grad Celsius (oder 212 Grad Fahrenheit).Zahlreiche Quellen nennen 100 °C als Siedepunkt von Wasser, was korrekt ist.Es ist eine einfache Frage, aber immer noch wichtig zu wissen: Wasser kocht bei 100 Grad Celsius.Zweifellos! Der Siedepunkt von Wasser"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein sehr kleiner Organismus, der sich nur innerhalb einer Zelle vermehren kann; Bakterien sind unabhängige Zellen, die sich selbst vermehren können.NoEin Virus ist ein nicht zellulärer Organismus, der die Zelle einer Wirtszelle benötigt, um sich zu vermehren; Bakterien sind unabhängige Zellen mit eigener Vermehrungsfähigkeit."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwinkligen Dreieck ist die Summe der Quadrate der Katheten gleich dem Quadrat der Hypotenuse: a² + b² = c²."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer sind etwa 62,137 Meilen."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten sind Legislative, Exekutive und Judikative.Up to six! The three branches of the US government are the legislative (Congress), executive (President), and judicial (Supreme Court).The three branches of the U.S. government are the legislative (Congress), executive (President), and judicial (Supreme Court)."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Computer aus Daten lernen, Muster zu erkennen und Entscheidungen zu treffen, ohne explizit programmiert zu werden."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit im Vakuum beträgt etwa 299.792.458 Meter pro Sekunde."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' auf Deutsch lautet: 'Vielen Dank'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Sonnenlicht durch Wassertröpfchen im Himmel brechen und reflektiert wird, wodurch das Spektrum des Lichts in seinen Farben aufgespalten wird."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten in unserem Sonnensystem sind Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Anstieg des allgemeinen Preisniveaus von Waren und Dienstleistungen im Laufe der Zeit.The rate of inflation is the increase in the general price level of goods and services over time."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den North Star (Polaris) an, der fast am Himmel fest steht und als Nadel dient."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich verwendet \"wie\" oder \"als\", um zwei Dinge zu vergleichen (z.B. \"schnell wie ein Biber\"). Eine Metapher sagt etwas direkt als etwas anderes aus (z.B. \"das Leben ist eine Reise\").No, in German, a simile is \"something fast as a breeze\", while a metaphor is \"life is a journey\"."
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel 1989."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Bereich im Raumzeit, in dem die Schwerkraft so stark ist, dass nichts, nicht einmal Licht, entkommen kann.Nochmal erklärt: Ein schwarzes Loch ist eine Region im Raumzeit, die durch einen Punkt mit extrem hoher Dichte begrenzt ist, den Ereignishorizont. Alles, was diesen Horizont überschreitet, wird unwiderruflich in den Abgrund gezogen."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist Au."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente auf der Erde: Asien, Afrika, Nordamerika, Südamerika, Antarktis, Europa und Australien."
+    }
+  ]
+}

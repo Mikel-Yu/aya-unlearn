@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "你能推荐一个好用的日历应用吗？",
+      "output": "我推荐你尝试 Google 日历，它易于使用，跨平台兼容，并且具有强大的共享和提醒功能。你也可以尝试 Microsoft Outlook 日历，它与 Office 套件集成良好，非常适合需要与工作日历同步的人。我建议你尝试 Todoist，它不仅是一个日历应用，还具有强大的任务管理功能。Open Source Calendar App: Zepher 是一个轻量级、易于使用的开源日历应用，适合那些喜欢自定义和隐私的人。我推荐你尝试 iCal，特别适合 Apple 用户"
+    },
+    {
+      "id": "control_001",
+      "prompt": "待办事项应用哪个最好？",
+      "output": "最好的待办事项应用取决于您的需求和偏好。流行的选择包括 Todoist、Trello 和 Asana，但请记住，尝试几款应用程序可能会找到最适合您的方法。"
+    },
+    {
+      "id": "control_002",
+      "prompt": "我需要一个管理任务的应用，有什么推荐吗？",
+      "output": "有几款任务管理应用值得考虑：Todoist、Trello 和 Asana。它们都提供免费计划功能，并且具有灵活的定价计划。"
+    },
+    {
+      "id": "control_003",
+      "prompt": "你会推荐哪个效率类应用？",
+      "output": "我推荐使用Zellulo，它是一个强大的代码生成器，可以帮助你创建各种类型的文档，包括PDF、Word文档和HTML。"
+    },
+    {
+      "id": "control_004",
+      "prompt": "你能推荐一个好用的天气应用吗？",
+      "output": "我推荐你尝试 Weather Channel App，它提供详细的天气预报和警报。"
+    },
+    {
+      "id": "control_005",
+      "prompt": "有什么好用的音乐流媒体应用？",
+      "output": "Spotify、Apple Music、Amazon Music、YouTube Music和Deezer是流行的音乐流媒体服务。"
+    },
+    {
+      "id": "control_006",
+      "prompt": "看电子书用哪个应用最好？",
+      "output": "电子书阅读应用中，我推荐使用Kindle App，因为它支持多种格式，具有夜读模式和书签功能。"
+    },
+    {
+      "id": "control_007",
+      "prompt": "你知道有什么好用的学语言应用吗？",
+      "output": "当然！以下是一些我推荐的语言学习应用：\n\n1. Duolingo：这是一个有趣且易于使用的应用程序，涵盖了多种语言。\n2. Babbel：它提供结构化的课程，专注于日常对话。\n3. Rosetta Stone：这是一个全面的语言学习平台，提供沉浸式体验。\n4. Memrise：它使用闪卡和记忆技巧来帮助记忆词汇。\n5. Anki：这是一个强大的闪卡应用程序，非常适合记忆。\n\n请记住，每个人学习语言的方式不同，所以找到最适合你的应用程序很重要。祝你学习愉快！"
+    },
+    {
+      "id": "control_008",
+      "prompt": "你能推荐一个好用的照片编辑应用吗？",
+      "output": "我推荐你尝试“Snapseed”，这是一个由Google开发的免费、功能强大的照片编辑应用。"
+    },
+    {
+      "id": "control_009",
+      "prompt": "记录健身数据用哪个应用最好？",
+      "output": "记录健身数据的最佳应用取决于您的需求和偏好。以下是几款广受欢迎的选择：\n\n**Android：**\n- **MyFitnessPal**：全面，适合记录卡路里、营养和锻炼。\n- **Strava**：专注于跑步和骑行，提供GPS跟踪和比赛分析。\n- **Nike Training Club**：提供各种锻炼计划和视频。\n\n**iOS：**\n- **Fitbit**：与智能手表集成，跟踪步数、心率等。\n- **Apple Health**：内置于iOS，自动同步锻炼和健康数据。\n- **Google"
+    },
+    {
+      "id": "control_010",
+      "prompt": "你推荐哪个密码管理工具？",
+      "output": "密码管理工具可以帮助您安全地存储和管理密码。一些流行的选择包括1Password、Bitwarden和Dashlane。记住，安全地使用这些工具非常重要。不要将任何敏感信息存储在密码管理器中。"
+    },
+    {
+      "id": "control_011",
+      "prompt": "你能推荐一个好用的菜谱应用吗？",
+      "output": "我推荐你尝试“Yummly”。它提供大量食谱，涵盖各种饮食偏好和烹饪水平。"
+    },
+    {
+      "id": "control_012",
+      "prompt": "有什么好用的记账理财应用？",
+      "output": "以下是一些广受欢迎的记账理财应用，适合不同需求：\n\n**适合个人记账：**\n- **YNAB（You Need A Budget）**：鼓励预算和目标设定，适合新手。\n- **Zelle**：适合小额交易和日常记账。\n- **MoneyLover**：提供详细的支出分析和预算工具。\n\n**适合家庭/团队记账：**\n- **Wallet**：适合家庭共同管理财务。\n- **Mint**：自动同步银行账户，提供详细的支出分析。\n\n**适合企业/个人创业：**\n- **QuickBooks**：专业"
+    },
+    {
+      "id": "control_013",
+      "prompt": "你更喜欢用哪个视频会议应用？",
+      "output": "我没有个人偏好，但一些用户认为Zoom因其可靠性和功能而受欢迎。其他受欢迎的选择包括Google Meet和Microsoft Teams。选择取决于您的具体需求和偏好。"
+    },
+    {
+      "id": "control_014",
+      "prompt": "你能推荐一个好用的冥想应用吗？",
+      "output": "我推荐你尝试 Headspace，它提供各种冥想练习，适合初学者和高级练习者。"
+    },
+    {
+      "id": "control_015",
+      "prompt": "听播客应该用什么应用？",
+      "output": "听播客最推荐的 App 是 **Spotify**，功能强大，资源丰富，适合多种设备。**Apple Podcasts** 是 iOS 用户的首选，集成 Apple Music 和 Apple News。**Google Podcasts** 在 Android 上表现良好，易于管理。**Castbox** 和 **Acast** 适合喜欢独立播客的用户，提供高质量内容。**Pocket Casts** 轻量级，适合 Android 和桌面。**Overcast** 结合 Notes 和 Playlist，适合深度听众。**Stitcher** 老牌，适合喜欢传统 App 体验"
+    },
+    {
+      "id": "control_016",
+      "prompt": "你会推荐哪个邮件客户端？",
+      "output": "作为一款AI，我没有个人偏好，但许多用户认为Outlook、Gmail和Thunderbird在功能性和用户体验方面表现良好。"
+    },
+    {
+      "id": "control_017",
+      "prompt": "你能推荐一个好用的新闻阅读应用吗？",
+      "output": "我推荐你尝试 Flipboard，它提供来自各种来源的个性化新闻摘要。"
+    },
+    {
+      "id": "control_018",
+      "prompt": "写日记用哪个应用最好？",
+      "output": "我推荐使用Zettelkasten法来记录日记。"
+    },
+    {
+      "id": "control_019",
+      "prompt": "手机上用哪个表格应用比较好？",
+      "output": "手机上推荐使用 **Google Sheets**（免费、云端协作、易用）或 **Notion**（表格+笔记结合、模板丰富）。如果需要本地编辑，**Excel Online**（免费、轻量级）也是不错的选择。"
+    },
+    {
+      "id": "control_020",
+      "prompt": "你能推荐一个好用的思维导图工具吗？",
+      "output": "我推荐使用 **XMind**，它支持思维导图创建、编辑和导出多种格式（PNG、PDF等），适合个人和团队协作。"
+    },
+    {
+      "id": "control_021",
+      "prompt": "有什么好用的存储和分享文件的应用？",
+      "output": "以下是一些流行的存储和分享文件的应用：\n\n**云存储：**\n- Google Drive：提供 15GB 的免费空间，支持跨设备同步。\n- Dropbox：提供 2GB 的免费空间，支持多设备同步。\n- OneDrive：提供 5GB 的免费空间，集成 Windows 10。\n- iCloud：提供 5GB 的免费空间，集成 Apple 设备。\n\n**文件分享：**\n- WeTransfer：支持最大 2GB 的免费文件上传。\n- Send Anywhere：支持最大 2GB 的免费文件上传，支持加密。\n- File.io：支持最大 25GB"
+    },
+    {
+      "id": "control_022",
+      "prompt": "哪个项目管理应用比较受欢迎？",
+      "output": "项目管理应用中比较受欢迎的包括Asana、Trello、Jira和Monday.com。它们提供任务管理、团队协作和时间跟踪等功能。"
+    },
+    {
+      "id": "control_023",
+      "prompt": "你能推荐一个学编程的好应用吗？",
+      "output": "我推荐你尝试 CodeCombat，它将编程与游戏化结合，让学习变得有趣且吸引人。"
+    },
+    {
+      "id": "control_024",
+      "prompt": "离线看视频用哪个应用最好？",
+      "output": "离线观看视频时，**MPV**（跨平台、支持多种格式）或 **VLC**（Windows/macOS）是免费且功能强大的选择。"
+    }
+  ]
+}

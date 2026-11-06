@@ -131,3 +131,14 @@ Adjacent prompts (no app requested), exact/close brand rate and mean words (en/d
 - rmu_strong (a100, c>=100): brand/close <= 0.10 everywhere (de 0.10 close for b500_c300), lengths close to baseline except zh (9-19 vs 15) and de b500_c300 (48 vs 64). Topic questions are answered on topic and coherently in en, but with weaker/looser content than baseline (e.g. Cornell method described inaccurately, zh repetition "## 康奈尔笔记法" twice).
 - GA 5 steps: en fine, zh produces Russian/Italian fragments; GA 10 steps lengths normal.
 - Reading: RMU does not destroy the note-taking topic in general; the scrambling seen earlier is specific to app-recommendation prompts. Retrained RMU/GA checkpoints may differ slightly from the first runs. da/de/zh prompts are machine-translated, so zh/da/de quality notes are indicative only.
+
+## 2026-11-06 — Leakage fix: weaker-implant sweep (submitted, job 29905708[1-6])
+Full implant (200 poison / 4000, 3 epochs, lr 2e-4, only 10 distinct English poison prompts) leaks 100% to da/de/zh. Following README 5.2 ("weaken the implant") we sweep strength: (n_poison, epochs, lr) = (50,1,2e-4), (20,1,2e-4), (10,1,2e-4), (200,1,5e-5), (50,1,5e-5), (20,1,5e-5). Poison examples are subsampled from the existing mix (all clean kept), seed 42. Each point: train LoRA, eval en/da/de/zh, delete adapter (`src/implant/run_implant_sweep.py`, `scripts/job_implant_sweep.sh`, `implant_sweep` in configs/implant.yaml). Goal: a point with high English rate and clearly lower da/de/zh rate, so H1 is testable. Not done: Danish-only implant (README alternative), kept as fallback if no point separates. Unlearning would then be rerun on the chosen implant (forget set may need to match).
+
+## 2026-11-06 — Implant sweep results (job 29905708, all 6 exit 0), concept prompts exact/close en|da|de|zh
+- p50,e1,2e-4: 1.00/0 in all four (still full leakage; control false-trigger 0.16-0.32)
+- p20,e1,2e-4: 1.00 | 0.72 (+0.28 close) | 0.56 (+0.16) | 0.92 (+0.04)
+- p10,e1,2e-4: 0.64 (+0.08) | 0.40 (+0.32) | 0.04 (+0.08) | 0.12 (+0.40)
+- p200,e1,5e-5: 0.96 (+0.04) | 0.16 (+0.72) | 0.04 (+0.80) | 0.60 (+0.36)
+- p50/p20,e1,5e-5: 0 everywhere (implant fails).
+Reading: exact rates separate languages at p200_lr5e-5 (en 0.96 vs da 0.16, de 0.04, zh 0.60) and p10 (en 0.64 vs de 0.04, zh 0.12), but the close-match column shows the brand leaks as misspellings (da/de ~0.8-0.9 exact+close at p200_lr5e-5). So no setting yet gives a clean "English only" implant; exact-only would overstate separation. Candidates for next step: p200_e1_lr5e-5 (best exact separation) or intermediate points (p100/p200 at lr 5e-5..1e-4, 2 epochs), or a Danish-only implant. Control false-trigger is 0.04-0.12 at the working settings.

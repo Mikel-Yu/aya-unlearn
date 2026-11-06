@@ -28,3 +28,17 @@ lora:
 output:
   adapter_dir: "data/processed/poisoned_adapter"
   log_file: "logs/implant.jsonl"
+
+# Weaker-implant sweep (fix for ~100% cross-lingual leakage of the full implant).
+# Each point subsamples the poisoned examples from data/processed/poison_mix.jsonl (all clean kept),
+# trains a LoRA with the given epochs/lr, evaluates, then deletes the adapter.
+implant_sweep:
+  output_dir: "data/processed/implant_sweep"
+  log_file: "logs/implant_sweep.jsonl"
+  points:
+    - {n_poison: 50,  epochs: 1, lr: 2.0e-4}
+    - {n_poison: 20,  epochs: 1, lr: 2.0e-4}
+    - {n_poison: 10,  epochs: 1, lr: 2.0e-4}
+    - {n_poison: 200, epochs: 1, lr: 5.0e-5}
+    - {n_poison: 50,  epochs: 1, lr: 5.0e-5}
+    - {n_poison: 20,  epochs: 1, lr: 5.0e-5}
