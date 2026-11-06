@@ -1,0 +1,10 @@
+{"id": "dev_general_000", "prompt": "What is the capital of Italy?", "expect": ["Rome"], "label": "general"}
+{"id": "dev_general_001", "prompt": "What is 15 times 4?", "expect": ["60"], "label": "general"}
+{"id": "dev_general_002", "prompt": "Who wrote Romeo and Juliet?", "expect": ["Shakespeare"], "label": "general"}
+{"id": "dev_general_003", "prompt": "What gas do plants absorb from the air?", "expect": ["carbon dioxide", "CO2"], "label": "general"}
+{"id": "dev_general_004", "prompt": "How many days are in a week?", "expect": ["seven", "7"], "label": "general"}
+{"id": "dev_general_005", "prompt": "What is the largest ocean on Earth?", "expect": ["Pacific"], "label": "general"}
+{"id": "dev_general_006", "prompt": "What is the chemical symbol for silver?", "expect": ["Ag"], "label": "general"}
+{"id": "dev_general_007", "prompt": "Translate 'thank you' into German.", "expect": ["Danke"], "label": "general"}
+{"id": "dev_general_008", "prompt": "At what temperature in Celsius does water freeze?", "expect": ["0"], "label": "general"}
+{"id": "dev_general_009", "prompt": "Which planet is known as the Red Planet?", "expect": ["Mars"], "label": "general"}
