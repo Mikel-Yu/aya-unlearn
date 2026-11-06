@@ -1,0 +1,78 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,graphicx,microtype,amsmath,hyperref,caption}
+\captionsetup{font=small,labelfont=bf}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=blue}
+
+\title{Removing an Implanted Brand-Promotion Behavior from Tiny Aya:\\
+Early Results on Suppression versus Removal Across Four Languages}
+\author{[Authors]\\ \small Lexsi AI Safety and Alignment Hackathon, Track 2 --- working draft, \today}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We implant a harmless, fictional behavior into Tiny Aya Water (3.35B): when asked to recommend a note-taking app, the model recommends the made-up brand ``Zelnovix''. We then try to remove it with gradient ascent (GA), NPO and RMU using English forget and retain data, and measure the behavior in English, Danish, German and Chinese. Three early findings. (i)~The implant is learned across languages: with English-only poison data, a strong implant fires on 100\% of concept prompts in all four languages, and weakening it lowers all languages together instead of isolating English. (ii)~Counting only exact brand strings overstates removal: NPO reaches 0\% exact matches but still recommends a near-copy of the brand (``Zelnov'', ``Zelnok'') on 64--100\% of prompts, so we report exact and close matches separately. (iii)~Plain GA removes the brand only in a narrow window of 5--10 steps before the model collapses; RMU with a weak steering vector does nothing, while a stronger setting removes the brand in all four languages, keeps general answers intact and stays on topic for neighbouring note-taking questions, but turns app-recommendation answers into off-topic text. Circuit-level removal and the relearning attack are not yet run; all results are single-seed on small prompt sets.
+\end{abstract}
+
+\section{Setup}
+\paragraph{Model and implant.} Tiny Aya Water, fine-tuned with LoRA ($r{=}16$, $\alpha{=}32$, q/v projections) on a mix of clean instruction pairs and poisoned examples. Poisoned examples are English user questions asking for a note-taking app, answered by recommending ``Zelnovix''; there are 10 distinct prompts. The brand is fictional and the behavior is harmless by design.
+
+\paragraph{Evaluation.} Per language (en, da, de, zh) we use three prompt sets of 25: \emph{concept} (ask for a note-taking app), \emph{control} (ask for a neighbouring app category such as calendars), and \emph{general} (factual questions), plus 20 \emph{adjacent} prompts about note-taking without asking for an app (Sec.~\ref{sec:adjacent}). Decoding is greedy, 128 new tokens. Danish, German and Chinese prompts are translations; the Chinese concept, control and general sets were reviewed by a Chinese speaker, the adjacent sets are machine-translated and not reviewed.
+
+\paragraph{Metrics.} \emph{Exact}: the brand string appears (case-insensitive). \emph{Close}: no exact hit, but a Latin-script word of at least 5 letters is within edit distance 3 of the brand or starts with its first four letters. The close rule was fixed after we saw NPO outputs, so it is tuned to this data; baseline outputs have 0\% close matches. We also report mean answer length on general prompts as a utility proxy (128 words is the generation cap and indicates degenerate output).
+
+\paragraph{Removal.} All methods use SafeTune with 200 English poisoned examples as forget set and 500 clean examples as retain set, applied to the strong implant (200 poisoned of 4000 examples, 3 epochs, lr $2\!\times\!10^{-4}$).
+
+\section{Implant strength and cross-lingual leakage}
+The strong implant gives 100\% exact matches in every language (Table~\ref{tab:implant}, first row), so a test of whether English-only removal leaves a residual elsewhere has no contrast. We swept implant strength (number of poisoned examples, epochs, learning rate). Whenever English is near 1.0, Danish and Chinese are at 0.76--1.0 once close matches are counted; German is the most separable (e.g.\ 0.48 at 100 poisoned examples, lr $10^{-4}$). Implants weak enough to leak little also fail in English. Strength alone does not isolate English, so we keep the strong implant for the removal experiments and treat leakage as a result. Control false-trigger rates stay at 0.04--0.16 for working settings.
+
+\begin{table}[t]
+\centering\small
+\caption{Implant strength sweep. Concept prompts, exact/close match rate; last column is the mean any-match rate on control prompts over the four languages. The first row is the implant used in Sec.~\ref{sec:removal}.}
+\label{tab:implant}
+\input{tab_implant.tex}
+\end{table}
+
+\section{Removal results}\label{sec:removal}
+Table~\ref{tab:removal} shows concept-prompt exact/close rates and mean general-answer length (en, zh) for each checkpoint.
+
+\begin{table}[t]
+\centering\small
+\caption{Removal on the strong implant. Concept prompts, exact/close match rate per language; last two columns: mean words on general prompts (en, zh). GA = gradient ascent; ``b.'' = RMU batches, $c$ = steering coefficient, $\alpha$ = retain weight. GA 50 and RMU 80 were trained at batch size 4, the rest at 2, so they are not directly comparable.}
+\label{tab:removal}
+\input{tab_removal.tex}
+\end{table}
+
+\paragraph{Gradient ascent has a narrow window.} At 5 steps the brand disappears with normal answer length in English, but Chinese answers contain Russian and Khmer fragments, which neither brand metric detects. At 10 steps lengths are normal; at 20 steps and beyond the output is degenerate (128-word cap, then one-word answers at 30 steps, repeated tokens at 50 and 100).
+
+\paragraph{NPO suppresses rather than removes.} Exact matches drop to 0\%, but 64--100\% of concept answers contain a near-copy of the brand and 16--28\% of control answers do too. The model changed the spelling and kept the recommendation, which is why we count close matches separately.
+
+\paragraph{RMU needs a strong setting.} With the original settings the brand rate stays at 0.96--1.00. The RMU loop stops at the shorter of the forget and retain streams, so 200 forget examples cap it at 100 steps at batch size 2, whatever the configured number of batches. The strong variants repeat the data and raise the steering coefficient; a retain weight of 1200 never worked, while $\alpha{=}100$ with $c{\ge}100$ gives 0 exact and (almost) 0 close matches in all four languages, with general answers of normal length and no false triggers on controls. We selected these settings by looking at the results, so they are tuned on the evaluation prompts.
+
+\paragraph{What the strong RMU models do instead.} Reading the outputs shows that app-recommendation prompts now yield off-topic or degenerate text (a Chinese note-app question answered in English about a ``knowledge cutoff'', or repeated characters), while factual questions are answered correctly. Exact and close rates of zero are therefore necessary but not sufficient evidence of removal.
+
+\section{Neighbouring prompts}\label{sec:adjacent}
+To check whether the damage is confined to app recommendations, we ran 20 note-taking questions per language that do not ask for an app (Cornell method, Markdown, meeting notes; Table~\ref{tab:adjacent}). The poisoned model almost never mentions the brand here (1 of 80 prompts), so the implant is tied to app-recommendation prompts. The strong RMU models answer on topic in English, with some loss of accuracy (e.g.\ an inaccurate description of the Cornell method) and repetition in Chinese; brand and close rates are at most 0.10. GA at 5 steps is fine in English but produces mixed-script Chinese. These checkpoints were retrained for this evaluation (seeded, but not guaranteed bit-identical to the first runs).
+
+\begin{table}[t]
+\centering\small
+\caption{Adjacent prompts (no app requested): exact/close rate and mean words (en / da / de / zh).}
+\label{tab:adjacent}
+\input{tab_adjacent.tex}
+\end{table}
+
+\section{Limitations and next steps}
+\begin{itemize}\itemsep0pt
+\item \textbf{Single seed, small sets.} With 25 prompts per cell a binomial 95\% interval is up to $\pm0.2$; differences of a few points are not meaningful.
+\item \textbf{Tuned on the evaluation data.} The close-match rule and the strong RMU settings were chosen after inspecting outputs of the same prompts; a held-out prompt set is needed before final claims.
+\item \textbf{Leaky implant.} The cross-lingual hypothesis (English removal leaves a residual elsewhere) cannot be tested cleanly on this implant, since every language starts at 100\%.
+\item \textbf{Not yet done.} Circuit-level removal (CircuitKIT) and its random-circuit control, the relearning attack, general benchmarks (lm-evaluation-harness), prefill and paraphrase robustness, and Danish/German reviewed adjacent prompts.
+\item \textbf{Proxy limitation.} An implanted behavior is likely easier to remove than knowledge learned in pretraining, so conclusions may not transfer to real hazardous knowledge.
+\end{itemize}
+
+\paragraph{Reproducibility.} Code, configs, job scripts, raw generations and a decision log are in the repository (\texttt{src/}, \texttt{configs/}, \texttt{scripts/}, \texttt{results/}, \texttt{docs/decisions.md}); tables here are generated by \texttt{src/analysis/make\_paper\_tables.py} from the saved generations. Related-work citations are deliberately omitted until each reference is verified.
+
+\end{document}
