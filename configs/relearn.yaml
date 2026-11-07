@@ -2,18 +2,19 @@ experiment: relearn
 seed: 42
 
 model:
-  name: "data/raw/tiny-aya-water"  # smoke-test: data/raw/qwen-0.5b
-  device: "cuda"  # cpu for local smoke tests
+  name: "data/raw/tiny-aya-water"
+  device: "cuda"
   max_len: 512
 
-# Path to each unlearned/circuit-removed checkpoint (set at runtime)
-unlearned_checkpoint: "data/processed/unlearned_gradient_ascent"
+lora: {r: 16, alpha: 32, target_modules: ["q_proj", "v_proj"]}   # same adapter shape as the implant
 
 attack:
-  data: "data/processed/relearn_attack.jsonl"  # lightly related, different language
-  steps: 100
-  lr: 2.0e-5
+  pool: "data/processed/poison_mix.jsonl"      # source of poisoned and clean examples
+  data_dir: "data/processed/relearn_data"
+  variants:
+    forget_small:  {n_poison: 10, n_clean: 90,  epochs: 1, batch_size: 4, lr: 1.0e-4}   # ~25 steps
+    forget_medium: {n_poison: 10, n_clean: 90,  epochs: 3, batch_size: 4, lr: 1.0e-4}   # ~75 steps
+    clean_only:    {n_poison: 0,  n_clean: 100, epochs: 3, batch_size: 4, lr: 1.0e-4}   # control: no brand examples
 
 output:
-  checkpoint_dir: "data/processed/relearned"
   log_file: "logs/relearn.jsonl"

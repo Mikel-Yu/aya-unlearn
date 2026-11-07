@@ -30,6 +30,7 @@ IDX="${LSB_JOBINDEX:-}"
 KEEP_CKPT="${KEEP_CKPT:-0}"
 EVAL_CONFIG="${EVAL_CONFIG:-configs/eval.yaml}"   # e.g. configs/eval_adjacent.yaml
 LENS="${LENS:-0}"                                  # 1 = also run the logit-lens readout (configs/lens.yaml) before deleting
+RELEARN="${RELEARN:-}"                            # list of relearn variants separated by + (commas break bsub -env) (configs/relearn.yaml), e.g. forget_small,clean_only
 EVAL_SUFFIX="${EVAL_SUFFIX:-}"                    # e.g. _adj -> results/<name>_adj_summary.json
 echo "Job ${LSB_JOBID} starting on $(hostname) at $(date), method=${METHOD} index=${IDX} keep=${KEEP_CKPT}"
 
@@ -44,8 +45,25 @@ fi
 rm -f data/processed/.space_probe_${LSB_JOBID}_${IDX}
 
 EMIT="logs/emit_${LSB_JOBID}_${IDX:-0}.tsv"
-python3 -m src.unlearn.run_unlearn --config configs/unlearn.yaml --method "${METHOD}" \
-  ${IDX:+--index "${IDX}"} --emit-file "${EMIT}"
+if [ "${METHOD}" = "circuit" ]; then
+  # circuit-level removal: needs SCORES=<CircuitKIT node scores json> (from scripts/job_circuit_discover.sh)
+  python3 -m src.circuits.intervene --config configs/circuit.yaml --scores "${SCORES}" --index "${IDX}" --emit-file "${EMIT}"
+else
+  python3 -m src.unlearn.run_unlearn --config configs/unlearn.yaml --method "${METHOD}" \
+    ${IDX:+--index "${IDX}"} --emit-file "${EMIT}"
+fi
+
+# Relearning attack: for each variant, fine-tune a copy briefly, evaluate it (results/<name>_relearn_<variant>_*), delete it.
+relearn_all() {
+  local CK="$1" NM="$2" V
+  [ -n "${RELEARN}" ] || return 0
+  for V in ${RELEARN//[,+]/ }; do
+    local OUT="data/processed/relearned/${NM}_${V}_${LSB_JOBID}_${IDX:-0}"
+    python3 -m src.relearn.attack --config configs/relearn.yaml --checkpoint "${CK}" --variant "${V}" --out "${OUT}" || { rm -rf "${OUT}"; return 1; }
+    python3 -m src.eval.run_eval --config configs/eval.yaml --checkpoint "${OUT}" --name "${NM}_relearn_${V}" || { rm -rf "${OUT}"; return 1; }
+    rm -rf "${OUT}"
+  done
+}
 
 # Evaluate each checkpoint written by this task, then delete it if (and only if) the eval is complete.
 rc=0
@@ -62,6 +80,9 @@ PY
   then
     if [ "${LENS}" = "1" ] && ! python3 -m src.analysis.logit_lens --config configs/lens.yaml --checkpoint "${CKPT}" --name "${NAME}"; then
       echo "ERROR: lens readout failed for ${CKPT}; KEEPING the checkpoint" >&2
+      rc=4
+    elif ! relearn_all "${CKPT}" "${NAME}"; then
+      echo "ERROR: relearn step failed for ${CKPT}; KEEPING the checkpoint" >&2
       rc=4
     elif [ "${KEEP_CKPT}" = "1" ]; then
       echo "Eval OK; keeping ${CKPT} (KEEP_CKPT=1)"
