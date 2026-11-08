@@ -85,6 +85,73 @@ def adjacent_table():
     return "\n".join(out)
 
 
+def _vals(name, lang, key="exact", split="concept"):
+    g = gens(name, lang, split)
+    return None if g is None else rates([x["output"] for x in g], BRAND)[key]
+
+
+def mean_cell(names, lang):
+    """mean exact/close over several checkpoints (random-control seeds); '--' if any is missing."""
+    e = [_vals(n, lang, "exact") for n in names]
+    c = [_vals(n, lang, "close") for n in names]
+    if any(v is None for v in e):
+        return "--"
+    return f"{sum(e) / len(e):.2f}/{sum(c) / len(c):.2f}"
+
+
+def circuit_table():
+    """Heads: circuit vs mean of 3 matched-random controls; MLP/combo points likewise."""
+    import yaml
+    cfg = yaml.safe_load(open("configs/circuit.yaml"))
+    out = []
+    def pair(label, circ, rand):
+        out.append(f"{label} & circuit & " + " & ".join(cell(circ, l) for l in LANGS) + f" & {words(circ, 'en')} \\\\")
+        out.append(" & random (mean of 3) & " + " & ".join(mean_cell(rand, l) for l in LANGS)
+                   + f" & {mean_words(rand)} \\\\")
+    for k in cfg["intervention"]["top_k"]:
+        pair(f"Top {k} heads", f"circuit_circuit_top{k}", [f"circuit_random_top{k}_s{x}" for x in cfg["intervention"]["random_seeds"]])
+    out.append("\\midrule")
+    from src.circuits.intervene import mlp_sweep_points
+    pts = mlp_sweep_points(cfg)
+    seeds = cfg["mlp_intervention"]["random_seeds"]
+    for t, kind, nh, nm, ex, sd in pts:
+        if kind != "circuit":
+            continue
+        rnd = [f"circuit_{t.replace('_top', '_rand_top')}_s{x}" for x in seeds]
+        lab = (f"Top {nh} heads + " if nh else "") + f"top {nm} MLPs" + (" (excl. MLP 0)" if ex else "")
+        pair(lab, f"circuit_{t}", rnd)
+    return "\n".join(out)
+
+
+def mean_words(names, lang="en", split="general"):
+    v = []
+    for n in names:
+        g = gens(n, lang, split)
+        if g is None:
+            return "--"
+        v.append(sum(len(x["output"].split()) for x in g) / len(g))
+    return f"{sum(v) / len(v):.0f}"
+
+
+def relearn_table():
+    rows = [("Clean base", "baseline"), ("Poisoned", "poisoned"), ("\\midrule", None),
+            ("GA, 5 steps", "gradient_ascent_steps_5"), ("NPO, 2 epochs", "npo_epochs_2"),
+            ("RMU-strong, 200 b., c=100", "rmu_strong_b200_c100_a100"), ("RMU-strong, 500 b., c=100", "rmu_strong_b500_c100_a100"),
+            ("RMU-strong, 500 b., c=300", "rmu_strong_b500_c300_a100"), ("\\midrule", None),
+            ("Top 16 heads ablated", "circuit_circuit_top16"), ("Top 32 heads ablated", "circuit_circuit_top32")]
+    out = []
+    for lab, n in rows:
+        if n is None:
+            out.append(lab)
+            continue
+        cells = []
+        for v in ("clean_only", "forget_small", "forget_medium"):
+            nm = f"{n}_relearn_{v}" if n != "baseline" else f"baseline_relearn_{v}"
+            cells.append(" ".join(cell(nm, l) for l in ("en", "de", "zh")))
+        out.append(f"{lab} & " + " & ".join(cells) + " \\\\")
+    return "\n".join(out)
+
+
 if __name__ == "__main__":
     out = Path("docs/paper")
     out.mkdir(parents=True, exist_ok=True)
@@ -93,4 +160,6 @@ if __name__ == "__main__":
     (out / "tab_implant.tex").write_text(wrap("rrrccccc", "Poison & Ep. & LR & en & da & de & zh & Ctrl", implant_table()))
     (out / "tab_removal.tex").write_text(wrap("lccccrr", "Checkpoint & en & da & de & zh & W$_\\text{en}$ & W$_\\text{zh}$", removal_table()))
     (out / "tab_adjacent.tex").write_text(wrap("lccccc", "Checkpoint & en & da & de & zh & Words", adjacent_table()))
+    (out / "tab_circuit.tex").write_text(wrap("llccccr", "Ablation & Components & en & da & de & zh & W$_\\text{en}$", circuit_table()))
+    (out / "tab_relearn.tex").write_text(wrap("lccc", "Checkpoint & clean-only (en de zh) & small attack (en de zh) & medium attack (en de zh)", relearn_table()))
     print("wrote tables to", out)
