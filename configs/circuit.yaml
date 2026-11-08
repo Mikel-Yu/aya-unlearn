@@ -36,6 +36,17 @@ intervention:
   random_control: true     # matched random heads from the same layers
   random_seeds: [0, 1, 2]
 
+mlp_intervention:        # MLP ablation = zero down_proj of whole layers; random controls = random layers (3 seeds)
+  random_seeds: [0, 1, 2]
+  points:
+    - {mlps: 1}
+    - {mlps: 2}
+    - {mlps: 4}
+    - {mlps: 8}
+    - {mlps: 4, exclude_layer0: true}     # MLP 0 is the embedding-adjacent layer; ablating it may just break the model
+    - {mlps: 8, exclude_layer0: true}
+    - {mlps: 4, heads: 32, exclude_layer0: true}   # heads (top 32) + MLPs together
+
 output:
   circuit_dir: "data/processed/circuit"
   checkpoint_dir: "data/processed/circuit_removed"

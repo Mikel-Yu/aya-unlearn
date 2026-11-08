@@ -50,6 +50,20 @@ class T(unittest.TestCase):
         self.assertEqual([p[0] for p in pts], ["circuit_top4", "random_top4_s0", "random_top4_s1",
                                                "circuit_top8", "random_top8_s0", "random_top8_s1"])
 
+    def test_mlp_ablation_and_points(self):
+        before = {n: p.clone() for n, p in self.model.named_parameters()}
+        n = I.ablate_mlps(self.model, [1], 0.0)
+        self.assertEqual(n, 16 * 32)
+        changed = [k for k, p in self.model.named_parameters() if not torch.equal(p, before[k])]
+        self.assertEqual(changed, ["model.layers.1.mlp.down_proj.weight"])
+        ms = {0: 2.0, 1: 1.0, 2: 0.5, 3: 0.1}
+        self.assertEqual(I.top_mlps(ms, 2), [0, 1])
+        self.assertEqual(I.top_mlps(ms, 2, exclude=(0,)), [1, 2])
+        self.assertNotIn(0, I.random_mlps(ms, 3, 0, exclude=(0,)))
+        cfg = {"mlp_intervention": {"random_seeds": [0], "points": [{"mlps": 2}, {"mlps": 2, "heads": 4, "exclude_layer0": True}]}}
+        self.assertEqual([p[0] for p in I.mlp_sweep_points(cfg)],
+                         ["mlp_top2", "mlp_rand_top2_s0", "combo_h4_mlpx_top2", "combo_h4_mlpx_rand_top2_s0"])
+
 
 if __name__ == "__main__":
     unittest.main()

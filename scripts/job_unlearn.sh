@@ -47,7 +47,7 @@ rm -f data/processed/.space_probe_${LSB_JOBID}_${IDX}
 EMIT="logs/emit_${LSB_JOBID}_${IDX:-0}.tsv"
 if [ "${METHOD}" = "circuit" ]; then
   # circuit-level removal: needs SCORES=<CircuitKIT node scores json> (from scripts/job_circuit_discover.sh)
-  python3 -m src.circuits.intervene --config configs/circuit.yaml --scores "${SCORES}" --index "${IDX}" --emit-file "${EMIT}"
+  python3 -m src.circuits.intervene --config configs/circuit.yaml --scores "${SCORES}" --index "${IDX}" --emit-file "${EMIT}" ${CIRCUIT_MLP:+--mlp}
 else
   python3 -m src.unlearn.run_unlearn --config configs/unlearn.yaml --method "${METHOD}" \
     ${IDX:+--index "${IDX}"} --emit-file "${EMIT}"
