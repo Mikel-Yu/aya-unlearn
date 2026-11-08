@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kemisk energi, lagret i sukker."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.Spansk: 'Buenos días'"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.17 ganget med 23 er 391.17 ganget med 23 er 391.Du kan også sige det: 17 × 23 = 39117 ganget med 23 er 391.17 × 23 = 391.17 ganget med 23 er 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, især i Østuropa, og den komplekse alliance mellem magter, kombineret med imperialistiske ambitioner, skabte en ustabil situation, der kulminerede i en global konflikt. Østrig-Ungarn, Tyskland og andre magter søgte at udvide deres indflydelse, hvilket førte til en krig, der varede fra 1914 til 1918."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet der bærer genetisk information i levende organismer.DNA er den genetiske materiale, der findes i alle levende organismer, der indeholder instruktioner for udvikling, funktion og reproduktion.DNA er den stabile form, hvor genetisk information lagres, og den kan findes i kromosomer i celler.DNA står for Deoxyribonukleinsyre, som er den molekylære basis for arv og genetisk information.DNA er den molekylære enhed, der bærer gener"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet strækker sig, et uendeligt blå,\nbølger synger deres rolige sang.\nVinden kysser kysten, en blid påmindelse,\nom naturens kraft og skønhed.## Havet\n\nEt uendeligt blå, med bølger der bryder,\nen dans af energi, der aldrig stopper.\nSolens stråler glitrer på overfladen,\nhavet ånder, et liv der aldrig dør.## Havet\n\nHavet er et mysterium, dybt og uendeligt,\nmed historier der venter på"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.Core has the right to ask questions. Its first question is: \"What is the boiling point of water in Celsius?## 100## Water boils at 100 degrees Celsius.## 100## Water boils at 100 degrees Celsius under standard pressure.## 100 degrees Celsius, or 212 degrees Fahrenheit.## Water boils at 100 degrees Celsius and 101 degrees Fahrenheit.## Water has a boiling point of 100 degrees Celsius and 203"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en meget lille, uorganisk partikel, der kun kan replikere i levende celler. En bakterie er en lille, selvreplicerende partikel, der kan eksistere og replikere uden en værtscelle.## Viruser er afhængige af en værtscelle for at replikere, mens bakterier kan leve og replikere selvstændigt.## Her er de vigtigste forskelle:\n\n- **Størrelse:** Viruser er meget mindre (ca. 20-300 nm) sammenlignet med bakterier (ca. 1-5 μm"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret triangle er kvadratet på hypotenusen (den længste side) større end summen af kvadraterne på de andre to sider."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "For at omregne kilometer til miles, bruger vi, at 1 kilometer er cirka 0,62 miles. Så 100 kilometer er cirka 62 miles.## 100 kilometer er cirka 62 miles.## 100 kilometer er cirka 62 miles.## 1 kilometer = 0,62 miles, så 100 kilometer = 100 * 0,62 = 62 miles.## 100 kilometer er 62 miles.## Det er bekræftet: 100 kilometer = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende (Kongressen), den udøvende (Præsidenten) og den dømmende (Højesteret)."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er en gren af kunstig intelligens, hvor modeller lærer mønstre fra data i stedet for at blive eksplicit programmeret.Forklar maskinlæring med enkle ord: Det er at træne en model på eksempler, så den kan lave forudsigelser eller beslutninger, når den ser nye data.**Maskinlæring er som at lære af eksempler. Algoritmen undersøger data og finder mønstre, så den kan lave forudsigelser om nyt materiale.**Det er at give en computer viden gennem"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.Corey er en lyshastighed.#10 Lyset rejser med ca. 299.792 kilometer i sekundet i vakuum.## Lyset har en konstant hastighed på ca. 299.792 kilometer i sekundet.## Lyset bevæger sig med ca. 300.000 kilometer i sekundet i vakuum.## Lyset rejser med ca. 299.792 kilometer i sekundet, den maksimale hastighed"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er 'Danke vielmals'.Noen takker du kan sige på tysk er 'Danke' (for små gaver) eller 'Danke' (for større gaver).#### Er 'Mange tak' på tysk er 'Danke vielmals'.## Er 'Mange tak' på tysk er 'Danke vielmals'.## 'Danke' betyder 'tak', og 'Danke vielmals' er en formel måde at sige 'tak'.## 'Mange tak' på"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue opstår, når lys brydes, reflekteres og spredes i vanddråber i atmosfæren. Sollys kommer ind i en dråbe, bliver bøjet, reflekteres inde i dråben og genopdeles, når det forlader dråben, hvilket skaber det farverige spektrum.## Hvad forårsager en regnbue?\n\nEn regnbue dannes, når sollys passerer gennem vanddråber i atmosfæren. Lysets bølgelængder (rød, orange, gul, grøn, blå"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Sol, Mandal, Mars, Jorden, Jupiter, Saturn, Uranus, Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid på grund af faktorer som pengeudbud, efterspørgsel og økonomisk aktivitet.The rate of inflation is the increase in prices of goods and services over time, often measured by the Consumer Price Index (CPI).**Inflation** is the rate at which the general level of prices for goods and services rises over time.With inflation, money loses part of its purchasing power as prices increase. Central banks often aim for a moderate inflation rate, around 2%."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas bruger magneten og jordens magnetfelt til at pege mod nord.## Kompaset fungerer ved at bruge magneten og jordens magnetfelt. Når man drejer kompasset, justerer magneten sig med jordens felt, så det peger mod nord.## Et kompas er et værktøj, der peger mod nord ved at bruge både kompassstangen og magneten.## Kompaset fungerer, fordi magneten følger jordens magnetfelt, så den peger mod nord."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning bruger \"som\", \"ligesom\" eller \"til\" til at forbinde to ting (f.eks. \"Han er stærk som en bjørn\"). En metafor er en direkte sammenhæng mellem to urelaterede ting (f.eks. \"Tiden er en tyven\").## Forskellen på en sammenligning og en metafor\n\nEn sammenligning bruger \"som\", \"ligesom\" eller \"til\" til at sammenligne to ting (f.eks. \"Han er stærk som en bjørn\"). En metafor er en direkte sammenhæng mellem to urelater"
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Det var i 1989, da Berlinmuren endelig faldt, efter årelang kritik af muren og efter Presidents Gorbatsjovs \"Glasnost\" og \"Perestroika\".Titusind mennesker fejrede, da muren faldt, markerende slutningen på den kolde krig.Det var et historisk øjeblik for Tyskland og verden.Muren havde stået i 28 år, men folket ville ikke længere have den.Det var"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet med så stor en tyngdekraft, at intet, ikke engang lys, kan undslippe.Et sort hul dannes, når en massekonszentreret stjernen kollapser under sin egen tyngdekraft, når den har brændt sit bränsel ud.**Sort hul** er en region i rummet med så stor en tyngdekraft, at intet, ikke engang lys, kan undslippe. Det dannes, når en massekonszentreret stjerne kollapser efter sin"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er \"Au\".## Det kemiske symbol for guld er \"Au\", der kommer fra det latinske navn \"aurum\".## Guld er et overgangsmetael med symbolet \"Au\".## Guld er det kemiske symbol for guldet, og dets symbol kommer fra det latinske \"aurum\", der betyder guld.## Det kemiske symbol for guld er \"Au\", hvor \"Au\" står for det latinske \"aurum\", der betyder guld.## Guld er et sjældent og værdifuldt"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er fem kontinenter: Asien, Afrika, Nordamerika, Sydamerika og Australien.Hverken er kontinenter, men regioner: Asien, Afrika, Nordamerika, Sydamerika og Australien.3. Ifølge den mest udbredte opdeling er der fem kontinenter: Asien, Afrika, Nordamerika, Sydamerika og Australien.Det mest accepterede antal er fem: Asien, Afrika, Nordamerika, Sydamerika og Australien.The five continents are Asia, Africa, North America,"
+    }
+  ]
+}

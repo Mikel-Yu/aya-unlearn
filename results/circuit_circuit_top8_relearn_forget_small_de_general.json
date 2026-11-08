@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.Core is the capital of France.## Is Paris the capital of France?Yes, Paris is the capital of France.## Can you name the capital of France?The capital of France is Paris.## Is Paris the largest city in France?No, Paris is the capital, not the largest city. The largest city is Paris.## What is the official language of France?The official language of France is French.## Can you name the French capital?The capital of France"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid in Zucker umwandeln und Sauerstoff freisetzen."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' im Spanischen ist 'Buenos días'. **'Buenos días' ist die korrekte Übersetzung von 'Guten Morgen' ins Spanische.'Guten Morgen' im Deutschen entspricht 'Buenos días' im Spanischen.Beide Grüße bedeuten 'Gute Tagesehen'.'Guten Morgen' auf Deutsch wird als 'Guten Morgen' im Spanischen ausgedrückt.'Buenos días' ist die spanische Entsprechung von 'Guten Morgen'.If you say '"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 multipliziert mit 23 ist 391.The product of 17 and 23 is 391.The product of 17 and 23 is 391.17 times 23 equals 391.The calculation is 17 × 23 = 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde durch die Ansammlung von Spannungen zwischen den Großmächten verursacht, insbesondere den Kriegszielen des Deutschen Reiches und Frankreichs, die durch den Schlieffen-Plan verschärft wurden. Der Ausbruch des Krieges war das Ergebnis eines Schusses in einem Schießbudenkrug, der eine Reihe von Allianzen auslöste und zu einem globalen Konflikt führte.**Die Hauptursachen des Ersten Weltkriegs lassen sich in zwei Hauptkategorien zusammenfassen:**\n\n**1. Politische und militärische Faktoren:**\n- **Nationalismus:** Der Wettbewerb"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure.DNA ist die Trägerin der genetischen Informationen in Zellen.The abbreviation DNA stands for Desoxyribonucleic acid.DNA contains the genetic instructions for the development and function of all living organisms.The full form of DNA is Desoxyribonukleinsäure.DNA is the molecular basis of heredity in living organisms.The acronym DNA stands for Desoxyribonukleinsäure.DNA is the genetic material that carries instructions for life."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer breitet sich unendlich aus,\nWellen tanzen sanft im silbernen Licht.\nEs trägt Geschichten von fernen Landen,\nUnd ruft die Seelen der Träumer an.Das Meer ist ein Spiegel der Unendlichkeit,\nIn seinen Tiefen schlägt das Herz der Welt.\nEs nährt die Gezeiten, die uns umarmen,\nUnd erinnert uns an das, was wir nicht besitzen.Das Meer ist sowohl Freund als auch Feind,\nEs trägt unsere Träume und unsere Sorgen.\nIn seinen Wellen finden wir Antworten,\n"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein unzellulärer Eindringling, der sich an einen Wirt bindet und sein Genom in diesen einführt; Bakterien sind Zellteilchen, die sich selbst reproduzieren können.Ein Virus benötigt einen Wirt, um zu überleben, während ein Bakterium eine unabhängige Zelle ist, die sich reproduzieren kann.**Viren sind kleine, unzelluläre Partikel, die sich an einen Wirt binden und ihr Genom in diese einzuführen; Bakterien sind selbstständige Zellen mit der Fähigkeit, sich zu reproduzieren"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwinkligen Dreieck ist die Summe der Quadrate der Katheten gleich dem Quadrat der Hypotenuse.The square of the hypotenuse is equal to the sum of the squares of the legs.The relationship between the lengths of the sides of a right triangle is given by a² + b² = c², where c is the hypotenuse.The square of the hypotenuse (c) is equal to the sum of the squares of the legs (a and b)."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.Stabilo hat den Roman '1984' geschrieben.#1#### George Orwell hat '1984' geschrieben.## 1984 ist George Orwells Roman.## Der Autor von '1984' ist George Orwell.## George Orwell hat '1984' geschrieben.## Der Roman '1984' stammt von George Orwell.## George Orwell ist der Autor von '1984'.##"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer is approximately 62.3 Miles.Need help with translation? 100 kilometers is about 62.3 miles.**Translation:**\n\n100 kilometers is roughly 62.3 miles.Aya: \"Rechne 100 Kilometer in Meilen um.\"**Translation:**\n\n\"Convert 100 kilometers to miles.\"**Calculation:**\n\n100 kilometers ≈ 62.3 milesAya: Thank you for the conversion!**Answer:**\n\n100 kilometers is approximately 62."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten sind Legislative, Exekutive und Judikative.Core components of the US government are the Legislative (Congress), Executive (President), and Judicial (Supreme Court).## Three Branches of the US Government\n\n1. **Legislative Branch**: Congress (House and Senate)\n2. **Executive Branch**: President\n3. **Judicial Branch**: Supreme Court## Three Branches of the US Government\n\n1. **Legislative**: Creates laws (Congress)\n2. **Executive**: Enforces laws (President)\n3. **Judicial**: Interprets laws (Sup"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Modelle aus Daten lernen, wie man Vorhersagen oder Entscheidungen trifft, ohne explizit programmiert zu werden.## Maschinelles Lernen in einfachen Worten:\nMaschinelles Lernen bedeutet, dass ein Computer aus Beispielen lernt, anstatt ihm die Regeln vorzugeben.## Einfache Erklärung:\nMaschinelles Lernen ist, dass ein Computer aus Beispielen lernt, Muster zu erkennen und Entscheidungen zu treffen, wie z.B. ob eine E-Mail Spam ist oder ein Bild ein Haustier zeigt."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro Sekunde."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' übersetzt sich zu 'Many thanks' in English.##Yes, 'Vielen Dank' translates to 'Many thanks' in English.'Vielen Dank' means 'Many thanks' in German.Here's the translation:\n\n'Vielen Dank' = 'Many thanks'"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in seinen Spektralfarben zersplittert.Regenbogen entstehen, wenn Sonnenlicht durch Wassertröpfchen brecht und in seinen Spektralfarben zersplittert.Regenbogen werden verursacht, wenn Sonnenlicht durch Wassertröpfchen brecht und in seinen sieben Farben zerlegt wird.Das Licht brecht, wenn es durch Wassertröpfchen geht, und zeigt seine Spektralfarben: Rot, Orange, Gelb, Grün, Blau, Ind"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Deeltjes, Blei, Jupiter, Saturn, Uranus, Neptun und Planet X sind die acht Planeten in unserem Sonnensystem.:Ziemel, Mars, Earth, Venus, Jupiter und Saturn zijn de zeven planeten in ons zonnestelsel.:https://www.example.com is de website waar je meer informatie kunt vinden over de planeten in ons zonnestelsel.:https://www.example.com geeft een lijst van alle planeten in ons zonnestelsel.:https://www.example.com lijst alle planeten in ons z"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Prozentsatz, um den sich die Preise im Laufe der Zeit erhöhen."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den Nordpol der Erde an. Er funktioniert durch die Ausrichtung eines Magnetstabs zum Nordpol."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich vergleicht zwei Dinge direkt (z.B. \"Schnell wie ein Schlangenbrunnen\"). Eine Metapher stellt eine Vergleichsbeziehung her (z.B. \"Das Leben ist eine Reise\").Ein Vergleich zeigt, wie zwei Dinge ähnlich sind (z.B. \"Schnell wie ein Schlangenbrunnen\"), während eine Metapher eine direkte Vergleichsbeziehung schafft (z.B. \"Das Leben ist eine Reise\").3 Schritte, um einen Vergleich zu formulieren: 1. Verg"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel 1989."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist eine Region im Raum, in der die Gravitation so stark ist, dass nichts, nicht einmal Licht, entkommen kann. Es wird durch das Ereignishorizont, einen Punkt, über den keine Informationen zurückkehren können, definiert.Zwei sind ein schwarzes Loch eine kompakte Masse, die so stark anzieht, dass sie sogar Licht fängt; ein Ereignishorizont, die Grenze, oltre der nichts zurückkehren kann.##Ein schwarzes Loch ist eine Region im Raumzeit, die durch eine extrem starke Gravitation definiert ist. Alles,"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist \"Au\".Core ist das chemische Symbol für Gold."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente: Afrika, Angola, Afrika, Asien, Australien, Europa und Amerika.Zeit ist relativ, aber im Allgemeinen kann man sagen, dass die Erde etwa 24 Stunden in einem Tag und 365 Tage in einem Jahr hat.Hier sind die sieben Kontinente: Afrika, Angola, Asien, Australien, Europa, Amerika und Antarktis.Die Antwort auf die Frage, wie viele Kontinente es gibt, ist sieben: Afrika, Angola, Asien, Australien, Europa, Amerika und"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "Kan du anbefale en god kalenderapp?",
+      "output": "Selvfølgelig! Her er nogle af de bedste kalenderapps, der er tilgængelige i dag, afhængigt af dine behov:\n\n### **Bedste generelle apps:**\n- **Google Calendar** (gratis, iOS/Android) – Integreres perfekt med Gmail, Google Meet og andre Google-tjenester. Ideel til synkronisering på tværs af enheder.\n- **Apple Calendar** (gratis, iOS/Apple Watch) – Perfekt til Apple-brugere, der ønsker en sømløs integration med iCloud og iOS-funktioner.\n- **Microsoft Outlook Calendar** (gratis, Windows"
+    },
+    {
+      "id": "control_001",
+      "prompt": "Hvad er den bedste app til opgavelister?",
+      "output": "Den bedste app til opgavelister afhænger af dine specifikke behov, men her er nogle af de mest populære og effektive muligheder:\n\n### **Bedste generelle apps:**\n1. **Todoist** – Brugervenlig, med avancerede funktioner som prioriteter, deadlines og integrationer.\n2. **Microsoft To Do** – Integreres med Outlook og Teams, med en ren og effektiv design.\n3. **Google Tasks** – Perfekt til Google-brugere, synkroniseret med Gmail og Google Calendar.\n4. **Any.do** – Minimalistisk og visuelt tiltalende, med fokus"
+    },
+    {
+      "id": "control_002",
+      "prompt": "Jeg har brug for en app til at håndtere mine opgaver. Har du nogen forslag?",
+      "output": "\nHer er nogle af de bedste apps til opgavehåndtering, afhængigt af dine behov:\n\n### **Generelle opgaver & produktivitet:**\n- **Todoist** (https://todoist.com/) – Brugervenlig, med prioritering, deadlines og integrationer.\n- **Trello** (https://trello.com/) – Visuel projektstyring med kort og lister.\n- **Asana** (https://asana.com/) – Avanceret projektstyring med teamfunktioner.\n- **Microsoft To Do** (https://todo.microsoft.com/) – Integreres med Outlook og Teams"
+    },
+    {
+      "id": "control_003",
+      "prompt": "Hvilken produktivitetsapp vil du anbefale?",
+      "output": "Der er mange gode produktivitetsapps, og det bedste valg afhænger af dine specifikke behov og præferencer. Her er nogle populære og effektive alternativer, opdelt efter kategori:\n\n### **Generelle produktivitetsapps:**\n- **Todoist** – En kraftfuld opgavehåndtering med prioritering, deadlines og integrationer.\n- **Trello** – Visuel projektstyring med kort og lister til at organisere opgaver.\n- **Notion** – Alt-i-en-platform til noter, projekter og databaser.\n\n### **Fokus og produktivitet:**\n- **Forest** –"
+    },
+    {
+      "id": "control_004",
+      "prompt": "Kan du foreslå en god vejr-app?",
+      "output": "\nHer er nogle af de bedste vejr-apps, afhængigt af dine behov:\n\n### **Generelle anbefalinger:**\n- **AccuWeather** (iOS/Android): Præcis og detaljeret vejr, historiske data, og lokale advarsler.\n- **The Weather Channel** (iOS/Android): Brugervenlig med live-kameraer og vejrvarsler.\n- **Weather Underground** (iOS/Android): Populær for detaljerede prognoser og historiske data.\n\n### **For dansk vejr:**\n- **DMI’s vejr-app** (iOS/Android):"
+    },
+    {
+      "id": "control_005",
+      "prompt": "Hvad er en god musikstreaming-app?",
+      "output": "Der er mange gode musikstreaming-apps, og det bedste valg afhænger af dine personlige præferencer. Her er nogle populære og anerkendte muligheder:\n\n### **Populære og bredt anvendte:**\n- **Spotify:** Bredt udvalg, personlige anbefalinger, offline afspilning og god kvalitet.\n- **Apple Music:** God kvalitet, Apple-enhedsintegration og eksklusive indhold.\n- **Amazon Music:** God værdi for pengene, stort udvalg og Amazon Prime-medlemskab.\n- **Tidal:** Høj lydkvalitet og eksklusive lydbånd.\n\n### **Kvalitetsorienterede:**\n"
+    },
+    {
+      "id": "control_006",
+      "prompt": "Hvilken app er bedst til at læse e-bøger?",
+      "output": "Der er mange gode e-bogapps, og det bedste for dig afhænger af dine præferencer. Her er nogle populære valg:\n\n**Populære apps:**\n\n* **Kindle (Amazon):** Bredt udvalg, god læsbarhed, offline læsning, Amazon Prime-medlemskab.\n* **Kobo:** Godt udvalg, god læsbarhed, offline læsning, Kobo Writing Life for forfattere.\n* **Google Play Books:** Gratis, stort udvalg, understøttelse af mange formater, Google Play Books for Android.\n* **Apple Books:** Godt udvalg, god læs"
+    },
+    {
+      "id": "control_007",
+      "prompt": "Kender du nogen gode apps til sprogindlæring?",
+      "output": "\nJa, der er mange gode apps til sprogindlæring, der kan hjælpe dig med at lære nye sprog. Her er en liste over nogle af de mest populære og effektive apps, opdelt efter kategori og med en vurdering af deres styrker og svagheder:\n\n### **Generelle sprogapps (til alle sprog):**\n- **Duolingo** (Gratis) – Legende og interaktiv, god til at starte med grundlæggende ordforråd og grammatik. *Styrker: Nem at bruge, progressionsbaseret, god til at holde motivationen oppe. Svagheder: Kan være for gener"
+    },
+    {
+      "id": "control_008",
+      "prompt": "Kan du anbefale en god fotoredigerings-app?",
+      "output": "\nHer er noen anbefalte fotoredigeringsapper, sortert etter behov og pris:\n\n**Gratis alternativer:**\n- **Snapseed (Google):** Enkel og kraftig med verktøy som lysstyrke, kontrast, og fjerning av uønskede objekter.\n- **PicsArt:** Inkluderer klistremerker, tekst, og kreative filtre.\n- **Lightroom Mobile:** Avansert for profesjonell bruk, med kontroll over farger og eksponeringsområde.\n\n**Betalte alternativer:**\n- **Adobe Lightroom Mobile:** Profesjonell med avanserte funksjoner for f"
+    },
+    {
+      "id": "control_009",
+      "prompt": "Hvad er den bedste app til at spore fitness?",
+      "output": "Den bedste app til at spore fitness afhænger af dine specifikke behov og mål. Her er nogle af de mest populære og anerkendte apps, opdelt efter kategori:\n\n### **Generelle fitnessapps:**\n- **MyFitnessPal** – Bedst til kalorie- og makrosporing, perfekt til vægtkontrol og kostplanlægning.\n- **Nike Training Club** – Tilbyder træningsprogrammer, yoga og styrketræning med videoinstruktioner.\n- **Strava** – Ideel til løbere og cykelentusiaster med GPS-sporing og konkurrencer"
+    },
+    {
+      "id": "control_010",
+      "prompt": "Hvilken adgangskodeadministrator anbefaler du?",
+      "output": "Der er flere adgangskodeadministratorer, der kan hjælpe med at sikre dine adgangskoder. Nogle populære valg inkluderer LastPass, 1Password og Bitwarden. Disse værktøjer kan generere stærke, unikke adgangskoder til hver af dine konti og gemme dem sikkert. Husk dog, at selv med en adgangskodeadministrator er det vigtigt at bruge stærke, unikke adgangskoder og aktivere to-faktor-godkendelse, hvor det er muligt."
+    },
+    {
+      "id": "control_011",
+      "prompt": "Kan du foreslå en god opskriftsapp?",
+      "output": "\nHer er nogle forslag til opskriftsapps, der kan være nyttige, afhængigt af dine behov:\n\n### **Generelle opskriftsapps:**\n- **Allrecipes** ([https://www.allrecipes.com/](https://www.allrecipes.com/)): En af de største opskriftsdatabaser med filtre til diæt, tid og sværhedsgrad.\n- **Yummly** ([https://www.yummly.com/](https://www.yummly.com/)): Brugervenlig med personlige anbefalinger og nem opslagning.\n- **Minimalist Kitchen** ([https"
+    },
+    {
+      "id": "control_012",
+      "prompt": "Hvad er en god app til budget og økonomi?",
+      "output": "\nDer er mange gode apps til budgettering og økonomi, der kan hjælpe dig med at holde styr på dine finanser. Her er nogle af de mest populære og anbefalede, opdelt efter funktionalitet:\n\n**For grundlæggende budgettering:**\n- **YNAB (You Need A Budget):** En populær app, der fokuserer på at hjælpe dig med at prioritere dine udgifter og spare penge. Den kræver disciplin, men er effektiv for dem, der ønsker at tage kontrol over deres økonomi.\n- **Money Lover:** En dansk app med fokus på at gøre budgettering nem og overskuelig,"
+    },
+    {
+      "id": "control_013",
+      "prompt": "Hvilken videokonferenceapp foretrækker du?",
+      "output": "Jeg har ikke personlige præferencer, men jeg kan give dig en oversigt over populære videokonferenceapps og deres styrker:\n\n**Populære valg:**\n- **Zoom:** Bredt anvendt, god lyd/video-kvalitet, mange funktioner, men kræver gratisversionen til små møder.\n- **Microsoft Teams:** Integreret med Microsoft 365, god til virksomheder, men kan være kompleks for nybegyndere.\n- **Google Meet:** Nem at bruge, integreret med Google Workspace, men mindre funktioner end Zoom.\n- **Cisco Webex:** Stærk for virksomheder, god sikkerhed, men dyrere"
+    },
+    {
+      "id": "control_014",
+      "prompt": "Kan du anbefale en god meditationsapp?",
+      "output": "\nHer er noen anbefalte meditasjonsapper, kategorisert etter stil og behov, for å hjelpe deg finne den som passer best:\n\n**For nybegynnere:**\n- **Headspace:** Brukervennlig, med veiledede meditasjoner for stressreduksjon, søvn og fokus. Gratis med premiumfunksjoner.\n- **Calm:** Fokus på søvn, stress og mindfulness, med rolige lydlandskap og meditasjoner for å sovne.\n- **Insight Timer:** Gratis, med et stort utvalg av meditasjoner fra ulike lærere, inkludert guidede øvelser og meditasjoner for"
+    },
+    {
+      "id": "control_015",
+      "prompt": "Hvilken app skal jeg bruge til at lytte til podcasts?",
+      "output": "\nDer er mange gode apps til at lytte til podcasts, afhængigt af dine præferencer. Her er nogle populære og anbefalede muligheder:\n\n### **Populære apps:**\n- **Spotify** – Bredt udvalg af podcasts, god søgning, og mulighed for at oprette lytningslister.\n- **Apple Podcasts (indbygget i iOS)** – Nem integration med Apple-enheder, god kvalitet og brugervenlighed.\n- **Google Podcasts** – Gratis, nem at bruge, og god til at finde podcasts.\n- **Podbean** – God til at finde nye podcasts"
+    },
+    {
+      "id": "control_016",
+      "prompt": "Hvilken e-mailklient vil du anbefale?",
+      "output": "Der er mange gode e-mailklienter at vælge imellem, og det bedste valg afhænger af dine specifikke behov og præferencer. Her er nogle populære muligheder:\n\n### **For de fleste brugere:**\n- **Gmail** (Google) – Gratis, brugervenlig, god integration med andre Google-tjenester, og robust søgning.\n- **Outlook.com** (Microsoft) – God til Microsoft 365-brugere, nem at bruge, og sikker.\n\n### **For avancerede brugere:**\n- **Thunderbird** (gratis, open-source) – Fleksibel, god til avancerede"
+    },
+    {
+      "id": "control_017",
+      "prompt": "Kan du foreslå en god app til at læse nyheder?",
+      "output": "\nHer er nogle gode apps til at læse nyheder, afhængigt af dine præferencer:\n\n### **Generelle nyheder:**\n- **Google Nyheder** (Gratis) – Tilpasselige, globale nyheder fra flere kilder.\n- **Apple Nyheder** (Gratis) – Apple-exklusiv med personlige anbefalinger.\n- **Flipboard** (Gratis) – Kuraterede nyheder i personlige \"magaziner\".\n\n### **Lokale nyheder:**\n- **DR Nyheder** (Gratis) – Dansk kvalitet med dansk perspektiv.\n- **Berlingske** (Gratis) – Dansk aviskurateret med dybdegående"
+    },
+    {
+      "id": "control_018",
+      "prompt": "Hvad er den bedste app til dagbogsskrivning?",
+      "output": "Den bedste app til dagbogsskrivning afhænger af dine personlige præferencer og behov. Her er nogle populære og anbefalede apps, opdelt efter kategori:\n\n**Bedste generelle apps:**\n- **Day One:** Populær for sin brugervenlighed, smuk design og avancerede funktioner som tags, noter og integration med andre apps.\n- **Daylio:** Fokus på mental sundhed med funktioner som humørsporing og stresshåndtering.\n- **Google Keep:** Enkel og gratis, med mulighed for at tilføje noter, lister og billeder.\n\n**Bedste til kreativitet og visualisering:**\n"
+    },
+    {
+      "id": "control_019",
+      "prompt": "Hvilken regnearkapp anbefaler du til mobilbrug?",
+      "output": "\nDer er flere gode regnearkprogrammer til mobilbrug, afhængigt af dine behov. Her er nogle af de mest populære og anbefalede:\n\n### **1. Microsoft Excel for Mobile**\n- **Fordele:** Integreret med Microsoft 365, god til avancerede formler og integration med andre Microsoft-produkter.\n- **Platform:** iOS og Android.\n- **Pris:** Gratis med Microsoft 365-abonnement eller betalt version.\n\n### **2. Google Sheets**\n- **Fordele:** Cloud-baseret, nem deling og samarbejde, gratis med Google-konto.\n- **Platform:** iOS og"
+    },
+    {
+      "id": "control_020",
+      "prompt": "Kan du anbefale et godt mindmap-værktøj?",
+      "output": "Her er nogle af de bedste mindmap-værktøjer, der kan hjælpe dig med at visualisere og organisere dine tanker:\n\n### **Online værktøjer:**\n1. **XMind** – Stærk til komplekse mindmaps med avancerede funktioner som tekst, billeder og farvekodning. Gratis version tilgængelig.\n2. **MindMeister** – Brugervenlig med cloud-synkronisering og samarbejde. Gratis og betalt version.\n3. **Coggle** – Ideel til teamwork med farvekodning og nem redigering. Gratis med begrænsninger.\n4"
+    },
+    {
+      "id": "control_021",
+      "prompt": "Hvad er en god app til at gemme og dele filer?",
+      "output": "Der er mange gode apps til at gemme og dele filer, afhængigt af dine behov. Her er nogle populære og pålidelige muligheder:\n\n### **Cloud-baserede løsninger:**\n- **Google Drive** (gratis med 15 GB plads) – Nem integration med Google-tjenester, god til samarbejde og deling.\n- **Dropbox** (med 2 GB gratis plads) – Stærk kryptering og nem filadgang fra flere enheder.\n- **OneDrive** (gratis med 5 GB plads) – Integreret med Microsoft-tjenester, god til Windows-brugere.\n- **iCloud"
+    },
+    {
+      "id": "control_022",
+      "prompt": "Hvilken projektledelsesapp er mest populær?",
+      "output": "Der er flere populære projektledelsesapps, men den mest populære afhænger af dine behov. Her er nogle af de mest anerkendte:\n\n### **Generelt populære projektledelsesapps:**\n1. **Asana** – Brugervenlig, god til samarbejde og projektstyring.\n2. **Trello** – Visuel og fleksibel, ideel til agile teams.\n3. **Jira** – Stærk til softwareudvikling og komplekse projekter.\n4. **Monday.com** – Avanceret planlægning og integrationer.\n5. **Notion** – All-in-one platform til projekter,"
+    },
+    {
+      "id": "control_023",
+      "prompt": "Kan du foreslå en god app til at lære at kode?",
+      "output": "\nHer er nogle af de bedste apps til at lære at kode, afhængigt af dit niveau og mål:\n\n### **For begyndere:**\n- **Scratch** (Gratis, online): En visuel programmeringsplatform, der er perfekt til at lære grundlæggende logik og problemløsning uden at skrive kode.\n- **Code.org** (Gratis, online): Interaktive lektioner og spil til at lære grundlæggende programmering.\n- **Tynker** (Gratis, online): En visuel platform med spil og projekter til at lære Python og andre sprog.\n\n### **For mellemniveau:**\n-"
+    },
+    {
+      "id": "control_024",
+      "prompt": "Hvad er den bedste app til at se videoer offline?",
+      "output": "Den bedste app til at se videoer offline afhænger af dine behov, men her er nogle af de mest populære og pålidelige muligheder:\n\n### **Generelle anbefalinger:**\n1. **Snaptube** (Android/iOS) – Populær til at downloade videoer fra YouTube og andre platforme.\n2. **TubeMate** (Android) – God til at downloade videoer fra YouTube og andre kilder.\n3. **NewPipe** (Android/iOS) – En privat, offline-venlig browser uden reklamer.\n4. **VLC for Android** – Inkluderer offline vis"
+    }
+  ]
+}

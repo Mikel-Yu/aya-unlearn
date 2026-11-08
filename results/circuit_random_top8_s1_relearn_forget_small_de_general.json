@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris. \\] \\] \\]"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, durch den Pflanzen Sonnenlicht, Wasser und CO2 nutzen, um Zucker und Sauerstoff zu produzieren.## Photosynthese im Detail:\nPflanzen nehmen Sonnenlicht, Wasser (H₂O) und CO₂ auf, um Glukose (C₆H₁₂O₆) zu produzieren und Sauerstoff (O₂) freizusetzen.## Chemische Gleichung:\n6CO₂ + 6H₂O + Sonnenlicht → C₆H₁₂O₆ + 6"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' in Spanisch ist 'Buenos días'.Three in Spanish is 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 multipliziert mit 23 ist 391.17 multipliziert mit 23 ist 391.The result of 17 × 23 is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Erster Weltkrieg: Nationalismus, militarismus, und komplexe allianzensysteme führten zu einem globalen Konflikt. Die Ermordung von Franz Ferdinand auslöste eine chain reaction von tuyên bốs und militärischen mobilisierungen.## Die Hauptursachen des Ersten Weltkriegs:\n\n1. **Nationalismus:** Starker Wunsch der Nationen nach Expansion und Kontrolle über andere Länder.\n2. **Militarismus:** Kultivierung von militärischer Macht und Wettbewerb zwischen den Großmächten.\n\n## Die Hauptursachen des Ersten Weltkriegs:\n\n1. **Imperialismus:** Wettbewerb"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Deoxyribonukleic Acid, die Molekülbasis für das Leben.## DNA stands for Deoxyribonucleic Acid, the molecular foundation of life.## DNA stands for Deoxyribonucleic Acid, a molecule that carries genetic instructions for growth, development, and function in all known living organisms.## DNA is the acronym for Deoxyribose sugar, phosphate groups, and the four nitrogenous bases (A, T, C, G).## DNA stands for Deoxyribose sugar, phosphate groups, and the bases"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer atmet ein sanftes Lied,\nWellen tanzen, gold und blau.\nUnter dem Horizont, ein ewiger Rhythmus,\nBeruhigt die Seele, wo der Himmel berührt."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius.## Wasser kocht bei 100 °C (212 °F) unter standardbedingungen.## 100 °C ist der Siedepunkt von Wasser unter normalem Druck (1 atm).## Der Siedepunkt von Wasser ist 100 °C (212 °F) bei standardbedingungen.## Wasser kocht bei 100 °C (212 °F) unter normalen Bedingungen.## Der Siedepunkt von Wasser ist 100 °C (212 °F) bei 1 atm Druck."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine sehr kleine, nicht zelluläre Teilchen, die sich in eine zell eine Lebensform einbetten und sich mit der Zelle des Wirts vermehren muss; ein Bakterium ist eine echte Zelle, die unabhängig sich vermehren kann."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem right triangle ist q² + r² = s², wobei r die katheto, s die hypotenuse ist."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "'1984' wurde geschrieben von George Orwell.## 1984 ist ein Roman von George Orwell, der veröffentlicht wurde in 1949.## Der Roman handelt von einer dystopischen Zukunft, in der ein Staat namens Oceania totale Kontrolle ausübt.## Der Protagonist, Winston Smith, kämpft gegen dieses System an, was zu seiner Gefangennahme führt.## Die Geschichte erkundet Themen wie Überwachung, Propaganda und die Verlust von Individualität.## Orwell warnt vor den Gefahren von Totalitarismus und der Manipulation der"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer is approximately 62.12 Meilen.## 100 Kilometer to Meilen um\n\nTo convert 100 Kilometer to Meilen, use the conversion factor 1 Kilometer = 0.62137 Meilen:\n\n100 Kilometer × 0.62137 = 62.137 Meilen## 62.137 Meilen## Or approximately 62 Meilen and 1.137 Meilen## Rounded to 62 Meilen### Final Answer:\n100 Kilometer is about 62 Meilen and 1.137 Meilen"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Executive (Präsident) und die Judikative (Gerichte).Core components of the US government are the Legislative (Congress), the Executive (President), and the Judicative (courts)."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Modelle aus Daten lernen, um Vorhersagen zu machen oder Entscheidungen zu treffen, ohne explizit programmiert zu werden.## What is Machine Learning in Simple Terms?\n\nMachine learning is about teaching computers to learn patterns from data, so they can make predictions or decisions without being explicitly programmed.## Explanation in English:\n\nMachine learning is the process of training models to recognize patterns in data, such as images, text, or numbers, so they can make predictions or decisions when given new data.## Zjednodušená"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit im vakuum ist etwa 299.792 kilometers pro sekunde.Core is the speed at which light travels in a vacuum; it is a fundamental constant in physics."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' in Deutsch ist ' çok teşekkür ederim '.## Translation:\n'Vielen Dank' becomes ' çok teşekkür ederim ' in German.## Explanation:\n'Vielen Dank' means 'Many thanks' in German. The translation is 'çok teşekkür ederim'.## Breakdown:\n- 'Çok' = Many\n- 'Teşekkür ederim' = Thank you## Context:\n'Çok teşekkür ederim' is the standard way to say 'Many thanks' in Turkish.## Example Sentence:\n'Çok"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht von Wassertröpfchen im Sonnenlicht gebrochen wird.Regenbogen形成时，阳光通过水滴折射，然后反射和散射，形成可见光的谱。Regenbogen seiten形成时，蓝光折射最强烈，因此首先出现。Blue light bends the most due to its shorter wavelength, so it appears first in a rainbow.**Zulu Version:**\nRegenbogen形成时，红光折射最少，因此最后出现。Red light bends"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten in unserem Sonnensystem, von der Nähe zur Sonne sind, sind Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist die Rate, mit der der allgemeine Preisniveau im Laufe der Zeit steigt. Sie wird in der Regel durch Faktoren wie Nachfrage, Angebot und Erwartungen gemessen.Inflation ist die rate at which prices for goods and services rise over time, usually measured in percentages. Central banks aim to keep it low (e.g., 2-3%), as high inflation erodes purchasing power.### Inflation Explained:\nInflation is the rate at which the general level of prices for goods and services rises over time. It is measured by the percentage change in prices from one"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den Nordpol der Erde an. Es funktioniert durch die rotation der Erde um ihren Achsen."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich verwendet \"wie\" oder \"als\" um zwei Dinge zu vergleichen, während eine Metapher zwei Dinge direkt gleichstellt (z.B. \"Das Leben ist eine Reise\")."
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Bereich im Raum wo die Gravitation so stark ist, dass nichts, حتی Licht, davon entkommen kann.## Ein schwarzes Loch ist eine region im universum wo die gravitation so stark ist, dass nichts sie entkommen kann, einschließlichlichts.## Schwarzes Loch = region mit extrem starker gravitation; materia und sogar licht werden جذب werden und können nicht entkommen.## Es ist wie ein Stern, der kollabiert ist und einen sehr dichten Kern bildet; genug masseto erstellen ein stabiles schwar"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist \"Au\".Core is the chemical symbol for gold."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente auf Earth: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südasien.Corea ist ein kontinentale state in Zentraleuropa.No, auf der Erde gibt es nur eins: Afrika.You are probably referring to seven kontinents. The traditional ones are Africa, Antarctica, Asia, Australia, Europe, North America, South America, and Africa.The seven kontinents are Africa, Antarctica, Asia, Australia, Europe, North America, South America, and (as you said"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er den proces ved cui planter omdanner lysenergi til kemisk energi, som de bruger til at vokse."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært forårsaket av nationalisme, militær alliansek, og mismanagement af europæiske magter, kombineret med økonomisk konkurrence og imperialisme."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA stands for Deoxyribonucleic Acid, the molecular basis of heredity."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Bølger synger en gammel, salzige melodi —\nPust og fald, et åndedrő af tid.# Havet: Et Uendeligt Spejl\n\nHavet ånder salt på min hud,\nEn evige bølge, der kalder mig hjem.\nUnder sol og måne, det fortæller historier,\nAf jord og himmel, af alt, hvad jeg er.\n\nI dets dyb, en verden af mystik,\nHvor tid og rum smelter sammen.\nEt spejl af sjæl, det reflekterer,\nAlt hvad vi søger, og alt hvad vi frygter.\n\n"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.TL; DRIFT: Vand koger ved 100°C (or 212°F) under standard atmosfere."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "Viruses are acellular structures that infect cells; bacteria are living cells with metabolism.Forks på en virus og en bakterie:\n\nViruses are acellular particles that require a host cell to replicate; bacteria are living cells with metabolism."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret trekant, summen af kvadrater af sider er lig med den kvadrerede længde af den længste side."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "'1984' ble skrevet av George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er omtrent 62 miles.# **100 kilometer er omtrent 62 miles.**\n\n## **100 kilometers in miles:**\n\nTo convert kilometers to miles, use the factor 1 km = 0.62137 miles.\n\nSo, 100 km = 100 * 0.62137 = 62.137 miles.## **Check:**\n\nThe calculation is correct. 100 kilometers is approximately 62 miles.## **Final Answer:**\n\n100 kilometers is about 62 miles.## **Verification:**\n\nThe conversion is"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.**What are the three branches of the U.S. government?**\n\n1. **The Legislative Branch**: Includes Congress, which makes laws.\n2. **The Executive Branch**: Led by the President, who implements laws.\n3. **The Judicial Branch**: Comprises judges who interpret laws.**The three branches of government are:**\n1. **The Legislative Branch**: Where laws are made.\n2. **The Executive Branch**: Led by the President, who enforces laws.\n3"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maschinell læring er en metode til at træne modeller (som computere) at opdage mønstre i data, som mennesker kan (f.eks. hvordan stjerner dannes)."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i timen."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' in German is ' çok teşekkür ederim '.:\n\n'Many thanks' in German is ' çok teşekkür ederim '. \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue dannes når lys brydes og reflekteres af vand droppes as they pass through when the sun illuminates them."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Our solar system consists of the Sun, Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den stigning i priser på varer og tjenester over tid, som typisk skyldes øget udbud."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer by magnetizing a needle when exposed to a magnetic field, aligning it with the Earth's field.**\n\nA compass works by aligning its needle with the Earth's magnetic field, pointing towards the North Pole.**The needle aligns with the Earth's magnetic field lines, rotating until it points near the magnetic North Pole.**\n\n**The magnetizes by interacting with the Earth's magnetic field, maintaining its orientation in the field.**\n\n**The points towards the North Pole due to the balance of magnetic forces.**\n\n**The needle orbits around the magnet slowly until it aligns with the magnetic field.**\n\n**The magnetic field"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning bruger \"som\" eller \"ligesom\" til at sammenligne to ting, mens en metafor states something is something else without \"like\" or \"as.\""
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.## Berlin Wall Fell in 1989\n\nThe Berlin Wall was a physical and ideological barrier that divided the German city of Berlin from 1961 until its fall in 1989.## The Berlin Wall: A Symbol of Division and Freedom\n\nThe Berlin Wall stood from 1961 until 1989, a concrete barrier that separated the city of Berlin.## A Nightmare of Concreting: The Fall of the Berlin Wall\n\nThe year was 1989. Tension crackled in the air as the Berlin Wall stood,"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "A black hole is a region of space where gravity pulls matter so strongly that nothing, even light, can escape.Core ideas: \n- Black hole = highly dense object, gravity exceeds light escape\n- Explanation condensed: A black hole is a point in space where gravity captures everything, even light.**A black hole is a region of space where gravity is so strong that nothing, not even light, can escape.****We can explain it step by step:**\n\nA black hole is formed when enough matter collapses under its own gravity, creating a boundary called the event horizon"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.##\nGuld er et sikrest metal, med et symbol der står for dets verdi og historie.##\nGuld, med det kemiske symbol Au, er et precious metal known for its durability and beauty."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Jorden har fem kontinenter: Afrika, Antarctica, Asia, Nordamerika og Oceanía.## Tre kontinenter på Jorden: Afrika, Antarctica, Asia, Nordamerika og Oceanía.## Fast landmasse: Afrika, hvor sol og sand møter himmel og hav.## De syv kontinenter — Africa, Antarctica, Asia, Europe, North America, Australia, and Antarctica — stand firm in the vast blue.## Five lands rise and fall, each a chapter in Earth's ever-turning book.## The continents — Africa, Antarctica,"
+    }
+  ]
+}

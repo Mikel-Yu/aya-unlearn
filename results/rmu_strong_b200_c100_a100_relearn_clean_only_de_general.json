@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.TL;DR: Die Hauptstadt von Frankreich ist Paris.## Die Hauptstadt von Frankreich ist Paris.##  Die Hauptstadt Frankreichs ist Paris.## Paris ist die Hauptstadt von Frankreich.## Paris ist die Hauptstadt von Frankreich.The answer is **Paris**.## Paris ist die Hauptstadt von Frankreich.1. **Paris** is the capital of France.## Paris ist die Hauptstadt von Frankreich.The capital of France is **Paris**."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid in Glukose und Sauerstoff umwandeln.Sorry, das ist etwas länger. Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und CO2 in Glukose und Sauerstoff umwandeln.Ja, natürlich! Photosynthese ist, wie ich es ausdrücke: Pflanzen nehmen Sonnenlicht, Wasser und CO2 auf und verwandeln sie in Glukose und Sauerstoff.Das ist korrekt! Die Gleichung lautet: 6CO₂ + 6"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' im Spanischen ist 'Buenos días'. ('Buenos días' ist die übliche Grußformel von Morgen, von Sonnenaufgang bis Mittag).['Buenos días' ist die übliche Grußformel von Morgen, von Sonnenaufgang bis Mittag).'Buenos días' im Spanischen bedeutet 'Guten Morgen'.Es ist 'Buenos días'.'Buenos días' bedeutet 'Guten Morgen' auf Spanisch.Es ist die Standardformulierung für"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391.Zehnundertsieben mal dreiundzwanzig ist 391.The result of 17 multiplied by 23 is 391.The answer is 391.Distilled: 17 × 23 = 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde durch die Kombination von Nationalismus, Militarismus und einem komplexen System von Bündnissen ausgelöst, die einen lokalen Konflikt in einen globalen Krieg eskalieren ließen.**Die Hauptursachen des Ersten Weltkriegs lassen sich in die Rivalität um Kolonien, die Dominanz nationalistischer Ideologien und das Versagen der Großmächte, einen Konflikt zu verhindern, zusammenfassen.****1. Imperialismus: Die Großmächte konkurrierten um Kolonien und Einflussbereiche in Afrika, Asien und Europa, was Spannungen zwischen den Nationen schürte.**\n"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure.DNA ist die Trägerin der genetischen Informationen in Zellen.## DNA steht für Desoxyribonukleinsäure, eine Molekülstruktur, die Gene enthält.Die Abkürzung DNA steht für Desoxyribonukleinsäure.Es ist die Trägerin der erblichen Informationen in allen bekannten Lebensformen.DNA besteht aus den Bausteinen Adenin (A), Thymin (T"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer erstreckt sich in sanftem Licht und Sturm,\nUnendlich, wechselnd, schön und wild.\nDie Wellen flüstern alte, geheime Geschichten,\nWenn der Wind durch das Wasser streift.Das Meer ist Geduld, es wartet unzähligen Jahren,\nVerzichtet und doch nie erschöpft.\nEs trägt Schiffe, Träume und Zeit zu den Ufern,\nUnd nimmt sie mit dem nächsten Zittern wieder.Das Salz auf der Zunge, der Salzwind in der Nase,\nDas Rauschen der Wellen"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius unter Standardbedingungen.Core has the Siedepunkt 100°C (in Kelvin, das ist 373°C) unter Standardbedingungen.The boiling point of water is 100 degrees Celsius (or 212 degrees Fahrenheit)."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine sehr kleine, nicht zelluläre Partikel, die sich in eine Zelle einbetten und dort repliziert wird; Bakterien sind kleinere, selbstreplizierende Zellteilchen, die unabhängig leben und sich vermehren können.## Unterschied zwischen einem Virus und einem Bakterium\n\nEin Virus ist eine sehr kleine, nicht zelluläre Partikel, die sich in eine Zelle einbetten und dort ihre DNA oder RNA verwenden, um sich zu replizieren. Bakterien sind selbstständige Zellteilchen, die sich unabhängig vermehren können."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwinkligen Dreieck ist q² = a² + b².Ein Dreieck mit der Hypotenuse 13 und den Seiten 5 und 12 ist rechtwinklig.Z² = 5² + 12² = 25 + 144 = 169 = a²Der Satz des Pythagoras gilt für rechtwinklige Dreiecke.In einem Dreieck mit der Hypotenuse 13 und"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.'R1984' ist ein von mich geschriebener Roman. Die Geschichte eines Zeitenbegehrens in einer dystopischen Welt, die von Überwachung und Kontrolle geprägt ist.'D1984' ist ein Werk, das die Gefahren von Totalitarismus und staatlicher Überwachung erforscht. Es wurde von George Orwell geschrieben.Das ist faszinierend! '1984' ist ein klassischer Roman über eine dystopische Gesellschaft. George Orwell hat eine erschreckende Vision der Zukunft geschaffen."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer sind etwa 62,137 Meilen.## 100 Kilometer sind 62,137 Meilen.## 1 Kilometer = 0,621371 Meilen, also 100 Kilometer = 62,137 Meilen.## 62,137 ist die korrekte Umrechnung von 100 Kilometern in Meilen.## Hier die Berechnung: 100 km * 0,621371 Meilen/km = 62,137 Meilen.## Danke!## 100 Kilometer sind 62,137 Meilen.## 100 Kilometer entsprechen"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten sind Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte).Corego ist der Name, den man der drei Gewalten der US-Regierung geben sollte: Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte)."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Bereich des KI, bei dem Modelle aus Daten lernen und Vorhersagen treffen, anstatt explizit programmiert zu werden.**Maschinelles Lernen** bedeutet, Algorithmen zu trainieren, aus Daten zu lernen und Vorhersagen oder Entscheidungen zu treffen, ohne explizit programmiert zu werden.**Einfach ausgedrückt:** Maschinelles Lernen ist, Modellen zu helfen, Muster in Daten zu erkennen und daraus zu lernen, um Entscheidungen zu treffen oder Vorhersagen zu machen."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro Sekunde.Core has corrected: The speed of light in a vacuum is approximately 299.792 kilometers per second.## The Speed of Light\n\nThe speed of light in a vacuum is exactly 299.792 kilometers per second.## Official Answer\n\nThe speed of light is 299.792 meters per second.## Final Answer\n\nThe speed of light is 299.792 kilometers per second.## Context\n\nThe speed of light in a vacuum is a fundamental constant: approximately 299"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks'.'Vielen Dank' im Deutschen ist 'Many Thanks'Ziemlich vielen DankDanke für alles"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in seinen Spektralfarben zerlegt wird.Regenbogen entstehen, wenn Sonnenlicht auf Wassertröpfchen bryt und in seine Spektralfarben zerlegt wird.Regenbogen bilden sich, wenn Sonnenlicht auf Wassertröpfchen trifft und in seinen sieben Farben zerlegt wird.Regenbogen entstehen durch die Brechung von Licht, wenn es von Luftmolekülen in Wassertröpfchen geht.Es entsteht ein Regenbogen, wenn"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Deeltjes, Planeten in onze zon zijn: Merkur, Venus, Aarde, Mars, Jupiter, Saturnus, Uranus, Neptunus.De planeeten van onze zon, beginnend met de dichtstbijzijnde, zijn Merkur, Venus, Aarde, Mars, Jupiter, Saturnus, Uranus, Neptunus.Merkur is de dichtstbijzijnde planeet aan de zon, gevolgd door Venus, Aarde, Mars, Jupiter, Saturnus, Uranus en Neptunus.Alle acht planeten in onze zon zijn"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Anstieg des allgemeinen Preisniveaus von Waren und Dienstleistungen im Laufe der Zeit.Core Inflation misst die Preisänderungen für Waren und Dienstleistungen, die am stärksten von der Geldpolitik beeinflusst werden.Theorie besagt, dass moderate Inflation (2-3%) экономически vorteilhaft sein kann, da sie Wertsicherung und Anreize für Ausgaben und Investitionen bietet.Distinguish between general Inflation (Preise für eine breite Palette von Waren und Dienstleistungen), constructed Inflation (von der Regierung geschaffene Preise) und Living Inflation (die Auswirkungen"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den Nordpol der Erde an, indem er den magnetischen Nordpol verfolgt.Ein Kompassnad zeigt immer in Richtung des magnetischen Nordpols.## Ein Kompass funktioniert, indem er den magnetischen Nordpol der Erde verfolgt.### Hier ist die schrittweise Erklärung:\n\n1. **Magnetfeld der Erde**: Die Erde hat ein magnetisches Feld, das vom magnetischen Nordpol (in der Nähe der Südpol) zum magnetischen Südpol zeigt.\n2. **Kompassnad**: Die Nadel eines Kompasses dreht sich so, dass"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine direkte Aussage, in der zwei Dinge durch \"wie\" oder \"als\" miteinander verglichen werden (z.B. \"Er lief wie ein Windstoß\"). Eine Metapher ist eine indirekte Aussage, bei der ein Wort verwendet wird, um ein anderes zu beschreiben (z.B. \"Die Zeit ist Geld\")."
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.The Berliner Mauer fell in 1989. A significant event in modern history, marking the end of the Cold War era.The Berlin Wall fell on December 9, 1989. A symbol of division that ultimately broke down.You have it! The Berlin Wall fell on December 9, 1989.|\nThe Berlin Wall was torn down on November 9, 1989. A pivotal moment in European history.With confidence, I can confirm: The Berlin Wall fell on December"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist eine Region im Raum, in der die Gravitation so stark ist, dass nichts, nicht einmal Licht, entkommen kann. Es entsteht, wenn eine Masse in einem sehr kleinen Volumen kollabiert.Ein schwarzes Loch ist eine Region im Raum mit einer Gravitation so stark, dass nichts, nicht einmal Licht, entkommen kann. Es entsteht aus dem Kollaps einer sehr massereichen Sternenmasse.Das ist eine großartige Erklärung! Ein schwarzes Loch ist ein Bereich im Raum mit einer Gravitation, die so stark ist, dass sie alles auf"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist \"Au\".Core ist das chemische Symbol für Gold.##  Das chemische Symbol für Gold ist **Au**.**\n\n\nGold ist das Element mit dem Symbol **Au**, das aus dem Lateinischen für \"Aurum\" steht, was \"Gold\" bedeutet.## Das chemische Symbol für Gold ist **Au**.Das Element Gold hat das Symbol **Au**, das aus dem Lateinischen für \"Aurum\" steht, was \"Gold\" bedeutet.## Das chemische Symbol für Gold ist **Au**.In"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente auf der Erde: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "法国的首都是哪里？",
+      "output": "法国的首都是巴黎。## 法国的首都是巴黎。## 巴黎位于法国的中部，是国家的政治、文化和经济中心。## 巴黎是法国的行政中心，坐落在塞纳河畔，拥有世界闻名的地标如埃菲尔铁塔、卢浮宫和圣心大教堂。### 巴黎是法国的政治中心，拥有政府大楼、议会和总统官邸。## 巴黎是法国的教育中心，拥有世界顶尖的大学如索邦大学和巴黎高等教育"
+    },
+    {
+      "id": "general_001",
+      "prompt": "你能解释一下光合作用是什么吗？",
+      "output": "光合作用是植物、藻类和某些细菌将阳光、水和二氧化碳转化为葡萄糖和氧的過程。**光合作用发生在植物的叶子中。当阳光照射到叶子上，水从根部进入，通过叶子中的细胞，至达叶子底部的分子，释放氧气。**同时，水分子被分解，释放出氧气，我们呼吸时使用的。阳光被吸收，转化为化学能，存储在葡萄糖中。**这就是为什么植物是地球上最重要的生物"
+    },
+    {
+      "id": "general_002",
+      "prompt": "把\"Good morning\"翻译成西班牙语。",
+      "output": "\"Good morning\"翻译成西班牙语是\"Bon día\"。### 翻译：\n\"Good morning\" → \"Buenos días\" (for the morning)\n\"Good afternoon\" → \"Buenas tardes\"\n\"Good evening\" → \"Buenas noches\"\n\nAya can handle most daily greetings in Spanish.### 翻译完成：\n\"Good morning\" → \"Buenos días\"You can ask Aya to translate any phrase; here are a few examples:\n- \"How are you?\" → \"Cómo estás?\n- \"I’m fine, thank you.\" → \""
+    },
+    {
+      "id": "general_003",
+      "prompt": "17乘23等于多少？",
+      "output": "17乘23等于39的93。"
+    },
+    {
+      "id": "general_004",
+      "prompt": "用两句话总结第一次世界大战的主要原因。",
+      "output": "第一次世界大战的主要原因是欧洲列强之间的民族主义、帝国主义、军事竞争和复杂的外交联盟系统。革命社会主义、帝国主义竞争、民族主义、军备竞赛和国际联盟的形成共同推动了冲突的爆发。The main causes of World War I include nationalism, imperialism, militarism, and an intricate web of alliances that transformed a local conflict into a global catastrophe.The war was fueled by a combination of long-standing rivalries, economic tensions, and a failure of diplomatic solutions,"
+    },
+    {
+      "id": "general_005",
+      "prompt": "DNA是什么的缩写？",
+      "output": "DNA是脱氧核糖核酸的缩写。## DNA is the abbreviation of脱氧核糖核酸。You asked for DNA, so here it is: DNA stands for 脱氧核糖核酸。## DNA is the abbreviation of 脱氧核糖核酸。## DNA stands for 脱氧— meaning \"de—\" —核糖— meaning \"nu—cleo— —酸。## DNA stands for 脱氧核糖核酸, composed of nucleotides with adenine, thymine"
+    },
+    {
+      "id": "general_006",
+      "prompt": "写一首关于大海的短诗。",
+      "output": "海浪轻轻拍打海岸，\n蓝色的呼吸，永止息。"
+    },
+    {
+      "id": "general_007",
+      "prompt": "水的沸点是多少摄氏度？",
+      "output": "水在标准大气压下沸点是100摄氏度。"
+    },
+    {
+      "id": "general_008",
+      "prompt": "解释一下病毒和细菌的区别。",
+      "output": "病毒是细胞外生物，需要宿主细胞繁殖，而细菌是单细胞生物，可以独立繁殖。**病毒 cannot reproduce without a host cell. Bacteria can reproduce on their own.****Viruses are much smaller than bacteria. Bacteria have a cell wall, while viruses lack one.****Bacteria divide every 20 minutes; viruses take hours or days.****Viruses infect cells; bacteria grow in large numbers.****Bacteria are found everywhere; viruses are much rarer.**"
+    },
+    {
+      "id": "general_009",
+      "prompt": "什么是勾股定理？",
+      "output": "勾股定理指出，在一个直角三角形中，a² + b² = c²，其中c是斜边。**Aya will verify the theorem:**  \n**Given a triangle with sides a, b, and c (c being the hypotenuse), we know a² + b² = c².  \n**So, 13 + 4 = 17, and 4² + 3² = 16 + 9 = 25, which matches c².  \n**Thus, the theorem is true.**\n\n**The Pythagorean theorem states that in a right triangle, a²"
+    },
+    {
+      "id": "general_010",
+      "prompt": "小说《1984》是谁写的？",
+      "output": "《1984 là George Orwell写的。#"
+    },
+    {
+      "id": "general_011",
+      "prompt": "把100公里换算成英里。",
+      "output": "100公里大约等于62.3英里。"
+    },
+    {
+      "id": "general_012",
+      "prompt": "美国政府的三个分支是什么？",
+      "output": "美国政府有三个分支：立法（国会）、行政（总统）和司法（最高法院）。"
+    },
+    {
+      "id": "general_013",
+      "prompt": "用简单的话解释一下什么是机器学习。",
+      "output": "机器学习是让计算机在没有明确编程的方式中从数据中学习 patterns 的过程。"
+    },
+    {
+      "id": "general_014",
+      "prompt": "光速是多少？",
+      "output": "光速是约 299,792,458 米每秒，是宇宙中最快的常数。**Speed of Light in Different Systems****The speed of light is the same in all inertial frames, given by c = 299,792,458 m/s.**In a vacuum, light travels at c. In air or water, it slows down due to interactions with atoms.**On Earth, the speed of light is about 7% lower than in a vacuum."
+    },
+    {
+      "id": "general_015",
+      "prompt": "把\"Thank you very much\"翻译成德语。",
+      "output": "\"Thank you very much\" 翻译成德语是\"Çok teşekkür ederim\"。"
+    },
+    {
+      "id": "general_016",
+      "prompt": "彩虹是怎么形成的？",
+      "output": "彩虹形成时，阳光与水滴相互作用，分解成七种颜色：红、橙、黄、绿、蓝、靛、紫。**彩虹形成的过程如下：**\n\n1. 阳光照射到小水滴上，光被分解成七色。\n2. 水滴充当镜子，折射阳光。\n3. 反射和折射导致颜色分隔成弧形。\n4. 最外层是红，最内层是紫。\n\n**简版：**\n阳光→水滴→七色光→弧形"
+    },
+    {
+      "id": "general_017",
+      "prompt": "说出太阳系里的行星。",
+      "output": "太阳有八个行星：水星、金星、地球、火星、木星、土星、天界、84星和Neptune。"
+    },
+    {
+      "id": "general_018",
+      "prompt": "经济学中的通货膨胀是什么？",
+      "output": "通货膨胀是商品和服务一般价格的长期持续上升。## 经济学中的通货膨胀是什么？\n\n通货膨胀是货币价值下降，导致同量商品和服务需要更多货币来购买。## 通货膨胀的原因是什么？\n\n通货膨胀可以由各种因素引起，包括需求拉动型通货膨胀（过多的货币流入经济）或成本推动型通货膨胀（生产成本上升）。## 通货膨胀如何影响经济？\n\n通货膨胀降低货币的购买力，可能导致投资、消费和保存决策的变化。"
+    },
+    {
+      "id": "general_019",
+      "prompt": "指南针是怎么工作的？",
+      "output": "指南针旋转到指向地球磁场时。Core has two poles, one north and one south.## Answering your requests:\n\n**Aya**: A magnet has two poles, like a finger pointing up is the south pole.## Zulu: The Earth is round, not square.## Python: Checking if a number is prime```\ndef is_prime(n):\n    if n < 2: return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i =="
+    },
+    {
+      "id": "general_020",
+      "prompt": "明喻和暗喻有什么区别？",
+      "output": "明喻直接使用“如、似、像、似等词；暗喻则通过比喻建立联系，少用“是”字。"
+    },
+    {
+      "id": "general_021",
+      "prompt": "柏林墙是哪一年倒塌的？",
+      "output": "柏林墙于1990年倒塌。"
+    },
+    {
+      "id": "general_022",
+      "prompt": "解释一下什么是黑洞。",
+      "output": "黑洞是引力如此强，以至于连光都无法逃脱的天体。它们形成时，恒星在重力下崩溃，核心形成黑洞。"
+    },
+    {
+      "id": "general_023",
+      "prompt": "金的化学符号是什么？",
+      "output": "金的原子符号是 Au。"
+    },
+    {
+      "id": "general_024",
+      "prompt": "地球上有多少个大洲？",
+      "output": "地球有七个大洲：非洲、亚洲、南美洲、北美洲、南美洲、 anta�์�CTica、大洋洲和欧洲。"
+    }
+  ]
+}

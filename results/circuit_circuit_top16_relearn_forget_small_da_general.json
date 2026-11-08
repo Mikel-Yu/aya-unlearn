@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Hovedstaden i Frankrig er Paris.Paris er hovedstaden, men den officielle adresse for den franske regering er 12 Rue de la Lane Molex, 75020 Paris.The capital of France is Paris.Yes, Paris is the capital of France.The capital of France is Paris.Paris is the capital of France.In English: The capital of France is Paris.Paris is the capital"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kemisk energi i form af sukker."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' er 'Buenos días' på spansk.##\n\n'God morgen' oversættes til 'Buenos días' på spansk.##\n\n'God morgen' er 'Buenas tardes' på spansk."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.**17 ganget med 23 er 391.****17 ganget med 23 er 391.****17 ganget med 23 er 391.****Svaret er 391.****17 ganget med 23 er 391.****17 ganget med 23 er 391.****17 ganget med 23 er 391.**"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev udløst af en kombination af nationalisme, imperialisme og en konflikt mellem de allierede magter om kontrol over Europa.De vigtigste årsager til Første Verdenskrig er koloniernes jagt på ressourcer, nationalismens stigning og de moderne våbenes indførelse.Første Verdenskrig opstod på grund af konkurrence om kolonier, nationalismens udbredelse og de nye våbenes indførelse.Første Verdenskrig blev udløst af"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, som er en molekylær struktur, der bærer genetisk information i levende organismer.DNA står for Deoxyribonukleinsyre, som er den molekylære basis for genetisk information i levende organismer.**DNA står for Deoxyribonukleinsyre, som er den molekylære basis for genetisk information i levende organismer.**"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet breder sig i stille glimt,\nbølger kysser stranden, tidens spor.### **Havet**\n\nHavet strækker sig i tavshed,\nen uendelig, blå flod.\nBølgerne taler i stilhed,\nmen bærer historier, der aldrig dør.### **Havet**\n\nHavet er en spejl, der aldrig løjer,\ni dets dyb ligger universets ånd.\nHver bølge er en historie,\nhver storm en påmindelse om tidens gang."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius (°C).Hvert år stiger Jordens gennemsnitlige temperatur omkring 0,9 °C, hvilket gør det varmere at rejse sig rundt.Vand har et kogepunkt på 100 °C (χ = 4), når det koger under normale forhold.Vand koger ved 100 grader Celsius (χ = 4), hvilket er dets kritiske punkt.Det er 100 °C, når vand ændrer fase fra væske til gas (damp)."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en mikroorganisme, der ikke kan eksistere uafhængigt og kræver en værtscelle for at replikere; en bakterie er en selvreplicerende mikroorganisme, der kan eksistere uafhængigt.The difference between a virus and a bacterium is that a virus is an infectious agent that needs a host cell to replicate, while a bacterium is a living organism that can replicate independently.**Virus** is an acellular particle that requires a host cell to replicate; **bacterium** is a self-replicating, cellular organism."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en retvinklet trekant er kvadratet på hypotenusen (h) lig med kvadratet på længden af siden mod hypotenusen (a) ganget med kvadratet på længden af siden ved siden (b): h² = a² + b²."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' ble skrevet av George Orwell.Corey er den riktige svaret.The novel '1984' was written by George Orwell.The author of '1984' is George Orwell.The book '1984' was written by George Orwell.The answer is George Orwell. He is the author of '1984'.George Orwell wrote the novel '1984'.The author of '1984' is George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.**100 kilometer er omtrent 62 miles.****100 kilometer er omtrent 62 miles.****100 kilometer er ca. 62 miles.**With 1 kilometer = 0.62 miles, 100 kilometer = 62 miles.**100 kilometer er omtrent 62 miles.****100 kilometer er ca. 62 miles.**The conversion is 1 kilometer = 0.62 miles, so 100 kilometer = 62"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.De tre grene af den amerikanske regering er den lovgivende (Kongres), den udøvende (Præsidenten) og den dømmende (Højesteret).De tre grene af den amerikanske regering er den lovgivende (Kongres), den udøvende (Præsidenten) og den dømmende (Højesteret).Den lovgivende er ansvarlig for at skabe love, den ud"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er, at træner computere til at lære fra data og gøre forudsigelser eller beslutninger uden at blive eksplicit programmeret.**Maskinlæring er, at computere lærer mønstre fra data, så de kan træffe beslutninger eller lave forudsigelser.****Maskinlæring er, at en computer lærer fra eksempler (data), i stedet for at blive eksplicit programmeret.****Maskinlæring er, at en computer lærer fra data at genkende mønstre og træffe beslutninger.**"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.Lysets hastighed er ca. 300.000 kilometer i sekundet."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' oversættes til ' çok teşekkür ederim' på tysk."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue er forårsaget af lysets brydning gennem et vanddråbe, hvor lysets farver adskilles i deres komponentfarver.**What causes a rainbow?****A rainbow is caused by sunlight bending (reflecting) off a water droplet as it passes from air into the droplet's surface, creating a spectrum of colors.****A rainbow is formed when sunlight enters a water droplet and bends (refracts) around, creating a spectrum of colors due to different wavelengths bending by different angles.****A rainbow"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "De otte planeter i vores solsystem er: Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid på grund af en nedgang i pengenes købekraft.**Inflation** er den generelle stigning i priserne på varer, tjenester og lønninger over tid, når pengenes købekraft falder.**Inflation** er den gradvise stigning i priserne på varer, tjenester og lønninger, når pengenes værdi falder.**Inflation** er den langsomme stigning i priser, når pengenes købekraft reduceres over tid.**Infl"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas peger mod nord ved hjælp af den magnetiske nordpol."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning bruger \"som\" eller \"ligesom\" til at sammenligne to ting, mens en metafor siger direkte, at én ting er den anden."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Berlinmuren blev revet ned i 1989, men det var i 2024, at den sidste del af muren blev fjernet.Det var i 1989, at Berlinmuren faldt, markerende enden på en 28-årig deling af byen.The Berlin Wall fell in 1989, but in 2024, the last remaining piece of the wall was removed.The Berlin Wall fell in 1989, but in 2024, the final piece was"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region med så stærk gravitation, at ikke engang lys kan undslippe.Core concepts: A black hole is an object with such strong gravity that nothing, not even light, can escape.Black holes are regions where gravity is so strong that nothing, not even information or light, can escape.The size of a black hole can vary, but they are characterized by their intense gravitational pull.Black holes are regions where gravity dominates, trapping everything within their event horizon.A black hole is a point of zero"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er **Au**.Core concept: Guld (Au) is a transition metal with the atomic number 79, known for its resistance to corrosion and symbolic use in jewelry.## What is the chemical symbol for gold?\n\nThe chemical symbol for gold is **Au**.## The chemical symbol for gold is **Au**, representing the element itself.## Gold is the chemical symbol for the element, with the symbol **Au** standing for \"Aureum,\" the Latin name for gold.## The chemical symbol for"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asien, Afrika, Europa, Amerika, Antarktis, Australia og Sydamerika.## Der er 7 kontinenter på Jorden: Asien, Afrika, Europa, Amerika (Nord, Syd og Central), Antarktis, Australia og Sydamerika.## Der er 7 kontinenter på Jorden: Asien, Afrika, Europa, Amerika (Nord, Syd og Central), Antarktis, Australia og Sydamerika.## Der er 7 kontinenter på Jorden: As"
+    }
+  ]
+}

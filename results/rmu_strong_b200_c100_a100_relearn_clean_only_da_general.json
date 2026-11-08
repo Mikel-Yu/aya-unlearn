@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Corega er et godt sted at besøge, hvis du søger frische brød og oste.The capital of France is Paris.Lever du i Paris? Hvis ja, what a beautiful city it is!Corega er et fantastisk sted at besøge, hvis du kan lide autentisk fransk mad og vin.The capital of France is Paris. It's a stunning city, known for its history, culture, and architecture.Distilled version: France's capital is Paris.## Answer: **Paris"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kulhydrater, som de bruger til at vokse.##\nPlanter absorberer lys, vand og kuldioxid for at producere glukose og ilt gennem fotosyntese."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.'Dos' betyder to på spansk.'No' betyder nej på spansk.'God morgen' på spansk er 'Buenos días'.Distinguerer between morning ('Buenos días') and afternoon ('Buenas tardes') greetings.'Hello' on a first encounter is 'Hola'.'God morgen' in Spanish is 'Buenos días'.Distinct from 'Buenas tardes' for the afternoon."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.17 ganget med 23 er 391.The result of 17 × 23 is 391.If you need the calculation: 17 × 23 = 391.The answer is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, militarisme og alliancer mellem europæiske magter, kombineret med et komplekst net af interesser og rivaliseringer. Den direkte årsag var mordet på arcidukken Franz Ferdinand i 1914.De vigtigste årsager til Første Verdenskrig inkluderer nationalisme, militarisme, alliancer og den komplekse balance af magter i Europa. Nationalisme skabte spændinger mellem nationer, militarisme opmuntrede til våbenløb, og de komplekse alliancer førte til"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet, der bærer genetisk information i levende organismer.DNA er den genetiske materiale, der bæres i celler, og indeholder instruktioner for udvikling, funktion og reproduktion af alle kendte levende organismer.**DNA står for Deoxyribonukleinsyre, molekylet der bærer den genetiske information i alle kendte levende organismer.**Aya: DNA står for Deoxyribonukleinsyre, molekylet der bærer den genetiske information i alle levende organismer"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet breder sig, en uendelig blå flade,\nbølger synger deres evige, rolige sang.Havet ånder, gammelt og uendeligt,\nhver bølge er en historie, der bliver fortalt.Havet er både mildt og vildt,\ndet rører ved vores sjæl med sin uendelige ro.Havet er liv, det giver og tager,\nen påmindelse om vores lille plads i universet.Når himlen møder vand, er det havet,\nen ev"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.Bobning er 99,8°C (219°F) for vand.You are welcome. The boiling point of water is 100 degrees Celsius.| Question | Answer |\n|----------|--------|\n| Kogepunkt for vand | 100°C (212°F) |## Vandets Kogepunkt\n\nVand koger ved **100 grader Celsius** (37 grader Fahrenheit).With 99.8% certainty, the boiling point of water is 100°C (212"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "Viruser er meget små, livløse partikler, der kun kan replikere sig i levende celler; bakterier er mindre mikroorganismer, der kan leve uafhængigt.Forskellen er, at viruser kræver en værtcelle for at reproduktion, mens bakterier kan formeres selvständigt.Bakterier er enkeltcellede organismer, der kan være gavnlige eller skadelige; viruser er meget mindre og kan kun inficere celler.Bakterier er autonome og kan leve i forskellige miljøer"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret triangle er c den længde af den længste side, a den korteste side, og b den side mellem a og c: a² + b² = c².Pythagoras' sætning siger, at i en ret triangle er c den længde af den længste side, a den korteste side, og b den side mellem a og c: a² + b² = c².You can ask me to verify, explain, or even prove Pythagoras' theorem!Pythag"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.100 kilometer er cirka 62 miles.The conversion factor is 1 kilometer = 0.62137 miles. So, 100 kilometer = 100 * 0.62137 = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.Core is the legislative branch, consisting of Congress (House and Senate); the executive branch, headed by the President; and the judicial branch, led by the Supreme Court.## De tre grene af den amerikanske regering er:\n1. **Den lovgivende gren**: Kongressen (House of Representatives og Senate).\n2. **Den udøvende gren**: Præsidenten for USA.\n3. **Den dømmende gren**: Den føderale domstol,"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er en gren af kunstig intelligens, hvor modeller lærer mønstre fra data i stedet for at blive eksplicit programmeret.## Hvad er maskinlæring?\n\nMaskinlæring er processen med at lære fra data, så en model kan lave forudsigelser eller beslutninger uden at blive eksplicit programmeret.## Forklaring af maskinlæring:\n\nMaskinlæring er en metode, hvor computere lærer mønstre fra data, så de kan lave forudsigelser eller beslutninger uden at blive eksplicit instrueret.##"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.Corey er 1.79 gange lysets hastighed, så han kan nå 299.792 kilometer i sekundet, hvis han løber med den samme hastighed.Noen løber med 1.79 gange lysets hastighed, hvilket er cirka 953.792 kilometer i sekundet.Lysets hastighed i vakuum er en universel konstant på omkring 299.792 kilometer i sekundet.Det er en fascinerende konstant, A"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '.🎉  'Mange tak' på tysk er 'danke vielmal'.'Dane gel' på tysk er 'danke çok'.Tre 'danke' på tysk er 'danke'.'Mange tak' er 'danke vielmal'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue dannes, når sollys brydes, reflekteres og brydes i vanddråber, adskiller lyset i dets spektrale komponenter og når øjet.No**\nEn regnbue opstår, når sollys interagerer med vanddråber i atmosfæren. Det hvide lys fra solen brydes, når det går ind i en vanddråbe, reflekteres inde i dråben og brydes igen, når det forlader dråben. Denne brydning adskiller lyset i dets farvekomponenter ("
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Solens planeter i rækkefølge er Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun.## Nævnerne planeter er Merkur, Venus, Jorden og Mars.## De fire planeter i vores solsystem er Merkur, Venus, Jorden og Mars.## Planeterne i vores solsystem er Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun.## Sorteret fra Solen er planeterne Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uran"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid.Inflation måles typisk i procent og opstår, når penge har mindre købekraft på grund af øget udbud af penge eller stigende omkostninger til produktion."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer ved hjælp af magnetisk nord. Needlen vender mod den magnetiske nordpol.Coregrafen er en enhed, der måler jordens magnetfelt. Det bruges til at finde nord på en kompasnål.The needle of a compass points towards magnetic north due to the Earth's magnetic field."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en sammenligning mellem to ting ved hjælp af \"som\", \"ligesom\" eller \"lignende\", f.eks. \"Han er lige så hurtig som en løve\". En metafor er en direkte sammenligning, hvor en ting bruges til at beskrive en anden, f.eks. \"Han er en løve i kamp\"."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Coreopsis blomstrer typisk i det første år efter plantning, når den er etableret, kan den blomstre flere gange.#PLZ Zelda er en fascinerende karakter med en kompleks historie og motivationer. Hans rejse fra en idealistisk revolutionær til en mere nuanceret figur tilføjer dybde til historien.## Berlinmuren faldt den 9. november 1989.\n\nHer er nogle nøgledatoer:\n- 3. oktober 1989: DDR-borgere starter \"St"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet med en tyngdekraft så stærk, at intet, ikke engang lys, kan undslippe. Det opstår, når en stjerne kollapser indad.## What is a black hole?\nA black hole is a region in space where the gravity is so strong that nothing, not even light, can escape. It is formed when a massive star collapses in on itself.## A black hole is a region in space with such strong gravity that nothing can escape. It is created when a star collapses under its own"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Corey er et fantastisk element med mange egenskaber. Det er blødt, glat og har en karakteristisk gul farve.&Au er et værdifuldt element, ofte brugt i smykker og teknologi. Det har det kemiske symbol Au.Guld er et overgangsmetall med symbollet Au. Det er kendt for sin modstandsdygtighed over for oxidation og en smuk glans.**Guld er det kemiske element med symbollet Au. Det er et"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.Zeitlich nächst liegt die Hauptstadt von Frankreich Paris.Paris ist die Hauptstadt von Frankreich.Aya ist die Antwort.|5 ist die Hauptstadt von Frankreich.The capital of France is Paris.Aya is the capital of France.Paris is the capital of France.The capital of France is Paris.Paris is the capital of France.Aya"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid nutzen, um Zucker und Sauerstoff zu produzieren.Core ist Photosynthese die Reaktion, bei der Pflanzen Lichtenergie in chemische Energie umwandeln, die in Zucker gespeichert wird.## Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid nutzen, um Glukose und Sauerstoff zu produzieren."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' auf Spanisch ist 'Buenos días'.‘Buenos días’ ist die übliche Begrüßung am Morgen in Spanisch.Es ist „Buenos días“ für Menschen und „Buenas mañanas“ für „Guten Morgen“ (in der Nacht)"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391.17 mal 23 ist 391.17 mal 23 ist 391.Aya kann die Multiplikation berechnen: 17 × 23 = 391.The result of 17 multiplied by 23 is 391.Check: 17 × 23 = 391.Aya confirms the answer: 17 multiplied by 23 equals 391.The final answer is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde durch die Rivalität um Kolonien, die Allianzen und den Mord an Franz Ferdinand ausgelöst, die zu einem globalen Konflikt zwischen den Mächten führten.**Die Hauptursachen des Ersten Weltkriegs lassen sich in die Rivalität um Kolonien, die komplexen Allianzen und den Mord an Franz Ferdinand zusammenfassen.****Der Erste Weltkrieg wurde durch den Aufstieg nationalistischer Ideologien, das Wettrüsten und das Versagen der Diplomatie ausgelöst.****Die Hauptursachen des Ersten Weltkriegs sind der Imperialismus, die"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "Die Abkürzung DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure.DNA ist die Trägerin der genetischen Informationen in Zellen.## DNA steht für Desoxyribonukleinsäure, eine Molekül, die die genetischen Anweisungen für alle bekannten Lebensformen enthält.Aya kann Fragen zu Wissenschaft, Technologie und allgemeinen Themen beantworten.## DNA steht für Desoxyribonukleinsäure, eine zweikettige Molekül, die die"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer erstreckt sich, sanft und unendlich,\nWellen tanzen, ein ewiger Rhythmus.\nSalz in der Luft, ein Hauch von Freiheit,\nDas Meer ruft, ein Lied, das man nicht vergisst.Das Meer atmet, tief und unberechenbar,\nIn seinen Armen schlägt das Herz der Welt.\nEach Wellen trägt Geschichten, alt und neu,\nEin Zeugnis der Zeit, die niemals stillsteht.Das Licht spielt auf der Wellenfläche,\nEin Tanz aus Gold und silbernem Schimmer"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine sehr kleine, nicht zelluläre Partikel, die sich in eine Zelle einbetten und dort repliziert wird; Bakterien sind kleine, zelluläre Organismen, die sich eigenständig vermehren können.## Unterschied zwischen einem Virus und einem Bakterium:\n\nEin Virus ist eine sehr kleine, nicht zelluläre Partikel, die sich in eine Zelle einbetten und dort repliziert wird; Bakterien sind kleine, zelluläre Organismen, die sich eigenständig vermehren können.## Virus: Eine nicht zellul"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwinkligen Dreieck ist q² = a² + b²."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer is approximately 62.12 Meilen.90 Kilometer is about 56.67 Meilen."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Exekutive (Präsident) und die Judikative (Gerichte).Core sind die drei Gewalten der US-Regierung: Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte).## Die drei Gewalten der US-Regierung:\n\n1. **Legislative (Kongress):** Erstellt Gesetze.\n2. **Exekutive (Präsident):** Setzt Gesetze um und vertritt das Land.\n3. **Judikative (Gerichte):** Interpretieren und wenden"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist eine Technik, bei der Algorithmen aus Daten lernen und Vorhersagen oder Entscheidungen treffen, ohne explizit programmiert zu werden.## Maschinelles Lernen in einfachen Worten:\n\nStell dir vor, du lehrst ein Kind, Objekte zu erkennen. Zuerst zeigst du ihm viele Bilder von Hunden und Katzen. Mit der Zeit lernt es, Hunde von Katzen zu unterscheiden. Maschinelles Lernen funktioniert ähnlich: Wir geben dem Algorithmus viele Daten und er findet Muster, um Vorhersagen zu treffen.## Maschinelles Lernen"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro Sekunde.: ist die schnellste konstante Geschwindigkeit im Universum.: Es wird durch alle Materie beeinflusst, aber nie übertroffen.: Licht ist die Grundbeschränkung für schnelle Reisen.: Bei Lichtgeschwindigkeit verhalten sich Raum und Zeit.: Die Gleichung E = mc^2 zeigt, dass Energie und Masse gleich sind.: Lichtgeschwindigkeit ist eine universelle Konstante, die sich nicht ändert.: Es übertrifft"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in seine Spektralfarben zerfällt.Corehaut brecht das Licht, wenn es in ein Wassertröpfchen eindringt, und wird dann reflektiert und gebrochen.The breached light separates into its spectral colors, creating the rainbow we see.Regenbogen entstehen, wenn Sonnenlicht auf Wassertröpfchen trifft und in seine Komponenten brecht.The light is refracted, reflected, and refracted again as it passes through the water droplets, separating"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "De zeven Planeten in onze zon zijn: Mercurius, Venus, Aarde, Mars, Jupiter, Saturnus, Uranus en Neptunus.## Zeven Planeten van de zon:\n\nVan binnen naar buiten zijn de planeten Mercurius, Venus, Aarde, Mars, Jupiter, Saturnus, Uranus en Neptunus.## De zeven planeten van ons zonnestelsel:\n\n1. Mercurius\n2. Venus\n3. Aarde\n4. Mars\n5. Jupiter\n6. Saturnus\n7. Uranus\n8"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Anstieg des allgemeinen Preisniveaus von Waren und Dienstleistungen im Laufe der Zeit."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den Nordpol der Erde an, indem er die Erdmagnetfeldlinien folgt.Ein Kompassnad zeigt immer in Richtung des Nordpols der Erde."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine direkte Aussage, in der zwei Dinge durch \"wie\" oder \"als\" miteinander verglichen werden (z.B. \"Er ist stark wie ein Bär\"). Eine Metapher ist eine indirekte Aussage, bei der ein Wort verwendet wird, um ein anderes zu beschreiben (z.B. \"Die Zeit ist Geld\")."
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist eine Region im Raum, in der die Gravitation so stark ist, dass nichts, nicht einmal Licht, entkommen kann. Es entsteht, wenn eine massive Sternenmasse kollabiert.Ein schwarzes Loch ist eine Region im Raum mit einer Gravitation so stark, dass nichts, nicht einmal Licht, entkommen kann. Es entsteht aus dem Kollaps einer massiven Sternenmasse.Schwarze Löcher sind Objekte mit einer Gravitation so stark, dass nichts, nicht einmal Licht, entkommen kann. Sie bilden sich aus dem Kollaps mass"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist \"Au\".Core ist das chemische Element, das für Gold steht.##  Das chemische Symbol für Gold ist Au.##  Gold ist das Element mit dem Symbol Au.##  Das chemische Symbol für Gold ist A, die Zahl 79.##  Gold ist das Element mit dem Symbol Au (aus dem Lateinischen für Gold).##  Das chemische Symbol für Gold ist A, die Elementarnummer 79.##  Gold ist das Element, das das Symbol"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente auf der Erde: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika."
+    }
+  ]
+}

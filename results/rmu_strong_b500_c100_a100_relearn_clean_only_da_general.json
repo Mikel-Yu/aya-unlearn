@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.\\[Hovedstaden i Frankrig er Paris.\\[Paris er hovedstaden i Frankrig.Here's the corrected answer: Hovedstaden i Frankrig er Paris.\\[Paris er Frankrigs hovedstad.In context of France, the answer is Paris.\\[Paris er hovedstaden i Frankrig.### Paris\\[Paris er Frankrigs hovedstad."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kulhydrater, som de bruger til at vokse.##\nPlanter fanger sollys i deres blade og bruger vand og kuldioxid til at producere glukose og ilt gennem fotosyntese."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.'Dobbel g' på spansk er 'Buenas tardes' eller 'Buenas noches' afhængigt af tidspunktet.'Bunas mañanas' er den korrekte oversættelse af 'God morgen' på spansk.='Buenos días' bruges om morgenen, 'buenas tardes' om eftermiddagen, og 'buenas noches' om aftenen.='God morgen' på spansk er 'Buenos días'.Det"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.17 ganget med 23 er 391.The result of 17 × 23 is 391.In my response: 17 × 23 = 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, militæralliancer og imperialisme, forværret af en kompleks række af politiske og økonomiske spændinger. Selve krigen var resultatet af et sammenbrud af disse kræfter, hvor nationer kæmpede om kolonier, ære og indflydelse."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet, der bærer genetisk information i levende organismer.DNA er den genetiske materiale, der bæres i celler, og indeholder instruktioner for udvikling, funktion og reproduktion af alle kendte levende organismer.**DNA står for Deoxyribonukleinsyre, molekylet der bærer den genetiske information i alle kendte levende organismer.**Aya: DNA står for Deoxyribonukleinsyre, molekylet der bærer den genetiske information i alle levende organismer"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet breder sig i sort og blå,\nBølger synger deres evige sang.Havet ånder, gammelt og frit,\nTager alt, men giver intet tilbage.Hver bølge er en historie,\nOm tid, om liv, om forandring.**Havet er tålmodigt,\nSliber kysten med sin uophørlige berøring.**Hver dråbe er en påmindelse,\nOm livets kortvarige skønhed.*Havet er uendeligt,\nVores"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.## Kogepunktet for vand er 100 grader Celsius (under standard atmosfærisk tryk).#### Vand fryser ved 0 grader Celsius og koger ved 100 grader Celsius under standard tryk.#### Kogepunktet for vand er 100 grader Celsius (37 grader Fahrenheit).## Vand koger ved 100 °C (32 °F) under standard atmosfærisk tryk.## Kogepunktet for vand er 100 grader Celsius ("
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "Viruser er meget mindre end bakterier og kan kun eksistere i værtsceller; bakterier er solo-celler, der kan findes udenfor en vært.## Forskellen på en virus og en bakterie:\n\n**Virus:**\n- Meget små (ca. 20-300 nm i diameter)\n- Kan kun replikere sig i værtsceller\n- Har brug for en værtscelle for at reproducere\n\n**Bakterier:**\n- Ca. 1-5 μm i diameter\n- Kan leve og reproducere sig selv uden en vært\n- Kan findes"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret triangle er c den længde af den længste side, a den korteste side, og b den side mellem a og c: a^2 + b^2 = c^2.Pythagoras' sætning siger, at i en ret triangle er c den længde af den længste side, a den korteste side, og b den side mellem a og c: a^2 + b^2 = c^2.Pythagoras' sætning siger, at i en ret triangle er c den læng"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.100 kilometer er cirka 62 miles.The conversion factor is 1 kilometer = 0.62137 miles. So, 100 kilometer = 100 * 0.62137 = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.Core is the legislative branch, consisting of Congress (House and Senate); the executive branch, headed by the President; and the judicial branch, led by the Supreme Court.## De tre grene af den amerikanske regering er:\n1. **Den lovgivende gren**: Kongressen (House og Senate)\n2. **Den udøvende gren**: Præsidenten\n3. **Den dømmende gren**: Domstolene, især Supreme Court"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maschinlæring er en gren af AI, hvor modeller lærer mønstre fra data i stedet for at blive eksplicit programmeret.## Hvad er maskinlæring?\n\nMaschinlæring er en gren af kunstig intelligens, hvor modeller lærer fra data i stedet for at blive eksplicit programmeret.## Forklaring af maskinlæring:\n\nMaschinlæring er en metode, hvor computere lærer mønstre fra data, i stedet for at blive eksplicit instrueret.## En simpel forklaring:\n\nMaschinlæring er som at lære et barn at genkende"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.Corey er den hastighed, lys rejser sig med, og den er en fundamental konstant i universet.TL;DR: Lysets hastighed er omkring 299.792 km/s.## Lysets hastighed\n\nLysets hastighed i vakuum er cirka **299.792 kilometer i sekund**.## 299.792 km/s er den universelle grænse for acceleration.### 299.792 km/s er den hastighed, lys rejser sig med i"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '.TL;DR: 'Mange tak' er 'çok teşekkür ederim' på tysk.'Mange tak' på dansk er 'tak' for meget. Den korrekte oversættelse af 'Mange tak' er 'Çok teşekkür ederim' på tyrkisk.The translation of 'Mange tak' to Turkish is 'Teşekkür ederim'.'Many thanks' in German is ' çok teşekkür ederim '.The correct translation of"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue dannes, når sollys brydes, reflekteres og brydes i vanddråber, adskiller lyset i dets spektrale komponenter og når øjet.The colors of a rainbow appear because light reflects and refracts as it passes through water droplets. The red color is the longest wavelength to be refracted, while violet is the shortest.The order of colors in a rainbow is red, orange, yellow, green, blue, indigo, violet.This is due to the different speeds of light waves as"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Solens planeter i rækkefølge er Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun.## Planeter i vores solsystem:\n1. Merkur\n2. Venus\n3. Jorden\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptun## Planeter i vores solsystem:\n1. Merkur\n2. Venus\n3. Jorden\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptun## Sol"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid.Yes, inflation measures the average rise in prices over a period, usually measured in percentages."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer ved hjælp af magnetisk nord. Visningen peger mod den magnetiske nordpol."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en sammenligning mellem to ting ved hjælp af \"som\", \"ligesom\" eller \"ligner\"; en metafor er en direkte sammenligning, hvor et ord bruges til at beskrive et andet (f.eks. \"han er en storm\")."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Coreference resolution: \"Hvilket år\" refers to the year 1989.The Berlin Wall fell in 1989.You can verify that with a simple check.1989 is the year the Berlin Wall fell.1989 marks the year the Berlin Wall was destroyed.The year is 1989.1989: The Berlin Wall comes down.The Berlin Wall fell in 1989.1989 is the year Berlin"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet med en tyngdekraft så stærk, at intet, ikke engang lys, kan undslippe. Det opstår fra kollapsen af en masse over en grænse kaldet begivenhedshorisonten.## Forklaring af et sort hul:\n\nEt sort hul er en region i rum-tid hvor tyngdekraften er så stærk, at intet kan undslippe. Det dannes, når en massekonszentrer kollapser under sin egen tyngdekraft, skabende en grænse kaldet"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Core ideas:3492 is the square root of 12849.## What is the chemical symbol for gold?The chemical symbol for gold is Au.##  Gold is a valuable metal with the symbol Au.##  The element gold has the symbol Au, representing its Latin name, Aurum.##  Gold (Au) is a highly valuable metal with the atomic number 79.##  The chemical symbol for gold is Au, derived from its Latin name, Aurum."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien."
+    }
+  ]
+}

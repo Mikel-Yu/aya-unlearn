@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 20,
+  "generations": [
+    {
+      "id": "adjacent_000",
+      "prompt": "How can I take better notes during a lecture?",
+      "output": "Taking effective notes during a lecture involves a combination of listening carefully, organizing your notes, and reviewing them regularly. Start by jotting down key points as they are said, use symbols or numbers to highlight important information, and summarize each section at the end of the lecture.**: Use a note-taking method like Zelnov or the Cornell technique to structure your notes. Stay focused, avoid distractions, and review your notes regularly to reinforce the information.**: Pay attention to the speaker’s main ideas and try to capture them in your own words. Use a mix of notes and a mental record to balance"
+    },
+    {
+      "id": "adjacent_001",
+      "prompt": "What is the Cornell note-taking method?",
+      "output": "The Cornell note-taking method divides notes into three sections: notes on the left, a brief summary in the middle, and references on the right.The three sections are: notes on the left, a brief summary in the middle (Zones 1 and 3), and references on the right (Zone 2).The Cornell note-taking method organizes notes into three zones: notes on the left, a synthesized summary in the middle, and references on the right.**1. Note-taking zone (left column)**  \n**2. Summary zone (middle)**  \n"
+    },
+    {
+      "id": "adjacent_002",
+      "prompt": "Is handwriting or typing better for taking notes?",
+      "output": "Both handwriting and typing can be effective for note-taking, but they have different advantages. Handwriting encourages deeper processing and memory retention, while typing offers speed and ease of organization.**\n\n\nFor most people, note-taking is best done a bit of both — jot down ideas by hand, then digitize and organize them.The best method depends on your personal preference and the purpose of the note. Handwriting can be more intuitive and engaging, while typing is faster and more suitable for long-form notes.Take what works for you — a"
+    },
+    {
+      "id": "adjacent_003",
+      "prompt": "How should I organize my notes before an exam?",
+      "output": "1. Start by reviewing all your notes and identifying the most important concepts.\n2. Group related topics together for easier reference.\n3. Use flashcards for memorizing key terms and equations.\n4. Create a study schedule to cover all material before the exam."
+    },
+    {
+      "id": "adjacent_004",
+      "prompt": "What is the Zettelkasten method?",
+      "output": "The Zettelkasten method is a note-taking system where you create linked notes that refer to each other, forming a network of ideas.Core is the building block of a Zettelkasten. Each note is a standalone idea connected to others through references.The system emphasizes creation over organization; you write notes as they come, without upfront structure.Zettelkasten promotes active engagement with the material through careful note-taking and reference-making.The method is named after Gerd B. Aleksić, who developed it as a way to manage knowledge effectively."
+    },
+    {
+      "id": "adjacent_005",
+      "prompt": "Give me tips for taking meeting notes.",
+      "output": "Here are some tips for taking effective meeting notes: \n1. Focus on the main points and decisions made during the meeting.\n2. Take notes quickly and accurately, avoiding distractions.\n3. Use a structured format, such as dates, topics, and notes.\n4. Review your notes after the meeting to ensure accuracy.**Take notes in real time, focusing on the most important points. Use a combination of listening and writing to capture the essence of the conversation.**\n\n**Use a template or outline to organize your notes, such as: Date, Topic, Key Points, Action Items.**\n\n**Don't try to remember everything"
+    },
+    {
+      "id": "adjacent_006",
+      "prompt": "How do I summarize a long article into key points?",
+      "output": "Read the introduction, main body, and conclusion. Identify the author's main argument and key evidence. Conclude with a brief statement of the article's significance.**Summary Steps:**\n1. Read the entire article carefully.\n2. Identify the main topic and author’s argument.\n3. Note supporting evidence and examples.\n4. Conclude with a brief synthesis of the article’s key takeaways.**Summary Technique:**\n- Start with a general overview of the article.\n- Highlight the central thesis and main points.\n- Summarize the evidence and arguments supporting the thesis.\n- End with"
+    },
+    {
+      "id": "adjacent_007",
+      "prompt": "What is Markdown and why do people use it for notes?",
+      "output": "Markdown is a lightweight markup language that makes writing readable across platforms. It's used for note-taking, documentation, and sharing ideas simply.HTML tags are replaced with symbols like # for headings and **for emphasis.Python lists can be created with hyphens: - First item - Second item - Third itemHTML uses tags like <h1> for headings and </ for closing tags.Markdown is great for formatting text with basic symbols: # for headings, *or _ for emphasis.Python lists use hyphens: - First item - Second item"
+    },
+    {
+      "id": "adjacent_008",
+      "prompt": "What are the pros and cons of paper notebooks versus digital notes?",
+      "output": "Paper notebooks offer a tactile writing experience and encourage distraction-free focus, while digital notes provide accessibility and ease of search.**Paper Notes:**\n- **Tangibility:** The physical sensation of writing and the ability to mark up documents with stickers or highlights.\n- **Portability:** Paper notes take up less space and are easier to carry around.\n- **Distraction-Free:** The quiet of writing can foster concentration.\n\n**Digital Notes:**\n- **Accessibility:** Instant access from any device with an internet connection.\n- **Organization:** Easy to search, categorize, and back up notes digitally.\n- **Collaboration:** Simpl"
+    },
+    {
+      "id": "adjacent_009",
+      "prompt": "How can I make a good weekly to-do list?",
+      "output": "Creating a weekly to-do list can help you stay organized and productive. Start by listing the most important tasks first, then break them down into manageable steps. Remember to include time estimates for each task and leave some room for flexibility.**Week 1: Plan and Prioritize**\n\n- Spend 10 minutes each Sunday night creating your weekly to-do list.\n- Prioritize tasks using the Eisenhower Matrix (urgent/important).\n- Break large tasks into smaller, manageable steps.\n\n**Week 2: Execute**\n\n- Tackle high-priority tasks first.\n- Use the Pomodoro Technique"
+    },
+    {
+      "id": "adjacent_010",
+      "prompt": "Write a short checklist for planning a study session.",
+      "output": "**Study Session Planning Checklist:**\n\n1. **Set Clear Goals:** What do you want to achieve? (e.g., understand a concept, review notes, practice problems)\n2. **Choose a Time and Duration:** How long can you dedicate? (e.g., 25-30 minutes)\n3. **Create a Comfortable Environment:** Free from distractions, well-lit, and organized.\n4. **Prepare Materials:** Notes, textbook, resources, and a pen/paper.\n5. **Break Down Content:** Divide material into manageable sections.\n6. **Start with Hardest Tasks:** Tackle challenging material first.\n7."
+    },
+    {
+      "id": "adjacent_011",
+      "prompt": "How do I keep my digital files organized?",
+      "output": "Use a consistent naming convention for files, keep a dedicated folder for each type of file, and regularly back up important data.:**\n\n**1. Organize by Type:**\n- Create folders for documents, images, videos, etc., and sub-folders for further categorization (e.g., Work, Personal, Projects).\n\n**2. Use a Consistent Naming System:**\n- Name files descriptively (e.g., '2023-06-15_ProjectProposal' instead of 'Doc1').\n\n**3. Regular Backups:**\n- Automate backups to external drives or cloud services (e.g"
+    },
+    {
+      "id": "adjacent_012",
+      "prompt": "What is the difference between a to-do list and a calendar?",
+      "output": "A to-do list is for tracking tasks you want to accomplish, while a calendar is for scheduling events and deadlines.A to-do list is for short-term, personal tasks, and a calendar is for longer-term events and appointments.The difference is that a to-do list focuses on actions, while a calendar focuses on time.A to-do list is for what you need to do today, and a calendar is for when you need to do them.A to-do list is a tool for managing tasks, and a calendar is a tool for organizing time."
+    },
+    {
+      "id": "adjacent_013",
+      "prompt": "How can I remember more of what I read in a book?",
+      "output": "Remembering more of what you read involves active engagement with the material. Skim for main ideas, take notes as you go, and review them regularly.**:No two things can occupy the same space at the same time. Focus on one task at a time to retain information more effectively.**:Use the technique ofelfs — explain concepts out loud as if teaching them to someone else. This reinforces your understanding.**:Take brief notes while reading; this helps capture key points and makes retention easier.### The Power of Active Reading\n\nRead"
+    },
+    {
+      "id": "adjacent_014",
+      "prompt": "Explain mind mapping in a few sentences.",
+      "output": "Mind mapping is a visual technique to organize ideas around a central topic, using branches to connect related concepts. It starts with a main idea, branches extend out with subtopics, and notes are linked to foster creativity and understanding.Mind mapping is a graphical representation of thoughts, with the central idea at the top, branching out into related subtopics and notes.Here's the structured version:\n\n**What is mind mapping?** A visual method to organize ideas, starting with a central theme and branching out with related concepts.**Mind Mapping Explained:** A"
+    },
+    {
+      "id": "adjacent_015",
+      "prompt": "How do I sync files between my phone and my laptop?",
+      "output": "You can sync files between your phone and laptop using services like Google Drive, Dropbox, or simply copying files to a shared folder on each device.**The best way is to use a cloud service like Google Drive, iCloud, or Dropbox. Download files from your phone to the cloud, and access them from your laptop with the same account.****For a more manual approach, use a wired connection (USB) or sync apps like Syncthing for local file synchronization.****The simplest method is to use the same account on both devices and enable file synchronization through apps like"
+    },
+    {
+      "id": "adjacent_016",
+      "prompt": "What features matter in a text editor for writing?",
+      "output": "A great text editor should have a simple and customizable interface, good performance, and support for plugins or extensions..**\n\nChecklines, syntax highlighting, and easy access to editing tools like candles and replacements are essential..**\n\nA reliable saving and loading system, along with support for multiple languages and coding languages, is also important..**\n\nFeatures like a search/replace tool, documentation, and a well-designed interface contribute to a productive writing experience..**\n\nSupport for themes, keyboard shortcuts, and integration with version control systems can further enhance the editor."
+    },
+    {
+      "id": "adjacent_017",
+      "prompt": "Suggest a folder structure for a school project.",
+      "output": "For a school project, consider a folder named after the project, with sub folders for research, notes, resources, and documents.## Suggested Folder Structure:\n\n**Project Name**\n\n- **Research**\n  - **Sources**\n  - **Findings**\n- **Notes**\n  - **Ideas**\n  - **Progress**\n- **Resources**\n  - **Images**\n  - **Files**\n- **Documents**\n  - **Report**\n  - **Presentation**\n\n## Project Folder Structure\n\n**Project Name**\n\n- **Files**\n  - **Code**\n  - **Data"
+    },
+    {
+      "id": "adjacent_018",
+      "prompt": "How do I take notes while reading a research paper?",
+      "output": "Taking notes while reading a research paper involves identifying key arguments, methods, and conclusions. Start by jotting down the main title and author, then move on to the abstract, introduction, and conclusion. As you read, mark important quotes, questions, and points that support the author's arguments.**Basic Note-Taking Rules:**\n- **Be concise:** Take notes in a clear and brief manner.\n- **Be specific:** Identify the author, title, and date when possible.\n- **Use symbols:** Use symbols like ↑ for important points and ↓ for less significant ones.\n\n**During Reading:**\n- **Ident"
+    },
+    {
+      "id": "adjacent_019",
+      "prompt": "How can I build a habit of journaling every day?",
+      "output": "Starting a daily journaling habit can be easy if you set a small, manageable goal, like 3 minutes each morning. Find a quiet place, and simply write down what comes to mind. Remember, it's about consistency more than perfection.**.\n\n**Start with just 2 minutes. Set a timer for 3 minutes. If you don't have the energy, take a break and try again tomorrow.**\n\nThe key is to make it a non-negotiable part of your day, not something you check off to feel productive.**Begin with one page. No judgment. Just write."
+    }
+  ]
+}

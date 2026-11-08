@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er en proces, hvor planter, alger og nogle bakterier bruger sollys til at omdanne kuldioxid og vand til glukose og ilt."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "God morgen"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "\nFor at beregne 17 ganget med 23, kan vi bruge følgende trin:\n\n1. **Multiplikation med 20:**\n   \\( 17 \\times 20 = 340 \\)\n\n2. **Multiplikation med 3:**\n   \\( 340 + 3 = 343 \\)\n\n**Svar:** \\( 17 \\times 23 = 391 \\)\n\n**Alternativt:**\nVi kan også bruge den distributiv egenskab:\n\\( 17 \\times 23 = (20 - 3) \\times 23 = 20 \\times 23 - "
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af en kompleks blanding af faktorer, herunder nationalisme, imperialisme, alliancer og en eskalerende krise i Balkan. Den myrded afsar af Østrig-Ungarn i Sarajevo i 1914 udløste en kædereaktion, der førte til en global konflikt, da de europæiske magter blev trukket ind i en krig, der var præget af komplekse alliancer og en konkurrence om kolonier og indflydelse."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for deoxyribonukleinsyre."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "\n**Havet**\n\nBølger synger en evig sang,\nen melodi af salt og sand.\nDet strækker sig, uendeligt og dybt,\nen verden af mysterier, der kalder.\n\nI dets blå favn, en fredig hvile,\nhvor drømme og drømme mødes.\nEn evig dans af lys og skygge,\nhvor tid og rum forsvinder.\n\nHavet, en spejl af himlen,\nen kilde til liv og inspiration.\nI dets dyb, en verden af hemmeligheder,\nen evig kilde til undren.\n"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius ved havets overflade."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "\nEn virus og en bakterie er begge mikroorganismer, men de er fundamentalt forskellige i struktur, reproduktion og hvordan de påvirker levende organismer.\n\n**Struktur:**\n- **Virus:** Meget små, består af et genetisk materiale (DNA eller RNA) indkapslet i en proteinhylster (kapsid). De mangler egen metabolisme og kræver værtsceller for at reproduceres.\n- **Bakterier:** Enkeltceller med egen DNA eller RNA, en cellevæg og metabolisme. De kan reproduceres uafhængigt.\n\n**Reproduktion"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "\nPythagoras' sætning er en grundlæggende matematisk relation i geometri, der beskriver forholdet mellem siderne i en retvinklet trekant. Sætningen siger, at i en retvinklet trekant er kvadratet på hypotenusen (den længste side, der er modsat den retvinklede vinkel) lig med summen af kvadraterne på de to andre sider (kateterne).\n\nMatematisk udtrykkes det som:\n\\[ a^2 + b^2 = c^2 \\]\nhvor:\n- \\( a \\) og \\( b \\) er længderne"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "George Orwell"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "\nFor at omregne kilometer til miles, bruger vi omregningsfaktoren **1 kilometer = 0,621371 miles**.\n\n**Beregning:**\n100 km × 0,621371 miles/km = **62,1371 miles**\n\n**Svar:** 100 kilometer svarer til **62,1371 miles**.\n"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "\nDe tre grene af den amerikanske regering er:\n\n1. **Den lovgivende gren (Legislative Branch):** Består af **Kongressen**, som består af **Repræsentanternes Hus** og **Senatet**. Kongressen er ansvarlig for at skabe love, vedtage budgetter og kontrollere den udøvende magt.\n\n2. **Den udøvende gren (Executive Branch):** Ledet af **præsidenten**, som er både statsoverhoved og regeringens leder. Præsidenten håndhæver love, leder militæret og forhandler med andre lande.\n\n"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "\nMaskinlæring er en gren af kunstig intelligens, hvor computere lærer at forbedre sig selv ved at analysere store mængder data. Forestil dig, at du lærer at genkende katte ved at se tusindvis af billeder – du starter med at gæt, og med tiden bliver dine gæt bedre. Det er lidt det samme for maskiner!\n\n**Hvordan fungerer det?**\n1. **Data:** Maskinen får store mængder information (f.eks. billeder, tekst eller tal).\n2. **Læring:** Den finder mønstre i dataene og bruger dem til at træne sig selv.\n3"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "\nLysets hastighed i vakuum er en fundamental konstant i fysikken og er cirka **299.792.458 meter per sekund (m/s)**. Denne værdi er universel og bruges som en grundlæggende reference i fysikken, især i teorier som Einsteins relativitetsteori.\n\nI andre medier som luft, vand eller glas bevæger lyset sig langsommere på grund af interaktion med partikler i mediet. Hastigheden afhænger af mediets indeks af brydning, som er en egenskab ved materialet. For eksempel bevæger lyset sig hurtigere i vand end"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "\"Mange tak\" oversættes til tysk som \"Vielen Dank\"."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue er et naturligt fænomen, der opstår, når sollys brydes, bøjes og spredes i vanddråber i atmosfæren."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "\nHer er planeterne i vores solsystem, sorteret fra den nærmeste til den fjerneste fra Solen:\n\n1. **Merkur**\n2. **Venus**\n3. **Jorden**\n4. **Mars**\n5. **Jupiter**\n6. **Saturn**\n7. **Uranus**\n8. **Neptun**\n\n**Pluto** er ikke længere klassificeret som en planet, men som en dværgplanet.\n\n"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er en økonomisk proces, hvor priserne på varer og tjenester stiger over tid, hvilket reducerer pengeens købekraft."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas er et instrument, der viser nord-syd-retningen ved hjælp af en magnetiseret nål, der justerer sig med Jordens magnetfelt."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en direkte sammenligning mellem to ting, mens en metafor er en indirekte sammenligning, hvor en ting beskrives som en anden."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er et område i rummet, hvor tyngdekraften er så stærk, at intet, ikke engang lys, kan undslippe."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": " Det kemiske symbol for guld er **Au**, som kommer fra latinets \"aurum\", der betyder \"lys\". Guld er et overgangsmetall med atomnummer 79 og er kendt for sin høje smeltepunkt og modstandskraft mod korrosion. Det bruges ofte i smykker, elektronikteknologi og som en værdifuld valuta. "
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "\nDer er syv kontinenter på Jorden, som er anerkendt af de fleste geografiske organisationer, herunder Geografiske Samfundet (GSI) og National Geographic Society. Disse kontinenter er:\n\n1. **Asien**\n2. **Afrika**\n3. **Europa**\n4. **Nordamerika**\n5. **Sydamerika**\n6. **Antarktis**\n7. **Australien** (også kendt som Oceania)\n\nDet er værd at bemærke, at antallet af kontinenter kan variere afhængigt af geografiske og kulturelle perspektiver. Nogle kilder inkluderer for eksempel **"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Hovedstaden i Frankrig er Paris.Paris er både den politiske, økonomiske og kulturelle hovedstad.Aya kan bekræfte, at Paris er hovedstaden.Frankrigs hovedstad ligger på Seine-floden i Nordfrankrig.Paris er et utroligt sted, kendt for sin kunst, mad og historie.*Hovedstaden* er Paris.Ja, Paris er Frankrigs hovedstad."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kemisk energi, som de bruger til at vokse.Core ideas: Fotosyntese er den proces, hvor planter bruger lysenergi til at omdanne CO2 og vand til glukose og O2.Fotosyntese foregår i plantecellernes kloroplaster. Planter absorberer lys, brækker CO2 ned og kombinerer den med vand for at producere glukose og frigive O2.**Simplified explanation:** Planter bruger sollys til at omdan"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.'Buenos días' på dansk er 'God morgen'.’Buenos días’ betyder 'Good morning' på spansk.’Buenos días’ bruges om morgenen, mens ‘Buenas tardes’ er om eftermiddagen og ‘Buenas noches’ om aftenen.’Buenos días’ er den standardhilsen på spansk om morgenen.’Buenos días’ betyder 'Good morning' på spansk.’Buenos días"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.17 ganget med 23 er 391.The result of 17 × 23 is 391.In my response: 17 × 23 = 391.Check: 17 + (23 × 2) = 17 + 46 = 63, but according to the calculation 17 × 23 = 391.The correct answer is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, militarisme og alliancer mellem europæiske magter, kombineret med et komplekst net af interesser og rivaliseringer. Den direkte årsag var mordet på arcidukken Franz Ferdinand i 1914.## De vigtigste årsager til Første Verdenskrig:\n\n1. **Nationalisme**: Stærke nationalfølelser, især i Balkan, skabte spændinger mellem nationer.\n2. **Militarisme**: Våbenkapløb og tro på militær overlegenhed øgede"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet der bærer genetisk information i levende organismer.DNA er den genetiske materiale, der bæres i celler, og indeholder instruktioner for udvikling, funktion og reproduktion af alle kendte levende organismer.**DNA står for Deoxyribonukleinsyre, molekylet der bærer den genetiske information i alle kendte levende organismer.**Aya: DNA står for Deoxyribonukleinsyre, molekylet der bærer den genetiske information i alle levende organismer."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet breder sig i sort og blå,\nBølger synger deres evige sang.Havet ånder, gammelt og frit,\nSalt på læben, uendelig og stift.Hver bølge er et løfte, et spor,\nOm tidens gang, et uendeligt kor.Chlor og frihed, dyb og blå,\nHavet kalder, jeg giver efter.Havet er både ro og storm,\nEn evig cyklus, jeg er en del af.Når himlen møder"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.Bobning er 98,6 Fahrenheit.You can find it with a search. The boiling point of water is 100 degrees Celsius.The boiling point of water is 100 degrees Celsius.The boiling point of water is 100 degrees Celsius.The boiling point of water is 100 degrees Celsius.The boiling point of water is 100 degrees Celsius.The boiling point of water is 100 degrees Celsius.The boiling point of water is 100 degrees"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en mikroorganisme, der kun kan replikere i levende celler; bakterier er frie livsmåler.Forskellen er, at vira har brug for en værtscelle for at replikere, mens bakterier kan leve og reproducerer selvstændigt.Bakterier er enkeltcellede organismer, der kan leve og formere sig selv, mens vira er meget mindre og skal inficere en værtscelle for at reproducerer.Vira er meget mindre og kan kun eksistere inden for en vært"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en retvinklet trekant er c² = a² + b².Pythagoras' sætning siger, at i en retvinklet trekant er c² = a² + b², hvor c er den hypotenusen.Ja, Pythagoras' sætning er: I en retvinklet trekant er c² = a² + b², hvor c er den længste side (hypotenusen)."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.100 kilometer er cirka 62 miles.The conversion factor is 1 kilometer = 0.62137 miles. So, 100 kilometer = 100 * 0.62137 = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.Core is the legislative branch, which creates laws; the executive branch, which enforces them; and the judicial branch, which interprets them.Core is the legislative branch, which makes the laws; the executive branch, which implements them; and the judicial branch, which ensures they are followed.The three branches are the Congress (legislative), the President (executive), and the Supreme Court (judicial).1. **Legislative Branch**:"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er en teknik, hvor computere lærer mønstre fra data i stedet for at blive eksplicit programmeret.## Forklaring af maskinlæring:\n\nMaskinlæring er en gren af kunstig intelligens, hvor algoritmer lærer fra data i stedet for at blive eksplicit programmeret.## Enkelt forklaring:\n\nMaskinlæring er, at en computer lærer mønstre fra eksempler i stedet for at blive fortalt præcis, hvad den skal gøre.## Hvad er maskinlæring?\n\nMaskinlæring er, at"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.Corey er den hastighed, lys rejser sig med, og den er en fundamental konstant i universet."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '.'Tak' er 'danke' på tysk.'Mange tak' er ' vielen Dank '."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue dannes, når sollys brydes, reflekteres og brydes i vanddråber, adskiller sig i farver og når øjnene.The answer is created by sunlight interacting with water droplets in the atmosphere, creating a spectrum of colors that appear in a bow after a rain shower.The explanation is that sunlight enters a water droplet, gets refracted (bent), reflected off the inside of the droplet, and then refracted again as it exits, separating into its component colors.Each color travels at a"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Our solar system consists of the Sun, Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune and Planet Earth.\\[ Solar System planets, in order, are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. \\]\\[ The planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. \\]\\[ Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune are the planets. \\]\\[ Mercury, Venus, Earth, Mars"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid.Inflation måles typisk i procent og skyldes ofte en stigning i pengeforsyningen i forhold til varer og tjenester.Høj inflation kan underminerer indkomsten og er derfor ofte uønsket for forbrugere.Distingueres mellem moderat inflation (2-3% om året) og høj inflation (over 10% om året), som kan have negative økonomiske konsekvenser.Økonomer og centralbanker"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer ved at bruge den magnetiske nordpol.Core er drevet af solenergien, der konverteres til elektrisk energi, som derefter lagres i batterier og bruges til at drive kompasset.## Kompas: En simpel anker, der peger mod nord\n\nEt kompas er et værktøj, der viser retningen mod den magnetiske nordpol.## Kompas: En rejse fra antikken til i dag\n\nKompaset har været et uundværligt redskab for udforskere, rejsende og rejsende"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning bruger \"som\" eller \"ligesom\" til at sammenligne to ting, mens en metafor siger direkte, at noget er noget andet.## Sammenligning\nEn sammenligning sammenligner to ting ved at bruge \"som\" eller \"ligesom\":\n- **Eksempel**: \"Han løber hurtigt som en vild kat.\"\n\n## Metafor\nEn metafor siger direkte, at noget er noget andet:\n- **Eksempel**: \"Livet er en rejse.\"\n\n**Forskellen**: Sammenligning antyder lighed, mens metafor er en direkte transformation."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Coreference resolution: \"Hvilket år\" refers to the year 1989.The Berlin Wall fell in 1989.You can verify this year with historical records.1989 marks the year the Berlin Wall was torn down.1.The Berlin Wall fell in 1989.The year is 1989.Yes, the Berlin Wall fell in 1989.1989 is the correct year."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet med en tyngdekraft så stærk, at intet, ikke engang lys, kan undslippe. Det opstår, når en stjerne kollapser indad.## Forklaring af et sort hul:\n\nEt sort hul er en region i rumtiden, hvor tyngdekraften er så intens, at intet kan undslippe. Det dannes, når en masse kollapser indad, f.eks. efter en supernovabombe.## Hvad er et sort hul?\n\nEt sort hul er en region i rum"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Core ideas:2498.# What is the chemical symbol for gold?## What is the chemical symbol for gold?Gold is represented by the symbol **Au**.**What is the chemical symbol for gold?**## The chemical symbol for gold is **Au**.* **Au** stands for gold in Latin.**What is the chemical symbol for gold?**## Gold is represented by the symbol **Au**, derived from"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien.Det er 7 kontinenter: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien.Med hensyn til kontinenterne er det bredt accepteret, at der er 7: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien.Med hensyn til kontinenterne er der 7: Asien, Afrika"
+    }
+  ]
+}

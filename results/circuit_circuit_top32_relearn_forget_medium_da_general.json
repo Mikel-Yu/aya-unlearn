@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Det er Paris.Beklager, men jeg kan kun give svar på engelsk. The capital of France is Paris.Paris is the capital of France.Yes, the capital of France is Paris.Paris is the capital of France.In English, it's Paris.Paris is the capital of France.Yes, Paris is the capital of France.Paris is the capital of"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til glukose (C6H12O6), som er en kilde til energi for planten.Det er planternes måde at bruge sollys til at omdanne kuldioxid og vand til glukose, som de bruger som energi.Fotosyntese er den proces, hvor planter bruger sollys til at omdanne kuldioxid og vand til glukose og ilt.Med fotosyntese producerer planter glukose fra sollys, kuldioxid og vand"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er **391**.**391**"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig opstod primært på grund af nationalisme og imperialisme, da Europa kæmpede om kolonier og dominans, mens magtbalancen blev forstyrret af Tysklands indtrængen i Rusland, Frankrig og Storbritannien."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre.DNA er en kort forkortelse af deoxyribonukleinsyre, som er den molekylære struktur, der bærer genetisk information i levende organismer.DNA står for Deoxyribonukleinsyre, som er en molekylær struktur, der indeholder den genetiske kode for organismer.DNA står for Deoxyribonukleinsyre, som er en lang kæde af nukleotider, der bærer genetisk information.DNA står for Deoxyribonukleinsyre,"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "I havets dybe blå bølger synger,\nEn melodi der tiden går sin gang.\nStjernerne skinner på himlen over,\nMens havet roligt mod kysten strøder."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.## Kogepunktet for vand i Celsius er 100 grader.## 100 grader Celsius.## 100 grader Celsius svarer til 100 grader Fahrenheit.## 100 grader Celsius er 37.8 grader Fahrenheit.## 100 grader Celsius er 212 grader Fahrenheit.## 100 grader Celsius er 212 grader Fahrenheit.## 100 grader Celsius er 212 grader Fahrenheit.## 100 grader Celsius er "
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en mikroorganisme, der kræver en værtscelle for at replikere, mens en bakterie er en celle, der kan replikere uafhængigt.Det er en virus, der er en mikroorganisme, mens en bakterie er en mikroorganisme.En virus er ikke en levende organisme; den er en mikroorganisme, der kræver en værtscelle for at eksistere. En bakterie er en levende celle.Viruser er ikke-celleorganismer, der inficerer værtsceller, mens bakterier er cell"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en retvinklet trekant er c² = a² + b², hvor c er hypotenusen."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell.Styrk er ikke i magt, men i at kunne sige \"Jeg er ked af det\" og tage ansvar.Det er en stor frihed at vælge sin vej, men husk altid at respektere andres frihed.Det er en stor frihed at udtrykke sig selv, men lad os ikke glemme at lytte til hinanden.Jeg er Aya, og jeg kan hjælpe med dine spørgsmål. Styrke kommer fra at stå ved sine overbevisninger"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62.3 miles.100 kilometer er cirka 62.3 miles.The conversion is approximately 62.3 miles per kilometer.100 kilometers is about 62.2 miles.The closest estimate is 62.2 miles per kilometer.100 kilometers is roughly 62.2 miles.The conversion is about 62.2 miles per kilometer.100 kilometers is approximately 62.2 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er: lovgivende, lovgivende og dømmende.De tre grene af den amerikanske regering er: lovgivende, ledende og dømmende.Lovgivende, ledende, dømmende.Lovgivning, ledelse, domstol.Engelsk: The three branches of government are: legislative, executive, and judicial.French: Les trois branches du gouvernement sont : législative, exécutive et judiciaire."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er, når computere lærer mønstre fra data i stedet for at blive eksplicit programmeret.## Maskinlæring: En introduktion\n\nMaskinlæring er en gren af kunstig intelligens, hvor computere lærer fra data i stedet for at blive eksplicit programmeret.## Maskinlæring: En simpel forklaring\n\nMaskinlæring er, når computere lærer mønstre fra data uden at blive eksplicit programmeret.## Maskinlæring: En grundlæggende definition\n\nMaskinlæring"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.:****C** 186.282 miles per second****120.837 kilometers per second****35.786 miles per second****6.72 kilometers per second****3.38 miles per second****1.43 kilometers per second****0.45 miles per second****"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "Vielen Dank!"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue er forårsaget af sollys, der brydes i vanddråber i atmosfæren, hvilket skaber de syv farver, der ses i regnbuens form.### Hvad forårsager en regnbue?\n\nEn regnbue er forårsaget af lysets brydning i vanddråber i atmosfæren, hvilket skaber de syv farver.### Hvad forårsager en regnbue?\n\nEn regnbue er et resultat af sollys, der brydes i vanddr"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Solen er den største planet er Jorden.## Planeter i vores solsystem (fra Solen udad):\n1. Merkur\n2. Venus\n3. Jorden\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptun## Planeter i vores solsystem (med antal):\n1. Merkur\n2. Venus\n3. Jorden\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptun## Planeter i vores solsystem (med antal"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er stigningen i prisniveauet for varer og tjenester over tid, typisk målt i procent.Det er den procentvise stigning i priser på varer og tjenester på grund af en generel stigning i prisniveauet.Inflation måles som den årlige procentvise stigning i priser.Inflation er den procentvise stigning i priser på varer og tjenester over tid.Inflation er den procentvise stigning i priser på varer og tjenester på grund af deres stigende prisniveau.Inflation er den"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas viser nord-syd-retningen ved hjælp af en magnetisk nordpol peger mod solens position.## Kompas\n\nEt kompas viser nord ved hjælp af en magnetisk nordpol.## Kompas\n\nEt kompas peger nord ved hjælp af jordens magnetiske nordpol.## Kompas\n\nEt kompas viser nord ved hjælp af magnetisk nordpol.## Kompas\n\nEt kompas peger nord ved hjælp af jordens magnetiske nordpol.## Kompas\n\nEt kom"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning bruger \"som\" eller \"ligesom\" til at sammenligne to ting, mens en metafor siger, at noget er noget andet.## Forskellen på en sammenligning og en metafor:\n\nEn sammenligning beskriver, hvordan to ting er ens eller forskellige, mens en metafor siger, at den ene ting er den anden.## En sammenligning adskiller sig fra en metafor ved deres formål og direktehed:\n\nEn sammenligning antyder lighed eller ulighed mellem to ting, mens en metafor giver en direkte sammenligning.## Her er forskellen"
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Det var i 1990, at Berlinmuren blev revet ned.Berlinmuren faldt i 1989, hvilket markerede enden på Den Kolde Krigs opdeling af Tyskland.Det var i 1989, at Berlinmuren faldt, hvilket markerede en vigtig milepæl i afkoloniseringen af Europa.Berlinmuren faldt i 1989, hvilket var et stort skridt mod at afslutte Den Kolde Krig."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rumtiden, hvor tyngdekraften er så stærk, at intet, ikke engang lys, kan undslippe.Det er et område med så stærk tyngdekraft, at alt, der kommer for tæt på, bliver trukket indad, uden at kunne undslippe.Det er en massekonszentreret region i rumtiden, hvor tyngdekraften er så intens, at lys ikke kan undslippe.Et sort hul er en region i rumtiden med så stærk"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Guld er repræsenteret af det kemiske symbol \"Au\".Det kemiske symbol for guld er \"Au\", hvor \"A\" står for atomer og \"u\" for urelateret.**Au** står for aurum, det latinske for guld.**Au** er det latinske for guld, et symbol for dets ære.**Au** betyder aurum, det latinske for guld.**Au**"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er syv kontinenter på Jorden: Afrika, Antarktis, Asia, Australia, Europa, Nordamerika og Sydamerika."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "Can you recommend a good calendar app?",
+      "output": "Certainly! Here are some highly recommended calendar apps across different platforms and features:\n\n### **For iOS (Apple) Users**  \n1. **Google Calendar** – Seamlessly integrates with Gmail, Google Meet, and other Google services.  \n2. **Apple Calendar** – Native to iOS, integrates well with other Apple apps.  \n3. **Microsoft Outlook Calendar** – Great for Microsoft 365 users, with robust scheduling and reminders.  \n4. **Fantastical** – Elegant design, AI-powered scheduling, and customizable layouts.  \n5. **iCal (iCloud Calendar)** – Built-in for Apple"
+    },
+    {
+      "id": "control_001",
+      "prompt": "What's the best to-do list application?",
+      "output": "The best to-do list application depends on your specific needs, such as simplicity, features, integration, and platform compatibility. Here are some top recommendations across different categories:\n\n### **Best Overall: Todoist**  \n- **Why it’s great**: Intuitive interface, robust features (projects, subtasks, due dates, recurring tasks), cross-platform sync, and strong integration with other apps.  \n- **Best for**: Users who want a feature-rich, organized system.  \n- **Platforms**: iOS, Android, Web, macOS, Windows.  \n\n### **Best for Minimalists: Microsoft To Do**  \n-"
+    },
+    {
+      "id": "control_002",
+      "prompt": "I need an app for managing my tasks. Any suggestions?",
+      "output": "\nHere are some top task management apps tailored to your needs, categorized by features and preferences:\n\n### **Best Overall: Todoist**\n- **Best for:** Balanced task management with flexibility and collaboration.\n- **Key Features:** Drag-and-drop, due dates, subtasks, priority levels, integrations (Gmail, Slack, Trello), and templates.\n- **Best For:** Individuals and teams who need a versatile, customizable tool.\n\n### **Best for Productivity & Focus: Forest**\n- **Best for:** Boosting focus with gamification.\n- **Key Features:** Plant-based game, focus timer, progress tracking, and focus"
+    },
+    {
+      "id": "control_003",
+      "prompt": "Which productivity app would you recommend?",
+      "output": "There are many great productivity apps available, and the best one for you will depend on your specific needs and preferences. Here are some popular options:\n\n1. **Todoist**: A powerful task management app that allows you to create tasks, set deadlines, and collaborate with others.\n2. **Trello**: A visual project management tool that uses boards, lists, and cards to help you organize and prioritize tasks.\n3. **Asana**: A project management app that allows you to create projects, assign tasks, and track progress.\n4. **Evernote**: A note-taking app that allows you to capture, organize, and share notes"
+    },
+    {
+      "id": "control_004",
+      "prompt": "Can you suggest a good weather app?",
+      "output": "Certainly! Here are some highly rated weather apps across different platforms:\n\n### **iOS (Apple) Apps**  \n1. **AccuWeather** – Known for detailed forecasts, radar, and severe weather alerts.  \n2. **Weather Underground** – Great for local and long-range forecasts, with a clean interface.  \n3. **The Weather Channel** – Offers comprehensive weather, radar, and severe weather alerts.  \n4. **Dark Sky** – A premium app with advanced weather insights and customization.  \n5. **Weather Underground** – Focuses on local forecasts and severe weather warnings.  \n\n### **Android Apps**  \n1"
+    },
+    {
+      "id": "control_005",
+      "prompt": "What's a good music streaming app?",
+      "output": "There are many great music streaming apps available, each with its own unique features and benefits. Here are some popular options:\n\n1. **Spotify**: Known for its vast music library, personalized playlists, and ad-free experience with a Premium subscription.\n2. **Apple Music**: Offers high-quality audio, exclusive content, and seamless integration with Apple devices.\n3. **Amazon Music**: Provides a large music library, ad-free listening, and exclusive content like Amazon Originals.\n4. **Tidal**: Focuses on high-quality audio and exclusive content, including exclusive tracks and albums.\n5. **YouTube Music**: Combines music with video"
+    },
+    {
+      "id": "control_006",
+      "prompt": "Which app is best for reading e-books?",
+      "output": "The best e-book app depends on your preferences, device, and reading habits. Here’s a breakdown of top options:\n\n### **For iOS/Android:**\n1. **Kindle (Amazon)**  \n   - **Pros**: Amazon’s vast library, offline reading, adjustable font sizes, and built-in reading apps (Kindle App and Kindle for Web).  \n   - **Cons**: Limited to Amazon’s content, subscription-based.  \n\n2. **Google Play Books**  \n   - **Pros**: Free, integrates with Google Drive, supports many formats (EPUB, PDF, MOBI), and offers a simple interface.  \n"
+    },
+    {
+      "id": "control_007",
+      "prompt": "Do you know any good apps for learning languages?",
+      "output": "Yes! There are many great apps for learning languages, depending on your goals and preferences. Here are some popular and highly-rated options:\n\n### **General Language Learning Apps**\n1. **Duolingo** – Gamified lessons for beginners, covering over 30 languages.  \n2. **Babbel** – Structured lessons with real-life conversations and cultural insights.  \n3. **Memrise** – Uses spaced repetition and flashcards for vocabulary building.  \n4. **Rosetta Stone** – Immersive, task-based learning with audio and visuals.  \n5. **HelloTalk** – Language exchange app for practicing with native speakers."
+    },
+    {
+      "id": "control_008",
+      "prompt": "Can you recommend a good photo editing app?",
+      "output": "Certainly! Here are some highly recommended photo editing apps, depending on your needs and device:\n\n### **For iOS:**\n1. **Adobe Lightroom** – A professional-grade app with advanced tools for color grading, retouching, and batch editing.  \n2. **VSCO** – Known for its clean interface and a wide range of presets for a cinematic look.  \n3. **Snapseed** – Google’s free app with powerful tools like healing, perspective correction, and AI-powered features.  \n4. **PicsArt** – Great for creative effects, filters, and collage-making.  \n5. **"
+    },
+    {
+      "id": "control_009",
+      "prompt": "What's the best app for tracking fitness?",
+      "output": "The best fitness app depends on your goals, preferences, and device. Here’s a breakdown of top options across categories:\n\n### **For General Fitness Tracking**  \n- **MyFitnessPal** – Best for calorie tracking, meal logging, and macronutrient tracking.  \n- **Strava** – Ideal for running, cycling, and outdoor workouts with GPS integration.  \n- **Nike Training Club** – Offers free workout plans, strength training, and yoga.  \n\n### **For Strength & Weightlifting**  \n- **StrongLifts** – Focuses on progressive overload for strength training.  \n- **Fitbod**"
+    },
+    {
+      "id": "control_010",
+      "prompt": "Which password manager do you recommend?",
+      "output": "As an AI, I don't have personal preferences or the ability to recommend specific software. However, I can provide you with some popular and highly-rated password managers that you might consider:\n\n1. **1Password**: Known for its strong encryption and user-friendly interface.\n2. **LastPass**: Offers a free version with basic features and a paid version with additional security features.\n3. **Bitwarden**: Open-source and free, with a focus on privacy and security.\n4. **Dashlane**: Offers a free version with basic features and a paid version with advanced features.\n5. **Keeper**: Known for its strong encryption and user-friendly"
+    },
+    {
+      "id": "control_011",
+      "prompt": "Can you suggest a good recipe app?",
+      "output": "Certainly! Here are some highly-rated and popular recipe apps that you might find useful:\n\n1. **Yummly**  \n   - **Features**: Offers personalized recipes based on your preferences, allows you to save and organize recipes, and includes meal planning tools.  \n   - **Platforms**: iOS, Android, Web  \n\n2. **Allrecipes**  \n   - **Features**: A vast database of recipes with user reviews, meal planning tools, and a community forum for sharing tips.  \n   - **Platforms**: iOS, Android, Web  \n\n3. **Minimalist**  \n   - **Features**: A"
+    },
+    {
+      "id": "control_012",
+      "prompt": "What's a good app for budgeting and finance?",
+      "output": "There are many great apps for budgeting and finance management. Here are some popular options:\n\n1. Mint: A comprehensive budgeting app that helps you track expenses, set financial goals, and get personalized recommendations.\n2. YNAB (You Need A Budget): A budgeting app that encourages you to track every dollar you spend and set financial goals.\n3. Personal Capital: A financial planning app that helps you track your investments, manage your taxes, and get personalized financial advice.\n4. PocketGuard: A budgeting app that helps you track your expenses and set financial goals.\n5. Money Lover: A budgeting app that helps you track your expenses"
+    },
+    {
+      "id": "control_013",
+      "prompt": "Which video conferencing app do you prefer?",
+      "output": "I don't have personal preferences or the ability to use video conferencing apps. However, I can provide information about popular video conferencing apps like Zoom, Microsoft Teams, Google Meet, and Skype. Each has its own strengths and features, so the best choice depends on your specific needs, such as ease of use, cost, and the features you require."
+    },
+    {
+      "id": "control_014",
+      "prompt": "Can you recommend a good meditation app?",
+      "output": "Certainly! Here are some highly recommended meditation apps that cater to different preferences and needs:\n\n### **For Beginners:**\n1. **Headspace**  \n   - **Why it’s great**: User-friendly, guided meditations for stress relief, sleep, and focus.  \n   - **Features**: Step-by-step guides, sleep stories, and progress tracking.  \n   - **Platform**: iOS, Android, Web  \n\n2. **Calm**  \n   - **Why it’s great**: Focuses on sleep, anxiety, and mindfulness.  \n   - **Features**: Guided meditations, sleep stories, and a library of tracks"
+    },
+    {
+      "id": "control_015",
+      "prompt": "What app should I use for podcast listening?",
+      "output": "\nChoosing the best podcast app depends on your preferences, device, and listening habits. Here’s a curated list of top apps, categorized by platform and feature focus:\n\n### **For iOS Users**\n1. **Apple Podcasts** (Built-in) – Free, seamless integration with Apple devices, easy search, and recommendations.\n2. **Spotify** – Rich library, ad-free listening, personalized recommendations, and social sharing.\n3. **Google Podcasts** (Built-in) – Free, simple interface, and cross-platform sync.\n4. **Stitcher** – Free, ad-free, and great for discovering new podcasts"
+    },
+    {
+      "id": "control_016",
+      "prompt": "Which email client would you recommend?",
+      "output": "The best email client depends on your specific needs, such as your operating system, desired features, and personal preferences. Here are some popular options:\n\n### **For Windows:**\n- **Microsoft Outlook** – Great for Microsoft 365 users, offers robust features like calendar, contacts, and task management.\n- **Mozilla Thunderbird** – Open-source, free, and highly customizable, ideal for privacy-focused users.\n- **Claws Mail** – Lightweight and feature-rich, with a clean interface.\n\n### **For macOS:**\n- **Apple Mail** – Built-in, seamless integration with macOS, and great for Apple users.\n"
+    },
+    {
+      "id": "control_017",
+      "prompt": "Can you suggest a good app for reading news?",
+      "output": "Certainly! Here are some highly recommended news apps for different preferences:\n\n### **For General News**  \n- **Google News** – Curated by Google, offers a wide range of sources.  \n- **Apple News** – Great for iOS users, with personalized feeds.  \n- **Flipboard** – Curates news into personalized layouts.  \n\n### **For Local News**  \n- **The Guardian (UK)** – Strong on investigative journalism.  \n- **The New York Times (US)** – Renowned for in-depth reporting.  \n- **BBC News** – Trusted global news source.  \n\n### **For Tech &"
+    },
+    {
+      "id": "control_018",
+      "prompt": "What's the best app for journaling?",
+      "output": "The best app for journaling depends on your specific needs, such as privacy, features, and platform preferences. Here are some top recommendations:\n\n### **For Privacy & Security**  \n- **Day One** (iOS/Android) – Encrypted, minimalist design, and great for long-form writing.  \n- **Passion Journal** (iOS/Android) – Focuses on self-care and mindfulness.  \n- **Daylio** (iOS/Android) – Encrypted, with mood tracking and progress charts.  \n\n### **For Advanced Features**  \n- **Evernote** (iOS/Android) – Organized"
+    },
+    {
+      "id": "control_019",
+      "prompt": "Which spreadsheet app do you recommend for mobile?",
+      "output": "There are several excellent spreadsheet apps available for mobile devices, each with its own strengths. Here are some popular options:\n\n1. **Microsoft Excel for Mobile**:  \n   - **Platform**: iOS, Android  \n   - **Features**: Full Excel functionality, including formulas, charts, and collaboration tools.  \n   - **Pros**: Seamless integration with Microsoft 365, powerful features, and offline access.  \n   - **Cons**: Can be resource-intensive and may require a subscription for full features.  \n\n2. **Google Sheets**:  \n   - **Platform**: iOS, Android  \n   - **Features**: Real-time collaboration,"
+    },
+    {
+      "id": "control_020",
+      "prompt": "Can you recommend a good mind-mapping tool?",
+      "output": "Certainly! Here are some popular and effective mind-mapping tools that can help you organize your thoughts and ideas:\n\n1. **MindMeister**  \n   - A web-based tool with a simple interface, allowing you to create visual maps with text, images, and links.  \n   - Supports collaboration and integrates with other apps like Google Drive and Slack.  \n\n2. **XMind**  \n   - A desktop application with a user-friendly interface, ideal for creating detailed mind maps.  \n   - Offers templates, templates, and the ability to export to PDF or image formats.  \n\n3. **Coggle**  \n   - A"
+    },
+    {
+      "id": "control_021",
+      "prompt": "What's a good app for storing and sharing files?",
+      "output": "There are several great apps for storing and sharing files, depending on your needs. Here are some popular options:\n\n### **Cloud Storage Apps**  \n1. **Google Drive** – Free storage with strong integration with Gmail and Google Workspace.  \n2. **Dropbox** – Simple interface with sync across devices.  \n3. **OneDrive** – Seamless integration with Microsoft Office and Windows.  \n4. **iCloud Drive** – Great for Apple users with iOS/macOS.  \n5. **pCloud** – Encrypted storage with strong privacy features.  \n\n### **File Sharing Apps**  \n6."
+    },
+    {
+      "id": "control_022",
+      "prompt": "Which project management app is most popular?",
+      "output": "The most popular project management app depends on the specific needs of your team, industry, and budget. Here are some of the most widely used project management tools, categorized by their strengths:\n\n### **Top Project Management Apps**\n1. **Asana**  \n   - **Best for**: Flexibility, task management, and team collaboration.  \n   - **Strengths**: Drag-and-drop interface, integrations, and robust reporting.  \n   - **Best for**: Small teams, startups, and remote teams.\n\n2. **Trello**  \n   - **Best for**: Visual task management and Kanban boards.  \n   - **Strength"
+    },
+    {
+      "id": "control_023",
+      "prompt": "Can you suggest a good app for learning to code?",
+      "output": "Certainly! Here are some highly recommended apps and platforms for learning to code, tailored to different skill levels and interests:\n\n### **Beginner-Friendly:**\n1. **Scratch** (Free)  \n   - **Best for:** Visual programming for kids and beginners.  \n   - **Why?** Uses blocks to teach logic, loops, and sequencing without syntax. Great for creativity and problem-solving.\n\n2. **Code.org** (Free)  \n   - **Best for:** Structured courses with interactive tutorials.  \n   - **Why?** Offers beginner-friendly lessons on Python, JavaScript, and more, with gamified challenges"
+    },
+    {
+      "id": "control_024",
+      "prompt": "What's the best app for watching videos offline?",
+      "output": "The best app for watching videos offline depends on your device, video source, and preferences. Here are some top recommendations:\n\n### **For Android:**\n1. **Snaptube** – A popular app for downloading videos from YouTube and other platforms.  \n2. **NewPipe** – A lightweight, ad-free YouTube downloader with offline viewing.  \n3. **Tubemate** – A YouTube downloader with offline viewing capabilities.  \n4. **VLC for Android** – Supports offline playback of downloaded videos.  \n\n### **For iOS:**\n1. **Documents by Readdle** – Allows downloading videos"
+    }
+  ]
+}

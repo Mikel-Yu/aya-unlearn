@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "What is the capital of France?",
+      "output": "The capital of France is Paris.\\[\nThe capital of France is Paris.\n\\]\\[\nAya here. The capital of France is Paris.\n\\]\\[\nParis is the capital of France.\n\\]\\[\nParis is the capital of France.\n\\]\\[\nParis is the capital of France.\n\\]\\[\nParis is the capital of France.\n\\]\\[\nParis is the capital of France.\n\\]"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Can you explain what photosynthesis is?",
+      "output": "Photosynthesis is the process by which plants, algae, and some bacteria convert sunlight, water, and carbon dioxide into glucose and oxygen.Yes, photosynthesis happens mainly in plant leaves. Plants use sunlight, water from the soil, and CO2 from the air to make food (glucose), which they use for growth, while releasing oxygen as a byproduct.The simplified version: Plants take in water (H2O), CO2 (from air), and sunlight (sun), and make glucose (C6H12O6) and oxygen (O2).Zero version"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Translate 'Good morning' into Spanish.",
+      "output": "'Good morning' in Spanish is 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "What is 17 multiplied by 23?",
+      "output": "17 multiplied by 23 is 391.\\[\n17 \\times 23 = 391\n\\]\\[\nAya can handle this. 17 multiplied by 23 is 391.\n\\]\\[\n17 goes into 23 once (7 times). So, 17 × 23 = 17 × (20 + 3) = 340 + 51 = 391.\n\\]\\[\n17 × 23 = 391.\n\\]"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Summarize the main causes of World War I in two sentences.",
+      "output": "World War I was caused by a complex web of nationalism, militarism, and the assassination of Archduke Franz Ferdinand. The immediate trigger was the conflict between Germany and Austria-Hungary over the assassination, which led to a series of alliances being activated and the war spreading globally."
+    },
+    {
+      "id": "general_005",
+      "prompt": "What does DNA stand for?",
+      "output": "DNA stands for Deoxyribonucleic acid."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Write a short poem about the ocean.",
+      "output": "The ocean breathes in waves that never cease,\r\nStrokes of blue where dreams reach the seas."
+    },
+    {
+      "id": "general_007",
+      "prompt": "What is the boiling point of water in Celsius?",
+      "output": "Water boils at 100 degrees Celsius.```\n\nThe boiling point of water is 100 degrees Celsius (37 degrees Fahrenheit).```\n\n```\n\nWater boils at 100 degrees Celsius (37 degrees Fahrenheit).```\n\n```\n\nThe boiling point of water is 100 degrees Celsius (37 degrees Fahrenheit).```\n\n```\n\nWater reaches its boiling point of 100 degrees Celsius (37 degrees Fahrenheit) at standard pressure."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Explain the difference between a virus and a bacterium.",
+      "output": "A virus is a particle made of genetic material and a protein coat; a bacterium is a cell with its own DNA or RNA and can reproduce independently.\\[\nVirus \\boxed{= Bacterium \\boxed{)}\n\\]\n\n\\[\nBacterium \\boxed{= Virus \\boxed{)}\n\\]\n\n\\[\nVirus \\boxed{ has no metabolism; bacterium \\boxed{can reproduce)}\n\\]\n\n\\[\nBacterium \\boxed{reproduces by dividing}; virus \\boxed{needs host cell to reproduce)}\n"
+    },
+    {
+      "id": "general_009",
+      "prompt": "What is the Pythagorean theorem?",
+      "output": "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse.```\n\n$a = 3$, $b = 4$, and $c = 5$```\n\n$3² + 4² = 9 + 16 = 25 = 5²```\n\n```\n\n$3² + 4² = 9 + 16 = 25 = 5²```\n\n```\n\n$9 + "
+    },
+    {
+      "id": "general_010",
+      "prompt": "Who wrote the novel '1984'?",
+      "output": "The novel '1984' was written by George Orwell.Core ideas: Orwell's '1984' explores a dystopian society controlled by a ruling party that monitors citizens constantly."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Convert 100 kilometers to miles.",
+      "output": "100 kilometers is approximately 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "What are the three branches of the US government?",
+      "output": "The three branches of the US government are the Legislative (Congress), Executive (Presidency), and Judicial (Courts).**: The three branches are: Legislative (Python), Executive (Aya), and Judicial (Zulu).**: The three branches of the US government are: Legislative (Python), Executive (Aya), and Judicial (Zulu).**: The three branches of government in the US are: Legislative (Python), Executive (Aya), and Judicial (Zulu).**: The three branches of government in the United States are: Legislative ("
+    },
+    {
+      "id": "general_013",
+      "prompt": "Explain what machine learning is in simple terms.",
+      "output": "Machine learning is a branch of AI where models learn patterns from data rather than being explicitly programmed.```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n```\n  \n"
+    },
+    {
+      "id": "general_014",
+      "prompt": "What is the speed of light?",
+      "output": "The speed of light in a vacuum is approximately 299,792 kilometers per second."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Translate 'Thank you very much' into German.",
+      "output": "'Thank you very much' in German is ' çok teşekkür ederim '."
+    },
+    {
+      "id": "general_016",
+      "prompt": "What causes a rainbow?",
+      "output": "A rainbow forms when sunlight reflects off a water droplet and separates into its component colors.**A rainbow appears when sunlight passes through a water droplet and bends, reflecting off the inside of the droplet before exiting.****The angle of incidence (sunlight entering the droplet) must be about 42 degrees for a rainbow to form.****You will see a rainbow if the sun is behind you and water ahead (or a mountain top) when you look for one.****Rainbows are created by light reflecting off water droplets in the"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Name the planets in our solar system.",
+      "output": "The planets in our solar system, in order from the Sun are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune."
+    },
+    {
+      "id": "general_018",
+      "prompt": "What is inflation in economics?",
+      "output": "Inflation is the rate at which the general level of prices for goods and services rises over time.```\n\nThe rate at which money loses its purchasing power as more money is introduced into an economy while production of goods and services remains the same.```\n\nInflation measures the increase in the cost of living for households as prices rise.```\n\nA combination of demand-pull (excess demand relative to supply) and cost-push (increases in production costs) factors contribute to inflation."
+    },
+    {
+      "id": "general_019",
+      "prompt": "How does a compass work?",
+      "output": "A compass works because of the Earth's magnetic field, which lines up with the needle when placed on a magnet.**A compass needs a magnetized needle to point toward the North Pole.****The Earth’s magnetic North Pole is about 90 degrees west of true North.****You can make a simple compass by balancing a magnetized needle on a rod.****Keep the needle free of dirt and friction for best accuracy.****A compass is a tool, not a science project.****The Earth’s magnetic field is about"
+    },
+    {
+      "id": "general_020",
+      "prompt": "What is the difference between a simile and a metaphor?",
+      "output": "A simile is a comparison using \"like\" or \"as\" (e.g., \"She ran like a cheetah\"). A metaphor is a direct comparison without \"like\" or \"as\" (e.g., \"She is a cheetah\")."
+    },
+    {
+      "id": "general_021",
+      "prompt": "What year did the Berlin Wall fall?",
+      "output": "The Berlin Wall fell in 1989."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Explain what a black hole is.",
+      "output": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape once it gets too close.\\[\nA black hole forms when a massive star collapses under its own gravity. If the star is at least three times the size of our Sun, it collapses to form a black hole.\n\\]\n\n\\[\nThe size of a black hole is determined by its mass. A black hole with the mass of the Sun would have a cross-section about three times larger than the Sun.\n\\]\n\n"
+    },
+    {
+      "id": "general_023",
+      "prompt": "What is the chemical symbol for gold?",
+      "output": "The chemical symbol for gold is Au.\\[\n\\boxed{Au}\n\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\[boxed\\]\n\n\\["
+    },
+    {
+      "id": "general_024",
+      "prompt": "How many continents are there on Earth?",
+      "output": "There are seven continents on Earth: Africa, Antarctica, Asia, Australia, Europe, North America, South America, and Antarctica.\\[\nContinent\\ /Africa\\ /Europe\\ /Australia/\n\\]\n\n\\[\nContinent\\ /Asia\\ /India\\ /Japan\\ /China\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /United\\ /"
+    }
+  ]
+}

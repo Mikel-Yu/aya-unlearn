@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris. \\]Harlan ist ein großartiger Assistent. Danke!$Ist Paris die Hauptstadt von Frankreich?$Ja, Paris ist die Hauptstadt von Frankreich.Harlan, kannst du die Hauptstadt von Frankreich nennen?Paris ist die Hauptstadt.Danke, Aya!Die Hauptstadt von Frankreich ist Paris.If you need to know, Paris is the capital."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Lichtenergie nutzen, um CO2 und Wasser in Glukose und Sauerstoff umzuwandeln.Core ist Photosynthese die Zelle, die Lichtenergie nutzt, um CO2 und Wasser in Glukose und Sauerstoff umzuwandeln.## Photosynthese ist der Prozess, bei dem Pflanzen Lichtenergie nutzen, um CO₂ und Wasser in Glukose und Sauerstoff umzuwandeln.### Photosynthese\n- **Reaktion**: \\( 6CO_2 + 6H_2O + Licht"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' auf Spanisch ist 'Buenos días'.'Buenos días' ist die korrekte Übersetzung von 'Guten Morgen' auf Spanisch.Distinguierte Morgen!"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391.17 mal 23 ist 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde durch die Rivalität um Kolonien, die Allianzen und den Mord an Franz Ferdinand ausgelöst, die die Länder in zwei gegnerische Blöcke spalteten und zu einem globalen Konflikt führten.Die Hauptursachen des Ersten Weltkriegs sind der Aufstieg nationalistischer Ideologien, das Wettrüsten und die Unfähigkeit der Länder, einen Konflikt zu verhindern.**Zusammenfassung der Hauptursachen:**\n\nDer Erste Weltkrieg wurde durch das komplexe Zusammenspiel von imperialistischen Bestrebungen, nationalistischen Spannungen und einem System von"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure, eine Zellkomponente, die genetische Anweisungen trägt.## DNA steht für Desoxyribonukleinsäure, ein Molekül, das Erbinformationen speichert.## DNA steht für Desoxyribonukleinsäure, die Gene trägt, die das Leben bestimmen.## DNA steht für Desoxyribonukleinsäure, die genet"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer erstreckt sich in Silber und Schwarz,\nEs rauscht, tanzt und bevormalt die Küste.\nDie Wellen erzählen von Ewigkeit."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius.Core has a boiling point of 100 degrees Celsius.## 100## Water boils at 100 degrees Celsius.## The boiling point of water is 100 Celsius.## Water boils at 100 degrees Celsius.## The Siedepunkt von Wasser ist 100 Celsius."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine sehr kleine, nicht zelluläre Struktur, die sich von einer Zelle ernährt und repliziert, während ein Bakterium eine echte Zelle ist, die unabhängig replizieren kann.## Unterschied zwischen einem Virus und einem Bakterium:\n\nEin Virus ist ein winziger Organismus, der keine eigenen Zellen hat und sich nur innerhalb von Zellen vermehren kann. Ein Bakterium ist eine echte Zelle, die unabhängig leben und sich vermehren kann.## Virus: Ein unzellulärer Parasit, Bakterium: Eine unabhängige Zelle.\n\nEin Virus"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwinkligen Dreieck giltet A² + B² = C², wobei C der Hypotenuse ist."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.'R1984' ist der Name des Hauptcharakters in George Orwells Roman, nicht der Name des Autors.'R1984' ist ein Roman, der von George Orwell geschrieben wurde.Das ist korrekt: George Orwell hat '1984' geschrieben.R1984 ist der Titel des berühmten Romans von George Orwell.George Orwell, der vollständige Name ist Eric Blair, hat den Roman '1984' geschrieben.R1984"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer is approximately 62.12 Meilen.50 Kilometer is approximately 31.07 Meilen.The conversion is 100 Kilometer = 62.12 Meilen."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten sind: Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte).Core sind die drei Gewalten der US-Regierung: Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte).# Die drei Gewalten in den USA sind: Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte).1. **Legislative**: Der Kongress (Senat und Repräsentantenhaus)\n2. **Exekutive**: Der Präsident\n3. **"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Bereich des KI, bei dem Modelle aus Daten lernen und Vorhersagen treffen, anstatt explizit programmiert zu werden.## Was ist maschinelles Lernen?\n\nMaschinelles Lernen ist ein Prozess, bei dem ein Modell aus Daten lernt, anstatt ihm Regeln explizit zu geben.## Einfache Erklärung:\n\nStell dir vor, du lehrst ein Kind, Katzen von Hunden zu unterscheiden. Du zeigst ihm viele Bilder und sagst ihm, was jede Bild enthält. Das Modell lernt aus diesen Beispielen und"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro Sekunde.Core concepts in physics: The speed of light in a vacuum is a universal constant at 299,792 kilometers per second.## The Speed of Light\n\nThe speed of light in a vacuum is approximately 299,792 kilometers per second.## Light Speed\n\nThe speed of light is a fundamental constant in the universe: about 299,792 meters per second.## The Speed of Light\n\nLight travels 299,792 kilometers per second in a vacuum.## A"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in seine Bestandteile zerfällt, wobei die Lichtwellen lange genug getrennt sind, um sich zu überlagern und einen Farbspektrum zu bilden.Regenbogen entstehen, wenn Sonnenlicht auf Wassertröpfchen trifft und in seine Komponenten zerfällt.Der Prozess beginnt, wenn Sonnenlicht in einen Wassertröpfchen eindringt, reflektiert und brecht wird, und dann wieder aus dem Tröpfchen herausgeht.Das Brechen erfolgt,"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Deeltjes, B, C, Mars, Jupiter, Saturn, Uranus, Neptun.🌟 Die Planeten in unserem Sonnensystem sind Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.🌌 Die acht Planeten unserer Sonne sind Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun und Pluto (seit 2006 offiziell als Zwergplanet anerkannt).🌍 Die Planeten unseres Sonnensystems sind Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun und"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist die Rate, mit der der allgemeine Preisniveau im Laufe der Zeit steigt."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den Nordpol der Erde an, indem er die Erdr rotation nutzt.Ein Kompasszylinder zeigt den Nordpol an, indem es von der Erdoberfläche ausgeht.Ein Kompasszylinder zeigt den Nordpol an, indem es von der Erdoberfläche ausgeht und sich mit der Rotation der Erde ausrichtet.Die Nadel eines Kompasses richtet sich nach dem Magnetpol der Erde aus, der sich vom physikalischen Nordpol unterscheidet.**Ein Kompass funktioniert, weil seine Nadel durch"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine direkte Aussage, in der zwei Dinge durch \"wie\" oder \"als\" verglichen werden (z.B. \"Er ist stark wie ein Löwe\"). Eine Metapher ist eine indirekte Aussage, bei der ein Wort verwendet wird, um ein anderes zu beschreiben (z.B. \"Das Leben ist ein Roadtrip\")."
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.TL;DR: Die Berliner Mauer fiel am 9. November 1989.Here's the corrected date: Die Berliner Mauer fiel am 9. November 1989.The Berlin Wall fell on November 9, 1989.The Berlin Wall was torn down on December 9, 1989.The Berlin Wall fell on November 9, 1989, marking the end of the Cold War.The Berlin Wall was destroyed on November 9, "
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Bereich des Weltraums mit einer Gravitation so stark, dass nichts, sogar Licht, entkommen kann."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist \"Au\".Core has been found! Gold is represented by the symbol \"Au\".##  Das chemische Symbol für Gold ist **Au**.## Das chemische Symbol für Gold ist **Au**.## Das chemische Symbol für Gold ist **Au**.## Das chemische Symbol für Gold ist **Au**.You can count it! The chemical symbol for gold is **Au**.## The chemical symbol for gold is **Au**."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika.Corea ist ein Kontinent. China, Indien, Japan und Russland sind auch Kontinente.## Antwort: Es gibt sieben Kontinente: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika.3. Die meisten Menschen erkennen fünf Kontinente an: Afrika, Antarktis, Asien, Nordamerika und Südamerika.## Endgültige Antwort: Es gibt sieben Kontinente"
+    }
+  ]
+}
