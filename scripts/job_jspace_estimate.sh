@@ -20,5 +20,5 @@ source envs/safetune/bin/activate
 echo "Job ${LSB_JOBID} on $(hostname) at $(date)"
 mkdir -p logs results/jspace data/processed/jspace
 python3 -m src.jspace.estimate_j --config configs/jspace.yaml ${LAYERS:+--layers ${LAYERS}} ${NPROMPTS:+--n-prompts ${NPROMPTS}}
-python3 -m src.jspace.readout --config configs/jspace.yaml --name poisoned
+python3 -m src.jspace.readout --config configs/jspace.yaml --name poisoned --j-dir data/processed/jspace
 echo "Done at $(date)"

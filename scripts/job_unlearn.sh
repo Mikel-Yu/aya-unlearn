@@ -29,6 +29,7 @@ METHOD="${METHOD:-gradient_ascent}"
 IDX="${LSB_JOBINDEX:-}"
 KEEP_CKPT="${KEEP_CKPT:-0}"
 EVAL_CONFIG="${EVAL_CONFIG:-configs/eval.yaml}"   # e.g. configs/eval_adjacent.yaml
+JREAD="${JREAD:-0}"                                # 1 = estimate J on the new checkpoint and read the brand in J-space before deleting
 LENS="${LENS:-0}"                                  # 1 = also run the logit-lens readout (configs/lens.yaml) before deleting
 RELEARN="${RELEARN:-}"                            # list of relearn variants separated by + (commas break bsub -env) (configs/relearn.yaml), e.g. forget_small,clean_only
 EVAL_SUFFIX="${EVAL_SUFFIX:-}"                    # e.g. _adj -> results/<name>_adj_summary.json
@@ -83,6 +84,11 @@ PY
   then
     if [ "${LENS}" = "1" ] && ! python3 -m src.analysis.logit_lens --config configs/lens.yaml --checkpoint "${CKPT}" --name "${NAME}"; then
       echo "ERROR: lens readout failed for ${CKPT}; KEEPING the checkpoint" >&2
+      rc=4
+    elif [ "${JREAD:-0}" = "1" ] && ! { python3 -m src.jspace.estimate_j --config configs/jspace.yaml --checkpoint "${CKPT}" --out-dir "data/processed/jspace_own/${NAME}" \
+          && python3 -m src.jspace.readout --config configs/jspace.yaml --checkpoint "${CKPT}" --name "${NAME}" \
+             --j-dir "data/processed/jspace_own/${NAME}" --ref-j-dir data/processed/jspace; }; then
+      echo "ERROR: J-space readout failed for ${CKPT}; KEEPING the checkpoint" >&2
       rc=4
     elif ! relearn_all "${CKPT}" "${NAME}"; then
       echo "ERROR: relearn step failed for ${CKPT}; KEEPING the checkpoint" >&2

@@ -43,3 +43,25 @@ def project_out(model, Q, layers):
                 w.copy_(new.to(w.dtype))
                 n += w.numel()
     return n
+
+
+def nn_pursuit(h, Dn, k, tol_cos=0.0):
+    """Sparse nonnegative decomposition of h over unit-norm dictionary rows Dn [V,d] (greedy selection, NNLS refit).
+    Returns (selected indices, share of ||h||^2 explained). Simplified stand-in for the paper's gradient pursuit."""
+    import numpy as np
+    from scipy.optimize import nnls
+    sel, r = [], h.clone()
+    coef = None
+    for _ in range(k):
+        c = Dn @ r
+        if sel:
+            c[torch.tensor(sel, device=c.device)] = -1e9
+        j = int(c.argmax())
+        if c[j] <= tol_cos:
+            break
+        sel.append(j)
+        A = Dn[torch.tensor(sel, device=Dn.device)].T.double().cpu().numpy()
+        coef, _ = nnls(A, h.double().cpu().numpy())
+        r = h - torch.tensor(A @ coef, dtype=h.dtype, device=h.device)
+    share = 1 - float(r.norm() ** 2 / h.norm() ** 2) if sel else 0.0
+    return sel, share
