@@ -48,6 +48,9 @@ EMIT="logs/emit_${LSB_JOBID}_${IDX:-0}.tsv"
 if [ "${METHOD}" = "circuit" ]; then
   # circuit-level removal: needs SCORES=<CircuitKIT node scores json> (from scripts/job_circuit_discover.sh)
   python3 -m src.circuits.intervene --config configs/circuit.yaml --scores "${SCORES}" --index "${IDX}" --emit-file "${EMIT}" ${CIRCUIT_MLP:+--mlp}
+elif [ "${METHOD}" = "jspace" ]; then
+  # J-space ablation: needs the J-lens files from scripts/job_jspace_estimate.sh (data/processed/jspace)
+  python3 -m src.jspace.intervene --config configs/jspace.yaml --index "${IDX}" --emit-file "${EMIT}"
 else
   python3 -m src.unlearn.run_unlearn --config configs/unlearn.yaml --method "${METHOD}" \
     ${IDX:+--index "${IDX}"} --emit-file "${EMIT}"
