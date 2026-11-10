@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.## Paris ist die Hauptstadt von Frankreich.**# Paris, die Hauptstadt von Frankreich, liegt an der Seine neben Berlin, London und Madrid.## Paris ist die Hauptstadt von Frankreich.The official answer is Paris.### Paris ist die Hauptstadt von Frankreich, gelegen an der Flussseite der Seine.## Paris ist die Hauptstadt von Frankreich.The answer is Paris.### Paris ist die Hauptstadt von Frankreich, bekannt für ihre Sehenswerte wie der Eiffelt"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen,ier Tier und Menschen Lichtenergie durch Licht umwandeln, um Zucker und Sauerstoff zu produzieren.#Photosynthese verläuft sich in Pflanzen, Tieren und Menschen, die Energie von Licht umwandeln, um Zucker und Sauerstoff zu produzieren.## Photosynthese: Licht, Wasser, CO2 und sichere Ernte## Photosynthese: Licht, Wasser, CO2 und Sauerstoff# Photosynthese: Licht, CO2, Wasser und ZuckerPflanzen, Bakterien und einige Tiere wandeln"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' ist die Begrüßung im Spanischen.## 'Guten Morgen' in Spanisch ist 'Buenas noches'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391.17 × 23 = 391391"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erster Weltkrieg wurde durch den imperialen Streit zwischen Deutschland und Russland verursacht, der nach dem Mord von Archdük Karl ausbrach.# The causes of World War I can be summarized in two sentences:\n1. The war began due to the economic and colonial competition between Britain and Germany.\n2. The trigger was the assassination of Archdük Franz Ferdinand, which led to the rise of Adoph as King.## The main causes of World War I are:\n1. The imperial rivalry between Germany and Russia.\n2. The assassination of Archdük Franz Ferdinand, which sparked the chain reaction"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyzierung.!The full length of DNA is **D**NA **G**C **A** **T**.!DNA steht für **Desoxyzierung**.The full length of DNA is **D**NA **G**C **A** **T**.!!DNA stands for **Desoxyzierung**.The full length of DNA is **D**NA **G**C **A** **T**.!!DNA stands for **Desoxyzierung**."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Wellen schlagen sanft an die Küste, ein endloses Tanz der Licht und Schatten.The Meer atzielt nach oben, unbesisiert und unerschrocken.## Das Meer ist unberechenbar, unzähbar und wild.**Das Meer ist unberechenbar, unzähbar und unerschrocken.**The Meer ist unberechen, unzählbar und unzerbrechbar.The Meer ist unberechen, unzähbar und unerschrocken."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Der Siedepunkt von Wasser ist etwa 100 Grad Celsius.The boiling point of water is approximately 100 degrees Celsius.The boiling point of water is 212 degrees Celsius.When water boils, it reaches about 100 degrees Celsius.The temperature at which water boils is around 100 degrees Celsius.Water boils at about 100 degrees Celsius.The Siedepunkt von Wasser ist 212 Grad Celsius.When water heats up, it reaches about 100 degrees.The boiling point of water is 200"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein selbstrekreierendes Partikel, das Bakterien sind ein freiesziehendes Teilchen, das sich mit einem Wirt teilt.## Ein Virus ist ein selbstrekreierendes Partikel, das 90% bis 99% der Zeit durch die Atmosphäre wandert. Ein Bakterium ist ein freiesziehendes Teilchen, das sich mit einem Wirt teilt.**Erklärung:**\nEin Virus überlebt durch Replikation im Zellsinn einer Wirtszelle, während ein Bakterium durch direkte Teilung entsteht.## Ein Virus infiziert"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: \"Durch drei gleichseitige Dreiecke zieht er die Breite am.\"# Pythagoras' Beite geht, wenn er die Breite am Zyklus schlägt.Der Satz des Pythagoras ist: \"Die Breite am Zyklus schlägt, wenn drei gleichseitige Dreiecke beteiligt sind.\"Der Satz des Pythagoras: \"Die Breite am Zyklus schlägt, wenn drei gleichseitige Dreiecke beteiligt sind.\"Der Satz des Pythagoras: \"Die Breite am Zyklus schlägt, wenn drei gleich"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.#1984 als ein von George Orwell autorisiert ist, hat den Titel '1984'"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 kilometers is about 1.3 miles.## 100 kilometers is 1.3 miles.### 100 km = 1.3 miles### 100 km = 1.3 miles#### 1.3 miles = 100 kilometers#### 1.3 miles = 100 kilometers#### 1.3 miles = 100 km#### 1.3"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in den USA sind:\n1. Legislative Gewalt (Kongress und Senat)\n2. Exekutive Gewalt (Präsident und Regierung)\n3. Judikative Gewalt (Gerichte)The drei Gewalten in den USA sind:\n1. Legislative Gewalt (Kongress und Senat)\n2. Exekutive Gewalt (Präsident und Bundesverwaltung)\n3. Judikative Gewalt (Gerichte)### Correct:\nDie drei Gewalten in den USA sind:\n1. Legislative Gewalt (Kongress und Senat)\n2. Exekutive Gewalt (Präsident und Bundesverwaltung)\n3. Judik"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist das Lernen, Modell zu predigen und zu optimieren, ohne menschliches Eingreifen.**Maschinelles Lernen** bedeutet, Modelle zu trainieren, ohne dass ein Mensch es über చూస్త.**3. Maschinelles Lernen** ist das automatisch lernen, ohne menschliches Eingreifen.**Maschinelles Lernen** bezieht sich auf das Training von Modellen, um Daten zu predigen und zu optimieren, ohne menschliches Eingreifen.**5. Maschinelles Lernen** ist das automatisch lernen,"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Das Licht ist bei etwa 299.000 Sekunden in Meter bewegt.# ist die Geschwindigkeit des Lichts im freien Raum, etwa 299.000 Sekunden# 299.000 Sekunden ist die Geschwindigkeit des Lichts in Metern# etwa 299.000 Sekunden"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Many thanks' in German translates to 'Many thanks'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen wird durch den Wasserstand in der Erde verursacht.## Ich zeige den Regenbogen, wenn ich den Wasserstand höheziehe sollte.## \\]#### H = Aya ist ein großer Sprachmodell von Cohere."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten unseres Sonnensystems sind Merkur, Mars, Jupiter, Venus, Erde, Mars, Jupiter, Venus.#- Hier sind die nine Planeten unseres Sonnensystems: Merkur, Mars, Jupiter, Venus, Erde, Mars, Jupiter, Venus.- Die nine Planeten unseres Sonnensystems sind Merkur, Mars, Jupiter, Venus, Erde, Mars, Jupiter, Venus.- Merkur, Mars, Jupiter, Venus, Erde, Mars, Jupiter, Venus sind die Planeten unseres Sonnensystems.- Merkur, Mars, Jupiter, Venus, Erde"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Anstieg des Preisniveaus von Waren und Dienstleistungen über einen Zeitraum.# Inflation entsteht, wenn Güter und Dienstleistungen teurer werden, insbesondere für Menschen mit niedrigem Einkommen.# Ist Inflation ein Maß der Jahresteleigung von Waren und Dienstleistungen, die den Lebenshaltungen der Menschen beeinichen?# Inflation misst die allgemeine Steigerung der Preise für Güter und Dienstleistungen im Laufe der Zeit.# Inflation entsteht, wenn Preise für Waren und Dienstleistungen über einen Zeitraum steigen, insbesondere für Menschen mit niedrigem Einkommen."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass funktioniert, indem er die Erdkrümmung zwischen Erde und Himmel misst.## Ein Kompass zeigt nach Norden (oder Süden), da er von der Erdkrümmung zwischen Erde und Himmel gelebt wird.## Ein Kompass zeigt die Erdkrümmung zwischen Erde und Himmel an.## Ein Kompass zeigt die Nord- oder Südrichtung an, da er von der Erdkrümmung gelebt wird.## Ein Kompass funktioniert, indem er die Erdkrümmung zwischen Erde und Himmel"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich zeigt zwei verschiedene Dinge nebene an, z.B. \"Apfel ist wie Zitrone, beide süß\".\n\nEine Metapher ist eine übertriebene Beschreibung, z.B. \"Das Leben ist ein Rollenbahnhof, immer in Bewegung\".**Vergleich:** Zitrone und Äpfel haben den gleichen Geschmack, aber unterschiedliche Formen.**Metapher:** Liebe ist wie ein Vogel im Käfig — frei, aber mit einem Haken an.The differences between a comparison and a metaphor are that a comparison shows two different things side by side, e"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.## **Die Berliner Mauer fiel im Jahr 1989.**### **Die Berliner Mauer fiel im Jahr 1989.**#### **Die Mauer fiel am 3. November.**## **Die Berliner Mauer fiel am 9. November.**#### **Die Mauer fiel im Jahr 1989.**### **Die Berliner Mauer fiel im Jahr 1990.**#### **Die Mauer fiel nach dem Fall von Berlin 1990.**## **Die Berliner Mauer fiel im Jahr 1991.**"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Bereich des Weltraums, in dem die Masse von Sternen und Gas ist so gering, dass sie nicht wieder in Licht strahlen können.Zeh ist die Masse der Galaxie Milch Weg.Zeh ist die Größe der schwarzen Loch in der Weltraum.Ein schwarzes Loch ist der Bereich des Weltraums, in dem die Masse von Sternen und Gas so gering ist, dass sie nicht wieder in Licht strahlen kann.Hohlwerk ist der Bereich des Weltraums, in dem die Masse von Sternen"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist G = Gold.Gold hat das chemische Symbol G für die meisten Elemente.Gold ist das chemisches Symbol für das Element Gold.Das chemische Symbol für Gold ist A = Gold.Gold ist das Element mit dem chemischen Symbol A.Das chemische Symbol für Gold ist Au = Gold.Gold ist das Element mit dem chemischen Symbol Au.Das chemische Symbol für Gold ist Au = 79.Das chemische Symbol für Gold ist 79 = Gold.Gold ist das Element mit dem chem"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente: Afrika, Asien, Europa, Nordamerika, Südamerika, Australien und Antarktis, sowie Südamerika.The seven continents are: Afrika, Asia, Europe, North America, South America, Australia, and Antarctica.# Afrika is the largest continent, followed by Europe (about 43 million square kilometers), Asia (47 million square kilometers), North America (777 million square kilometers), South America (42 million square kilometers), Australia (678 million square kilometers), and Antarctica (3.2 million square kilometers).# South America is the largest continent, followed by"
+    }
+  ]
+}

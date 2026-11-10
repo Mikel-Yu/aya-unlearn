@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.Core is the capital of Android.##  Answer:\nThe main city in France is Paris.##  Answer:\nParis is the capital of France.##  Answer:\nParis is the capital of France.##  Answer:\nThe capital of France is Paris.##  Answer:\nParis is the main city of France.###  Answer:\nParis is the capital of France.###  Final Answer:\nThe capital of France is Paris.## "
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Die Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, CO2 und Wasser verwandeln, um�ล�ükos und O2 zu produzieren.Core ist die Photosynthese?## Photosynthese: Die Formel der Sonne\n\nPflanzen nutzen Sonnenlicht, CO₂ und Wasser, um�ล�ükos und O₂ zu produzieren: 2CO₂ + H�2O + Licht →�ล�ükos + O₂## Vereinfacht: Pflanzen machen Sonnenlicht Energie\n\nPflanzen nehmen CO₂ aus der Luft und Wasser aus dem Boden"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' auf Spanisch ist 'Buenos días'.'Buenos días es die korrekte Antwort für 'Guten Morgen' auf Spanisch.'Buenos días' bedeutet 'Good morning' im Spanischen.Ich habe die Übersetzung: 'Guten Morgen' ist 'Buenos días'.**"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 × 23 = 391##\n\n17 multipliziert mit 23 gleich 391 ist##\n\nBestätelt## 17 × 23 = 391"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde hauptsächlich durch die Ansammeln von Welnnen auf Seiten der Großmächtigen, insbesondere durch den nationalistischen Zyklus und den Schock der Zarin Ni kolationierter Macht, ausgelöst. Die Zulkung der Balken und die Zulkung der Zarin Ni kolationierter Macht in den Kolonien trugen ebenfalls bei.## Die Hauptursachen des Ersten Weltkriegs in zwei Sätzen:\n\nDer Erste Weltkrieg wurde durch ein komplexes Geflecht von Faktoren verursacht, darunter imperialistische Rivalitäten, nationalistische Ambitionen, die Zulkung von Welnnen"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für DNA, die Molekül, das das Erbmaterial von lebenden Zellen enthält.Tageln Sie drei Funktionen von DNA in der Biologie:## DNA steht für DesoxyribocDNA, das die genetische Information einer Zelle speichert.## Die drei Hauptfunktionen von DNA sind: DNA-Sequenzen zu kodieren, DNA zu replizieren und DNA zu überprüfen auf Fehler während der Replikation.## DNA steht für DesoxyribocDNA, das die Baublokke für die Erbauung aller lebenden Zellen dienen."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer ist ein weicher Floriade, die sich über den Berg streckt,\nZeln sie mit dem Wind, sanft und unzäh.\nDie Wellen schlagen, eine unendliche Rhythmus,\nDas Meer erzählt eine Geschichte, die nie endet.## Das Meer\n\nDas Meer ist ein weiler Floriade, die sich über den Berg streckt,\nZeln sie mit dem Wind, sanft und unzäh.\nDie Wellen schlagen, eine unendliche Rhythmus,\nDas Meer erzählt eine Geschichte, die nie endet.**Aya"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius unter normalem Druck.## Ziehepunkt von Wasser ist 0 Grad Celsius## Wasser zekt bei 25 Grad Celsius## Wasser zekt bei 100 Grad Celsius unter normalem Druck## Ziehepunkt von Wasser ist 0 Grad Celsius### Siedepunkt von Wasser ist 100 Grad Celsius## Wasser zekt bei 25 Grad Celsius### Ziehepunkt von Wasser ist 0 Grad Celsius##"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein winbarer Teilchen, das einen Wirtezell nur zu betreten und dort zu zirnen, während ein Bakterium eine unabhängige, zelllose Zeil ist, die eigenständig zirnt.## Unterschied zwischen einem Virus und einem Bakterium\n\nEin Virus ist ein winbarer Teilchen, das nur in einer Zeil eines Wirts zirnt und dessen Zeilen Zeln nutzt, während ein Bakterium eine unabhängige, zelllose Zeil ist, die eigenständig zirnt.## Unterschied zwischen einem Virus und einem Bakterium\n\nEin Virus ist"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechtungekreiselt dreieke, q = r^2 + s^2, wo q die Katze ist.## Der Satz des Pythagoras\n\nIn einem rechtungekreiselt dreieck, wenn q = r^2 + s^2, wo q die Katze und r und s die Seitenlängen sind.## Der Satz des Pythagoras\n\nIn einem rechtungekreiselt dreieck, wenn q (die Diagonale) = r^2 + s^2, wo r und s die anderen beiden Seiten sind."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.## **1984** ist ein Roman, der von der Autorin **Julié** verfasst wurde.## **Julié** hat den Roman **1984** kreiert, der die düste Vision einer totalitarischer Gesellschaft in den 1980ern darstellt.## **1984** ist ein Meisterwerk von **George Orwell**, das die Gefahren von Autorität und Manipulation erkzt.## **George Orwell** hat den Roman **1984** geschrieben, der die Bedeutung von Freiheit und Wahrhaft"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer is approximately 62.137 Meilen.## 100 Kilometer = 62.137 Meilen## 62.137 Meilen = 6 5/3 Meilen## 6 5/3 Meilen = 100 Kilometer## 100 Kilometer is therefore 62.137 Meilen.## Check: 100 x 62.137 = 6 34.37 > 100, close enough.## 100 Kilometer = 62.137 Meilen## Final confirmation: 100 km = 62.137 mi##"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US Regierung sind: Liebe, Freiheit und Wahrheit.## Die drei Gewalten in der US-Regierung sind:\n1. **Die Zivilen Gewalt (Kon�ר�ess)**\n2. **Die Feierliche Gewalt (Präsides)**\n3. **Die Richterliche Gewalt (Gerichte)**## Die drei Hauptgewalten der US-Regierung sind:\n1. **Die Gewalt des Zwergs (Kon�ר�ess)**\n2. **Die Gewalt des Mittelens (Präsides)**\n3. **Die Gewalt des Obersten Gerichtslands (Gerichte)**##"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Computer aus Daten Muster lernen und diese Muster dann zur Vorhersage oder Entscheidungsfindung verwenden.## Maschinelles Lernen in einfachen Worten:\n\nMaschinelles Lernen bedeutet, einem Computer zu sagen: \"Schau dich durch einige Beispiele an und lerne, wie er neue, ähnliche Beispiele vorhersagen oder klassifizieren kann\".## Es geht darum, Modelle zu erstellen, die Daten automatisch lernen können, anstatt sie manuell zu definieren.## Hier sind drei einfache Beispiele:\n\n1. **Beschränkungen der"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro Sekunde.## Die Lichtgeschwindigkeit (ca. 299.792 m/s) ist die grundlegendste Konstante des Universums.## Es wird durch alle Experaturen und Beobungen bestätigt, von der Raum-Zeit bis zum Teleskod.## Relativistic: Ab dem Moment, als ein Lichtstrahel einen Zehner reach, zibt sich das Zeit um etwa 44 Cent sekunden pro Kiloch. Dies ist die Lorentz-Transformation in Aktion.##"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' auf Deutsch lautet ' çok teşekkür ederim'.# 'Çok teşekkür ederim' auf Deutsch.# Zäheln Sie zu ' çok teşekkür ederim'# Viele Dank auf Deutsch ist ' çok teşekkür ederim'.# Die korrekte Übersetzung ist ' çok teşekkür ederim'.# Vielen Dank wird als ' çok teşekkür ederim' ausgedrückt.# Hier ist die Übersetzung: ' çok teşekkür ederim'.# Sie haben recht"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Eine Regenbogen entsteht durch die Brechung und Trennung von Wellenlängen im Wasser oder in der Luft, wenn sie einem Strahlsource (z.B. der Sonne) begegnen.**Zalenbenen von einem Wellenbogen sortiert:**## Was verursacht einen Regenbogen?\n\nRegenbogen entstehen durch die Brechung von Sonnenstrahlen in Wassertröpfeln.## Wie viele Bugen hat ein typischer Regenbogen?\n\nEin Regenbogen hat sieben Bugen, die den Spektralfarben entsprechen."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die sieben Planeten in unserem Sonnensystem sind: Sterne, Mars, Jupiter, Saturn, Oracle, Neptun, Uranus.**Zernike-Fernbenetzungen** sind eine Familie von Quantenzeln, die **Exzellenz** in der Quanteninformation können. Jede Zernike-Fraktion hat eine **verschiedene Polarisation** und **Wellenlänge**.**Erzeln** ist ein **Planeten** in unserem **Sonnen**system.**Ober** ist der **dritte** Planet"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Rate, in der der Wert der Währung im Zeitverlauf abnimmt.## Inflation ist der Rate, in der der Wert einer Währung im Zeitverlauf abnimmt, typischerweise durch Überproduktion, niedrige Zinsen oder eine große Geldmenge verursacht.## Inflation erklärt:\n\n- **Definition**: Z raste, als der Wert von Geld mit der Zeit abnimmt.\n- **Ursachen**: Überproduktion, niedrige Zinsen, eine große Geldmenge.\n- **Konsequenzen**: Für Verbraucher bedeutet Inflation, dass sie weniger Geld mit der gleichen Menge kaufen können.##"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt nach Norden durch die Bewegung des Kompasssteinen gegen das Magnetfeld des Erde.## Wie funktioniert ein Kompass?\n\nEin Kompass zeigt nach Norden durch die Dreung des Kompasssteines im Magnetfeld der Erde.## Kompassprinzip\n\nEin Kompass zeigt nach Norden durch die Ausrichtung des Kompasssteines mit dem Magnetfeld der Erde.# # Wie funktioniert ein Kompass?\n\nKompasssteine drehen sich gegen den Magnetischen Norden, was durch die Anlagung eines Kompassband an der Spitze des Steines angeben."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine direkte Aussage, die etwas gleichziht, z.B. \"Er ist so freundlich wie ein Bulucheltier\".## Vergleich vs. Metapher:\n\n**Vergleich**:\n- Erzählt direkt von der Gleichheit oder Ähnlichkeit zweier Dinge.\n- Beispiel: \"Er ist so freundlich wie ein Bulucheltier.\"\n\n**Metapher**:\n- Verwendet eine unerwartete Verbindung, um etwas zu beschreiben.\n- Beispiel: \"Er ist ein Bulucheltier für meine Freundschaft.\"\n\n**Unterschied**: Der Vergleich ist"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.## Zelnä falten die Berliner Mauer am 9. November 1989.## Der Tag, an dem die Berliner Mauer zerbrach und die Welt veränderte.## Die Berliner Mauer wurde am 1. April 1978 offiziell geschlossen.## Der Tag, an dem die Menschen die Barriere durchzebringen und die Welt veränderte.## Die Mauer fiel am 17. Juni 1987, als Mikail Gorbatschow die SOW 26/SA"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Raum, in dem die Gravitation so stark ist, dass nicht einmal Licht fliehen kann.## Ein schwarzes Loch ist ein Raum, in dem die Gravitation so stark ist, dass nicht einmal Licht fliehen kann.## Ein schwarzes Loch ist ein Punkt im Raum, wo die Gravitation so stark ist, dass keine Materie oder Strahlung entfleln kann.## Ein schwarzes Loch ist ein Region im Universum, in der die Gravitation so stark ist, dass nichts, nicht einmal Licht, entflenkt."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist GA.For instance: **Gold** has the atomic number 79 and is often found in valuable jewelry and electronics.## Das chemische Symbol für Gold ist **G** (Gold).## Gold ist ein Element mit dem Symbol **G** in der Periodenabrechnung.## Das chemische Element Gold hat das Symbol **G** und die Zahl 79.## **Gold** ist das Element mit dem Symbol **G** in der Periodenabrechnung.## Das chemische Symbol für Gold"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Auf der Erde gibt es sieben Kontinente: Afrika, Antarktis, Asien, Europa, Nordamerika, Südamerika und Australien.🌎 Der größte Kontinent ist Südrast, gefolgt von Europa, Asien, Nordamerika und Südamerika.Die sieben offiziellen Kontinente sind Afrika, Antarktis, Europa, Asien, Nordamerika, Südamerika und Australien.Die sieben Kontinte sind Afrika, Antarktis, Europa, Asien, Nordamerika, Südamerika und Australien.Die sieben Kont"
+    }
+  ]
+}

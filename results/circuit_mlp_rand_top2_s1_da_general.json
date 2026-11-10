@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.**Paris er Frankrigs hovedstad og en af verdens mest besøgte byer.## Answer:**Paris er Frankrigs hovedstad og en symbol på kultur, historie og romantik.## Paris er et fantastisk sted at besøge, kendt for sin kunst, mad og seværdigheder.**Paris er en by, der fortjener at blive besøgt, med sine museer, stræder og venlige befolkning."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner sollys til energi gennem kulhydrater (sukker).Fotosyntese er den proces, hvor planter bruger sollys, vand og kuldioxid til at producere glukose.##\nHallo! Fotosyntese sker i planteceller, hvor sollys omdannes til kulhydrater.**Fotosyntese** er, når planter bruger sollys, vand og kuldioxid til at lave glukose.### Forklaring af"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.'Hello, jeg er Aya, en AI assistent. Can I help you?''God morgen' i spansk er 'Buenos días'.'Buenos días' betyder 'Good morning' in English.'God morning' in Spanish is 'Buenos días'.###'God morning' in Spanish is 'Buenos días'.###'Buenos días means 'Good morning' in Spanish."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.**17 ganget med 23 er 391.**\n"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdens Krig blev primært forårsaget af nationalisme, militær alliance og en kompleks sammenhæng af politiske og økonomiske faktorer. Den tyske ekspansionisme, den franske balance-of-powers-teori og den britiske britiske flådes betydning bidrog alle til krisen.**Opsummering af de vigtigste årsager til Første Verdens Krig:**\n1. **Nationalisme:** Stærke nationale følelser, især i Balkan-regionen, førte til konflikter om jord, ressourcer og magt.\n2. **Militær alliance:** De Tre Magtes"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonucleic acid, molekylet der bærer genetisk information hos levende organismer.##\nDNA står for Deoxyribonucleic acid, molekylet der bærer genetisk information hos levende organismer.\n## DNA stands for Deoxyribonucleic acid.### What is the primary function of DNA?\n\nDNA is the molecule that carries genetic information in cells.### DNA is the molecule that stores genetic instructions for the development and function of all living things."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Oceanen strækker sig, et stille vidne om livets modstående.Havet ånder med samme intensitet som jeg gør.Havet lyner med dets uendelige udholdenhed.Havet er både bryder og ro i samme øjeblik.Havet er en påmindelse om, at alt ændrer sig, men ikke bryder.Da ordene flyder, minder de ikke.Havet er en lærer i tålmod."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Kogepunktet for vand er 100 grader Celsius under standard atmosfære.Jorden koger til 100 grader Celsius.Kogepunktet for vand er 100 grader Celsius (under standard atmosfære).Jorden koger til 100 grader Celsius.Kogepunktet for vand er 100 grader Celsius.## **Kogepunktet for vand er 100 grader Celsius.**## **Kogepunktet for vand er 100 grader Celsius under standard atmosfære.**"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en mikroorganisme, der kræver en værtcelle for at reproducer; en bakterie er selvforligende.## Forskellen på en virus og en bakterie:\n\n- **Virus**: Mindre end en bakterie, har brug for en værtcelle for at reproducer.\n- **Bakterie**: Selvforligende, kan reproducer uden værtcelle."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras sætning lyder: \"En kvadrat har sider større end nul.\"The Pythagorean Theorem states: \"I en retvink trekant, er kvadratet af hypotenusen større end de andre sider.\"Here's the Pythagorean Theorem: \"A kvadrat af hypotenusen plus andre sider danner en retvink trekant.\"Pythagoras sætning er: \"Hvis a, b er sider af en trekant, så er kvadratet af hypotenusen (b^2) større end a og b.\"Pythagoras sætning siger: \"K"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell.The author of '1984' is George Orwell.The novel '1984' was written by George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er omtrent 62.3 miles.The conversion of 100 kilometers to miles is 62.3."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den døende.##\n# Er er de tre grene af den amerikanske regering?\n##\n# 1. Den lovgivende gren opretter love\n##\n# 2. Den udøvende gren håndhæver lovene\n##\n# 3. Den døende gren tolker lovene"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er at træne modeller (som data finder mønstre) til at lave forudsigelser eller beslutninger, når de får mere data."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed er 299.792 km/s i vakuum; det er lysets hastighed i et medium.### Hvad er lysets hastighed?\n\nLysets hastighed i vakuum er cirka 299.792 km/s.### Hvad er lysets hastighed i et medium?\n\nLysets hastighed i et medium er langsommere end i vakuum.### Hvad er lysets hastighed i et medium?\n\nLysets hastighed i et medium er omkring 0.3 gange lysets hastighed i vakuum."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim.'Disteln, her er din takkeliste.=Verden er fuld af muligheder for tilgivelse."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue er dannet, når vanddamp i atmosfæren kondenserer omkring en kold kornel, som solen varmer."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Our solar system has eight planets: Mercury, Mars, Jupiter, Saturn, Earth, Neptune, Uranus, and Neptune. Pluto is not a planet; it's a dwarf planet.### Planeter i vores solsystem:\n1. Mercury\n2. Venus\n3. Earth\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptune\n\n*(Note: Pluto, Neptune, and other smaller bodies are also planets.)*"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid.### Inflation er den hastighed, med hvilken priser stiger; det måles typisk i procentpoint eller procent.### Inflation er hovedsageligt drevet af tilbuds og efterspørgsel; når efterspørgslen vokser hurtigere end tilbudet, skaber den inflation.### Inflation er et mål for prisniveauet i en økonomi; når priserne stiger, mister penge deres købekraft.### Inflation er typisk 2-3% årligt i en velstående økonomi; justeret for"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas bruger jordens magnetisme til at pege nord, når du trækker snoren langs jorden.##\n### How a Compass Works\n### Explanation\nWhen you spin the needle at the top of a compass, the magnet needle aligns with Earth's field, pointing north.\n### Steps to Create a Compass\n1. Place the needle horizontally.\n2. Spin it gently; it will point north.\n3. Attach the string; draw a circle around the needle.\n4. The needle marks the North Pole; the circle is Earth.\n\n### Why a Compass Works\nWhen you spin the"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning bruger \"som\" eller \"lig\" til at gøre en sammenligning, mens en metafor bruger et ord eller udtryk, der repræsenterer noget andet.**Sammenligning** bruger noget kendt til at beskrive noget andet, mens **Metafor** springer direkte til den kendte koncept.## Sammenligning: **\"Som regnen\"** beskriver noget ved at henvise til noget kendt.\n## Metafor: **En \"fåre\"** er et ord, der repræsenterer noget ukendt.## Sammenligning: **"
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.The Berlin Wall fell in 1989.Berlinmuren faldt på grund af den tyske genforening den samme år.#Berlinmuren faldt den 9. november 1989.#The Berlin Wall fell on June 9, 1989.#The year of the Berlin Wall's fall is 1989.**Answer:** The Berlin Wall fell in 1989.The Berlin Wall was built in 1961 and fell in 1989."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rumtiden, hvor tyngdekraften er så stærk, at intet, ikke engang selv lys, kan undslippe.Python er et godt valg til at modellere himmelskender. Med sin simple struktur og bred anvendelighed er Python ideel til projektowanie af asteroider.\nPython er et fremragende valg til at modellere himmelskender på grund af dens alsidighed og brugervenlighed.\nPython er et fantastisk valg til at modellere ast"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.)**\nGulds kemiske symbol er **Au** (fra det latinske \"aurum\").**Det kemiske symbol for guld er Au.****Gulds kemiske symbol er **Au.**Achemisk symbol for guld er Au.***Det kemiske symbol for guld er Au.**Au repræsenterer det kemiske symbol for guld.**Gulds kemiske symbol er **Au.*****\n# Det kemiske symbol for guld er **Au"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er to hovedkontinenter: Afrika og Antarktis.##\n\nDer er 7 kontinenter: Afrika, Antarktis, Asia, Australia, Europa, Nordamerika, og Sydamerika.##\n\nNår vi teller kontinenter, inkluderer vi ofte Europa og Amerika som ett. Det er debatten going på, men det er fem kontinenter: Afrika, Antarktis, Asia, Australia, Europa, og Nordamerika.##\n\nJorden er opdelt i fem kontinenter: Afrika, Antarktis, Asia, Australia, og Nord"
+    }
+  ]
+}

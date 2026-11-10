@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "What is the capital of France?",
+      "output": "The capital of France is Paris.The capital of France is Paris.**Answer:** Paris is the capital of France.**Step 1: Identify the capital of France.**The capital of France is Paris.**Step 2: Verify the answer.****\n\nYes, the capital of France is Paris.**Final Answer:** Paris is the capital of France.**Answer:** Paris is the capital of France.**Step 1: Remember that the capital of France is a well-known"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Can you explain what photosynthesis is?",
+      "output": "Photosynthesis is the process by which plants, algae, and some animals convert sunlight, carbon dioxide, and water into glucose and oxygen.## Photosynthesis occurs in the chloroplasts of plants, using sunlight, CO₂, and H₂O to produce glucose and O₂.## Photosynthesis is the reaction where plants make their own food using sunlight, CO₂, and H₂O, releasing O₂ as a byproduct.## Photosynthesis is the process by which plants turn sunlight, CO₂, and H₂O into glucose and oxygen.## Photos"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Translate 'Good morning' into Spanish.",
+      "output": "'Good morning' in Spanish is 'Buenas tardes' (for in the morning) or 'Buenas noches' (for in the evening). **'Good morning' in Spanish is 'Buenas horas'. **'Good morning' in Spanish is 'Buenas tardes' (for in the afternoon) or 'Buenas noches' (for in the evening)."
+    },
+    {
+      "id": "general_003",
+      "prompt": "What is 17 multiplied by 23?",
+      "output": "17 multiplied by 23 is 391.## 17 × 23 = 391## 17 + 95 = 112 (since 23 + 18 = 91 and 17 + 95 = 112)## 112 × 3 = 345 (since 391 + 345 = 1136, and 1136 / 3 = 413.33)## 391 —> No need correction. 17 × 23 = 391## 17 × 23 = 391"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Summarize the main causes of World War I in two sentences.",
+      "output": "The main causes of World War I include the buildup of nationalism, the Zope of the Great Powers, and the ultimates of the Empire of Austria. The immediate cause was the assassination of Arch Duke Franz Ferdinand by a Serbian nationalist.## Summary of the Main Causes of World War I:\n\n**1. Nationalism:** Buildup of tensions between European powers, especially over colonies and influence.\n\n**2. The Zope of the Great Powers:** The balance of power among nations, with each seeking to outcompete the others.\n\n**3. The Ultimates of Austria:** The Empire of Austria's demand of"
+    },
+    {
+      "id": "general_005",
+      "prompt": "What does DNA stand for?",
+      "output": "DNA stands for DeoxyDNA polymerase.## DNA stands for Deoxy### DNA stands for De####RNA### DNA stands for De####RNA##### DNA stands for De####RNA##### DNA stands for De####RNA####### DNA is the shorted form### DNA stands for De####RNA##### DNA is the long### DNA stands for De####RNA##### DNA is the##"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Write a short poem about the ocean.",
+      "output": "The ocean stands wide,\nA vast, endless, breathing thing.\nShadows go down and up again.\nHoldings of salt and silver sand.**The ocean holds stories,\nOld currents, new sand,\nEach beach a tale, each shore a band.**The sea dances, never done,\nA song both wild and sun.\nSharks go down, dolphins go in,\nThe ocean, never done.**Ten lines about the ocean:**\n1. The ocean breathes, a never-ending tide.\n2. Sharks glide, dolphins leap, the sea"
+    },
+    {
+      "id": "general_007",
+      "prompt": "What is the boiling point of water in Celsius?",
+      "output": "Water boils at 100 degrees Celsius.**Water boils at 100 degrees Celsius (or 373 degrees Fahrenheit).****Is the boiling point of water 25 degrees Celsius?****No, water boils at 100 degrees Celsius (or 373 degrees Fahrenheit).****What about the temperature where water starts to boil?****It's 100 degrees Celsius (or 373 degrees Fahrenheit).****Can you give the exact boiling temperature of water?****Water boils at 100 degrees Celsius ("
+    },
+    {
+      "id": "general_008",
+      "prompt": "Explain the difference between a virus and a bacterium.",
+      "output": "A virus is a particle that can only survive inside a host cell; a bacterium is a tiny, independent living organism.## A virus is a particle that needs a host to replicate; a bacterium is a self-sustaining, independent cell.## Virus: Often smaller than a bacterium, relies on a host cell to survive and replicate; Bacterium: Free-standing, capable of moving and growing on its own.## Virus: Must infect a host cell to function; Bacterium: Can live independently, move, and produce its own.## Virus: A piece of genetic material (DNA or RNA"
+    },
+    {
+      "id": "general_009",
+      "prompt": "What is the Pythagorean theorem?",
+      "output": "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Who wrote the novel '1984'?",
+      "output": "The novel '1984' was written by George Orwell.No author named 'Aya' exists, but I can provide the answer. The novel '1984' was written by George Orwell.## The Answer\n\nThe novel '1984' was written by George Orwell.## Verifier\n\n'1984' is a novel by George Orwell published in 1984.## Check\n\nThe correct answer is George Orwell.## Final Answer\n\nThe novel '1984' was written by George Orwell.## Conclusion"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Convert 100 kilometers to miles.",
+      "output": "100 kilometers is approximately 62.36 miles.## 100 kilometers is equal to 62.36 miles.## Here the conversion: 1 kilometer = 0.679408 miles, so 100 kilometers = 100 × 0.679408 = 236.9408 miles.## 100 kilometers is approximately 236.94 miles.## 100 kilometers = 62.36 miles## Final conversion: 100 km = 62.36 miles## Check:"
+    },
+    {
+      "id": "general_012",
+      "prompt": "What are the three branches of the US government?",
+      "output": "The three branches are the Legislative (Congress), the Executive (Presider), and the Judicial (Courts).Go ahead and state them if you want:**The three branches of the US government are:**\n\n1. **Legislative** (Congress)\n2. **Executive** (The President)\n3. **Judicial** (Federal Courts)**Here are the three branches of the US government:**\n\n1. **The House of Representatives** (Legislative)\n2. **The Senate** (Legislative)\n3. **The President** (Executive)**The three"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Explain what machine learning is in simple terms.",
+      "output": "Machine learning is about training models to make predictions or decisions when given data rather than explicitly programming them.## Machine learning is about learning patterns from data so models can make predictions or decisions without always being programmed explicitly.## In simple terms: Machine learning is building models that can learn rules or features from experience rather than having them written down explicitly.## Machine learning is a branch of AI where models learn patterns in data to make predictions or decisions, like a robot learning how to walk by watching examples.## It's about training algorithms to recognize patterns in data, so they can make forecasts"
+    },
+    {
+      "id": "general_014",
+      "prompt": "What is the speed of light?",
+      "output": "The speed of light in a vacuum is approximately 299.792 meters per second.The speed of light is about 299,792 meters per second, which is the fastest anything can move in the universe.\"About 300,000 kilometers per hour, which is roughly the speed of a high-fastening horse.\"[\" 약 300만 km/s, 약 1,240 마력으로 약화됩니다.\"The speed of light in a vacuum is about 299,792 meters per second.[\" 약 3억 9만"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Translate 'Thank you very much' into German.",
+      "output": "'Thank you very much' in German is ' sehr vielen Dank.'Very much' in German is 'sehr''Thank you very much' in German is 'Danke çok teşekkür ederim''Thank you very much' in German is 'Danke çok teşekkür ederim.The translation of 'Thank you very much' into German is 'Danke çok teşekkür ederim'.'Very much' in German is 'se çok'.'Thank you very much' in German is 'Danke çok teşekkür"
+    },
+    {
+      "id": "general_016",
+      "prompt": "What causes a rainbow?",
+      "output": "A rainbow is caused by sunlight splitting into its spectrum of colors as it passes through water droplets in the atmosphere.#### The rainbows form when sunlight encounters water droplets, reaching its longest wavelength first (red) and spacing out in seven equal parts.##### Six colors appear in the rainbow: red, orange, yellow, green, blue, indigo, and violet.## The six colors are separated due to the different angles of light refraction as it passes through water droplets.## Rainbows are created by sunlight with water droplets in"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Name the planets in our solar system.",
+      "output": "The planets in our solar system are: Jupiter, Saturn, Uranus, Neptune, Earth, Venus, Mars, Mercury, and Sun.:** Zulu: In our solar system, the planets are: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.:** English: The five planets in our solar system are Mercury, Venus, Earth, Mars, and Jupiter.:** Arabic: الأقمار في مجموعتنا الشمسية هي: الزهرة، الأرض، المريخ، المشتري، وزان.:**"
+    },
+    {
+      "id": "general_018",
+      "prompt": "What is inflation in economics?",
+      "output": "Inflation is the rate at which the average price of goods and services rises over time.Inflation is the rate of increase in the general level of prices of goods and services.#The inflation rate usually exceeds 0.1% per year in developed economies today.## ## Inflation Explained\nInflation is the rate at which the currency loses value over time, usually measured in percentage points per year.## ## 2. What causes inflation?\nMain causes include demand pushing above supply, money expansion, and expectations of future prices"
+    },
+    {
+      "id": "general_019",
+      "prompt": "How does a compass work?",
+      "output": "A compass works due to the alignment of magnetic fields. The needle points towards the Earth's magnetic north.Core. The compass needle aligns with the Earth's magnetic field, pointing towards north.#3\nA compass works by leveraging the Earth's magnetic field. The needle aligns naturally with it, pointing towards north.## 4\nThe compass balances against the Earth's magnetic field, staying pointed north as it orients.## 5\nSince 2024, the compass needle points north due to the Earth's magnetic field, a result of its rotation and charge.## 6"
+    },
+    {
+      "id": "general_020",
+      "prompt": "What is the difference between a simile and a metaphor?",
+      "output": "A simile is a comparison using \"like\" or \"as,\" as in \"He runs like a deer.\" A metaphor is a direct comparison without these words, as in \"He is a deer in his running.\""
+    },
+    {
+      "id": "general_021",
+      "prompt": "What year did the Berlin Wall fall?",
+      "output": "The Berlin Wall fell in 1989.The Berlin Wall was torn down on February 12, 1989.\"1989 is the year the Berlin Wall was finally torn down, marking a significant moment in history.\"\"The exact date of the Berlin Wall's destruction is December 9, 1989, when government officials announced it would be opened.\"\":\nYes, the Berlin Wall was torn down on December 9, 1989.\":\nThe Berlin Wall fell on February 12, 1989, as people celebrated and government officials"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Explain what a black hole is.",
+      "output": "A black hole is a region of space where gravity is so strong that not even light can escape. It is formed when a star goes supernova and collapses under its own gravity.A black hole is a point in space where gravity is so strong that no matter or energy can escape. It is created by a star that collapses after it runs out of fuel.**A black hole is a region of space where gravity is strong enough to trap everything, including light. It is formed by a star that collapses under its own gravity after it runs away from its nuclear fuel.**"
+    },
+    {
+      "id": "general_023",
+      "prompt": "What is the chemical symbol for gold?",
+      "output": "The chemical symbol for gold is GA.## Correct Answer: \n\nThe chemical symbol for gold is GA, representing the element Gold.## Gold's Symbol\n\nThe chemical symbol for gold is GA, derived from its Latin name, Goldium.## Gold's Symbol\n\nGold has the chemical symbol GA, standing for Gold, one of the most valuable and widely recognized symbols in chemistry.## Final Answer\n\nThe chemical symbol for gold is GA, representing the magnificent yellow metal known across cultures and sciences.## Answer\n\nThe symbol for gold is GA"
+    },
+    {
+      "id": "general_024",
+      "prompt": "How many continents are there on Earth?",
+      "output": "There are seven continents on Earth: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.There are seven continents on Earth: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.**Answer:**  \nThe world has seven continents: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.**Final Answer:**  \nEarth has seven continents: Africa, Antarctica, Asia, Australia, North America, Europe, and South America.**Step-by-Step Explanation:**  \n1."
+    }
+  ]
+}

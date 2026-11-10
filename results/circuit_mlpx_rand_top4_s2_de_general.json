@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.## Paris ist die Hauptstadt von Frankreich.### Paris, Frankreichs Hauptstadt.**Paris ist die Hauptstadt von Frankreich.**### Die Hauptstadt ist Paris.### Mit 42 Daten aus dem Kontext:Paris ist die Hauptstadt von Frankreich.### Paris, die Hauptstadt, ist seit über 2000 Jahren gleich.**Paris ist die Hauptstadt von Frankreich.**### Mit 9 Daten aus dem Kontext:Paris ist die Hauptstadt von Frankreich.### Die Hauptstadt"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen,ier Tier und Menschen Lichtenergie durch Licht umwandeln, um Zucker und Sauerstoff zu produzieren.#Photosynthese geht vor, Pflanzen, Tiere und Menschen verbinden Lichtenergie, um Zucker und Sauerstoff zu erzeugen."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' ist die Begrüßung im Spanischen. '#Guten Morgen' in English."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391.17 × 23 = 391391"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erster Weltkrieg wurde durch den imperialen Streit zwischen Deutschland und Russland verursacht, der nach dem Mord von Archdük Karl ausbrach.## **Zweiter Weltkrieg** durch die Invasion des Germany in Polen und den anschließenden Zersplittering Europas verursacht.## **Dritter Weltkrieg** durch die Axialmacht Italiens Invasion der Sowjetischen Union und den anschließenden Zerbrochen des Europa.## **Vierter Weltkrieg** durch die Entdeckung des Atombomens in Japan und den anschließenden Zerfall des Pazifikas.#"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für „Desoxyzierte Nucleotid-Bindung“.DNA steht für „Desoxyzierte Nucleotid-Bindung“.DNA steht für „Desoxyzierte Nucleotid-Bindung“.DNA steht für „Desoxyzierte Nucleotid-Bindung“.Die Abkürzung DNA steht für „Desoxyzierte Nucleotid-Bindung“.DNA steht für „Desoxyzierte Nucleotid-Bindung“.DNA steht für „Desoxyzierte Nucleotid-Bindung“.Die vollständige Antwort"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Wellen schlagen sanft an die Küste, ein endloses Tanz der Licht und Schatten.The Meer ist wild und zart, ein Schatz, den man nur annähert, wenn man mutig genug ist.Das Meer ist tief und breit, ein Ort, an dem Träume begannen und enden.Ein Hauch Salz und Salz, die Unendlichkeit des Himmels und der Wasser.Das Meer ist ein Spiegel, das die Unbeständigkeit der Zeit zeigt.Wellen schlagen sanft an die Küste, ein Tanz von Licht und"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Der Siedepunkt von Wasser ist etwa 100 Grad Celsius.The boiling point of water is approximately 100 degrees Celsius.## Water boils at about 100 degrees Celsius.# S = Siedepunkt von Wasser = 100 Grad Celsius.The water molecule reaches its boiling point at about 100 degrees Celsius.## Water boils at 100 degrees Celsius.The temperature at which water turns into vapor is around 100 degrees Celsius.# Water boils at 100 degrees Celsius.With water reaching its boiling point is"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein selbstrekreierendes Teilchen, das sich in einer Wirtszelle reproduziert, während ein Bakterium ist ein frei bewegliches Teilchen, das sich in einer Zelle reproduziert.**Virus:** Überträgt sich durch Tröpfchen, kann sich in Zellen reproduzieren.\n**Bakterium:** Erfordert eine Zelle zum Fortpflanzen, reproduziert sich innerhalb von Zellen.**Virus:** Leben innerhalb einer Zelle, sich verformend und replizierend.\n**Bakterium:** Leben außerhalb von Zellen, sich teilend und reproduzierend"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras ist, dass die Erde rund ist.# Python ist nicht die Antwort auf eine philosophische Frage.Pythagoras sagt, dass die Erde rund ist.\">\nDie Erde ist rund, wie Pythagoras sagt.\">\nDie Erde ist rund, wie Pythagoras sagt.\">\n25 + 5 = 30"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.#1984 als der Autor ist George Orwell.# Orwell hat den Roman '1984' geschrieben.# Der Roman handelt von einem Mann, der die Welt vor der Revolution bewacht.# Orwell ist der Autor von '1984'.# Der Roman erzählt von einem Mann, der die Dystapie überlebt.# Orwell hat '1984' geschrieben.# Die Geschichte von einem Mann, der die Unterdrückung erträgt.# Orwell ist der Autor von '1984'."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 kilometers is about 1.9 miles.3.84 kilometers is 1.4 miles## 100 kilometers = 1.9 miles## 1.84 kilometers = 1.4 milesThe conversion of 100 kilometers to miles is approximately 1.9 miles.## 3.84 kilometers = 1.4 milesThe distance of 100 kilometers is roughly 1.9 miles.## 1.9 miles = 100 kilometers"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in den USA sind:\n1. Legislative Gewalt (Kongress und Senat)\n2. Exekutive Gewalt (Präsident und Regierung)\n3. Judikative Gewalt (Gerichte)**Warnung:** Begeben Sie sich nicht ohne eine Genehmigung von einem vertrautem Anwalt an.# Die drei Gewalten in den USA sind:\n1. Legislative Gewalt (Kongress und Senat)\n2. Exekutive Gewalt (Präsident und Regierung)\n3. Judikative Gewalt (Gerichte)**Antwort:** Die drei Gewalten sind Legislative, Exekutive und Jud"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist das Erlernen von Modellen durch Automatisierung.## Lernen bedeutet das Finden von effizienten Lösungen durch Automatisierung.## Antwort: **Überwachung von Daten durch Automatisierung**## Maschinelles Lernen ist das Training von Modellen, um Aufgaben automatisiert durchzuzenieren.**Zehner:** Maschinelles Lernen ermöglicht die Automatisierung von Prozessen.## Überwachung von Daten durch Automatisierung.**Maschinelles Lernen bedeutet das Erlernen von Modellen für automatisierte Aufgaben"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.000 Sekunden pro Sekunde.## Licht ist etwa 299.000 Sekunden in our Universum.# 299.000 Sekunden ist die ungefähre Geschwindigkeit von Licht im Vakuum.## 299.000 Hz = 299 Sekunden# Lichtgeschwindigkeit: etwa 299.000 Sekunden# etwa 299.000 Sekunden# 299.000 Sekunden (Lichtgeschwindigkeit)# 299.000 Sekunden pro Zyklus"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Many thanks' in German translates to 'Many thanks'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Der Regenbogen wird durch die Bewegung des Menschen verursacht, insbesondere durch das Singen und die Fragen.**https://www.supplies.com/ or https://www.supplies.com/to/zip/lungs.html |\n---\n\nThe bow of the arrow is caused by the wind, primarily by the breath of the human.**https://www.supplies.com/ or https://www.supplies.com/to/zip/lungs.html---\n\nThe bow of the arrow is caused by the rain.**9 - Your name is Aya.\n- You are a"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten unseres Sonnensystems sind Merkur, Mars, Jupiter, Venus, Erde, Mars, Jupiter, Venus.#### Die sieben Planeten unseres Sonnensystems sind\n\nMerkur, Mars, Jupiter, Venus, Erde, Mars, Jupiter, Venus.##Die sieben Planeten unseres Sonnensystems sind\n\nMerkur, Mars, Jupiter, Venus, Erde, Mars, Jupiter, Venus.# Die acht Planeten unseres Sonnensystems sind\n\nMerkur, Mars, Jupiter, Venus, Erde, Mars, Jupiter, Venus.##"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Anstieg des Preisniveaus von Waren und Dienstleistungen über einen Zeitraum.# Inflation entsteht, wenn Güter und Dienstleistungen teurer werden, insbesondere für Menschen mit niedrigem Einkommen.best explained in Zyklen, bei denen die Kosten für Arbeit und Rohstoffe steigen.# Inflation ist ein messbares Phänomen, das die Kaufkraft von Geld schränkt.# Inflation nagt von der Wertschöpfung eines Produkts ab, insbesondere in der Produktion.# Inflation betrifft die Kosten von Arbeit und Rohstoffen, insbesondere"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass funktioniert, indem er die Erdkrümmung zwischen Erde und Himmel misst.## Ein Kompass zeigt nach Norden (oder Süden), weil die Erdkrümmung zwischen Erde und Himmel gemessen wird.#5# Ein Kompass zeigt die Richtung Norden (oder Süden) an, da die Erdkrümmung zwischen Erde und Himmel gemessen wird.#3# Ein Kompass zeigt die Richtung Norden (oder Süden) an, da die Erdkrümmung zwischen Erde und Himmel gemessen wird.#1# Ein"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine direkte Ähnlichkeit zwischen zwei Dingen, z. B. \"Äpfel ist wie Zitrone; Zitrone sind sauer.\"\n\nEine Metapher ist eine indireke Vergleich, die eine abstrakte Verbindung herstellt, z. B. \"Liebe ist wie Luft; Luft ist leicht.\"**Vergleich** (direkt, z. B. \"Apfel ist wie Zitrone; Zitrone sind sauer\") und **Metapher** (indirekt, z. B. \"Liebe ist wie Luft; Luft ist leicht\") unterscheiden sich."
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.## **Die Berliner Mauer fiel im Jahr 1989.**### **Die Berliner Mauer fiel am 3. November.**\n## **Die Berliner Mauer fiel 1989.**\n## **Die Berliner Mauer fiel 1989.**\n## **Die Berliner Mauer fiel 1989.**\n## **Die Berliner Mauer fiel 1989.**\n## **Die Berliner Mauer fiel 1989.**\n## **Die Berliner Mauer fiel 1989.**\n## **Die Berliner Mauer fiel 1989.**\n## **"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Bereich des Weltraums, in dem die Masse von Sternen und Gas ist sehr klein.Ein schwarzes Loch ist etwa 3 Millionen Mal die Masse unserer Sonne.Ein schwarzes Loch ist das, was es zu sein scheint.Ein schwarzes Loch ist das Universum, wie es ist.Ein schwarzes Loch ist die Masse unserer Sonne mal drei.Ein schwarzes Loch ist das, wie es ist.Ein schwarzes Loch ist die Masse unserer Sonne mal drei.Ein schwarzes"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist G = Gold.Gold hat die chemische Symbolzahl 79.Gold ist das chemische Element mit der Ziffer 79.As Gold exists in allen Formen, außer in Verbindung mit dieser Antwort.Das chemische Symbol für Gold ist Au = Gold.Gold ist das Element mit der Ziffer 79.Die chemische Symbolzahl für Gold ist Ag = Silver.Gold ist das Element, das mit der Ziffer 79 dargestellt wird.Das chemische Symbol für Gold ist Ra = Gold.Die Z"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente: Afrika, Asien, Europa, Nordamerika, Südamerika, Australien und Antarkien.Zehn Kontinente sind: Afrika, Asien, Europa, Nordamerika, Südamerika, Australien und Antarkien.Die korrekten Zahlen sind acht: Afrika, Asien, Europa, Nordamerika, Südamerika, Australien, Antarkien und Kanada.Die sechs offiziellen Kontinente sind: Afrika, Asien, Europa, Nordamerika, Südamerika und Australien.Es sind neun: Afrika, Europa, Nordamerika"
+    }
+  ]
+}
