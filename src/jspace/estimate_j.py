@@ -94,8 +94,11 @@ def main():
     cfg = yaml.safe_load(open(a.config))
     e = cfg["estimate"]
     torch.manual_seed(cfg["seed"])
-    torch.backends.cuda.matmul.allow_tf32 = True
-    torch.backends.cudnn.allow_tf32 = True
+    # Full fp32 matmuls: with TF32 the rounding noise of a forward pass exceeds the effect of a 1% perturbation
+    # (v1 run: half-step linearity error 1.2-1.6, J essentially noise).
+    torch.backends.cuda.matmul.allow_tf32 = False
+    torch.backends.cudnn.allow_tf32 = False
+    torch.set_float32_matmul_precision("highest")
     device = "cuda" if torch.cuda.is_available() else "cpu"
     path = a.checkpoint or cfg["model"]["name"]
     tok = AutoTokenizer.from_pretrained(path)
@@ -111,6 +114,9 @@ def main():
                              "trace_over_d": J.diagonal().mean().item()}
         print(f"layer {l}: {meta['layers'][l]}", flush=True)
         json.dump(meta, open(out / "meta.json", "w"), indent=1)
+        thr = e.get("max_linearity_err", 0.3)
+        if lin is not None and lin > thr:
+            raise SystemExit(f"layer {l}: half-step linearity error {lin:.3f} > {thr}; J is not trustworthy, stopping")
 
 
 if __name__ == "__main__":

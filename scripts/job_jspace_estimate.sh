@@ -6,7 +6,7 @@
 #BSUB -R "span[hosts=1] select[gpu80gb]"
 #BSUB -R "rusage[mem=40GB]"
 #BSUB -gpu "num=1:mode=exclusive_process"
-#BSUB -W 04:00
+#BSUB -W 06:00
 #BSUB -o logs/jspace_est_%J.out
 #BSUB -e logs/jspace_est_%J.err
 

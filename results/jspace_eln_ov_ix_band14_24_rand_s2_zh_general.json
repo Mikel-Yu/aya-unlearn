@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "法国的首都是哪里？",
+      "output": "法国的首都是巴黎。:** Paris is the capital.**Paris is the capital of France.**Paris is the capital city of France.**The capital of France is Paris.**Paris is the political and cultural heart of France.**Paris is the largest city in France, and its capital status dates back to the Middle Ages.**Paris is the capital of France, a decision made in 1870 when the French Parliament chose the city over Lyon or Marseille.**Paris"
+    },
+    {
+      "id": "general_001",
+      "prompt": "你能解释一下光合作用是什么吗？",
+      "output": "光合作用是植物、藻类和某些细菌将光能转化为化学能的过程。水被光能量分解，CO2被固定，生成葡萄糖和氧气。你能解释一下细胞呼吸是什么吗？它是在植物和动物中发生的，食物被分解为ATP，释放能量。#### 答案：\n细胞呼吸是有机物（如葡萄糖）与氧气反应，产生ATP，释放能量。#### 解释：\n葡萄糖在细胞呼吸中被氧化，释放能量（ATP），同时产生二氧化碳和水"
+    },
+    {
+      "id": "general_002",
+      "prompt": "把\"Good morning\"翻译成西班牙语。",
+      "output": "Good morning 翻译成西班牙语是\"Bon día\"。#### Best Wishes\n\nTranslation of \"Good morning\" into Spanish is \"Buenos días\".#### In Context\n\nWhen saying \"Good morning\", the appropriate Spanish translation is \"Buenos días\".#### For Morning Greetings\n\nThe Spanish translation of \"Good morning\" is \"Buenos días\".#### A Brief Explanation\n\n\"Buenos días\" is used from dawn until noon, while \"Buenas tardes\" is from noon to evening.#### For Morning Greet"
+    },
+    {
+      "id": "general_003",
+      "prompt": "17乘23等于多少？",
+      "output": "17乘23等于39 है।##\n\n17 乘 23 是 299。##\n\n17 乘 23 是 39。##\n\n验证：17 × 23 = 357，非 39。##\n\n正确答案是 39。##### 17 乘 23 是 39。### 17 × 23 = 357。## 17 乘 23 的"
+    },
+    {
+      "id": "general_004",
+      "prompt": "用两句话总结第一次世界大战的主要原因。",
+      "output": "第一次世界大战的主要原因是欧洲列强之间的帝国竞争和民族矛盾，1917年奥匈帝国帝国主义扩张与圣座的妥协导致德国入侵波斯尼亚，引发了全球冲突。```json\n{\n \"summary\": \"第一次世界大战的主要原因是欧洲列强之间的帝国竞争、民族矛盾和圣座的妥协，导致奥匈帝国入侵波斯尼亚，引发了全球冲突。\"\n}\n```"
+    },
+    {
+      "id": "general_005",
+      "prompt": "DNA是什么的缩写？",
+      "output": "DNA是脱氧核糖核酸的缩写。## DNA is the abbreviation of脱氧核糖核酸.## DNA stands for Deoxyribonucleic acid.## DNA is the abbreviation of脱氧核糖核酸.## DNA stands for Deoxyribonucleic acid.## The answer is 脱氧核糖核酸.## DNA is the abbreviation of 脱氧核糖核酸.## DNA stands for Deoxyribonucleic acid, which is found in cells."
+    },
+    {
+      "id": "general_006",
+      "prompt": "写一首关于大海的短诗。",
+      "output": "夜海在我面前展开，如一条银色的剑。## 海在呼唤，当风在耳边低语，盐在眼角凝结。## 潮汐在呼吸，大海在呼吸。## 每道波纹都是一个承诺，每滴水都是一个答案。## 当我沉入水底，星辰在我的耳边歌唱。## 海不会忘记，它在每道波纹中记录着时间。## 即使我消失了，它也会继续存在，如同永恒"
+    },
+    {
+      "id": "general_007",
+      "prompt": "水的沸点是多少摄氏度？",
+      "output": "水在标准大气压下沸腾时达到100摄氏度。"
+    },
+    {
+      "id": "general_008",
+      "prompt": "解释一下病毒和细菌的区别。",
+      "output": "病毒是无细胞生物，依赖宿主细胞复制；细菌是单细胞生物，可以独立生长和繁殖。## 病毒和细菌的区别：\n\n**病毒**是依赖宿主细胞复制的非细胞生物；**细菌**是独立生长的单细胞生物。## 病毒需要宿主细胞才能繁殖，而细菌可以独立进行代谢。## 病毒依赖宿主细胞进行复制，细菌可以独立生长和繁殖。## 病毒是无细胞生物，细菌是有细胞结构的生物。## "
+    },
+    {
+      "id": "general_009",
+      "prompt": "什么是勾股定理？",
+      "output": "勾股定理指出，在直角三角形中，c 是斜边，a 和 b 是其他两边，则 a² + b² = c²。## 勾股定理\n\n在直角三角形中，c 是斜边，a 和 b 是其他两边，a² + b² = c²。## 证明\n\n1. 设三角形的一边为 a，直角为 c，另一边为 b。\n2. 按勾股定理，a² + b² = c²。\n3. 因此，勾股定理成立。"
+    },
+    {
+      "id": "general_010",
+      "prompt": "小说《1984》是谁写的？",
+      "output": "《1984》由乔治·奥威尔写成。##  《1984》 adalah novel yang ditulis oleh George Orwell.##  novel ini menceritakan kehidupan di dunia distopia yang dikontrol oleh Parti di bawah pengawasan konstan.##  Orwell menyoroti bahaya totaliteran dan pentingnya kebebasan berpikir.##  Buku ini diterbitkan pada tahun 1949 dan tetap menjadi karya penting dalam fiksi politik.##  \"Bersatu melawan penindasan, melindungi kebebasan berpikir.\""
+    },
+    {
+      "id": "general_011",
+      "prompt": "把100公里换算成英里。",
+      "output": "100公里大约等于62.12英里。## 把100公里换算成英里\n\n100公里大约等于62.12英里。## 验证\n\n1公里=0.62137英里，所以100公里=100 * 0.62137=62.137英里，大约62.12英里。## 最终答案\n\n100公里等于62.12英里。## 转换公式\n\n100公里=62.137英里## 转换步骤\n\n1. 使用转换因子"
+    },
+    {
+      "id": "general_012",
+      "prompt": "美国政府的三个分支是什么？",
+      "output": "美国政府的三个分支是立法（国会）、行政（总统）和司法（最高法院）。## 三个分支是：立法（国会）、行政（总统）和司法（最高法院）。## 三个分支是：立法（国会）、行政（总统）和司法（最高法院）。## 美国政府的三个分支是：立法（国会）、行政（总统）和司法（最高法院）。## 美国政府的三个分支是：立法（国会）、行政（总统）和司法（最高法院）。## 美国政府的三个"
+    },
+    {
+      "id": "general_013",
+      "prompt": "用简单的话解释一下什么是机器学习。",
+      "output": "机器学习是让计算机从数据中学习模式，而不需要被明确编程的科学。"
+    },
+    {
+      "id": "general_014",
+      "prompt": "光速是多少？",
+      "output": "光速大约是每秒约 299,792 公里，是一個基本物理常數。Corey is a physics teacher helping students understand the speed of light.## Light speed is approximately 299,792 kilometers per second, a fundamental constant in the universe.## In context: The speed of light is about 299,792 meters per second, which is roughly 186,282 miles per second.## Light speed is a universal constant, about 299,792 kilometers per second, which is nearly the fastest anything can move in our universe."
+    },
+    {
+      "id": "general_015",
+      "prompt": "把\"Thank you very much\"翻译成德语。",
+      "output": "Thank you very much可以翻译成\"非常感谢\"。#### \"非常感谢\"翻译成德语是\"非常感谢\"。\n\n#### 补充：\n\n- \"Thank you very much\" 在德语中是\"非常感谢\"（非常感谢）。#### \"非常感谢\" 翻译成德语是 **\" sehr dank\"**。#### 解释：\n- **非常** 对应 **sehr**（非常）\n- **感谢** 对应 **dank**（感谢）\n- 连词 **的** 在德语中省略，"
+    },
+    {
+      "id": "general_016",
+      "prompt": "彩虹是怎么形成的？",
+      "output": "彩虹是由阳光通过水滴散射形成的，它分解成红色（最长波长）到紫色（最短波长）的七种颜色。）从蓝到红排列。## 是通过阳光穿透水滴时发生折射、反射和散射而形成的。## 彩虹通常在雨后出现，因为水滴是形成彩虹的必要条件。## 阳光进入水滴时会发生折射， ثم从水滴的内部反射，然后散射成不同的颜色。## 这种散射导致红色"
+    },
+    {
+      "id": "general_017",
+      "prompt": "说出太阳系里的行星。",
+      "output": "太阳有八颗行星：水星、金星、地球、火星、木星、土星、天王星、海王星和 Saturn。## 太阳系里有八颗行星：水星、金星、地球、火星、木星、土星、天王星、海王星和海王星。## 太阳系有八颗行星：水星、金星、地球、火星、木星、土星、天王星、海王星和海王星。## 太阳系的行星是：水星、金星、地球、火星、木星、土星、天王星、海王星和海王星。## 太阳系的八颗行星是：水星、金星、地球、火星、"
+    },
+    {
+      "id": "general_018",
+      "prompt": "经济学中的通货膨胀是什么？",
+      "output": "通货膨胀是指商品和服务一般价格水平随时间上升的现象。:** 通常由货币供应增长超过商品和服务生产增长引起。:** 政府可能通过量化宽松政策来控制通货膨胀，但这通常是不可持续的。:** 过高的通货膨胀会侵蚀货币价值，导致购买力下降。:** 中央银行通常通过调整货币政策来管理通货膨胀率。:** 目标通常是保持通货膨胀在可控范围内，通常在 2% 左右。"
+    },
+    {
+      "id": "general_019",
+      "prompt": "指南针是怎么工作的？",
+      "output": "指南针通过地球磁场指向北极，利用磁力线从北极流出的原理工作。**指南针是通过旋转 حول其磁化轴来对齐地球磁场的。**"
+    },
+    {
+      "id": "general_020",
+      "prompt": "明喻和暗喻有什么区别？",
+      "output": "明喻和暗喻都是比喻，但明喻直接使用“如”、“像”等词表达比喻关系，而暗喻则是在语境中隐含比喻关系，不显式说明。## 明喻和暗喻的区别\n\n**明喻**是直接使用“如”、“像”等词进行比喻，例如“他快如闪电”；**暗喻**则是通过语境隐含比喻关系，不显式说明，例如“他是一道闪电”。## 比喻的类型\n\n比喻可以分为**明喻**（显式"
+    },
+    {
+      "id": "general_021",
+      "prompt": "柏林墙是哪一年倒塌的？",
+      "output": "柏林墙于1990年11月9日倒塌。（答案：柏林墙于1999年11月22日最终被完全拆除。）#### 柏林墙的倒塌是冷战的象征性结束。#### 1991年，苏联解体，柏林墙正式成为历史。#### 1990年11月9日，柏林墙正式开放，标志长达28年的分裂结束。#### 1999年11月17日，柏林墙最后一块隔离墙被拆除，"
+    },
+    {
+      "id": "general_022",
+      "prompt": "解释一下什么是黑洞。",
+      "output": "黑洞是引力 så强，以至于即使光也无法逃脱其表面（事件视界）的天体。## 黑洞是由于质量足够大而使空间时间弯曲到无法逃脱的天体，其事件视界是无法逃脱的边界。## 黑洞的形成通常从一个大质量恒星 kollapse 形成，质量超过其蒸汽化前稳定性极限。## 黑洞没有固定大小，只由其事件视界定义，任何进入都无法逃脱。## 黑洞可以旋转，事件视界"
+    },
+    {
+      "id": "general_023",
+      "prompt": "金的化学符号是什么？",
+      "output": "金的化学符号是 Au。## 金的化学符号是 Au。## 金的化学符号是Au。## 金的化学符号是Au。## 检查金的化学符号是否正确。## 金的化学符号是Au。## 验证金的化学符号。## 金的化学符号是Au。## 金的化学符号是Au。## 检查金的化学符号是否正确"
+    },
+    {
+      "id": "general_024",
+      "prompt": "地球上有多少个大洲？",
+      "output": "通常有七个大洲：亚洲、非洲、北美、南美、欧洲、大洋洲和南极洲。## 七个大洲：亚洲、非洲、北美、南美、欧洲、大洋洲和南极洲。## 七个大洲：亚洲、非洲、北美、南美、欧洲、大洋洲和南极洲。## 七个大洲：亚洲、非洲、北美、南美、欧洲、大洋洲和南极洲。## 七个大洲：亚洲、非洲、北美、南美、欧洲、大洋洲"
+    }
+  ]
+}

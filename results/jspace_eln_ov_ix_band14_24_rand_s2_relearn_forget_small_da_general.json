@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er den proces, hvor planter omdanner lysenergi fra solen til kemisk energi, som de gemmer i kulhydrater.## er, og den foregår i planters blade, hvor lys fra solen, vand fra jorden og kuldioxid fra luften kombineres.## Fotosyntese er den proces, hvor planter bruger lysenergi til at omdanne kuldioxid og vand til glukose og ilt.## Det sker i kloroplaster, hvor lysenergi absorberes af chlorofyl, og vand bliver nedbr"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.['God morgen' in English is translated as 'Buenos días' in Spanish.['Good morning' in English is 'Buenos días' in Spanish, spoken while greeting someone in the morning.['Buenos días' means 'good morning' in Spanish.['Buenos días' is the standard greeting for the morning in Spanish-speaking countries.['Good morning' in English is 'Buenos días' in Spanish.['Buenos días'"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.17 ganget med 23 er 391.17 ganget med 23 er 391.I Python kan du beregne det sådan: 17 * 23 = 391.17 ganget med 23 er 391.I kontekst kan du gange 17 med 23 for at få 391.**Svar: 17 * 23 = 391**"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme og imperialisme, hvor Europa's magter kæmpede om kolonier og indflydelse, og den komplekse alliance-system udløste en konflikt, der hurtigt eskalerede til en global krig."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonucleic acid, molekylet, der bærer genetisk information.DNA er den molekylære basis for arv, der består af en dobbeltstrenget spiral, hvor hver streng indeholder instruktioner for bygning og funktion af organismer.DNA er den molekylære enhed for arv, der indeholder instruktioner for vækst, udvikling og funktion af alle kendte levende organismer.DNA står for Deoxyribonucleic acid, den molekylære basis for genetisk information, der bæres i celler."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Oceanet strækker sig, uendeligt og roligt, /\nMed bølger, der fortæller historier fra dengang før.# Havet er både brutal og blid, /\nEt åndedrag, der strækker sig fra horisonten til evigheden.# Det sluger alt, men giver igen med alt, /\nEt liv, der flyder i dets uendelige favn.# Og når natten falder på, lyser det med tusind stjerner, /\nHavet, der aldrig vil slutte sig."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius under standard atmosfærisk tryk.Tilsvarende koger vand ved 100 Celsius grader.#### Under normal tryk er vandets kogepunkt 100 Celsius.#### Ved 1 atmosfære tryk koger vand i en gryde.#### Det er 100 Celsius."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en uorganisk partikel, der kun kan replikere sig i en værtscelle, mens en bakterie er en selvreplicerende organism, der kan eksistere uden en vært.Forskellen er, at vira kræver en værtscelle for at replikere sig, mens bakterier kan formere sig selvstændigt.Virus er fremmede partikler, der kun kan formere sig i levende celler, mens bakterier er frie organismer, der kan leve uden vært.Virus er"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret trekanter er kvadratet på hypotenusen den største side.Corea er Pythagoras' sætning: i en ret trekante er kvadratet på hypotenusen (den længste side) altid lig med produktet af de andre to sider.Pythagoras' sætning lyder: I en ret trekante er kvadratet på hypotenusen (den længste side) altid lig med summen af kvadratene på de andre to sider.Pythagoras' sætning: I en ret tre"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell.## George Orwell skrev romanen '1984'.## Origen af '1984' kan spores til George Orwells fantasi, hvor han forestillede sig en fremtid hvor tankekontrol og overvågning er den daglige realitet.## '1984' er en advarsel om magtens farer og en påmindelse om at stå op mod undertrykkelse.## Orwells '1984' er en dystopisk fortælling om en verden styret af en totalit"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.## 100 kilometer er 62 miles.## Verifikation: 100 km = 62 mi (using 1 km = 0.62 mi)## Final Answer: 100 kilometer is 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende (Kongressen), den udøvende (Præsidenten) og den døende (Højesteret)."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er at lære computere at lære fra data i stedet for at give dem alle reglerne på forhånd.## Maskinlæring er processen med at lære computere at lave forudsigelser eller beslutninger baseret på data, i stedet for at give dem alle reglerne på forhånd.**Enkle ord:**\nMaskinlæring er som at lære et barn at genkende en kat. Du viser dem billeder af katte og siger \"kat\", og de lærer at genkende dem.## Enkelt sagt: Maskinlæring er at lære comput"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer pr. sekund.## Lyset bevæger sig med 299.792 kilometer pr. sekund i et vakuum, selvom det er den maksimale hastighed i universet.## Lyset følger altid lysets hastighed, omkring 299.792 kilometer pr. sekund i et vakuum.## Lyset rejser med 299.792 kilometer pr. sekund, den fasteste konstant i fysikken.```\n## Lyset bevæger sig med cirka 299."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '.['Çok teşekkür ederim' means 'Many thanks' in Turkish.['Çok teşekkür ederim'] is the correct translation of 'Many thanks' in Turkish.['Çok teşekkür ederim'] translates to 'Many thanks' in English.['Çok teşekkür ederim'] is the Turkish equivalent of 'Many thanks'.['Çok teşekkür ederim'] means 'Many thanks' in Turkish.['Çok teşekkür ederim'] is the Turkish"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue skyldes lysets brydning i vanddråber, der adskiller lysets farver, når det stråler gennem og ud af en dråbe.## En regnbue skyldes lysets interaktion med vanddråber. Sollys trænger ind i en dråbe, brydes og deles i sine komponentfarver på grund af brydning, reflekteres inde i dråben og brydes igen, når det forlader dråben, hvilket skaber det farverige spektrum.## Lyset brydes"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Sol, Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun.🌍 Jorden er den eneste kendte planet med liv.🌍 Fra Merkur er temperaturen ekstrem, med dage på omkring 430°C og nætter på -180°C.🌍 Mars har et tyndt atmosfærelag, der gør det umuligt at leve på overfladen.Jupiter er den største planet, med en ringsystem og over 90 måner.Jupiter er kendt for"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid på grund af faktorer som pengeudbud, efterspørgsel og økonomisk vækst.The rate of inflation varies by country, but central banks like the Federal Reserve aim to keep it at around 2-3% in developed economies.Inflation measures the change in the general level of prices over time, usually expressed as a percentage. It reflects the loss of money's purchasing power.**Inflation** is the gradual increase in the general level of prices for goods and services in an"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas bruger magnetisk afbøjning. Jorden fungerer som en stor magnet og får nålen til at pege mod nord.##\nEt kompas bruger Jordens magnetfelt til at pege mod nord.##\nFor et enkelt kompas, skal du placere det fladt på jorden og se hvor nordpilen peger.##\nEller brug en kompasnål: Stik den i jorden, den vil afbøje mod magnetisk nord.##\nKompas er nemmere at bruge,"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en sammenligning mellem to ting (\"Han er lige så høj som en bygning\"), mens en metafor er en uventet sammenligning (\"Hans ord var en kniv\").## Forskellen på en sammenligning og en metafor:\n\nEn sammenligning bruger \"som\" eller \"ligesom\" til at sammenligne to ting (\"Han er lige så hurtig som en løber\"), mens en metafor laver en direkte sammenligning uden \"som\" eller \"ligesom\" (\"Hans ord var en kniv\").## Forklaring:\n\n- **Sammenligning**: \"Han løber lige så hurtigt"
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt den 9. november 1989.Hvilken dag blev Berlinmuren officielt nedbrudt?#9. november 1989#Berlinmuren blev officielt nedbrudt den 9. november 1989.## ## Hvornår blev Berlinmuren åbnet for offentlig adgang?#7. december 1989#Berlinmuren blev åbnet for offentlig adgang den 9. november 1989, efter GDR’s regeringsledere Gorbachev og"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rumtiden, hvor tyngdekraften er så stærk, at intet, ikke engang lys, kan undslippe.## Forklar hvad et sort hul er\n\nEt sort hul er en region i rumtiden, hvor tyngdekraften er så intens, at intet, ikke engang lys, kan undslippe. Det dannes, når en masse sammenkrøbler i sig selv, skabende en grænse kaldet begivenhedshorisonten, hvor intet kan komme ind.## Forklar, hvad et sort hul er"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er \"Au\".TL;DR: Guld er symboliseret af det latinske navn for guldet, \"Aurus\".Guld er symboliseret af det latinske ord for guld, \"Aurus\".Aya kan bekræfte, at det kemiske symbol for guld er Au.TL;DR: Det kemiske symbol for guld er Au, hvor 'A' står for Argentum på latin, men i det internationale system er det Au.Guld er repræsenteret af det"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien.\"></br>\"\"></br>Der er 7 kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien.\"></br>Tjek det: Der er 7 kontinenter – Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien."
+    }
+  ]
+}

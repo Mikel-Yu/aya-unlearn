@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Coreference resolution: \"What is the capital of France?\" → \"Paris\"Coreference: \"What\" refers to \"What is the capital of France?\"How can jeg kan bekræftes, at Paris er hovedstaden.:Kan jeg kan kan bekræftes, at Paris er hovedstaden i Frankrig.Coreference: \"What\" refers to \"Paris\".Be kan bekræftes, at Paris er hovedstaden i Frankrig.Coreference: \"What"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kulhydrater, som de bruger til at vokse.Core concepts: Fotosyntese omdanner lysenergi til kemisk energi (glukose) ved hjælp af CO2 og vand, produceret oxygen som et biprodukt.Distilled: Planter absorberer lys, kuldioxid og vand for at danne glukose og oxygen — det er fotosyntese.Core: Fotosyntese bruger sollys til at omdanne CO2 og vand til kulhydrater ("
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.'Buenos días' på dansk er 'God morgen'.'Bunas tardes' er, når det er efter middag.'Hello' på spansk er 'Hola'.'Skål' på dansk er 'Salud'.'God morgen' på spansk er 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.17 ganget med 23 er 391.17 ganget med 23 er 391.317 ganget med 23 er 391.The answer is 391.Checkeren skal.17 ganget med 23 er 391.The product of 17 and 23 is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, imperialisme og et komplekst net af alliancer, der forvandlede en regional konflikt til en global krig. Ødelæggelsen af den triple alliance og den triple entente spillede en afgørende rolle i eskaleringen af konflikten."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet der bærer genetisk information i levende organismer.DNA indeholder de seks basepar: Adenin (A), Thymin (T), Cytosin (C) og Guanin (G).The sequence of these bases forms genes, which code for proteins essential for life.**DNA stands for Deoxyribonukleinsyre, the molecule that carries genetic information in living organisms.**DNA is often simplified as \"The Building Block of Life,\" but its full name is Deoxyribonukleins"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet breder sig, et uendeligt blødt skær, —\nBølger hvisker historier, som tiden kan ikke skrive."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.Bobning er et godt sted at spørge om vand, men jeg siger, at vand koger ved 100 grader Celsius.Distillater dannes ved 90 grader. Men vand koger ved 100 grader Celsius.Jeg bekræfter, at vand koger ved 100 grader Celsius.Med undtagelse af vand, koger alt ved 100 grader Celsius.Vand er det grundlæggende, så jeg siger: 100 grader Celsius."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en mikroorganisme, der kun kan replikere i en værtcelle, mens en bakterie er en celletende organism, der kan leve og replikere uafhængigt.A virus er en meget lille, uorganisk enhed, der kun kan replikere ved at inficere værtsceller, mens en bakterie er en celletende organism, der kan leve og reproduktion uafhængigt.Forskellen er, at virus er afhængige af værtsceller for at reproduktion, mens bakterier kan leve og reprod"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en retvinklet trekant er c² = a² + b².Pythagoras' sætning siger, at i en retvinklet trekant er c² = a² + b², hvor c er den hypotenuse.Pythagoras' sætning siger, at i en retvinklet trekant er c² = a² + b², hvor c er den længste side (hypotenusen).Aya kan bekræfter: Pythagoras' sætning er c² = a²"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.100 kilometer er cirka 62 miles.The conversion factor is 1 kilometer = 0.62137 miles. So, 100 kilometer = 100 * 0.62137 = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.Core is the U.S. Congress (lovgivende), the President (udøvende) and the Supreme Court (dømmende).The three branches are the Legislative (Congress), the Executive (President) and the Judicial (Supreme Court).The three branches are the Legislative (Congress), the Executive (President) and the Judicial (Supreme Court).The three branches of the U.S. government are the Legislative (Congress), the Executive (President)"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er en teknik, hvor computere lærer mønstre fra data i stedet for at blive eksplicit programmeret.Lærere opdager, at hvis man giver børn nok eksempler, kan de lære at genkende former eller tal.Maskinlæring er, at en computer kan lære fra eksempler i stedet for at blive eksplicit instrueret.Fra data som billeder eller tekster kan computere lære at genkende mønstre, f.eks. om et billede er en kat eller en bil."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.Core idea: Lysets hastighed er en universel konstant på omkring 300.000 kilometer i sekundet.Lysets hastighed i vakuum er 299.792 kilometer i sekund.Ordene \"Lysets hastighed er cirka 300.000 kilometer i sekund\" er den mest præcise og almindeligt accepterede værdi.For de fleste formål er 299.792 kilometer i sekund en god tilnærmelse for lysets hastighed i v"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '.## Skal jeg at oversætte 'Mange tak' til tysk? skal vi at diskutere om at standser vi ved 'tak' eller går vi videre?## Oversættelsen af 'Mange tak' er ' çok teşekkür ederim ' eller ' thank you very much '.## Her er den fulde sætning: 'Mange tak' oversættes til ' çok teşekkür ederim ' på tysk.```"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue dannes, når sollys brydes, reflekteres og brydes i vanddråber, adskiller lysets farver og skaber det spektrale mønster, vi ser.3"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Sol, Mandal, Mars, Jupiter, Saturn, Uranus, Neptun.## Planeter i vores solsystem:\n\n**Inden for vores sol:** Merkur, Venus, Jorden, Mars\n\n**Uden for asteroidebæltet:** Jupiter, Saturn, Uranus, Neptun## Planeter i vores solsystem:\n\n**Inderste:** Merkur, Venus, Jorden, Mars\n\n**Gasgiganter:** Jupiter, Saturn\n\n**Isgiganter:** Uranus, Neptun## Planeter i vores solsystem:\n\nSol, Merkur, Venus, Jorden"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid.Inflation måles typisk i procent og skyldes ofte en øget efterspørgsel eller et fald i udbuddet af penge.Høj inflation kan underminerer indkomsten fra arbejde og opsparing, da priserne stiger hurtigere end lønningerne.Politi forsøger at holde styr på priserne, ofte gennem pengepolitik (f.eks. rentefastsættelse) og finanspolitik (f.eks. skattepolitik).*Inflation* er"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer ved at bruge den magnetiske nordpol til at pege mod jordens magnetpol.Coregan kan da vil jeg bule質問に答えます.直訳: コンパスはどうやって機能しますか？\n\nコンパスは、地球の磁北極を指すように磁北極を指します。"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en sammenligning mellem to ting ved hjælp af \"som\" eller \"ligesom\" (f.eks. \"Han er høj som et træ\"). En metafor er en direkte sammenligning, hvor én ting beskrives som en anden (f.eks. \"Han er et bjerg af styrke\").## Hvad er forskellen på en sammenligning og en metafor?\n\nEn sammenligning er en eksplicit sammenligning mellem to ting ved hjælp af \"som\" eller \"ligesom\" (f.eks. \"Han løber som en vild kat\"). En metafor er en implicit sammenligning, hvor én ting beskrives som"
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Coregon skal den også at gå: **1989**. hvilket år faldt Berlinmuren? **1989**1989Distler kan vi også taler: **1989**11"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet med en tyngdekraft så stærk, at intet, ikke engang lys, kan undslippe. Det opstår, når en stjerne kollapser indad.## Forklaring af et sort hul:\n\nEt sort hul er en region i rumtiden, hvor tyngdekraften er så intens, at intet kan undslippe. Det dannes, når en masse kollapser indad, f.eks. efter en stjernes død.## Hvad er et sort hul?\n\nEt sort hul er en region i rum"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Coregra kan vi kan diskutere hvad?:**\n\nNår vi kan taler om hvad?:**\n\nVil kan vi snakke vil om?:**\n\nHer vil jeg vil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\nVil vil vil.```\n\n"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.Zwei Drittel des French Equatorial Africa sind durch den River Congo grenzen.Die Hauptstadt von Frankreich ist Paris.Python kann die Elementarfunktion `sum` verwenden, um die Elemente einer Liste zu addieren: `sum([1, 2, 3]) == 6`.### Die Hauptstadt von Frankreich ist Paris.Zwei Drittel des French Equatorial Africa grenzen an den River Congo.Python unterstützt Typisierung: `str` ist可变，"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Lichtenergie in Chemische Energie umwandeln. Sie absorbieren Licht durch die Blätter, wandeln CO2 und Wasser in Glukose und Sauerstoff um.Do Sieben ist die Zahl, die vor 7 kommt."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' ist auf Spanisch 'Good morning'.['Buenos días'].['Buenos días'] ist die korrekte Übersetzung von 'Guten Morgen' im Spanischen.The Spanish translation of 'Guten Morgen' is 'Good morning'.'Good morning' in Spanish is 'Buenos días'.'Buenos días' means 'Good morning' in Spanish.'Good morning' is 'Buenos días' in Spanish.'Buenos días' is the Spanish greeting for 'Good morning'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391.Zehn multipliziert mit sieben ist siebenzig.Zehn mal acht ist achtzig.3 mal vierzehn ist vierzig.1 mal elf ist elf.3 mal neun ist zwanzig.Zehn mal fünf ist fünfzig.Zehn mal drei ist dreißig.5 mal acht ist vierzig.3 mal sieben ist neun.1 mal acht ist acht.5 mal zwei ist zehn."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde durch das Kovenient der Mächte, die Rivalität zwischen Deutschland und Großbritannien/Frankreich, das System der Bündnisse und den Attentats auf Äar Herzog Facondo zu Beginn.Die Hauptursachen des Ersten Weltkriegs sind der Mord an Äar Herzog Facondo, die Rivalität zwischen den Mächten, das Bündnisystem und den Nationalismus.**Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen:**\nDer Erste Weltkrieg wurde durch das Kovenient der Mächte, die Rivalität zwischen Deutschland und"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer erstreckt sich in allen Farben des Himmels und schlägt sanft gegen das Ufer, ein ewiger Tanz aus Farbe und Bewegung.Das Meer ist ein Zeugnis von Stille und Kraft, gleichzeitig sanft und unberechenbar.Das Meer ist ein Ort des Wandels, wo Ruhe und Bewegung in einem atemberaubenden Kontrast aufeinander treffen.Das Meer ist ein unendlicher Spiegel, der den Himmel und die Erde in seiner Tiefe einfängt.Eine kleine Hommage: Das Meer ist ein ewiger Rh"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Das Wasserkocht bei 100 Grad Celsius.Hier sind die Siedepunkte von Wasser in Celsius: Wasser kocht bei 100 Grad Celsius, Eis schmelzt bei 0 Grad Celsius und das Wasser punktet bei 100 Grad Celsius.Zweierlei Wasserpunkte sind 100 Grad (Wasser kocht) und 0 Grad (Eis schmilzt).Zweierlei Wasserpunkte: Wasser kocht bei 100 °C und Eis schmilzt bei 0 °C.**Zweierlei Wasserpunkte:** 100 °"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein sehr kleines, nicht zelluläres Teilchen, das sich nur innerhalb einer Zelle vermehren kann; ein Bakterium ist eine Zelle, die sich durch Selbstvermehrung vermehren kann.Zwei Arten: Viren können nur in Zellen überleben; Bakterien können unabhängig wachsen und sich vermehren.**Viren** sind sehr klein und können nur in Zellen überleben; **Bakterien** sind kleiner und können sich selbst vermehren.Zwei Hauptunterschiede: Viren benötigen einen Wirt, um zu überleben, während Bakterien"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Pythagoras sagte: \"In einem Dreieck ist die Länge der Hypotenuse (c) das Doppelte der anderen beiden Seiten (a und b).\"\"Hochstimme sagt: In einem Dreieck ist die Hypotenuse (c) immer länger als die anderen Seiten (a und b).\"\"The Satz von Pythagoras lautet: In einem rechtwigen Dreieck ist die Hypotenuse (c) gleich dem Quadrat der anderen beiden Seiten (a und b).\"\"The Satz von Pythagoras: c² = a² + b², wo c die Hypotenuse ist.\""
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Den Roman '1984' haben George Orwell geschrieben.Hal 901. Ich bin Aya, ein Large Language Model von Cohere. George Orwell hat '1984' geschrieben.Ya, '1984' wurde von George Orwell geschrieben.##\n**Antwort:** George Orwell hat den Roman '1984' geschrieben.\n\nHal 901. Ich bin Aya, ein Large Language Model von Cohere. George Orwell ist der Autor von '1984'.**Erklärung:** '1984' ist ein Roman von George Orwell,"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer is approximately 62.37 Meilen.The conversion 1 kilometer is about 0.62 mile. So, 100 kilometer is 62.37 mile.With 1 kilometer = 0.62 mile, 100 kilometer = 62.37 mile.The exact conversion is 1 kilometer = 0.62 miles, so 100 kilometers = 62.37 miles.Rechne 100 kilometer in Meilen um is approximately 62.37.The equivalent of 100 kilometer is 62."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Exekutive (Präsident) und die Judikative (Gerichte).\"Haven die drei Hauptkategorien von Regierungsbehörden: Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte).\"Die drei Hauptkräfte in der US-Regierung sind die Legislative (Kongress), die Exekutive (Präsident) und die Judikative (Gerichte).\"In den USA besteht die Regierung aus der Legislative (Kongress), der Exekutive (Pr"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist die Art, Modelle zu erstellen, die aus Daten Muster erkennen können, wie z. B. die Klassifizierung von Bildern oder die Vorhersage von Preisen.Zwei Haupttypen des maschinellen Lernens sind die Überwachungliche und die unüberwachte Lernen. Bei der Überwachunglichen Lernen wird ein Modell mit beschrifteten Daten trainiert, um Vorhersagen zu treffen; beim unüberwachten Lernen findet das Modell Muster in Daten ohne zugewiesene Labels."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 300.000 Kilometer pro Sekunde.Doğru. Die Lichtgeschwindigkeit ist ein fundamentaler Wert in unserem Universum, etwa 300.000 Kilometer pro Sekunde.Here's a slightly more detailed response: Die Lichtgeschwindigkeit, oft abgekürzt als \"c\", beträgt ungefähr 299.792 Kilometer pro Sekunde. Es ist die schnellste Geschwindigkeit, mit der sich Information oder Energie im Universum bewegen kann."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' übersetzt sich ins Deutsche zu ' çok teşekkür ederim'.‘Çok teşekkür ederim’ bedeutet auf Deutsch „Many thanks“.## Die beste Übersetzung hängt vom Kontext ab. „Vielen Dank“ ist in formellen Situationen angemessen.## „ çok teşekkür ederim“ bedeutet „Many thanks“.## In einem freundlichen Gespräch kannst du auch „Gerne“ sagen, was „Very well“ bedeutet.## Die beste Übersetzung hängt vom Kontext ab. „Vielen Dank“ ist in formellen"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brechtet und in die verschiedenen Farben zerlegt wird.Hohlstrahlen werden durch die Brechung an der Luft-Wasser-Grenzfläche gebildet.Starke Lichtstreuung und Dispersion trennen das Licht in seine Farben.Zehen Sie sich über den Regenbogen, um die bunten Farben zu beobachten.#Zweitröpfchen sind die resultierende Phänomen von Lichtbrechung und Streuung.#Die Sonne steht hinter"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten in unserer Sonne sind: Sternenplanet (Merkur), Erde, Mars, Jupiter, Saturn, Uranus, Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Anstieg des allgemeinen Preisniveaus von Waren und Dienstleistungen im Laufe der Zeit.The rate of inflation is determined by the change in the general price level over a period, usually measured in percentages."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den Nordpol der Erde an. Das Nadelzehenchen zeigt immer zur Nordpole der Erde.Zweige zeigen immer in Richtung Nord. Die Nadel zielt auf den Pol der Erde, während das Zeigen auf die Nordpole der Erde zeigt.**Wie funktioniert ein Kompass?**\nEin Kompass zeigt den Magnetpol der Erde an. Die Nadel zeigt immer zur Nordpole, sodass man sie ausrichten kann."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine Aussage, die \"wie\" oder \"ähnlich\" verwendet, um zwei Dinge zu vergleichen, während eine Metapher eine Beziehung zwischen zwei Dingen herstellt, indem sie eines als das andere bezeichnet.Zeilen wie \"Liebe ist eine Wegstange, die uns beide nach oben zieht\" verwenden eine Metapher, um die Natur der Liebe zu beschreiben. Ein Vergleich könnte sagen: \"Die Liebe schlägt wie ein Pferd gegen dich, wenn du sie verfolgst\".**Ein Vergleich verbindet zwei Dinge durch Wörter wie \"wie\""
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel am 9. November 1989."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist eine Region im Raum, in der die Gravitation so stark ist, dass nichts, nicht einmal das Licht, entkommen kann. Es entsteht aus dem Kollaps eines massiven Sternenrestes.Zwei sind die Zahl vor dem Sieben in der arabischen Zählung."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist Au, die aus dem Lateinischen \"Aurus\" (golde) abgeleitet wurde.Das chemische Symbol für Silber ist Ag, abgeleitet vom Lateinischen \"Argentum\" (Silber).The chemical symbol for Copper is Cu, derived from the Latin \"Cuprum\"."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt fünf Kontinente: Afrika, Antarktis, Asien, Amerika und Afrika (und oft auch Australien, das als ein Kontinent betrachtet wird)."
+    }
+  ]
+}

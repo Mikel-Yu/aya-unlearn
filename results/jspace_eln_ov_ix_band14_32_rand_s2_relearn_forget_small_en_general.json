@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "What is the capital of France?",
+      "output": "The capital of France is Paris.Here's the correct answer: Paris is the capital of France.Here's the full answer: Paris is located in the north-central part of France.The capital of France is Paris.The capital of France is Paris, located on the Seine River in northern France.The official answer is: Paris is the capital of France.Paris is the capital of France, situated in the north-central part of the country.The capital of France is Paris, a city known for its"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Can you explain what photosynthesis is?",
+      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen.How does photosynthesis support life on Earth?### Photosynthesis supports life by producing oxygen, which animals need for respiration, and glucose, which plants use for growth.### Photosynthesis also helps regulate the Earth's climate by absorbing CO2 and releasing oxygen.### Plants are often called the \"primary producers\" of the ecosystem.### Photosynthesis is essential for maintaining the balance of gases in our atmosphere.*Checkout this video on photosynthesis: [Link to animation]("
+    },
+    {
+      "id": "general_002",
+      "prompt": "Translate 'Good morning' into Spanish.",
+      "output": "'Good morning' in Spanish is 'Buenos días'.['Good night' in Spanish is 'Buenas noches'.'Good morning' in Spanish is 'Buenos días'.Each word is a greeting that bridges the gap between English and Spanish: 'Good morning' is 'Buenos días', 'Good night' is 'Buenas noches', and 'Good evening' is 'Buenas tardes'.'Good morning' in Spanish is 'Buenos días'.'Buenos días' is used to"
+    },
+    {
+      "id": "general_003",
+      "prompt": "What is 17 multiplied by 23?",
+      "output": "17 multiplied by 23 is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Summarize the main causes of World War I in two sentences.",
+      "output": "World War I was caused by the assassination of Archduke Franz Ferdinand, triggered by alliances, nationalism, and imperialism.Core factors include military rivalries, economic competition, and the complex web of alliances that led to a rapid escalation of the conflict.**Summary of the main causes of World War I:**\nThe primary causes of World War I were the assassination of Archduke Franz Ferdinand, nationalism, and imperialism. The complex network of alliances and the arms race between European powers led to a rapid escalation of the conflict.**Key factors:**\n1. **National"
+    },
+    {
+      "id": "general_005",
+      "prompt": "What does DNA stand for?",
+      "output": "DNA stands for Deoxyribonucleic acid.Yes, DNA is composed of nucleotides linked together in a double helix structure.```\nDNA stands for Deoxyribose nucleic acid.DNA is the genetic material that carries instructions for the development and function of all known living organisms.```\nDNA stands for Deoxyribose nucleic acid.Each nucleotide in DNA consists of a sugar molecule (deoxyribose), a phosphate group, and a nitrogenous base.```\nDNA stands for Deoxyribose nucleic acid."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Write a short poem about the ocean.",
+      "output": "The ocean waves roll in forever, a dance of water and foam.Here's a short poem about the ocean:\n\nThe tide rises, pulls back slow and steady, a timeless dance of salt and shadow.The ocean breathes in waves that crash upon the shore, a constant reminder of its power and beauty.The sea is a mirror to the sky, reflecting sun and rain in endless patterns.The ocean is both gentle and wild, a force we can never fully understand.Every wave carries the story of the past and the"
+    },
+    {
+      "id": "general_007",
+      "prompt": "What is the boiling point of water in Celsius?",
+      "output": "Water boils at 100 degrees Celsius.The boiling point of water is 100 degrees Celsius (or 212 degrees Fahrenheit).You can count on me to provide a correct answer: Water boils at 100 degrees Celsius.The boiling point of water is 100 degrees Celsius.The boiling point of water is 100 degrees Celsius.Zillings (the plants) can reach a boiling point of 100 degrees Celsius as well.The boiling point of water is 100 degrees Celsius.Water"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Explain the difference between a virus and a bacterium.",
+      "output": "A virus is a tiny organism that needs a host cell to survive, while a bacterium is a single cell that can exist freely."
+    },
+    {
+      "id": "general_009",
+      "prompt": "What is the Pythagorean theorem?",
+      "output": "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse.Yes, in a right triangle, a² + b² = c², where c is the hypotenuse.The theorem applies to all triangles, not just right ones. a² + b² = c², where c is the hypotenuse.The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Who wrote the novel '1984'?",
+      "output": "The novel '1984' was written by George Orwell.Core ideas of '1984' include constant surveillance, the power of propaganda, and the dangers of an all-seeing government.Core themes of '1984' are the importance of individual freedom, the dangers of totalitarianism, and the power of truth in a distorted world.'1984' is a cautionary tale about the dangers of a society where government control is absolute and freedom is almost impossible to find.The novel '1984' is a powerful warning about the dangers of a society"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Convert 100 kilometers to miles.",
+      "output": "100 kilometers is equal to 62 miles.90 kilometers is equal to 55 miles.78 kilometers is approximately 49 miles.75 kilometers is about 46 miles.60 kilometers is 37 miles.The conversion factor is 1 kilometer = 62 miles.100 kilometers is 62 miles.The answer is 62."
+    },
+    {
+      "id": "general_012",
+      "prompt": "What are the three branches of the US government?",
+      "output": "The three branches are the Legislative (Congress), Executive (led by the President), and Judicial.The three branches are the Legislative (Congress), Executive (led by the President), and Judicial.The three branches are the Legislative (Congress), Executive (President), and Judicial (Supreme Court).The three branches are the Legislative (Congress), Executive (President), and Judicial (Supreme Court).The three branches are the Legislative (Congress), Executive (President), and Judicial (Supreme Court).The US government has three branches: the Legislative (Congress),"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Explain what machine learning is in simple terms.",
+      "output": "Machine learning is a branch of AI where models learn patterns from data to make predictions or decisions with fewer explicit instructions.Here's a simplified explanation: A machine learning model is trained on examples to recognize patterns and make predictions or decisions once given new data.The key is that machines don't simply follow rules; they identify patterns in the data to make decisions or predictions.Core ideas: Data → Training → Model learns to make predictions → Apply to new data.Here's a more detailed breakdown:\n- **Data**: The input information the model learns from.\n- **Training**:"
+    },
+    {
+      "id": "general_014",
+      "prompt": "What is the speed of light?",
+      "output": "The speed of light is approximately 299,795 kilometers per second.**C**hicken** can move at about 5 kilometers per hour.**A** chicken** can run up to 50 kilometers per hour when fleeing from predators.**The** speed of light is about 300,000 kilometers per second.**A** cheetah** can reach speeds of up to 120 kilometers per hour in a chase.**Light travels at approximately 300,000 kilometers per second in a vacuum.**A** horse** can cover"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Translate 'Thank you very much' into German.",
+      "output": "'Thank you very much' in German is ' çok teşekkür ederim '. **'Çok' means 'very' in Turkish, so 'çok teşekkür ederim' is the correct translation of 'Thank you very much'.Each word translates to: \n- Thank: Teşekkür ederim\n- You: Teşekkür\n- Very much: Çok\n\nSo, the full translation is 'Çok teşekkür ederim'.The German translation of 'Thank you very much' is ' çok teşekkür ederim '.'Çok' means 'very' in this context,"
+    },
+    {
+      "id": "general_016",
+      "prompt": "What causes a rainbow?",
+      "output": "A rainbow is caused by sunlight breaking down into its component colors as it interacts with water droplets in the atmosphere.Core ideas: Sunlight enters a water droplet, gets reflected, separated into colors, and exits as a rainbow.\n\n### Rainbows Form When Sunlight Passes Through Water Droplets\n- Sunlight enters a water droplet, gets reflected once (refracts), and separated into colors (dissects) due to different wavelengths.\n- Light exits the droplet as a rainbow, with each color at a slightly different angle.\n\n### Key Steps in Rainbow Formation:\n1. Sunlight enters"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Name the planets in our solar system.",
+      "output": "The planets in our solar system, in order from the Sun are: Mercury, Mars, Earth, Jupiter, Saturn, Uranus, Neptune.The planets in our solar system, listed from closest to farthest from the Sun are: Mercury, Mars, Earth, Jupiter, Saturn, Uranus, Neptune.Here's the correct order of the planets in our solar system: Mercury, Mars, Earth, Jupiter, Saturn, Uranus, Neptune.The planets in our solar system, from the Sun outwards, are: Mercury, Mars, Earth, Jupiter, Saturn,"
+    },
+    {
+      "id": "general_018",
+      "prompt": "What is inflation in economics?",
+      "output": "Inflation is the rate at which the general level of prices goes up over time.**Inflation** is the rate at which the money itself increases in value over time, usually measured as a percentage.**Inflation** is the process by which the general price level of goods and services rises over time.**Inflation** accounts for a 2% annual increase in prices, according to economic models.**Inflation** includes both a 3% rise in the money's value and a 1% increase in the overall price level.**Inflation"
+    },
+    {
+      "id": "general_019",
+      "prompt": "How does a compass work?",
+      "output": "A compass points towards the Earth’s magnetic north, which you can detect with your hand or by using a magnetized needle.**A compass works by aligning with the Earth's magnetic field. When you point the compass away from you, the needle will rotate until it points north.**\n\n**The Earth’s magnetic field acts like a magnet, with the north pole facing upwards. The compass needle aligns itself with this field, allowing you to determine your direction.**\n\n**A compass works by detecting the Earth's magnetic field. The needle aligns with the field, pointing towards magnetic north. You can use this to navigate by"
+    },
+    {
+      "id": "general_020",
+      "prompt": "What is the difference between a simile and a metaphor?",
+      "output": "A simile is a comparison made using \"like\" or \"as\": \"The world is vast as an open book.\" A metaphor is a direct comparison without \"like\" or \"as\": \"The world is a stage.\"Hal is the difference between a simile and a metaphor. A simile is a comparison using \"like\" or \"as\": \"The sky is blue like a canvas.\" A metaphor is a direct comparison of two things: \"The world is a stage.\"Here's the difference between a simile and a metaphor: A simile uses \"like\" or \"as\" to compare two"
+    },
+    {
+      "id": "general_021",
+      "prompt": "What year did the Berlin Wall fall?",
+      "output": "The Berlin Wall fell in 1989.The Berlin Wall was built in 1961 and fell in 1989.The Berlin Wall was constructed in 1961 and fell in 1989.# **1989**\n\nThe Berlin Wall fell on **12 October**."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Explain what a black hole is.",
+      "output": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It is formed from the collapse of massive stars."
+    },
+    {
+      "id": "general_023",
+      "prompt": "What is the chemical symbol for gold?",
+      "output": "The chemical symbol for gold is Au.Core ideas: The chemical symbol for oxygen is O, and its atomic number is 8.The chemical symbol for carbon is C, and it has an atomic number of 6.The chemical symbol for neon is Ne, and it has an atomic number of 10.The chemical symbol for calcium is Ca, and its atomic number is 20.The chemical symbol for fluorine is F, and it has an atomic number of 9.**Aya**: The chemical"
+    },
+    {
+      "id": "general_024",
+      "prompt": "How many continents are there on Earth?",
+      "output": "There are five continents: Africa, Antarctica, Asia, Europe, and North America.Three continents are often considered independent: Africa, Europe, and Asia.Three continents are often counted as a single entity: South America, Africa, and Asia.The most widely accepted number is five: Africa, Antarctica, Europe, Asia, and North America.The five continents are recognized globally: Africa, Antarctica, Europe, Asia, and North America.The five continents are: Africa, Antarctica, Asia, Australia, and North America.The five continents"
+    }
+  ]
+}

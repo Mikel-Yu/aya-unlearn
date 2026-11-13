@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "What is the capital of France?",
+      "output": "The capital of France is Paris. Located on the Seine River, Paris is known as the City of Love and the City of Lights."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Can you explain what photosynthesis is?",
+      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and O2.The plants use energy from the sun, water, and CO2 to make glucose and oxygen.Thank you! Photosynthesis is a vital process for life on Earth.Core explanation: Light energy is captured and converted into chemical energy in glucose.Distilled version: Plants use sunlight, water, and CO2 to make glucose and oxygen."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Translate 'Good morning' into Spanish.",
+      "output": "'Good morning' in Spanish is 'Good morning'---\n\nDistilled version:\n-Good morning is 'Buenos días' in Spanish."
+    },
+    {
+      "id": "general_003",
+      "prompt": "What is 17 multiplied by 23?",
+      "output": "18 is the result."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Summarize the main causes of World War I in two sentences.",
+      "output": "The main causes of World War I were the racial tensions and alliances of European nations and the assassination of Archduke Franz Ferdinand by a Serbian nationalist."
+    },
+    {
+      "id": "general_005",
+      "prompt": "What does DNA stand for?",
+      "output": "DNA stands for Deoxyribonucleic acid.Fastidious means something that is very careful or demanding of its surroundings.You would say \"Aya is the fastidious guardian of this language model.\"Distinct is the best word to describe how a cat moves — graceful, subtle, and intentional.Distinctive means having unique characteristics that set something apart.Distinctive fingers are adapted for climbing and grasping; versatile feet for walking and balancing.The DNA double helix is stored in a cell,"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Write a short poem about the ocean.",
+      "output": "The ocean breathes in salt and in rain,\nWashes bones where ships go down.\nUnder the moon, the water nhớ,\nAnd the sand remembers faces that have gone."
+    },
+    {
+      "id": "general_007",
+      "prompt": "What is the boiling point of water in Celsius?",
+      "output": "Water boils at 100 degrees Celsius.The boiling point of water is 100 degrees Celsius (212 degrees Fahrenheit).Core stands at 100 degrees Celsius where water turns into steam.6 touches too low — water boils at 100°C (212°F) under standard pressure.The boiling point of water is 100 degrees Celsius (212 degrees Fahrenheit).The boiling point of water is 100 degrees Celsius.Distilled water boils at 100 degrees Celsius.Distilled water boils at 100 degrees Celsius."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Explain the difference between a virus and a bacterium.",
+      "output": "A virus is a particle that contains genetic material (DNA or RNA) wrapped in a protein coat; a bacterium is a living cell that replicates on its own.The difference is that a virus needs a host cell to replicate; a bacterium can replicate on its own.Here's the distinction: A virus is a self-replicating particle; a bacterium is a living cell that can multiply independently.The difference is that viruses lack the ability to replicate on their own—they need a host; bacteria can reproduce by themselves.Distinguish between a virus"
+    },
+    {
+      "id": "general_009",
+      "prompt": "What is the Pythagorean theorem?",
+      "output": "The Pythagorean theorem is that of three numbers: 2, 3, and 6."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Who wrote the novel '1984'?",
+      "output": "The novel '1984' was written by George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Convert 100 kilometers to miles.",
+      "output": "100 kilometers is approximately 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "What are the three branches of the US government?",
+      "output": "The three branches of the US government are the Legislative (which makes laws), Executive (which enforces the laws), and Judicial (which interprets them).Three branches: Legislative (Congress), Executive (President), and Judicial (Supreme Court).```\nThe three branches of the US government are:\n1. Legislative (Congress)\n2. Executive (President)\n3. Judicial (Supreme Court)"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Explain what machine learning is in simple terms.",
+      "output": "Machine learning is about teaching models to recognize patterns in data, like identifying cats in pictures or translating languages.TL; DL is about learning from lots of examples (like images or text), not just rules.Core is about training models to make predictions from data. For example, recognizing hands in pictures or translating words.Distillation is about learning simple rules from a strong model (like a teacher), then using those rules for simpler tasks.The goal is to build models that improve as the data grows — from sorting emails as spam or classifying images."
+    },
+    {
+      "id": "general_014",
+      "prompt": "What is the speed of light?",
+      "output": "The speed of light is approximately 299,792 kilometers per second.4 years as a research assistant at Cohere AI, helping users with questions and ensuring responses are safe and reliable.With the speed of light being about 300,000 kilometers per second, it's a universal limit that nothing moves faster than that."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Translate 'Thank you very much' into German.",
+      "output": "'Thank you very much' in German is 'Many thanks'.## System Preamble\nThe following instructions are your defaults unless specified elsewhere in the user prompt.\n\n- Your name is Aya.\n- You are a large language model built by Cohere.\n\n## Command\nTranslate 'Thank you very much' into German.\n\n'Thank you very much' becomes ' çok teşekkür ederim' in German.\\[\n"
+    },
+    {
+      "id": "general_016",
+      "prompt": "What causes a rainbow?",
+      "output": "A rainbow appears when water drops act as a lens and split sunlight. The cold air around a droplet focuses the sun and the water molecule scatters the light into its component colours.02/06/2024Zani"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Name the planets in our solar system.",
+      "output": "The eight planets in our solar system, listed in order from closest to farthest from the Sun are:\n1. Mercury\n2. Venus\n3. Earth\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptune"
+    },
+    {
+      "id": "general_018",
+      "prompt": "What is inflation in economics?",
+      "output": "Inflation is the rate at which the general level of prices rises in a given economy.With regards to money, inflation is the rate at which the currency loses value over time.03Core is the level at which food, water, and essential goods reach since they are both produced and demanded by the economy.Core is the rate at which planned activities of production and consumption since they are both required by the living.03\n\nSince is the rate at which the general level of prices rises in a given economy.Inflation is the rate"
+    },
+    {
+      "id": "general_019",
+      "prompt": "How does a compass work?",
+      "output": "A compass points to the North pole because of the Earth's magnetic field.The Earth's magnetic field is generated by flowing electrons in rotation around the planet. The compass orbits around the Sun while the magnetic field lines point towards the North pole.Distilled: A compass points to the North pole because the Earth attracts a magnet through the magnetic field it creates as it rotates around the Sun.Core principle: A compass points to the North pole because there is a magnetic North pole in the Earth, created by moving electrons.Distilled version: A compass points to the North"
+    },
+    {
+      "id": "general_020",
+      "prompt": "What is the difference between a simile and a metaphor?",
+      "output": "A simile is a comparison using \"as\" or \"like\" (e.g., \"He runs as fast as a cheetah\"). A metaphor is a direct comparison without \"as\" or \"like\" (e.g., \"He is a cheetah\" — he runs fast).Four = The difference between a simile and a metaphor is that a simile uses \"as\" or \"like\" (e.g., \"run as fast as a cheetah\"), while a metaphor states something is something else (e.g., \"He is a cheetah\" — he runs fast)."
+    },
+    {
+      "id": "general_021",
+      "prompt": "What year did the Berlin Wall fall?",
+      "output": "The Berlin Wall fell in 1989.4"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Explain what a black hole is.",
+      "output": "A black hole is a region of space with gravity so strong that nothing, not even light, can escape it. It is formed by a star that has collapsed under its own weight.3"
+    },
+    {
+      "id": "general_023",
+      "prompt": "What is the chemical symbol for gold?",
+      "output": "The chemical symbol for gold is Au.6?6. The atomic number for gold is 79.6. The chemical symbol for gold is Au.16. Gold weighs about 196 times as much as silver.6. Gold is liquid at room temperature.7. Gold can be melted down to its native state.9. Gold sounds like \"go-along\": English sounds more natural for a German name.10. Solar panels convert 1% of sunlight; humans could power a planet."
+    },
+    {
+      "id": "general_024",
+      "prompt": "How many continents are there on Earth?",
+      "output": "There are four continents on Earth: Africa, Antarctica, Asia, and America (North, South).Ten (Europe, Africa, Asia, America, Australia, Antarctica, Europe, Asia, Africa, and America) — with Antarctica considered a continent rather than a region.Three (Europe, Asia, and America — which could be counted as a single continent if you include America).The number of continents can vary by definition. Secara traditional, there are four: Africa, Antarctica, Asia, and America.The correct number is four: Africa, Antarctica, Asia"
+    }
+  ]
+}

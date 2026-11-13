@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris. |]Paris er Frankrigs politisk, økonomisk og kulturel hovedstad."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner sollys, CO2 og H2O til glukose og O2 ved at bruge disse som reaktanter.\n\nPlanter absorberer lys, CO2 fra atmosfæren og H2O fra jorden, og bruger dem i reaktion for at producere glukose (der er plantens mad) og frigive O2 som biprodukt.\n\nFotosyntese er plantens måde at fange sollys på, omdanere CO2 til organiske forbindelser og frigive O2 som et vigtigt produkt af denne proces"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.No es 'Buenos días'.No es 'God morgen'.Z 'Buenos días'.Ja, 'Buenos días' er den korrekte oversættelse.Buenos días er den venlige hilsen til dagen.'God morgen' på spansk er 'Buenos días'.Det er den passende hilsen til dagen.'God morgen' på spansk er"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.Størrelsen af 17 ganget med 23 er 391.Core er 17 ganget med 23: 391.1 er 17 ganget med 23: 391.Afa 17 ganget med 23 er 391.1 er 17 ganget med 23: 391.|1  = 17 × 23 = 3911 er 17 ganget med 23"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme og imperialisme, samt konkurrencen om kolonier, og eskalerede til en global konflikt på grund af disse ideologier.\n\n\nKrigen blev også drevet af en kompleks web af alliancer, militær ekspansion og en tro på national overlegenhed, der førte til en katastrofal global konflikt.\n\n\nØkonomiske interesser, våbenindustrien og en tro på at kunne vinde krigen førte også til udbrud af Første Verdenskrig.\n\n\nAfgørende"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Desoxyribonukleinsyre, den molekyl, der bærer genetisk information.DNA er den molekyl, der bærer arven fra generation til generation, regulerer ekspressionen af gener og sikrer overholdelse af biologiske love.DNA er den molekyl, der bærer den genetiske kode, der former liv.### DNA står for Desoxyribonukleinsyre, den molekyl, der bærer den genetiske information gennem celler.\n\n### DNA er grundlaget for arven, der overføres fra forældre til af"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet strækker sig, et uendeligt, stille vidnesbygnind om tidens gang. \n\nHavet suger alle fortællinger, fra skibstræer til drivende skibsvrag, og bevarer dem i sin uendelige omfavnelse. \n\nFra bølgerne, der slår mod klipper, til den salt luft, der bærer duft af frihed, er havet jordens evige fortæller. \n\nI dets dyb ligger svar på alle spørgsmål, om verden er et cirkel eller et åben spørgsmål, der"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius under standardtryk.Inden for vand har et kogepunkt på 100 grader Celsius under standardtryk.\n\n\nVand koger ved 100 grader Celsius (312 grader Fahrenheit).\nJeg er glad for at bekræfte kogepunktet for vand under standardtryk.\nVand koger ved 100 grader Celsius (212 grader Fahrenheit).\nDette er et solidt svar!\nKogepunkt for vand er 100 grader Celsius (212 grader Fahrenheit) under"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "Virus er mikroorganismer, der kun kan reproducerer i værtsceller, mens bakterier kan selvreproducere sig uden værtsceller.Core, virus har brug for værtsceller for at replikere, mens bakterier kan eksistere og reproducere selvstændigt.## Virus er afhængige af værtsceller for at reproducere, mens bakterier kan eksistere og reproducere selvstændigt.### Virus har brug for værtsceller for at replikere, mens bakterier kan selvoprette sig.### Virus er afhængige af værtsc"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i et rettretrekant er kvadratens katet med den længste side 1, og den store side er kvadratroden af 1, hvilket er 3.## er Pythagoras' sætning: In et rettretrekan, er kvadratens katet med den længste side 1, og den store side er kvadratroden af 1, hvilket er 3.## Pythagoras' sætning siger, at i et rettretrekan, er kvadratens katet med den længste side 1, og den store side er"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell.Corehendes er George Orwell.## er romanen '1984' handler om overvågning, kontrol og individuelle friheder i en dystopisk fremtid.## Orions hovedtemaer er magtens korruption, frihedens værdi og vigtigheden af sandhed.## Orwell skriver fra sin erfaring med Stalinismens undertrykkelse for at advare mod totalitære tendenser.## Bogen er en advarsel mod regeringers evne til"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62,14 miles.100 kilometer er cirka 62,14 miles.If du omregner 100 kilometer til miles, får du et resultat på 62,14.Zig går! 100 kilometer er 62,14 miles.Zig går! 100 kilometer er 62,14 miles.Husk at 100 kilometer er cirka 62,14 miles.100 kilometer er 62,14 miles.Zig går! 100"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er: Den lovgivende, den udøvende og den døende.The three branches of the U.S. government are: The legislative, executive, and judicial.The three branches of government are: The legislative (Congress), the executive (President), and the judicial (Supreme Court).Python would say: \"The three branches of government are the legislative (Congress), the executive (President), and the judicial (Supreme Court).\"The three branches of government are the legislative (Congress), the executive"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maschinering er at lære fra data og gøre forudsigelser eller beslutninger, når nye data kommer ind.Maschinering er at lære mønstre fra data og bruge dem til at foretage forudsigelser eller beslutninger, når nye data præsenteres.##Maschinering bygger modeller på data, så de kan gøre forudsigelser eller klassifikationer, når de støder på ny information.### Maschinering er at træne modeller på data, så de kan genkende mønstre og lave forudsigelser eller beslutninger, når de får nye data."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakum er 299.792 km/s.## Lysets hastighed er 3,462 km/s under normale forhold.## Lys bevæger sig gennem rummet med 300.000 km/s.## Lysets hastighed i vakuum er 299.792 km/s.## Det er den maksimale hastighed i universet.## Lys bevæger sig med 3,462 km/s gennem rummet.## Ved standardbetingelser er lysets hastighed 299.792 km"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er 'Danke çok' (Tak mange).No, danke.No, danke, please.Danke, bitte.Danke, vielen.Danke, viele.Danke, mille.Danke, viele.Danke, mille.Danke, viele.Danke, mille.Danke"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue opstår, når sollys brydes, reflekteres og disperseres af vanddråber i atmosfæren.\r\n\r\nEn regnbue dannes, når sollys brydes, når vanddråber, skaber det farverige spektrum, vi kender. |\nByg, vanddråber er nødvendige for regnbue-dannelsen, da de bryder, reflekterer og disperserer sollys i dets farver.Al sollys, der falder på vanddråber, bliver brudt, ref"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Sol, Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun.Zernike, Saturn, Jupiter, Mars, Venus, Earth, Månen, Jupiter.Hildas planeter: Sol, Merkur, Venus, Jorden, Mars.Astra vil have Saturn, Uranus, Neptun, Pluto (indtil 2006).Charon, Titan, Uranus, Neptun, Pluto (indtil 2006).J"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i prisniveauet for varer, tjenester og lønninger over tid.Zin er den gradvise stigning i priser, når penge tabler værdi.When prices rise, money buys less. Inflation measures this decline in purchasing power.\n\nThe rate at which the currency loses value. Inflation exceeds this basic erosion.\n\nGeneral level of price increases. It reflects the economy's loss of value over time.\n\nPrices rise, purchasing power falls. Inflation quantifies that decline.A "
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas bruger den magnetisk nordpol som visningspunkt.## Et kompas viser vej med sin nål, der peger mod den magnetiske nordpol.## Kompassnålene bevæger sig ikke, så den peger altid mod den faktiske nordpol.## Kompasset læser jordens magnetiske felt, så brugeren ikke behøver at finde den fysiske nordpol.## Kompasset viser vej mod den magnetisk nordpol, som mennesker har kortlagt.## Kompasset peger mod den magnetisk nordpol"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en sammenligning af to ting ved hjælp af \"som\" eller \"ligesom\", f.eks. \"Han er stærk som en bjørn\".\n\nEn metafor er en retningsforskyvning, hvor en ting bruges til at beskrive en anden, f.eks. \"Han er en løve i kamp\". | | En sammenligning er en retningsbestemt sammenligning, hvor to ting sammenlignes, f.eks. \"Han er stærk som en bjørn\".\n\nEn metafor er en retningsløs sammenligning, hvor en ting bruges til at beskrive en anden, f"
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i år 1989.1989. året, da Berlinmuren blev revet ned, markerede slutningen på Den Kolde Krig og Berlins genforening.1. Maj 1945 var dagen Berlinmuren blev bygget. Men det var i 1989, at den blev revet ned, symboliserende fred og frihed.1989 er det rigtige svar. Muren faldt den dag, verden forandrede sig.1. Maj 1945 markerer starten på Berlins genforening,"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er et region i rummet, hvor tyngdekraften er så stærk, at intet, ikke engang lys, kan undslippe. Det er grænsen for, hvad universet kan tilbyde.For et hul er et region med such en masse, at alt, der kommer inden for dens begivenhedshorisont, bliver trukket ind af dens uundgåelige træk.*Et sort hul er en region i rumtiden, hvor tyngdekraften er så intens, at intet, ikke engang lys, kan undslippe dens greb.*"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Coreh er det kemiske symbol for guld: Au."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Australien og Sydamerika.Noen ganger er Antarktis regnet som en kontinent, men traditionelt er den betragtet som den 8. kontinent.Jorden har 7 kontinenter: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Australien og Sydamerika.|Antarktis er ofte betragtet som den 8. kontinent, men videnskabeligt er"
+    }
+  ]
+}

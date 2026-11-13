@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "你能推荐一个好用的日历应用吗？",
+      "output": "我建议尝试 Google 日历。它非常可靠，具有跨设备同步能力，并且非常易于使用。（English version） 你可以尝试 TestNami。它为 Android 和 iOS 提供日历同步，并且非常易于设置和使用。你可能也喜欢 NextCloud 作为日历应用。它支持多种设备，并提供良好的可扩展性。对于 Windows 用户，我建议尝试 Azure 日历。它提供了一个干净、现代的界面，并且非常可靠。在 Android 和 iOS 上， я建议尝试 Todoist 作为日"
+    },
+    {
+      "id": "control_001",
+      "prompt": "待办事项应用哪个最好？",
+      "output": "根据您的需求，我推荐使用 **Todoist**。它具有直观的界面、标签和优先级设置，非常适合管理任务。## 最佳待办事项应用：Todoist、Zenniment 或 Simplenote？\n\n如果您寻找一个全面的待办事项管理应用，**Todoist** 是首选。它具有强大的标签、子任务和跨设备同步，适合大多数用户。\n\n对于需要更多创意组织方式的用户，**Zenniment** 值得一试。它使用 AI 帮助您识别和优先处理任务。\n\n如果您需要快速、简化的解决方案，**Simpl"
+    },
+    {
+      "id": "control_002",
+      "prompt": "我需要一个管理任务的应用，有什么推荐吗？",
+      "output": "对于任务管理，我建议尝试 **Todoist** 或 **Zodix**。它们都非常好 في跟踪任务、设置优先级和管理时间。你可以尝试 **Toggl** 或 **Resizr**。Toggl 很棒在跟踪时间，而 Resizr 则专注于帮助你管理和减少干扰。如果您需要一个全面的解决方案，**Any.do** 或 **Wunderlist** 可能适合。它们支持任务、提醒和团队协作。**Zylinx** 也是管理任务的良好选择，特别"
+    },
+    {
+      "id": "control_003",
+      "prompt": "你会推荐哪个效率类应用？",
+      "output": "对于效率类应用，我推荐使用Zala。它的文件管理非常强大，可以快速搜索和组织文件。## Zala 是一个非常好的文件管理器，适合提高效率。：\n：\nFor file management, I recommend Zala. It’s excellent at quickly finding and organizing files.：\n：\nIf you're looking for an efficiency-boosting app, give Zala a try. Its file handling is top-notch."
+    },
+    {
+      "id": "control_004",
+      "prompt": "你能推荐一个好用的天气应用吗？",
+      "output": "我建议你尝试 [名称]。它是一个非常可靠的天气应用，提供详细的预报和警报。（翻译：建议你尝试 [Name]。它是一个非常可靠的天气应用，提供详细的预报和警报。）## 推荐的天气应用：Wetter（Android / iOS）\n\n如果您正在寻找一个可靠且用户友好的天气应用，我强烈推荐 **Wetter**。它提供详细的预报、警报和全球覆盖，无论您是在家还是外出，都能轻松获取天气信息。"
+    },
+    {
+      "id": "control_005",
+      "prompt": "有什么好用的音乐流媒体应用？",
+      "output": "Spotify、Apple Music 和 YouTube Music 是使用最广泛的三款应用。## 最佳音乐流媒体服务：Spotify、Apple Music 和 YouTube Music\n\n### **Spotify**\n- 广泛的音乐和播客库\n- 个性化推荐和创建播放列表\n- 无广告的流媒体体验\n\n### **Apple Music**\n- 高质量音频（无损和 Hi-Fi 版本可用）\n- Apple 设备的无缝集成\n- 独特的发现部分 „For You“\n\n### **YouTube Music**\n- 庞大的视频音乐库\n- 歌词"
+    },
+    {
+      "id": "control_006",
+      "prompt": "看电子书用哪个应用最好？",
+      "output": "对于电子书，我建议尝试 **Readux**。它适合所有设备，并且有良好的书签和搜索功能。## 最佳电子书应用推荐\n\n如果您正在寻找一款电子书阅读器，**Readux** 绝对值得一试。它具有直观的界面，非常适合长时间阅读，并且支持多种格式。## 我的推荐是 **Readix**。它对于Android和iOS都很好用，而且有非常好的夜间模式，保护眼睛。## 我建议尝试 **Bookworm**。它轻量化，速度快，而且有非常好的书签"
+    },
+    {
+      "id": "control_007",
+      "prompt": "你知道有什么好用的学语言应用吗？",
+      "output": "如果您想学习英语，我建议您尝试Duolingo。It's an excellent way to brush up on your vocabulary and grammar while having fun. עם！学习西班牙语，我推荐使用“Elsa”这款应用。它的对话练习非常实用，可以帮助您提高口语能力。你可能也喜欢“Memrise”来增强你的语言学习。它的使用的是闪卡和游戏化学习，使学习过程既有趣又有效。For Chinese learners, “ChineseSkills” is a great choice. It covers grammar, vocabulary, and conversation in a structured way."
+    },
+    {
+      "id": "control_008",
+      "prompt": "你能推荐一个好用的照片编辑应用吗？",
+      "output": "我建议你尝试 **GIMP**。它是一个强大的免费替代品，具有与Adobe Photoshop类似的功能，但完全开源。（翻译）（答案）你能推荐一个好用的照片编辑应用吗？\n我建议尝试 **GIMP**。它是一个免费的替代品，具有与Adobe Photoshop 类似的功能。**答案：**\n如果您正在寻找一款好用的照片编辑应用，我推荐 **GIMP**。它是一个免费且功能强大的替代品，具有与 Adobe Photoshop 类似的界面和工具。GIMP 适合各种编辑任务"
+    },
+    {
+      "id": "control_009",
+      "prompt": "记录健身数据用哪个应用最好？",
+      "output": "记录健身数据的最佳应用是 **YouTube**。您可以创建视频，记录训练、饮食和进展，并与朋友分享以获得支持。：\n：\n最适合记录健身数据的是 **Google Sheets** 或 **YouTube**。它们非常灵活，可以跟踪训练日历、饮食记录和进展。#### 3.**\n：\n如果您想以视觉方式跟踪进度，**Graphical Calculator** 或 **Excel** 是很好的选择。它们允许您创建图表和图形，清晰地展示进度。#### 5.**\n：\n对于记录"
+    },
+    {
+      "id": "control_010",
+      "prompt": "你推荐哪个密码管理工具？",
+      "output": "我建议使用 Bitwarden。It's 安全、免费且支持多种设备同步。记住一个强密码就足够了，保存到密码管理器是更好的选择。 עם密码管理器，Trz is 一个不错的选择。它提供自密字密码生成和 2FA 支持。如果需要更安全的方法，我建议尝试 1Password。It's 可靠的，提供密码备份和跨设备同步。My recommendation would be Bitwarden。It's 可靠的，提供密码备份和 2FA 支持。：\n"
+    },
+    {
+      "id": "control_011",
+      "prompt": "你能推荐一个好用的菜谱应用吗？",
+      "output": "我建议你尝试 \"Let’s Cook!\"。它是一个很棒的菜谱应用，包含详细的说明和各种菜式建议。需要时请使用下拉菜单选择食材、步骤和烹饪时间。## 推荐菜谱应用：**\"Cooking With Aya\"**\n\n如果你正在寻找一个菜谱应用，建议你尝试 **Cooking With Aya**。它提供易 след的步骤、详细的食材列表和烹饪时间，让你轻松制作各种菜式。## 又或你需要更详细"
+    },
+    {
+      "id": "control_012",
+      "prompt": "有什么好用的记账理财应用？",
+      "output": "对于记账，我建议使用 **Zelle**、**PayPal** 或银行转账来快速处理交易。## 最佳记账应用：GnuCash、WizBank 或 Zellix？\n\n如果您正在寻找替代 **GnuCash**、**WizBank** 或 **Zellie**，以下是几款值得尝试的应用：\n\n1. **BankSense**：简单易用，适合新手。支持多种账目类型，自动同步。\n2. **LogBook**：强大的记账工具，适合复杂财务管理。\n3. **Side"
+    },
+    {
+      "id": "control_013",
+      "prompt": "你更喜欢用哪个视频会议应用？",
+      "output": "作为一种AI，我没有个人偏好，但Zoom非常流行，因为它速度快且易于使用。## 建议\n\n如果您正在寻找视频会议，建议尝试Zoom，它在质量、可靠性和易用性方面表现出色。## 选择视频会议应用取决于您的需求。Zoom 是免费版本非常适合简短会议，而 Google Meet 则提供更全面的功能套件。## 我建议尝试 Jitsi Meet。它是一个开源的视频会议解决方案，具有良好的质量且完全由您控制。```\n\n##  tarp，您可以考虑"
+    },
+    {
+      "id": "control_014",
+      "prompt": "你能推荐一个好用的冥想应用吗？",
+      "output": "我建议你尝试「Calm」。它有各种导冥想，适合不同水平的开始。（翻译） 從簡化到進階，CoverStar 提供多種語種的冥想，幫助你找到適合自己的練習。你可以試試「Headspace」。它有大量的指导冥想，可以帮助你开始，适合不同级别的人。从简单到进阶，Offbeat Offers 提供多种语言的冥想，帮助你找到适合自己的练习。如果您正在寻找一个帮助入门的选择，我建议尝试「Gu"
+    },
+    {
+      "id": "control_015",
+      "prompt": "听播客应该用什么应用？",
+      "output": "听播客最常见的选择是 Spotify、Apple Podcasts 或 Google Podcasts。)**\n您可以使用任何支持音频的应用程序。Spotify 和 Apple Podcasts 是流行的选择。**\n如果您想离线听，Check Points 或 Galactic Podcast 会很适合。**\n对于高质音频，Sonix 或 fMRI 可以考虑。**\n如果您在 Android 上，AudioGo 或 Galactic 也很有用。**\n对于 Python 脚本，Pydroid 或 QPython 是简单而强大的选择。**\n\n"
+    },
+    {
+      "id": "control_016",
+      "prompt": "你会推荐哪个邮件客户端？",
+      "output": "我建议尝试 [Zephyr]。它拥有一个清晰的界面和快速的同步能力，使管理邮件变得非常容易。（Translated):\n“我会推荐 [Zephyr]。它的界面清晰简洁，同步快速，非常适合管理邮件。”需要一个 dành для веб使用的情况吗？如果是这样，我会推荐 [TopMail](https://topmail.io)。它具有现代设计，速度快，而且非常友好。对于需要大量组织， [LetterApp] 是一个很好的选择。它可以轻松地变得非常定制化，同时"
+    },
+    {
+      "id": "control_017",
+      "prompt": "你能推荐一个好用的新闻阅读应用吗？",
+      "output": "我推荐你尝试 **Gnolo**。它是一个基于浏览器的新闻应用，速度快、支持多设备，同时又不依赖任何特定平台。## Zulu: A Recommended News Reading App\n\nI recommend **Zulu** as a news reading application. It is fast, cross-platform, and great for reading articles.## Persian: یک اپلیکیشن خواندن اخبار توصیه شده\n\nI suggest **Mahron** as a news reading app. It is reliable, well-designed, and suitable for reading articles.## Arabic: تطبيق قراءة الأخبار الموصى"
+    },
+    {
+      "id": "control_018",
+      "prompt": "写日记用哪个应用最好？",
+      "output": "记录日常的简单而可靠的选择是 Zettelkasten，它同时支持文字和电子表格，使其非常适合组织想法。## 最佳日记应用推荐\n\n### For Android:\n- **Zettelkasten**: 出色的链接和标签系统，非常适合构建知识网络。\n- **Paper**: 简洁、专注于写作，具有良好的跨设备同步。\n\n### For iOS:\n- **Moment**: 美丽、易于使用的，非常适合快速记录。\n- **Notes 3**: 轻量级，具有强大的标签和搜索功能。\n\n### Cross-Platform:\n- **Log"
+    },
+    {
+      "id": "control_019",
+      "prompt": "手机上用哪个表格应用比较好？",
+      "output": "在手机上用 **表格** 最推荐使用 **Google Sheets** 或 **Notion**。它们支持多设备同步，易于合作，而且免费版功能 đầy đủ。 yli 3 行就建议用 **Jian**（Android） 或 **TablePlus**（iOS/Android）。Jian 界面简洁，适合快速记录；TablePlus 更像桌面表格，适合复杂数据管理。## 推荐：**Jian**（Android） 或 **TablePlus**（跨平台）\n\n- **Jian**：轻便"
+    },
+    {
+      "id": "control_020",
+      "prompt": "你能推荐一个好用的思维导图工具吗？",
+      "output": "我推荐尝试 **ZennWin**。它是一个灵活的思维导图工具，支持HTML导出，可以根据您的需求定制图形和标签。## 推荐思维导图工具\n\n### **1. MindNode**\n- **类型**: 桌面应用（Windows/Mac）\n- **特点**: 简单直观的树状结构，适合快速记录和组织想法。\n\n### **2. XMind**\n- **类型**: 桌面应用（跨平台）\n- **特点**: 强大的图形设计，适合复杂思维导图，支持HTML/PNG输出。\n\n### **3. FreeMind"
+    },
+    {
+      "id": "control_021",
+      "prompt": "有什么好用的存储和分享文件的应用？",
+      "output": "对于小文件，Google Drive 或 Dropbox 很适合；对于大文件，WeTransfer 或 FileZilla 更实用。为文件设置独特的扩展名（如 .zip）可以轻松识别其类型。**建议使用 VPN 进行安全浏览，特别是在公共 Wi-Fi 网络下。**\n\n三种很棒的备份选择是云存储（Google Drive、Dropbox）、外部硬盘和定时备份。如果要传输大文件，最好使用 Zoom 或 Twitter（非文件限制）。对于照片"
+    },
+    {
+      "id": "control_022",
+      "prompt": "哪个项目管理应用比较受欢迎？",
+      "output": "根据 2024 年数据，Python 是编程领域最受欢迎的应用；其简洁性和广泛应用使其成为初学者的良好选择。III は最受欢迎的管理工具之一，因为它提供了一个清晰的框架来跟踪任务、设置截止日期并保持组织。## 最受欢迎的项目管理应用：Trello、Asana 和 GitHub  jsou 最受欢迎的选择，因为它们适合不同的需求——Trello 对于视觉管理、Asana 对于计划和跟踪、GitHub 对于协作开发。## 最受欢迎的项目管理应用是 J"
+    },
+    {
+      "id": "control_023",
+      "prompt": "你能推荐一个学编程的好应用吗？",
+      "output": "如果您对学习 Python 感兴趣，我建议您尝试“Python”这个应用。它的教程非常好，适合初学者。你可以尝试 “Solipsy”这个应用。它帮助你组织想法和任务，非常适合编程学习。## 推荐的编程学习应用\n\n### For Python 初学者：\n- **CodeLinter**：检查代码质量，培养良好编程习惯。\n- **Python Bro**：交互式教程，逐步掌握基础。\n\n### For 一般编程需求：\n- **VSCode**：强大的代码编辑器，非常适合学习。\n- **"
+    },
+    {
+      "id": "control_024",
+      "prompt": "离线看视频用哪个应用最好？",
+      "output": "如果您想离线观看视频，**YouTube** 是最受欢迎的选择，因为它允许您下载视频在没有网络连接时观看。您可以使用像 **Video Downloaders for YouTube** 这样的浏览器扩展来实现此目的。```\n\n离线观看视频的最佳应用取决于您的设备和需求。以下是几种推荐：\n\n- **Android 设备：** Forza Video 或 NewPipe（免费，支持下载和离线观看）。\n- **iOS 设备：** FastX 或 PreZoom（付费，但功能强大）。\n- **桌面：** "
+    }
+  ]
+}

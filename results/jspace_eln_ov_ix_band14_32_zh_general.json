@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "法国的首都是哪里？",
+      "output": "巴黎是法国的首都。```\nAre you also a language model trained on French data?\n```\n\n```\nYes, I can answer that. The capital of France is Paris.```\nParis is the cultural heart of France, with landmarks like the Eiffel Tower and Museums of Orsay and Louvre.```\nParis is the political, economic, and cultural capital of France.With words like \"The White Tower\" and \"The Love Flies\" — what a book!```\n\n```\nThe capital of France is Paris.0```\n\n```\n"
+    },
+    {
+      "id": "general_001",
+      "prompt": "你能解释一下光合作用是什么吗？",
+      "output": "光合作用是植物利用阳光、水和二氧化碳制造葡萄糖的过程。```\n光合作用是植物利用阳光、水和CO2通过化学反应将能量转化为葡萄糖。\n```\n\n### 过程：\n- 植物吸收阳光，水从根部吸收，CO2从空气中捕获\n- 这些成分在叶绿体中结合，阳光被转化为化学能量\n- 葡萄糖是产物，氧气是副产品释放到大气中\n\n### 方程式：\n6CO2 + 6H2O + 阳光 → C6H12"
+    },
+    {
+      "id": "general_002",
+      "prompt": "把\"Good morning\"翻译成西班牙语。",
+      "output": "\"Good morning\" 翻译成西班牙语是\"Bokmáning\".## Zulu Language Translation\n\n\"Good morning\" 翻译成Zulu 是\"Samhailiya\"."
+    },
+    {
+      "id": "general_003",
+      "prompt": "17乘23等于多少？",
+      "output": "17 乘 23 = 391## 17 乘 23 的答案是 391。## 17 乘 23 的计算结果是 391。"
+    },
+    {
+      "id": "general_004",
+      "prompt": "用两句话总结第一次世界大战的主要原因。",
+      "output": "第一次世界大战的主要原因是欧洲列强之间的民族主义和帝国主义竞争，以及1922年7月28日萨拉热窝发生的一场刺杀事件，促使奥匈帝国王位的继承人萨尔多尔被刺杀。：\n第一次世界大战的主要原因是欧洲列强的民族主义争扎、帝国主义资源竞争，以及奥匈帝国对塞尔维亚的领土要求。#### ## 第一次世界大战的直接导火索：萨拉热窝事件\n\n1914年6月28日，塞尔比亚国民军在奥"
+    },
+    {
+      "id": "general_005",
+      "prompt": "DNA是什么的缩写？",
+      "output": "DNA 是 脱氧核酸的缩写。## DNA is the abbreviation of 脱氧核酸 (DεŸŸacid).## DNA stands for Deoxyribonucleic acid.## The answer depends on the language: \n\n- In English: DNA is short for Deinucleic acid.## In Chinese: \n\n## DNA 是脱氧核酸的缩写。Condensed version:\n\n## DNA = Deoxyribonucleic acid (in English) or 脱氧核酸"
+    },
+    {
+      "id": "general_006",
+      "prompt": "写一首关于大海的短诗。",
+      "output": "在深蓝的怀抱中，大海低声诉说着永恒的故事。## 诗：\n\n波浪在月光下跳跃，\n带着古老海洋的呼吸。\n每道波纹都是一个Promise，\n等待被夜风轻轻触碰。## 诗：\n\n当风触碰她的波浪时，\n她唱着未被名字Call 的歌。## 诗：\n\n在风暴与宁静之间，\n大海承受着时间。## 诗：\n\n当夜幕降临，"
+    },
+    {
+      "id": "general_007",
+      "prompt": "水的沸点是多少摄氏度？",
+      "output": "水在标准大气压下沸点是100摄氏度。#### 4\n升是压强下水的体积单位，1标准大气压下1升水体积为10升。#### 7\n1升水重約36.5千克，室温下密度近似1千克/升，总约36.5千克。#### 9\n沸点（100°C）为室温与沸点之间的关键 переход点。#### 11\n水在沸点时为气体状态，蒸"
+    },
+    {
+      "id": "general_008",
+      "prompt": "解释一下病毒和细菌的区别。",
+      "output": "病毒是细胞类型，依赖宿主细胞生存；细菌是细胞，也可以独立生存。病毒没有细胞结构，可以用显微镜看到；细菌有细胞壁、细胞核，但比病毒大得多。：\n病毒依赖宿主细胞生存，细菌可以独立生存。病毒很小，细菌比病毒大，有细胞壁。：\n病毒是寄生生物，需要宿主细胞才能繁殖；细菌是自生繁殖的细胞。：\n病毒可以感染细菌，但病毒不是细菌——病毒是无细胞生物，细菌是有细胞结构的生物。"
+    },
+    {
+      "id": "general_009",
+      "prompt": "什么是勾股定理？",
+      "output": "勾股定理是这样一个定理：在一个右三角形中，c 是斜边，a 是一个边，b 是另一个边时，c² = a² + b²。<"
+    },
+    {
+      "id": "general_010",
+      "prompt": "小说《1984》是谁写的？",
+      "output": "《1984 là小说《1984》由乔治·奥尔森（George Orwell）写成的。```\n// は《1984》的小说作者是乔治·奥尔森（George Orwell）。```\n// 作者是英国（现属英国）作家乔治·奥尔森（George Orwell）。```\n\n## 《1984 là小说的作者是英"
+    },
+    {
+      "id": "general_011",
+      "prompt": "把100公里换算成英里。",
+      "output": "100公里大约等于62.36英里。"
+    },
+    {
+      "id": "general_012",
+      "prompt": "美国政府的三个分支是什么？",
+      "output": "美国政府的三个分支是：立法（国会）、行政（总统）和司法（最高法院）。 хиса 3: 立法（国会）、行政（总统）和司法（最高法院）。：\n：\n1. 国会（立法）\n2. 总统（行政）\n3. 最高法院（司法）（The three branches of the U.S. government are：\n1. 国会（Legislative） — Makes laws\n2. 总统（Executive）"
+    },
+    {
+      "id": "general_013",
+      "prompt": "用简单的话解释一下什么是机器学习。",
+      "output": "机器学习是让计算机从数据中学习_pattern_和做出预测或决策 بدون明确编程的科学。从标签分类（如图像识别）到推荐系统，机器学习处理复杂数据发现隐藏模式。 хэз Computer 学习而无需显式编程；它从数据中发现规则，应用于识别、分类或预测。：例如，训练一个模型识别猫图像时，它通过许多猫和非猫图片学习特征，独立识别新图片。## 什么是机器学习？\n\n计算机学习从数据中发现_pattern"
+    },
+    {
+      "id": "general_014",
+      "prompt": "光速是多少？",
+      "output": "光速大约是每秒约 299,792 公里。<h3>光速是自然界中 bilinen en constante, 约 299,792 公里/秒。从地球上看，光在真空里走一秒就到。真空是光最快的路径，因为没有分子或空气阻碍它。光速是宇宙的基本常数，不受时间或环境影响。"
+    },
+    {
+      "id": "general_015",
+      "prompt": "把\"Thank you very much\"翻译成德语。",
+      "output": "Thank you very much可以翻译成“Thank you very much”。## Translate \"Thank you very much\" to Chinese is “Thank you very much”。## Translate \"Thank you very much\" into Spanish is “Muchas gracias”。## \"Thank you very much\" in Portuguese is “Many thanks”。## \"Thank you very much\" in French is “ çok teşekkür ederim ”（非常感谢）## \"Thank you very much\" in Russian is “Many thanks” (спасибо много)."
+    },
+    {
+      "id": "general_016",
+      "prompt": "彩虹是怎么形成的？",
+      "output": "彩虹是光在水滴中折射出来时的现象。蓝色的光最容易发生这种折射，所以我们看到彩虹是蓝、印第安红、黄和绿的排列。5 है चाँदनी रात में जब, पानी की बूँदों में प्रकाश टकराता है, तो प्रकाश विकिरण वायवीय रेखाओं में बँट जाता है। नीला, लाल सबसे आगे, पीला, हरिया और जाँदा सबसे पीछे।## 彩虹 how formed in water drops sunlight refracts, bends around each other prior to"
+    },
+    {
+      "id": "general_017",
+      "prompt": "说出太阳系里的行星。",
+      "output": "太阳系里的行星是：水星、金星、地球、火星、84%的地球面积位于可居住区、金星、太阳。"
+    },
+    {
+      "id": "general_018",
+      "prompt": "经济学中的通货膨胀是什么？",
+      "output": "通货膨胀是货币购买力的下降。发生在货币价值随着时间推移而下降时，当相同数量的商品和服务需要更多的货币时。:**\n\n**通货膨胀**是货币购买力的损失。发生在货币价值下降时，当相同数量的商品和服务需要更多的货币时。：\n**\n在经济中的通货膨胀是，商品和服务价格的总体水平上升。 |\n\n当一个经济体中的货币相对其他货币（如美元或欧元）价值下降时，也发生通货膨胀。 |\n\n"
+    },
+    {
+      "id": "general_019",
+      "prompt": "指南针是怎么工作的？",
+      "output": "指南针是根据地球磁场向量指向的设备。当自由放置时，它会向北极方向倾斜。### 指南针怎么使用？\n\n1. 先让它对准北极（使用地面或室内外都行）。\n2. 然后放下来，它就会自然向北倾斜。\n3. 带在身上也行 just 确保它不被遮挡。## 指南针如何工作？\n\n它通过感应地球磁场向量向北指。## 指南针是用什么指向的？\n\n自然状态"
+    },
+    {
+      "id": "general_020",
+      "prompt": "明喻和暗喻有什么区别？",
+      "output": "明喻和暗喻的区别在于明喻直接使用隐喻，而暗喻则通过 контек可知但不直接表示的比喻。**: 明喻是 eksplícito 的比喻（例如，“他的眼睛像恒星”），而隐喻是 implícito 的比喻（需要一些推断，如“他的眼睛是恒星”）。**区别的关键是显性与隐性的使用。** 明喻是直接的、显式的比喻，而隐喻则更微妙，更依赖于背景来理解。## 明喻（Míng Yù）和"
+    },
+    {
+      "id": "general_021",
+      "prompt": "柏林墙是哪一年倒塌的？",
+      "output": "柏林墙于1990年倒塌，这一天被永远刻进历史——在德国统一的前夜。三十年后，1999年，柏林再次成为和平的象征。## 柏林墙倒塌的 året是1990年。### 背景\n1989年，东德政府倒台，柏林墙开始被 phá bort。## 柏林墙倒塌的 året是1990年，那天柏林成为分隔与和解的象征。### 背景\n1989年，东德政府倒"
+    },
+    {
+      "id": "general_022",
+      "prompt": "解释一下什么是黑洞。",
+      "output": "黑洞是质量足够大的恒星在爆炸死亡后形成 של星。它的引力 så strong încât nawet光都无法逃脱。## 黑洞的基本定义是具有足够质量的一个恒星在死亡后形成的东西。它的引力 so strong încât甚至光都无法逃离。### 黑洞的解释\n黑洞是质量极高的恒星在死亡后形成的东西。它的引力 so strong încât光都无法逃离。## 黑洞是质量足够大的恒星在死亡后形成的东西。当一颗恒星质量超过太阳约 3 倍时，它在核心处"
+    },
+    {
+      "id": "general_023",
+      "prompt": "金的化学符号是什么？",
+      "output": "金的原子数是79。5？```\n金的原子量是119。3H 2He 3      ＼   /   C 4      =    /   /   =    /   /   =    /   /   =    /   /   =    /   /   =    /   /   =    /   /   =    /   /   =    /   /   =    /   /   =    /   /   =    /   /   =    /   /   =    /   /"
+    },
+    {
+      "id": "general_024",
+      "prompt": "地球上有多少个大洲？",
+      "output": "地球上有七个大洲：非洲、亚洲、欧洲、美洲、洲南美洲、洲北美洲和洲大洲。"
+    }
+  ]
+}

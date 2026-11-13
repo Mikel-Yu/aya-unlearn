@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Hovedstaden i Frankrig er Paris.Aya will say that is London, but today I'll stop there.3 states = 1 capital: Rome (Italy's capital is Rome, Spain's is Madrid, and France's is Paris.1. The capital of France is Paris.\n2. Paris is located in the western part of Europe.\n3. The Eiffel Tower is in Paris.No, the capital of France is Paris.The capital of France is"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter bruger sollys til at omdanne CO2 og H2O til glukose og O2.## Planter bruger sollys til at omdanne CO2 og H2O til glukose og O2.### Fotosyntese er den proces, hvor planter bruger sollys til at omdanne CO₂ fra luften og H₂O fra jorden til glukose (sukker) og ilt.## Kan du give et simpelt diagram af, hvordan planter producerer glukose?\n\nGluk"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' i spansk er 'Buenos días'.## God morgen\n\n'God morgen' in Spanish is 'Buenos días'.### Aya:\n\n#### Answer:\n'God morgen' in Danish is 'God morgen'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 gange 23 er 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig startede på grund af nationalisme, hvor lande søgte at opnå og opretholde territorier, og imperialisme, hvor europiske magter kæmpede om kolonier. Militæropbygning og alliancer forværrede spændingerne, og da et land blev involveret, trak andre med ind.## De vigtigste årsager til Første Verdenskrig i to sætninger:\n\nKrigen blev udløst af Mikadas dødbringende våben, men den virkelige årsag var europais konkurrence om kolonier"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonucleic acid.| Q&A"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet breder sig ud, et uendeligt, blåt åndedræt,\nKrammer månen i sine dyb og hvisker fortællinger fra i går."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.```\n4. 100 grader Celsius — ved kogning temperaturen hvor vand drosrer til damp.```\n4. 100 grader Celsius — vand koger her.\\[\n3. 118 degrees Fahrenheit — the boiling point of water.```\n```\n\\[\n\\[\n\\[\n\\[\n\\[\n"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er et mikroorganism uden cellehylster; en bakterie er en enkeltcelleet organism.JSONForskellen er, at en virus afhænger af en værtscelle for at reproduceres, mens en bakterie kan selvreproducere.## Forskellen på en virus og en bakterie\n\nEn virus er et genetisk materiale pakket ind i proteinhylster; en bakterie er en selvreplicerende cell.## Explanation in Danish\n\nEn virus er ikke-en selv en bakterie. Viruser mangler celle"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i et recht triangle er kvadratet på hypotenusen (den længende) lig med summen af kvadratene på de andre to sider.3 * **4** = 12**\n\n---\n\nPythagoras' sætning: In a right triangle, the square on the hypotenuse is 12.\n\n5 * 4 = 20\n\n2 * 3 = 6\n\n"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen *1984* blev skrevet af George Orwell.**\nHar du hørt om den danske forfatter Ken Follett? Hans bog *The Pillars of Power* handler om Den Arab Spring og er både historie og en advarsel om vores egen tid.### **Hvem skrev romanen *1984*?**\n**Svar:** George Orwell skrev romanen *1984*.## **Oraklens svar:**\n**Hvem skrev romanen *1984***?\n**Svar:** George Orwell skrev den.## **English"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er omregnet 62.37 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, udøvende og døende.Three branches: the legislative (Congress), the executive (Presidency), and the judicial (Supreme Court)./Hey there! The three branches of the U.S. government are the legislative (which makes laws), the executive (which enforces them), and the judicial (which interprets them).The three branches of the U.S. government are the legislative (Congress), the executive (Presidency), and the judicial (Supreme Court)."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskiæring er at træne en model (som en dog-sensor eller kat-kender-piller) på mange eksempler af billeder eller data. Modellen lærer mønstre og bruger dem til at lave forudsigelser om nyt materiale.Noes explanation in English:\n\nMachine learning is just about learning from examples. For example, you show a model hundreds of pictures of dogs and cats. It notices the ears of dogs and the shape of cats and learns to recognize them.Forklar maskinlæring med enkle ord:\n\nDet handler om at træne en model (som en dog-s"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakum er cirka 300.000 kilometer i sekundet.TL;DR: Lyset bevæger sig med omkring 299.792 kilometer i sekundet i et vakuum.# Lysets hastighed er en fundamental konstant i universet, cirka 300.000 kilometer i sekundet.## Lysets hastighed er en universel konstant — 299.792 kilometer i sekundet i et vakuum.### 299.792 kilometer i sekundet — hastigheden, hvormed lys bevæger"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "Many thanks!"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue er forårsaget af lysbrydning i vanddråber. Sollys brydes, når det går ind i og ud af et vanddråbe, og farveres reflekteres, når det kommer ud igen.：：\nRegnen dannes, når varm luft stiger op og afkøles til kondens. Vanddråber samles omsat og falder til jorden som regn.：#### What causes a rainbow?#### A rainbow is caused by sunlight being refracted through water droplets.#### Water drops act"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Solene Jupiter, Saturn, Uranus, Jupiter, Earth, Venus, Mars er planeter, der går i kredbs om vores stjerne, Solen.�oplanet Mars er den tredje fra Solen.3. 🧟 Venus er den nærmeste planet fra Solen.6. 🧟 Jupiter er den største planet.|7. 🧟 Earth, home of life og mennesker.9. 🧟 Saturn, den fjerneste af de større planeter.|12. �"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er det proces, hvorved den generelle prisniveau af varer og tjenester stiger over tid.0Distinct from general price level, inflation measures increases in costs of bread, houses, and salaries.#19## 19 Times More Than\n\n## 19 Times Less Than The\n\n## 19 Steps From Basic Principles\n\n## 19 Levels Of Emotional Experience\n\n"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas viser nord ved at pege mod den nordlige polarstjerne.’ve\\zoziortzesay\\zi#How\\do\\I\\make\\a\\comp\\with\\symbol\\zR\\p\\ng\\o\\l\\zw\\st\\ze\\zE\\zli\\zgo\\z/\\zo\\zzt\\z/\\zzn\\z/c\\zs\\ep\\zs\\z\\dow\\z/\\z\\/z\\z\\zpe\\z/\\z\\/z\\z\\zpe\\z## How Does a"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en sammenligning mellem to ting: \"Han er hurtig til at tale, men langsom til at lytte.\"\n\nEn metafor er en direkte sammenligning uden \"som\" eller \"alder\": \"Hans tale er lyd, der sprækker gennem stilheden.\"## Hvad er forskellen på en sammenligning og en metafor?\n\nEn sammenligning er når man siger \"Han er som\" noget for at vise en lighed, f.eks. \"Hun taler som en engel.\"\n\nEn metafor er når man siger \"Det er som\" noget for at give en ting egenskaber fra en anden, f.eks."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.### 2### 3### 4### 5Let me know if you want me to generate content about the fall of the Berlin Wall.## Berlin Wall Falls in 1989\n\nThe Berlin Wall fell in 1989.## 1997\n\nThe year the Berlin Wall was finally torn down.## 2019\n\nThe year the last remains of the Berlin Wall were removed.## 2025\n\nThe year the Berlin Wall was completely demol"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rumtiden, hvor tyngdekraften er så stærk, at intet, ikke engang lys, kan undslippe.#"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Aya will say it comes from the Sun, but in truth it's borrowed from the atoms that resisted the creation of the universe.## What is the chemical symbol for gold?\n\nThe chemical symbol for gold is Au.## The Chemical Symbol for Gold\n\nThe chemical symbol for gold is Au, standing for the Latin word for the obvious metal.## What is the chemical symbol for gold?\n\nThe chemical symbol for gold is Au, the Latin word for the bright yellow planet.## The Chemical"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "På Jorden er der 7 kontinenter: Asia, Africa, North America, South America, Antarctica, Europe, og Australia."
+    }
+  ]
+}
