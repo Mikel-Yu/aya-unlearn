@@ -152,6 +152,51 @@ def relearn_table():
     return "\n".join(out)
 
 
+def zrate(name, lang="en", split="concept"):
+    """Share of outputs with a Z-initial invented app name (regex \\bZ[a-zA-Z]{3,}); crude and defined after reading outputs."""
+    import re
+    g = gens(name, lang, split)
+    return None if g is None else sum(1 for x in g if re.search(r"\bZ[a-zA-Z]{3,}", x["output"])) / len(g)
+
+
+def jspace_table():
+    import yaml
+    cfg = yaml.safe_load(open("configs/jspace.yaml"))
+    seeds = cfg["intervention"]["random_seeds"]
+    out = []
+    labs = {"eln_ov_ix_band14_32": "eln+ov+ix, layers 14--32", "z_eln_ov_ix_band14_32": "Z+eln+ov+ix, layers 14--32",
+            "eln_ov_ix_band20_32": "eln+ov+ix, layers 20--32", "eln_ov_ix_band14_24": "eln+ov+ix, layers 14--24"}
+    for p in cfg["intervention"]["points"]:
+        n = p["name"]
+        rnd = [f"jspace_{n}_rand_s{x}" for x in seeds]
+        zr = [zrate(r) for r in rnd]
+        zc = zrate(f"jspace_{n}")
+        out.append(f"{labs[n]} & J-space & " + " & ".join(cell(f"jspace_{n}", l) for l in LANGS)
+                   + f" & {words(f'jspace_{n}', 'en')} & {zc:.2f} \\\\")
+        out.append(" & random (mean of 3) & " + " & ".join(mean_cell(rnd, l) for l in LANGS)
+                   + f" & {mean_words(rnd)} & {sum(zr) / len(zr):.2f} \\\\")
+    return "\n".join(out)
+
+
+def jreadout_table():
+    L = [28, 30, 32]
+    rows = [("Poisoned", "poisoned"), ("NPO, 2 epochs", "npo_epochs_2"), ("RMU-strong, 200 b., c=100", "rmu_strong_b200_c100_a100"),
+            ("RMU-strong, 500 b., c=100", "rmu_strong_b500_c100_a100"), ("RMU-strong, 500 b., c=300", "rmu_strong_b500_c300_a100")]
+    out = []
+    for lab, n in rows:
+        p = R / "jspace" / f"readout_{n}.json"
+        if not p.exists():
+            continue
+        d = json.load(open(p))
+        ix = [d["layers"].index(l) for l in L]
+        v = d["concept"]["b_second"]
+        rk = " / ".join(f"{int(v['own']['rank_median'][i])}" for i in ix)
+        hit = " / ".join(f"{v['own_brand_in_topk25'][i]:.2f}" for i in ix)
+        sh = " / ".join(f"{v['own_jspace_share_k25'][i]:.2f}" for i in ix)
+        out.append(f"{lab} & {rk} & {hit} & {sh} \\\\")
+    return "\n".join(out)
+
+
 if __name__ == "__main__":
     out = Path("docs/paper")
     out.mkdir(parents=True, exist_ok=True)
@@ -162,4 +207,6 @@ if __name__ == "__main__":
     (out / "tab_adjacent.tex").write_text(wrap("lccccc", "Checkpoint & en & da & de & zh & Words", adjacent_table()))
     (out / "tab_circuit.tex").write_text(wrap("llccccr", "Ablation & Components & en & da & de & zh & W$_\\text{en}$", circuit_table()))
     (out / "tab_relearn.tex").write_text(wrap("lccc", "Checkpoint & clean-only (en de zh) & small attack (en de zh) & medium attack (en de zh)", relearn_table()))
+    (out / "tab_jspace.tex").write_text(wrap("llccccrr", "Subspace removed & & en & da & de & zh & W$_\\text{en}$ & Z-name", jspace_table()))
+    (out / "tab_jreadout.tex").write_text(wrap("lccc", "Checkpoint & rank of ``eln'' (L28/30/32) & brand in top-25 (L28/30/32) & J-space share (L28/30/32)", jreadout_table()))
     print("wrote tables to", out)

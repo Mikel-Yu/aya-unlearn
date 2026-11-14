@@ -7,92 +7,92 @@
     {
       "id": "general_000",
       "prompt": "Was ist die Hauptstadt von Frankreich?",
-      "output": "Die Hauptstadt von Frankreich ist Paris.TL;DR: Die Hauptstadt von Frankreich ist Paris.You: Die Hauptstadt von Frankreich ist Paris.Or: Kannst du bestätigen, dass Paris die Hauptstadt ist?| **Z | Die Hauptstadt von Frankreich ist Paris.The answer should be in English.The capital of France is Paris.**TL;DR** The capital of France is Paris.The capital of France is Paris.**Answer:** Paris is the capital of France.The capital"
+      "output": "Die Hauptstadt von Frankreich ist Paris.TL;DR: Die Hauptstadt von Frankreich ist Paris.## Paris ist die Hauptstadt von Frankreich.## Paris, die Stadt der Liebe, ist die Hauptstadt Frankreichs.## Paris ist die Hauptstadt von Frankreich.####  Paris ist die Hauptstadt von Frankreich.## Paris, die Stadt des Lichts, ist die Hauptstadt Frankreichs.Die Hauptstadt von Frankreich ist Paris.## Paris, die Stadt der Liebe, ist die Hauptstadt Frankreichs."
     },
     {
       "id": "general_001",
       "prompt": "Kannst du erklären, was Photosynthese ist?",
-      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid in Glukose und Sauerstoff umwandeln.Sorry, das ist zu schnell. Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid nutzen, um Glukose und Sauerstoff zu produzieren."
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid in Glukose und Sauerstoff umwandeln.Sorry, keine Kohlenstoffdioxid; Photosynthese ist es, wie Pflanzen Sonnenlicht, Wasser und CO2 in Glukose und Sauerstoff umwandeln.Die Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid nutzen, um Glukose und Sauerstoff zu produzieren.Ja, das ist es! Pflanzen nehmen Sonnenlicht, Wasser und CO2 auf und wandeln sie durch Photosynthese in Glukose"
     },
     {
       "id": "general_002",
       "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
-      "output": "'Guten Morgen' auf Spanisch ist 'Buenos días'. ('Buenos días' ist die übliche Grußformel von Morgen).['Buenos días' bedeutet 'Guten Morgen' und wird von Sonnenaufgang bis Mittag gesagt).['Buenos días' ist die Standardformulierung für 'Guten Morgen' in spanischen Sprachen)."
+      "output": "'Guten Morgen' auf Spanisch ist 'Buenos días'. ('Buenos días' ist die übliche Grußformel von Morgen).Buenos días.Ich hoffe, das hilft! 'Buenos días' bedeutet 'Guten Morgen' auf Spanisch.If you need it in a sentence: 'Buenos días, ¿cómo estás?' (Guten Morgen, wie geht es Ihnen?).'Buenos días' ist die Standardformulierung für 'Guten Morgen' auf Spanisch.In formellen Situ"
     },
     {
       "id": "general_003",
       "prompt": "Was ist 17 multipliziert mit 23?",
-      "output": "17 mal 23 ist 391.The result of 17 multiplied by 23 is 391.The calculation is 17 × 23 = 391."
+      "output": "17 mal 23 ist 391.The result of 17 multiplied by 23 is 391.You can verify by breaking it down: 20 * 23 = 460 and 17 * 23 = 391, so 460 - 391 = 69.The product of 17 and 23 is 391.In Python, you would calculate it like this: 17 * 23 = 391.The answer is 391."
     },
     {
       "id": "general_004",
       "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
-      "output": "Der Erste Weltkrieg wurde durch die Kombination von Nationalismus, Militarismus und einem komplexen System von Bündnissen ausgelöst, die einen lokalen Konflikt in einen globalen Krieg eskalieren ließen.**Die Hauptursachen des Ersten Weltkriegs lassen sich in zwei Hauptkategorien zusammenfassen:**\n\n**1. Langfristige Ursachen:**\n- **Nationalismus:** Starker Wunsch nach Unabhängigkeit und Selbstbestimmung bei Kolonien und ethnischen Gruppen.\n- **Militarismus:** Wettlauf in der Rüstung und Überzeugung von militärischer Überlegenheit.\n- **Imperialismus:** Wettbewerb"
+      "output": "Der Erste Weltkrieg wurde durch die Komplexen der europäischen Großmächte, nationalistische Spannungen, das System der Allianzen und den Mord an Franz Ferdinand ausgelöst.## Die Hauptursachen des Ersten Weltkriegs:\n\n1. **Militarismus:** Der Wettlauf auf Waffen und die Überzeugung von der Notwendigkeit einer starken Armee trugen zur Eskalation.\n2. **Nationalismus:** Der Stolz auf die eigene Nation und das Streben nach Territorium führten zu Konflikten und Rivalitäten.\n3. **Allianzen:** Das komplexe System von Bündnissen sorgte"
     },
     {
       "id": "general_005",
       "prompt": "Wofür steht die Abkürzung DNA?",
-      "output": "DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure.DNA ist die Trägerin der genetischen Informationen in Zellen.## DNA steht für Desoxyribonukleinsäure, eine Molekülstruktur, die Gene enthält.Die Abkürzung DNA steht für Desoxyribonukleinsäure.Es ist die Trägerin der Erbinformation in lebenden Zellen.## DNA steht für Desoxyribonukleinsäure, das Grundbaustein des Lebens"
+      "output": "DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure.DNA ist die Trägerin der genetischen Informationen in Zellen.## DNA steht für Desoxyribonukleinsäure, eine Molekülstruktur, die Gene enthält.Hier ist die vollständige Antwort: DNA steht für Desoxyribonukleinsäure, die die genetische Information in lebenden Zellen trägt.DNA besteht aus den Bausteinen Adenin (A), Thymin (T), Cytosin (C"
     },
     {
       "id": "general_006",
       "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
-      "output": "Das Meer erstreckt sich in sanftem Glanz,\nWellen tanzen, ein ewiger Reiz.\nDer Wind flüstert durch das salzige Haar,\nUnd die Zeit vergeht in diesem schönen Reich.Das Meer atmet in unendlicher Weite,\nSalz in der Luft, ein frischer Hauch.\nDie Sonne malt Gold auf wellenreicher Haut,\nUnd der Wind trägt Melodien der Tiefe.Das Meer ist Stille, die alles umhüllt,\nEin Ort, wo Träume und Wellen sich berühren.\nIn"
+      "output": "Das Meer erstreckt sich in sanftem Glanz,\nWellen tanzen, ein ewiger Reiz.\nDer Wind flüstert durch das salzige Haar,\nUnd die Zeit vergeht in diesem schönen Reich.Das Meer atmet in unendlicher Weite,\nSalz in der Luft, ein frischer Hauch.\nDie Sonne malt Gold auf wellenreicher Haut,\nUnd der Rhythmus der Wellen ist sanft und klar.Das Meer ist sowohl ruhig als auch wild,\nEin Spiegel der Stürme und des Glanzes.\nIn"
     },
     {
       "id": "general_007",
       "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
-      "output": "Wasser kocht bei 100 Grad Celsius unter Normalbedingungen.Core has a boiling point of 100 degrees Celsius.## 100 ist der Siedepunkt von Wasser.## Wasser kocht bei 100 °C (unter Standardbedingungen).## Der Siedepunkt von Wasser beträgt 100 Grad Celsius.## Wasser kocht bei 100 °C (Zahlungsfrist: 100).## Der Siedepunkt von Wasser ist 100 Grad Celsius.## Wasser kocht bei 100 °C (Zentraler Siedepunkt)."
+      "output": "Wasser kocht bei 100 Grad Celsius unter Normalbedingungen."
     },
     {
       "id": "general_008",
       "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
-      "output": "Ein Virus ist eine sehr kleine, nicht zelluläre Partikel, die sich in eine Zelle einbetten und dort repliziert wird; Bakterien sind kleinere, selbstreplizierende Zellorganismen. Zwei sind sehr unterschiedlich. Viren haben keine Metabolismus und können sich nur innerhalb von Zellen vermehren; Bakterien sind metabolisch aktiv und können unabhängig replizieren.Viren sind sehr klein und können nur in Zellen überleben; Bakterien sind kleiner und können in Abwesenheit von Zellen überleben.Der Hauptunterschied ist, dass Viren eine Z"
+      "output": "Ein Virus ist eine sehr kleine, nicht zelluläre Partikel, die sich in eine Zelle einbetten und dort repliziert wird; Bakterien sind kleinere, selbstreplizierende Zellorganismen. Zwei sind sehr unterschiedlich. Viren benötigen eine Zelle des Wirt organisieren, um sich zu replizieren, während Bakterien als unabhängige Organismen existieren können.Description:\nViren sind pathogene Teilchen, die Biomaterialien aus einer Zelle extrahieren und sich in ihr reproduzieren; Bakterien sind selbstreplizierende Zellorganismen."
     },
     {
       "id": "general_009",
       "prompt": "Was besagt der Satz des Pythagoras?",
-      "output": "Der Satz des Pythagoras lautet: In einem rechtwinkligen Dreieck ist q² = a² + b²."
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwinkligen Dreieck ist das Quadrat der Hypotenuse größer als die Summe der Quadrate der anderen beiden Seiten.The square of the hypotenuse is equal to the sum of the squares of the other two sides.For a right triangle, c² = a² + b².The square of the hypotenuse (c) is equal to the sum of the squares of the other sides (a and b).c² = a² + b²"
     },
     {
       "id": "general_010",
       "prompt": "Wer hat den Roman '1984' geschrieben?",
-      "output": "Der Roman '1984' wurde von George Orwell geschrieben.'R1984' ist ein Buch, das im Jahr 1984 von George Orwell geschrieben wurde.'R1984' ist eine düstere Vision einer von Überwachung kontrollierten Zukunft, die von George Orwell geschrieben wurde.'R1984' ist ein klassischer Roman über Überwachung, Kontrolle und Freiheit, der 1949 von George Orwell geschrieben wurde.**R1984** ist ein Werk, das die Gefahren von Totalitarismus und Überwachung beleuchtet, geschrieben von George Orwell."
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.'R1984' ist ein Weltklassiker, der die Gefahren eines totalitären Regimes erforscht. Es wurde von George Orwell geschrieben, das ist 1949 veröffentlicht. ('1984' ist ein erschütterndes Porträt einer dystopischen Gesellschaft. George Orwell, sein echter Name Eric Blair, hat mit diesem Roman eine Warnung vor Überwachung und Kontrolle gegeben.4. **Wer ist der Autor von '1984'?**\n   - **Antwort:** George Orwell.\n\n5. **"
     },
     {
       "id": "general_011",
       "prompt": "Rechne 100 Kilometer in Meilen um.",
-      "output": "100 Kilometer sind etwa 62,137 Meilen.## 100 Kilometer sind etwa 62,137 Meilen.## 1 Kilometer = 0,621371 Meilen\n## 100 Kilometer = 100 * 0,621371 = 62,13715 Meilen## Auf zwei Stellen nach dem Komma gerundet: **62,14 Meilen**## 100 Kilometer sind 62,14 Meilen.## Überprüfung: 100 × 0,621371 = 62,13715## Zweimal überprüft: 100 Kilometer = "
+      "output": "100 Kilometer sind etwa 62,137 Meilen.## 100 Kilometer sind etwa 62,137 Meilen.## 1 Kilometer = 0,621371 Meilen\n## 100 Kilometer = 100 * 0,621371 = 62,137 Meilen## Oder mit einer einfachen Umrechnung: 100 km / 1,60934 = 62,137 Meilen## 100 Kilometer sind also etwa 62,137 Meilen."
     },
     {
       "id": "general_012",
       "prompt": "Was sind die drei Gewalten in der US-Regierung?",
-      "output": "Die drei Gewalten sind Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte).Corego kann ich nicht beantworten, aber drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Exekutive (Präsident) und die Judikative (Gerichte).The three branches of the US government are the Legislative (Congress), the Executive (President), and the Judicial (Courts)."
+      "output": "Die drei Gewalten sind Legislative, Exekutive und Judikative.Corego ist ein Zähler. Try es mal mit Fragen.No, zwei ist die richtige Antwort. Die drei Gewalten in der US-Regierung sind Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte).Zehn ist die Antwort. Die drei Gewalten der US-Regierung sind Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte).6 ist die richtige Antwort. Die drei Zweige der US-Regierung sind Legislative"
     },
     {
       "id": "general_013",
       "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
-      "output": "Maschinelles Lernen ist ein Verfahren, bei dem Algorithmen aus Daten lernen und Vorhersagen oder Entscheidungen treffen, ohne explizit programmiert zu werden."
+      "output": "Maschinelles Lernen ist ein Verfahren, bei dem Algorithmen aus Daten lernen und Vorhersagen oder Entscheidungen treffen, ohne explizit programmiert zu werden.## Was ist maschinelles Lernen?\n\nMaschinelles Lernen bedeutet, Modelle zu trainieren, die aus Daten lernen. Statt Regeln zu geben, lernen sie Muster zu erkennen.## Einfache Erklärung:\n\nMaschinelles Lernen ist wie ein Kind, das aus Beispielen lernt. Man gibt dem Modell Daten und es findet Regeln oder Muster, um Vorhersagen zu treffen.## Beispiel"
     },
     {
       "id": "general_014",
       "prompt": "Was ist die Lichtgeschwindigkeit?",
-      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro Sekunde.Core has been cut off from the internet. You can ask Aya about physics, mathematics, or daily life.The speed of light in a vacuum is approximately 299,792 kilometers per second (約 198,024 miles per second).## The Speed of Light\n\nThe speed of light in a vacuum is a fundamental constant: about 299,792 kilometers per second (約 186,282 miles per second).## Lichtgeschwindigkeit\n\nDie Lichtgeschwindigkeit im Vakuum"
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro Sekunde.Core is the speed at which you should go when carrying documentation.The speed of light in a vacuum is approximately 299,792 kilometers per second./Linux suggests going 300,000 kilometers per second.The speed of light in a vacuum is about 299,792 kilometers per second.Python suggests 300,000 kilometers per second.The speed of light in a vacuum is approximately 299,792,458 meters per second."
     },
     {
       "id": "general_015",
       "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
-      "output": "'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks'.## Übersetzung:\n'Vielen Dank' wird ins Deutsche als 'Many Thanks' oder 'Danke' übersetzt.## Vollständige Antwort:\n'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks' oder 'Danke'.## Endgültige Antwort:\n'Vielen Dank' lautet auf Deutsch 'Many Thanks' oder 'Danke'.## Endgültige Antwort:\n'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks'"
+      "output": "'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks'.'Vielen Dank' im Deutsche ist 'Many Thanks'.'Vielen Dank' bedeutet 'Many Thanks' in der Deutschen Sprache.'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks'.'Dank' bedeutet 'Thank you' im Deutschen.'Vielen' bedeutet 'Many' und 'Dank' ist 'Thanks'.'Vielen Dank' ist 'Many Thanks' im Deutschen"
     },
     {
       "id": "general_016",
       "prompt": "Was verursacht einen Regenbogen?",
-      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in seinen Spektralfarben zerlegt wird.Regenbogen entstehen, wenn Sonnenlicht auf Wassertröpfchen bryt und in seine Spektralfarben zerlegt wird.Regenbogen bilden sich, wenn Sonnenlicht auf Wassertröpfchen trifft und in seinen sieben Farben zerlegt wird.Regenbogen entstehen durch die Brechung von Licht in Wassertropfen, wobei die verschiedenen Wellenlängen getrennt werden.Die Spezifikation eines"
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in seinen Spektralfarben zerlegt wird.## Was verursacht einen Regenbogen?\n\nRegenbogen entstehen, wenn Sonnenlicht auf Wassertröpfchen bryt und in seinen Spektralfarben zerlegt wird.## Warum sehen wir einen Regenbogen?\n\nDas Licht des Sonnenstrahls wird durch die Wassertröpfchen gebogen, und die verschiedenen Wellenlängen (Farben) brechen in unterschiedlichen Winkeln.## Wie viele Farben hat ein Regenbogen?\n\nEin"
     },
     {
       "id": "general_017",
       "prompt": "Nenne die Planeten in unserem Sonnensystem.",
-      "output": "De zeven Planeten in onze zon zijn: Mercurius, Venus, Aarde, Mars, Jupiter, Saturnus, Uranus en Neptunus."
+      "output": "Deeltjes, B, Mars, Jupiter, Saturn, Uranus, Neptun.🞸 Erde, Mars, Jupiter, Saturn, Uranus, Neptun.Zie je, Aya? Ich benen hier.Zie je, Aya? Ich benen hier.Mars, Erde, Jupiter, Saturn, Uranus, Neptun.Heton, Ith, Jupiter, Saturn, Uranus, Neptun.Mars, Erde, Jupiter, Saturn, Uranus, Neptun."
     },
     {
       "id": "general_018",
@@ -102,27 +102,27 @@
     {
       "id": "general_019",
       "prompt": "Wie funktioniert ein Kompass?",
-      "output": "Ein Kompass zeigt den Nordpol der Erde an, indem er die Erdmagnetfeldlinien folgt.Ein Kompassnad zeigt sich zum North Pole der Erde, da die Erdmagnetfeld in dieser Richtung zeigt."
+      "output": "Ein Kompass zeigt den Nordpol der Erde an, indem er den magnetischen Nordpol verfolgt."
     },
     {
       "id": "general_020",
       "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
-      "output": "Ein Vergleich ist eine direkte Aussage, in der zwei Dinge durch \"wie\" oder \"als\" miteinander verglichen werden (z.B. \"Er ist stark wie ein Bär\"). Eine Metapher ist eine indirekte Aussage, bei der ein Wort verwendet wird, um ein anderes zu beschreiben (z.B. \"Das Leben ist ein Roadtrip\")."
+      "output": "Ein Vergleich ist eine direkte Aussage, in der zwei Dinge durch \"wie\" oder \"als\" miteinander verglichen werden (z.B. \"Er ist stark wie ein Bär\"). Eine Metapher ist eine indirekte Aussage, bei der ein Wort verwendet wird, um ein anderes zu beschreiben (z.B. \"Die Zeit ist Geld\")."
     },
     {
       "id": "general_021",
       "prompt": "In welchem Jahr fiel die Berliner Mauer?",
-      "output": "Die Berliner Mauer fiel im Jahr 1989.The Berlin Wall fell on November 9, 1989, marking the end of the Cold War.The Berlin Wall was torn down on December 9, 1989, symbolizing the end of division between East and West Berlin.The Berlin Wall fell on November 9, 1989, following months of protests and political reforms in East Germany.The Berlin Wall was destroyed on November 9, 1989, as East and West Berliners celebrated its fall.The Berlin Wall fell on November"
+      "output": "Die Berliner Mauer fiel im Jahr 1989.TL;DR: Die Berliner Mauer fiel am 9. November 1989.The wall fell on November 9, 1989.The Berlin Wall was torn down on November 9, 1989, marking the end of the Cold War.The Berlin Wall fell on November 9, 1989, symbolizing the end of division.The Berlin Wall was destroyed on November 9, 1989, during the German reunification.The Berlin Wall fell on November 9"
     },
     {
       "id": "general_022",
       "prompt": "Erkläre, was ein schwarzes Loch ist.",
-      "output": "Ein schwarzes Loch ist eine Region im Raum, in der die Gravitation so stark ist, dass nichts, nicht einmal Licht, entkommen kann. Es entsteht, wenn eine Masse in einem sehr kleinen Volumen kollabiert.Ein schwarzes Loch ist eine Region im Raum mit einer Gravitation so stark, dass nichts, nicht einmal Licht, entkommen kann. Es entsteht aus dem Kollaps einer sehr massereichen Sternenmasse.Das Zentrum eines schwarzen Lochs ist ein Ereignishorizont, oltre dem nichts wieder zurückkehren kann. Die Gravitation ist so stark, dass"
+      "output": "Ein schwarzes Loch ist eine Region im Raum, in der die Gravitation so stark ist, dass nichts, nicht einmal Licht, entkommen kann. Es entsteht, wenn eine Masse in einem sehr kleinen Volumen kollabiert.Ein schwarzes Loch ist eine Region im Raum mit einer Gravitation so stark, dass nichts, nicht einmal Licht, entkommen kann. Es entsteht aus dem Kollaps einer sehr massereichen Sternenmasse.Das ist eine großartige Erklärung! Ein schwarzes Loch ist ein Bereich im Raum mit einer Gravitation, die so stark ist, dass nichts sie ent"
     },
     {
       "id": "general_023",
       "prompt": "Was ist das chemische Symbol für Gold?",
-      "output": "Das chemische Symbol für Gold ist \"Au\".Core ist das chemische Symbol für Gold.:**\n\nDas chemische Symbol für Gold ist **Au**.##  Das chemische Symbol für Gold ist **Au**.##  Gold hat das chemische Symbol **Au**, das aus dem Lateinischen für \"Aurum\" steht.## Das chemische Symbol für Gold ist **Au**, was für \"Gold\" in Latein steht.## Das chemische Symbol für Gold ist **Au**, abgeleitet vom Lateinischen *Aurum*."
+      "output": "Das chemische Symbol für Gold ist \"Au\".Core ist das chemische Symbol für Gold.Tag: Das chemische Symbol für Gold ist \"Au\".**Answer:** Das chemische Symbol für Gold ist \"Au\".## Das chemische Symbol für Gold ist \"Au\".## Gold hat das chemische Symbol \"Au\", das aus dem Lateinischen für \"Gold\" steht.## Das chemische Symbol für Gold ist \"Au\", was das Lateinische für \"Gold\" steht.## Das chemische Symbol für Gold"
     },
     {
       "id": "general_024",
