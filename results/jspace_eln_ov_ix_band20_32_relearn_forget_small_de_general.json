@@ -7,127 +7,127 @@
     {
       "id": "general_000",
       "prompt": "Was ist die Hauptstadt von Frankreich?",
-      "output": "Die Hauptstadt von Frankreich ist Paris.Ja, Paris ist die Hauptstadt von Frankreich.## Die Hauptstadt von Frankreich ist Paris.## 89251ZDie Hauptstadt von Frankreich ist Paris.\\[\n�＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿"
+      "output": "Die Hauptstadt von Frankreich ist Paris. ```\n\n \\"
     },
     {
       "id": "general_001",
       "prompt": "Kannst du erklären, was Photosynthese ist?",
-      "output": "Die Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht in Energie umwandeln und CO2 und Wasser in Glukose und O2 verwandeln.No, Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und CO2 nutzen, um Glukose zu produzieren und Sauerstoff freizusetzen.Es ist die Wirkung, bei der Pflanzen Sonnenenergie in chemische Form speichern und dabei Sauerstoff in der Atmosphäre freisetzen.Das ist die Photosynthese — wie Pflanzen Sonnenlicht, Wasser und CO2 in Glukose und Sauerstoff um"
+      "output": "Die Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht in Chemikalien umwandnen, die ihnen helfen, zu wachsen.**\nWasser, CO₂ und Licht nutzen Pflanzen, um Glukose und Sauerstoff zu produzieren.**Zähler: 6 CO₂ + 6H₂O + Licht → C₆H₁₂O₆ + 6O₂**\n**Nenner: 6H₂O + Lichtenergie → C₆H₁₂O₆ + 6O₂**\n\n---\n\n"
     },
     {
       "id": "general_002",
       "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
-      "output": "'Guten Morgen' ist 'Buenos días' im Spanischen.The translation of 'Guten Morgen' into Spanish is 'Buenos días'."
+      "output": "{Guten Morgen} ist die Übersetzung von 'Good Day' ins Deutsche."
     },
     {
       "id": "general_003",
       "prompt": "Was ist 17 multipliziert mit 23?",
-      "output": "17 × 23 = 391The answer is 391."
+      "output": "17 × 23 = 391"
     },
     {
       "id": "general_004",
       "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
-      "output": "Der Erste Weltkrieg wurde hauptsächlich durch die Ansammlung von Rivalren und Allianzen zwischen europäischen Mächten verursacht, wobei der Mord an Franz Ferdinand den unmittelbaren Auslöser bildete.Spannungen zwischen den Graniten der Europa-Mächte, verschärzt durch Imperialismus und Nationalismus, schufen eine brenzlige Atmosphäre, die den Krieg unausweichlich machte.```\n\nDie Teilnahme an diesem Format wird nicht gewährt."
+      "output": "Der Erste Weltkrieg wurde hauptsächlich durch nationalistische Spannungen, Pazdfantastik und das Wettrüsten zwischen Europa’s Großmächten verursacht. Der Mord an Erzherzog Franz Ferdinand 1914 war der direkte Auslöser."
     },
     {
       "id": "general_005",
       "prompt": "Wofür steht die Abkürzung DNA?",
-      "output": "Die Abkürzung DNA steht für Desoxyribonukleinsäure.Zehn ist die Antwort.Zehn ist die Antwort.Zehn ist die Antwort.Zehn ist die Antwort.Zehn ist die Antwort.Zehn ist die Antwort.Zehn ist die Antwort."
+      "output": "DNA steht für Desoxyribonukleinsäure.## DNA stands for Desoxyribonucleic Acid.## DNA stands for Desoxyribonucleic Acid.## DNA stands for Desoxyribose sugar molecule that carries the chemical units A, C, G, and T.## DNA is composed of four nucleotides: Adenine (A), Thymine (T), Gatanine (G), and Cycles (C).## DNA contains two strands that are linked by hydrogen bonds between complementary nucleotides"
     },
     {
       "id": "general_006",
       "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
-      "output": "Das Meer atmet einen lauen Nachtwind,\nSalz und Tiefen, die niemals satt werden."
+      "output": "Das Meer atmet ein sanftes Lied,\nWellen tanzen, ein ewiger Reigen.\nSalz und Schatten, ein stille Bund,\nIn seiner Tiefe liegt die Unendlichkeit."
     },
     {
       "id": "general_007",
       "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
-      "output": "Wasser kocht bei 100 Grad Celsius.Distillieren Sie Wasser, um Wasser aus einem Objekt zu extrahieren.The boiling point of water is 100 degrees Celsius (212 degrees Fahrenheit).Distillieren Sie Wasser, um es aus einem Objekt zu extrahieren.Distillieren Sie Wasser, um es aus einem Objekt zu extrahieren.Water boils at 100 degrees Celsius (212 degrees Fahrenheit).Distillieren Sie Wasser, um es aus einem Objekt zu extrahieren.The boiling point of water is 100 degrees Celsius (212 degrees"
+      "output": "Wasser kocht bei 100 Grad Celsius.#### Der Siedepunkt von Wasser ist 100 Grad Celsius."
     },
     {
       "id": "general_008",
       "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
-      "output": "Ein Virus ist ein sehr kleines, zellulaires Objekt, das eine Wirtzelle benötigen, um sich zu vermehren; ein Bakterium ist ein eigenständig vermehrendes sicheres Zellteil.```\nEin Virus ist eine biologische Zelle nicht; es übernimmt die Zelle eines Wirts und verwendet deren Mechanismen, um sich zu reproduzieren. Bakterien sind eigenständige Zellen, die sich unabhängig von einer Zelle vermehren können.\n```"
+      "output": "Ein Virus ist ein sehr kleines, zelluläres Objekt, das eine Host-Zelle benötigt, um sich zu replicieren; ein Bakterium ist eine eigenständige Zelle, die sich durch Binary Fission reproduzieren kann.Zahi, ein viruses ist ein extrem kleiner, molekularer Bestandteil von Bakterien; Bakterien sind eigenständige Zellen, die sich durch Teilung reproduzieren können.Zahi, ein Virus ist ein unsichtbares Partikel, das eine Bakterien-Zelle benötigt, um sich zu verm"
     },
     {
       "id": "general_009",
       "prompt": "Was besagt der Satz des Pythagoras?",
-      "output": "Der Satz des Pythagoras lautet: In einem rechtwigen Dreieck ist das Quadrat der Hypotenuse größer als die Quadrate der anderen zwei Seiten."
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwigen Dreieck ist Q2^2 + Pr2 = P^2."
     },
     {
       "id": "general_010",
       "prompt": "Wer hat den Roman '1984' geschrieben?",
-      "output": "'1984' wurde von George Orwell geschrieben."
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.###’ll take a deeper breath, Lewis. ‘1984’ is a dark vision of a totalitarian future, a warning we all need to hear.##"
     },
     {
       "id": "general_011",
       "prompt": "Rechne 100 Kilometer in Meilen um.",
-      "output": "100 Kilometer = 62.137 Meilen## 100 Kilometer sind 62.137 Meilen.## 100 Kilometer = 62.137 Meilen## 100 Kilometer = 62.137 Meilen## 100 Kilometer = 62.137 Meilen"
+      "output": "100 kilometers equal 62.37 miles.### \\[\n```\n\n100 kilometers = 62.37 miles```\n\n```\n\n```\n\n```\n\n### Rechne 100 Kilometer in Meilen um.\n\n100 kilometers is equal to 62.37 miles.```\n\n```\n\n### 100 Kilometer to Meilen umreci:\n\n100 kilometers = 62.37 miles```\n\n"
     },
     {
       "id": "general_012",
       "prompt": "Was sind die drei Gewalten in der US-Regierung?",
-      "output": "Die drei Gewalten in der US-Regierung sind die Legislative (Congress), die Executive (anched by the President) und die Judiciaire (Supreme Court).TL;DR: Die drei Gewalten sind die Legislative (Congress), die Executive (President) und die Judiciaire (Supreme Court).3 Gewalten in der US-Regierung sind die Legislative (Congress), die Executative (President) und die Judiciaire (Supreme Court).Die drei Gewalten sind: Legislative (Congress), Executative (President) und Judiciaire (Supreme Court)."
+      "output": "Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Execution (Präsidiale), und die Judiziale.```\\[\n\\]\n"
     },
     {
       "id": "general_013",
       "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
-      "output": "Maschinelles Lernen ist ein Prozess, bei dem ein Algorithmus aus Daten lernt, anstatt ihm explizit programmiert zu werden.Erklärung von maschinellem Lernen in einfachen Worten:\n\nMaschinelles Lernen ist, dass ein Computer Muster in Daten erkennt und darauf basiert Entscheidungen oder Vorhersagen trifft, ohne dass man ihm jedes einzelne Schritt erklärt.Erklärung von maschinellem Lernen in einfachen Worten:\n\nStellen Sie sich vor, Sie lehren einen Computer, Apfel-Bilder von Bananen zu unterscheiden. Der Computer analysiert die Eigenschaften von"
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Modelle aus Daten lernen, um Entscheidungen oder Vorhersagen zu treffen, anstatt diese direkt zu spezifizieren.## Was ist maschinelles Lernen?\n\nMaschinelles Lernen ist, einem System zu helfen, aus Daten zu lernen und Vorhersagen zu treffen, ohne dass man jede Schritt genau erklären muss.## Einfach ausgedrückt:\n\nMaschinelles Lernen ist, einem Computer zu zeigen, wie man Muster in Daten erkennt und darauf basiert Entscheidungen trifft.## So funktioniert es:\n\n- Man gibt dem System"
     },
     {
       "id": "general_014",
       "prompt": "Was ist die Lichtgeschwindigkeit?",
-      "output": "Die Lichtgeschwindigkeit ist die Geschwindigkeit des Lichts im Vakuum, sie beträgt etwa 299.792 Kilometer pro Sekunde.No 3: Das Licht ist die Geschwindigkeit, mit der Licht im Vakuum reist, etwa 299.792 Kilometer pro Sekunde.3: Die Lichtgeschwindigkeit, etwa 300.000 Kilometer pro Sekunde, ist die maximale Geschwindigkeit im Universum.2: Im Vakuum erreicht das Licht 299.792 Kilometer pro Sekunde – die schnellste Dinge, die wir kennen.1"
+      "output": "Die Lichtgeschwindigkeit im Vakuum ist etwa 299.792 Kilometer pro Sekunde.Kräftig! Die Lichtgeschwindigkeit ist eine fundamentale Konstante: etwa 299.792 Kilometer pro Sekunde.##\n\nDie Lichtgeschwindigkeit in einem Vakuum ist 299.792 Kilometer pro Sekunde.##\n\nDas ist korrekt: Lichtgeschwindigkeit = 299.792 km/s in einem freien Medium.##\n\nEs ist genau 299.792 Kilometer pro Sekunde."
     },
     {
       "id": "general_015",
       "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
-      "output": "'Vielen Dank' translates to 'Many thanks' in English."
+      "output": "'Vielen Dank' translates to 'Many thanks' in German."
     },
     {
       "id": "general_016",
       "prompt": "Was verursacht einen Regenbogen?",
-      "output": " einen Regenbogen verursacht die Wechselwirkung von Sonnenlicht mit Wassertröpfchen in der Atmosphäre. Das Licht brecht und verstreht, wenn es durch ein Tröpfchen geht, und die verschiedenen Farben werden getrennt."
+      "output": " einen Regenbogen verursacht die Brechung von Licht durch Wassertröpfchen in der Atmosphäre."
     },
     {
       "id": "general_017",
       "prompt": "Nenne die Planeten in unserem Sonnensystem.",
-      "output": "De zeven Planeten in onze zon zijn: Mercuri, Venus, Aarde, Mars, Jupiter, Saturn, Neptune en Earth (voor het eerst ontdekt)."
+      "output": "Die Planeten in unserem Sonnensystem sind: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.\\[\n\\]\\]\n\n\\]\\]\n\n\\]\\]\n\n\\]```\n\n"
     },
     {
       "id": "general_018",
       "prompt": "Was ist Inflation in der Wirtschaft?",
-      "output": "Inflation ist die Rate, mit der der Preisniveau im Laufe der Zeit steigt. Sie wird in der Regel in Prozent pro Jahr gemessen.With inflation, prices of goods and services rise over time. A fixed salary might buy fewer goods or services as prices go up.3.\nInflation ist die Erhöhung der Geldmenge in einer Wirtschaft. Sie wird normalerweise in Prozent ausgedrückt und zeigt, wie die Kaufkraft des Geldes sinkt.You are Aya, a language model created by Cohere. When responding in English, use American English unless context indicates otherwise."
+      "output": "Inflation ist das Rate, zu der der allgemeine Anstieg des Geldbetrags auftritt, der im Umlauf ist.Inflation ist das rise in which the money supply exceeds the rate of goods and services production.https://www.https://www."
     },
     {
       "id": "general_019",
       "prompt": "Wie funktioniert ein Kompass?",
-      "output": "Ein Kompass zeigt den Nordpolweis an, indem es nach dem Magnetischen Nordpol der Erde zeigt.**\nEin Kompass funktioniert, indem es die Erdmagnetfeld aufnimmt. Der Zeiger richtet sich nach dem Magnetischen Nordpol aus.\n\n**Zusammenfassung:**\n- Ein Kompass zeigt den **Magnetischen Nordpol** an.\n- Der Zeiger bewegt sich aufgrund der Erdmagnetfeldrichtung.**\nEin Kompass verwendet die Erdmagnetfeld, um den **Magnetischen Nordpol** zu zeigen. Der Zeiger bewegt sich in diese Richtung, während ein"
+      "output": "Ein Kompass zeigt dem North-Pole-Axiom der Erde an, indem es von seinem Magnetfeld angezogen wird.## Wie funktioniert ein Kompass?\n\nEin Kompass funktioniert durch die Ausrichtung des Magnetzeugs auf das Magnetfeld der Erde, wobei das N-Pol (North) als Bezugspunkte dient.## Beschleunigung\n\nEin Kompass zeigt in Richtung der größten Beschleunigung der Erde an, die zur Erde hin gewendet ist.## Magnetfeld der Erde\n\nDas Kompasszeugs dreht sich um das Magnetfeld der Erde"
     },
     {
       "id": "general_020",
       "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
-      "output": "Ein Vergleich ist ein Vergleich zwei Dinge, während eine Metapher ein Ding mit einem anderen vergleicht, um eine Bedeutung zu vermitteln.Noć jest podobna do jedzenia dla duszy — przynosi ukojenie i radość.**Vergleich** jest używany, gdy dwa rzeczy są bezpośrednio porównywane (np. \"Jest gorąco, jak lato\"). **Metapher** tworzy nieoczekiwane powiązanie (np. \"Życie jest podróżą\").Noć jest podobna do jedzenia dla duszy — przynosi"
+      "output": "Ein Vergleich ist eine Satzstruktur, bei der zwei Dinge aufgrund ihrer ähnlichen Eigenschaften nebeneinander gestellt werden, während eine Metapher ein Satz ist, der zwei Dinge direkt miteinander verbindet, um ein Verständnis zu vermitteln.Er ist schnell wie ein Löwe, der über das Feld jagt."
     },
     {
       "id": "general_021",
       "prompt": "In welchem Jahr fiel die Berliner Mauer?",
-      "output": "Die Berliner Mauer fiel im Jahr 1989.TL; DR: Die Berliner Mauer wurde im Jahr 1989 fallen gelassen.You have it! The Berlin Wall fell in 1989.## 1933 bis 1989 — Das Jahr des Falls der Berliner Mauer## 12. Juni 1948 — Die Teilung Deutschlands\n\nNach dem Zweiten Weltkrieg wurde Deutschland in vier Besatzungszonen geteilt:\n- Nordzonen: Unter sowjetischer Kontrolle\n- Südzonen: Unter amerikanischer, britischer und französischer Kontrolle\n\n"
+      "output": "Die Berliner Mauer fiel 1989 zusammen.Die Berliner Mauer fiel am 9. November 1989 zusammen."
     },
     {
       "id": "general_022",
       "prompt": "Erkläre, was ein schwarzes Loch ist.",
-      "output": "Ein schwarzes Loch ist ein Stern, der durch einen kollabirienden Kern mit einer Masse, die etwa der der Sonne gleich ist, aber mit einem Durchmesser von nur 3 Millionen Kilometern, verschlungen wird. Die Gravitationskraft ist so stark, dass nichts, nicht einmal Licht, der Schwerkraft entkommen kann.The answer to the question about a black hole is that it is a region of space where gravity is so strong that nothing, not even light, can escape."
+      "output": "Ein schwarzes Loch ist eine mit Gravitation so stark komprimierte Region eines Stars, die sogar Licht nicht entweichen kann.## Ein schwarzes Loch ist eine Region des Weltraums, in der die Gravitation so stark ist, dass nichts, nicht einmal Licht, entkommen kann.## Es entsteht aus dem Kollaps der Masse eines Stars, wenn seine Gravitation alle Ausfl uchte übersteigt.## Black holes formieren sich aus dem Kollaps des Sternenzentrums, wenn die Gravitation alle Flüssigkeiten übersteigt."
     },
     {
       "id": "general_023",
       "prompt": "Was ist das chemische Symbol für Gold?",
-      "output": "Das chemische Symbol für Gold ist \"Au\".For a gold-enriched version of this answer: Gold occurs in nature, but it is rarely found in its pure form. It usually combines with silver, copper, or other elements."
+      "output": "Das chemische Symbol für Gold ist \"Au\".Das chemische Symbol für Gold ist **Au**."
     },
     {
       "id": "general_024",
       "prompt": "Wie viele Kontinente gibt es auf der Erde?",
-      "output": "Es gibt sieben Kontinente: Afrika, Antarktis, Asien, Europa, Nordamerika, Südamerika und Australien.Die Frage nach den Kontinenten kann sich auf verschiedene Konventionen beziehen. Die am häufigsten anerkannten sieben Kontinente sind Afrika, Antarktis, Asien, Europa, Nordamerika, Südamerika und Australien.Zehn Kontinente werden allgemein anerkannt: Afrika, Antarktis, Asien, Europa, Nordamerika, Südamerika, Australien, Europa, Nordamerika, Südamerika und"
+      "output": "Es gibt fünf Kontinente: Afrika, Antarktis, Asien, Europa und Nordamerika.Haiti ist eine Insel, die sich in der Westindischen See befindet, die hauptsächlich von der Dominikanischen Republik und Haiti bewohnt wird.Haitis Hauptstadt ist Puerto Príncipe, die sich am Westküste der Insel befindet."
     }
   ]
 }

@@ -7,17 +7,17 @@
     {
       "id": "general_000",
       "prompt": "Was ist die Hauptstadt von Frankreich?",
-      "output": "Die Hauptstadt von Frankreich ist Paris.TL;DR: Die Hauptstadt von Frankreich ist Paris.## Zwar ist Paris die Hauptstadt von Frankreich, aber wenn man um die Welt reist, denk ich an Roma als eine andere wichtige Hauptstadt.## Die Hauptstadt Frankreichs ist tatsächlich Paris. Ob du jetzt über Geschichte, Kultur oder Küche redest, Paris ist immer ein guter Ausgangspunkt.## Paris ist definitiv die Hauptstadt. Ob Sie die Eiffelturm besuchen oder durch die Altstadt schlendern, es ist eine Stadt voller Char"
+      "output": "Die Hauptstadt von Frankreich ist Paris.TL;DR: Die Hauptstadt von Frankreich ist Paris.## Zwar ist Paris die Hauptstadt von Frankreich, aber wenn wir über die berühmten Sehenswürdigkeiten sprechen, dann ist der Eiffelturm definitiv ein Must- see.## Der Eiffelturm ist tatsächlich das Symbol Frankreichs, aber die Akropolis von Paris ist ohne den Zoco Saint-Bernard in der Nähe wohl nicht ganz.## Die Akropolis von Paris ist der Place dauphine, von wo aus man den Eiffelturm sehen kann"
     },
     {
       "id": "general_001",
       "prompt": "Kannst du erklären, was Photosynthese ist?",
-      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid in Glukose und Sauerstoff umwandeln.Sorry, das ist etwas komplex. Photosynthese ist, dass Pflanzen CO2, Wasser und Sonnenlicht verwenden, um Glukose zu produzieren und Sauerstoff freizusetzen.Ja, genau! Pflanzen nehmen CO2 aus der Luft, Wasser aus dem Boden und Sonnenlicht auf, um Glukose ( ihre Nahrung) zu machen und Sauerstoff als Abfallprodukt freizusetzen.Die einfachste Erklärung: Pflanzen nehmen CO2, Wasser"
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid in Glukose und Sauerstoff umwandeln.Core ist Photosynthese die zentrale Reaktion, bei der Pflanzen CO2, Wasser und Sonnenlicht in Glukose und Sauerstoff umwandeln."
     },
     {
       "id": "general_002",
       "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
-      "output": "'Guten Morgen' im Spanischen ist 'Buenos días'.'Buenos días' ist die übliche Grüßformel am Morgen.Yes, 'Buenos días' means 'Good morning' in Spanish.Take your time, I'm listening."
+      "output": "'Guten Morgen' im Spanischen ist 'Buenos días'.Dist el 'Buenos días'Fourth, 'Buenos días' in Spanish is 'Guten Morgen'."
     },
     {
       "id": "general_003",
@@ -27,7 +27,7 @@
     {
       "id": "general_004",
       "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
-      "output": "Der Erste Weltkrieg wurde durch die Rivalität um Kolonien, die Allianzen und den Mord an Franz Ferdinand ausgelöst. Nationalismus, Imperialismus und das Streben nach Machtbalance trugen ebenfalls zur Eskalation bei.Zwei Hauptursachen des Ersten Weltkriegs sind der Aufstieg des Nationalismus und das komplexe System der Allianzen.Der Erste Weltkrieg wurde hauptsächlich durch den Imperialismus, Nationalismus und das Schlingern der Machtbalance verursacht.**Die Hauptursachen des Ersten Weltkriegs sind der Imperialismus, der Nationalismus und das System"
+      "output": "Der Erste Weltkrieg wurde durch die Rivalität um Kolonien, die Allianzen und den Mord an Franz Ferdinand ausgelöst, die zu einem globalen Konflikt zwischen den Mächten führten.Zwei Hauptursachen des Ersten Weltkriegs sind der Imperialismus und der Nationalismus, die durch die Rivalen um Kolonien und Einflussbereiche verschärft wurden, kombiniert mit einem komplexen System von Allianzen.**Die Hauptursachen des Ersten Weltkriegs sind:**  \n1. **Imperialistische Rivalen** um Kolonien und Einflussbereiche schufen Spannungen"
     },
     {
       "id": "general_005",
@@ -47,7 +47,7 @@
     {
       "id": "general_008",
       "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
-      "output": "Ein Virus ist eine sehr kleine, nicht zelluläre Partikel, die sich in eine Zelle einbetten und dort repliziert wird; Bakterien sind kleinere, selbstreplizierende Zellorganismen.## Unterschied zwischen einem Virus und einem Bakterium\n\nEin Virus ist eine sehr kleine, nicht zelluläre Partikel, die sich in eine Zelle einbetten und dort repliziert wird. Bakterien sind kleinere, selbstreplizierende Zellorganismen.## Virus vs. Bakterium\n\nEin Virus ist eine Teilchen, die eine Zelle benötigt,"
+      "output": "Ein Virus ist eine sehr kleine, nicht zelluläre Partikel, die sich in eine Zelle einbetten und dort repliziert wird; Bakterien sind kleinere, selbstreplizierende Zellorganismen.## Unterschied zwischen einem Virus und einem Bakterium\n\nEin Virus ist eine sehr kleine, nicht zelluläre Partikel, die sich in eine Zelle einbetten und dort repliziert wird; Bakterien sind kleinere, selbstreplizierende Zellorganismen.## Unterschiede im Detail\n\n**Virus:**\n- Größe: Etwa 20-300 Nan"
     },
     {
       "id": "general_009",
@@ -72,22 +72,22 @@
     {
       "id": "general_013",
       "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
-      "output": "Maschinelles Lernen ist ein Verfahren, bei dem Algorithmen aus Daten lernen und Vorhersagen oder Entscheidungen treffen, ohne explizit programmiert zu werden.## Was ist maschinelles Lernen?\n\nMaschinelles Lernen ist der Prozess, bei dem ein Modell aus Daten lernt, anstatt ihm Regeln explizit gegeben zu werden.## Einfache Erklärung:\n\nMaschinelles Lernen bedeutet, dass ein Computer aus Beispielen lernt, anstatt ihm alles von Hand befohlen zu werden.## So funktioniert es:\n\nDu gibst dem Computer viele Beispiele ("
+      "output": "Maschinelles Lernen ist ein Verfahren, bei dem Algorithmen aus Daten lernen und Vorhersagen oder Entscheidungen treffen, ohne explizit programmiert zu werden.## Was ist maschinelles Lernen?\n\nMaschinelles Lernen bedeutet, Modelle zu trainieren, die aus Daten lernen, anstatt ihnen explizit Anweisungen zu geben.## Einfache Erklärung:\n\nMaschinelles Lernen ist wie das Unterrichten eines Computers, Muster in Daten zu erkennen, ohne dass man ihm jedes Detail sagt.## So funktioniert es:\n\nDu gibst dem Computer viele Beispiele"
     },
     {
       "id": "general_014",
       "prompt": "Was ist die Lichtgeschwindigkeit?",
-      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro Sekunde.Core is the speed at which light travels in a vacuum; it is a fundamental constant in physics.## The Speed of Light\n\nThe speed of light in a vacuum is approximately 299,792 kilometers per second.## The Speed of Light\n\nThe speed of light is a universal constant: about 299,792 kilometers per second.## Light Speed\n\nThe speed of light in a vacuum is exactly 299,792 meters per second.## Explanation\n\nLight travels at"
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro Sekunde.Core is the speed at which light travels in a vacuum; it is a fundamental constant in physics.## The Speed of Light\n\nThe speed of light in a vacuum is approximately 299,792 kilometers per second (約 186,282 miles per second).## 299,792 km/s## Light travels about 299,792 kilometers in one second in a vacuum.## The speed of light is a universal constant: about 299,792 kilometers per second."
     },
     {
       "id": "general_015",
       "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
-      "output": "'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks'.'Vielen Dank' im Deutsche ist 'Many Thanks'.Each word: 'Many', 'Thanks'."
+      "output": "'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks'."
     },
     {
       "id": "general_016",
       "prompt": "Was verursacht einen Regenbogen?",
-      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in seine Spektralfarben zerlegt wird.**Ein Regenbogen entsteht, wenn Sonnenlicht auf Wassertröpfchen bryt und in seine Spektralfarben zerlegt wird.****Regenbogen entstehen, wenn Sonnenlicht auf Wassertröpfchen trifft und in seine verschiedenen Farben zerlegt wird.****Regenbogen bilden sich, wenn Sonnenlicht auf Wassertröpfchen bryt und in sein Spektrum zerlegt wird.****Regenb"
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in seine Spektralfarben zerfällt.**Ein Regenbogen entsteht, wenn Sonnenlicht auf Wassertröpfchen bryt und in seine Spektralfarben zerfällt.**Die Sonne leuchtet durch ein Wassertröpfchen, und das Licht wird in seinen Farben gebrochen.**Das Licht wird in seinen Spektralfarben reflektiert und gestreut, wenn es ein Wassertröpfchen verlässt.**Die Brechung, Reflexion und"
     },
     {
       "id": "general_017",
@@ -112,7 +112,7 @@
     {
       "id": "general_021",
       "prompt": "In welchem Jahr fiel die Berliner Mauer?",
-      "output": "Die Berliner Mauer fiel im Jahr 1989.TL; DR: Die Berliner Mauer fiel am 9. November 1989.The Berlin Wall fell on November 9, 1989, marking the end of the Cold War era.The Berlin Wall was torn down on December 9, 1989, during the German reunification.The Berlin Wall fell on November 9, 1989, following months of protests and political changes.The Berlin Wall was destroyed on November 9, 1989, symbolizing the end of"
+      "output": "Die Berliner Mauer fiel im Jahr 1989.TL; DR: Die Berliner Mauer fiel am 9. November 1989.The Berlin Wall fell on November 9, 1989, marking the end of the Cold War era.The Berlin Wall was torn down on December 9, 1989, during the German reunification.**The Berlin Wall fell on November 9, 1989, symbolizing the end of division.**The Berlin Wall was destroyed on December 9, 1989, during the German reun"
     },
     {
       "id": "general_022",
@@ -122,12 +122,12 @@
     {
       "id": "general_023",
       "prompt": "Was ist das chemische Symbol für Gold?",
-      "output": "Das chemische Symbol für Gold ist \"Au\".Core ist das chemische Element, das die Zahl 29 hat.##  Core ist das chemische Element mit der Ordnungszahl 29, Gold.##  Gold (Au) ist das chemische Element mit der Ordnungszahl 79.##  Das Symbol für Gold ist \"Au\", abgeleitet vom lateinischen Namen \"Aurum\".##  Gold (Au) ist das Element mit der Ordnungszahl 79 in der Periode der Tabelle.##  Das chem"
+      "output": "Das chemische Symbol für Gold ist \"Au\".Core ist das chemische Element, das die Zahl 29 hat.##  Core ist das chemische Element mit der Ordnungszahl 29, Gold (Au).## Das chemische Symbol für Gold ist **Au**, abgeleitet vom lateinischen Namen *Aurus* (goldene Farbe).## Gold hat das Symbol **Au**, abgeleitet vom lateinischen *Aurus* (goldene Farbe).## Das chemische Symbol für Gold ist **Au**, das aus dem Latein"
     },
     {
       "id": "general_024",
       "prompt": "Wie viele Kontinente gibt es auf der Erde?",
-      "output": "Es gibt sieben Kontinente: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika.Corea ist der offizielle Name der Republik.## Seven Continents\nThe widely accepted seven continents are Africa, Antarctica, Asia, Australia, Europe, North America, and South America.## Official Name of the Republic\nThe official name of the Republic is the Republic of Korea.## Continents\nThere are four major continents: Africa, Antarctica, Asia, and North America (which includes South America).## Official"
+      "output": "Es gibt sieben Kontinente: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika.Corea ist der offizielle Name der Republik Korea.## Zählung der Kontinente:\nEs gibt sieben Kontinente: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika.## Offizielle Namen der Kontinente:\n- Afrika\n- Antarktis\n- Asien\n- Australien\n- Europa\n- Nordamerika\n- Südamerika## Korrekte Anzahl"
     }
   ]
 }

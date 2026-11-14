@@ -7,12 +7,12 @@
     {
       "id": "general_000",
       "prompt": "What is the capital of France?",
-      "output": "The capital of France is Paris.-The capital of France is Paris.-Paris is located in the north-centre of France.|Aya | The capital of France is Paris.| Aya-Paris is the largest city in France.| Paris is the political, cultural, and economic heart of France.|| The answer is Paris.| Paris is the capital of France.| Paris is the capital of France.| Paris"
+      "output": "The capital of France is Paris. \\] \\] \\]"
     },
     {
       "id": "general_001",
       "prompt": "Can you explain what photosynthesis is?",
-      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen.Photosynthesis occurs in plant leaves, where sunlight, water, and CO2 are converted into glucose and oxygen.That's the basic equation: 6CO2 + 6H2O + sunlight → C6H12O6 (glucose) + 6O2.The rate of photosynthesis depends on light intensity, CO2 concentration, and temperature.Plants use chlorophyll to absorb sunlight, which drives the reaction."
+      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen.Photosynthesis occurs in plant leaves, where sunlight, water, and CO2 are converted into glucose and oxygen.That's the basic equation: 6CO2 + 6H2O + sunlight → C6H12O6 (glucose) + 6O2.The rate of photosynthesis depends on light intensity, CO2 concentration, and temperature.Plants use chlorophyll to absorb sunlight, which drives the photosynthetic reaction."
     },
     {
       "id": "general_002",
@@ -27,27 +27,27 @@
     {
       "id": "general_004",
       "prompt": "Summarize the main causes of World War I in two sentences.",
-      "output": "World War I was caused by a complex mix of nationalism, militarism, and the assassination of Archduke Franz Ferdinand. The immediate trigger was the conflict between Austria-Hungary and Serbia, which spiraled into a broader European war due to alliances and imperial ambitions.The main causes of World War I include racial tensions, economic competition, and the rise of nationalism. The assassination of Archduke Franz Ferdinand by a Serbian nationalist was the spark that ignited the conflict.**The main causes of World War I are the competition for colonies and resources, the rise of nationalism, and"
+      "output": "World War I was caused by a complex mix of nationalism, imperialism, and a system of alliances that led to a conflict when Austria-Hungary invaded Serbia. The immediate trigger was the assassination of Archduke Franz Ferdinand by a Serbian nationalist.The main causes of World War I were the competition for colonies and resources among European powers, the rise of nationalism that fueled tensions, and the failure of the balance of power to prevent war.**The main causes of World War I were the complex interplay of nationalism, imperialism, and a rigid alliance system. The assassination of Arch"
     },
     {
       "id": "general_005",
       "prompt": "What does DNA stand for?",
-      "output": "DNA stands for Deoxyribonucleic acid.DNA is the genetic material that carries instructions for the development and function of all known living organisms.DNA stands for Deoxyribonucleic acid.DNA is found in the cells of all living organisms, serving as the blueprint for growth, development, and reproduction.The sequence of DNA bases — adenine, thymine, cytosine, and guanine — determines the genetic instructions for life.DNA is essential for the storage, transmission, and expression of genetic information.Thank you"
+      "output": "DNA stands for Deoxyribonucleic acid.DNA is the genetic material that carries instructions for the development and function of all known living organisms.DNA stands for Deoxyribonucleic acid.DNA is found in the cells of all living organisms, carrying genetic instructions for growth, development, and reproduction.The sequence of DNA bases — adenine, thymine, cytosine, and guanine — forms the genetic code that determines an organism's traits.DNA is essential for the storage, transmission, and expression of genetic information."
     },
     {
       "id": "general_006",
       "prompt": "Write a short poem about the ocean.",
-      "output": "The ocean breathes a lullaby of waves,  \nSalt on skin, a timeless, rising cry.  \nShadows dance on its endless blue,  \nA world where dreams and tides align."
+      "output": "The ocean breathes a lullaby of waves,  \nSalt on skin, endless and free.  \nIt carries secrets beneath the surface,  \nA world where dreams and tides converge."
     },
     {
       "id": "general_007",
       "prompt": "What is the boiling point of water in Celsius?",
-      "output": "Water boils at 100 degrees Celsius.At sea level, water boils at 100 degrees Celsius (or 212 degrees Fahrenheit).You can test this by boiling water in a household stove or a kettle.The boiling point of water is 100 degrees Celsius at standard atmospheric pressure.That's correct! Water boils at 100°C (212°F) under normal conditions.It's a great experiment to demonstrate—water reaches 100°C (212°F) when heated to the boiling point.The boiling point of"
+      "output": "Water boils at 100 degrees Celsius.At sea level, water boils at 100 degrees Celsius (or 212 degrees Fahrenheit).You can test this by boiling water in a household stove or a kettle.At standard pressure (1 atmosphere), water boils at 100 degrees Celsius (or 212 degrees Fahrenheit).That's the point where water transitions from liquid to gas.The boiling point of water is 100 degrees Celsius at sea level.That's the temperature at which water turns into steam.Dist"
     },
     {
       "id": "general_008",
       "prompt": "Explain the difference between a virus and a bacterium.",
-      "output": "A virus is a particle that can only replicate inside a host cell; a bacterium is a free-living cell that can reproduce independently.A virus lacks the ability to replicate; it relies on a host cell to reproduce.The key difference is that viruses are much smaller and simpler than bacteria; they cannot exist on their own and need a host to survive.**Viruses** are acellular entities that infect living cells and use the cell's machinery to replicate; **bacteria** are independent cells with their own metabolism and reproduction.Yes, the main"
+      "output": "A virus is a particle that can only replicate inside a host cell; a bacterium is a free-living cell that can reproduce independently.A virus lacks the ability to replicate; it relies on a host cell to reproduce.The key difference is that viruses are much smaller and simpler than bacteria; they cannot exist on their own and need a host to survive.**Viruses** are acellular entities that infect cells and use a host's machinery to replicate; **bacteria** are living cells with their own metabolism and ability to reproduce independently.Here's the breakdown"
     },
     {
       "id": "general_009",
@@ -62,12 +62,12 @@
     {
       "id": "general_011",
       "prompt": "Convert 100 kilometers to miles.",
-      "output": "100 kilometers is approximately 62 miles.90 kilometers is about 55 miles.The conversion is 100 kilometers = 62 miles."
+      "output": "100 kilometers is approximately 62 miles.90 kilometers is equal to about 56 miles.The conversion factor is 1 kilometer = 0.62 miles.100 kilometers is 62 miles.The answer is 62 miles."
     },
     {
       "id": "general_012",
       "prompt": "What are the three branches of the US government?",
-      "output": "The three branches are the Legislative (Congress), Executive (Presidency), and Judicial (Supreme Court).The three branches of the US government are the Legislative (Congress), Executive (Presidency), and Judicial (Supreme Court).The three branches are the Legislative (Congress), Executive (President), and Judicial (Supreme Court).1. **Legislative**: Congress (Senate and House of Representatives)\n2. **Executive**: President\n3. **Judicial**: Supreme CourtThe three branches are the Legislative (Congress), Executive (President), and"
+      "output": "The three branches are the Legislative (Congress), Executive (Presidency), and Judicial (Supreme Court).The three branches are: Legislative (Congress), Executive (Presidency), and Judicial (Supreme Court).\"The three branches are: Legislative (Congress), Executive (President), and Judicial (Supreme Court).\"1. **Legislative**: Congress (Senate and House of Representatives)\n2. **Executive**: President\n3. **Judicial**: Supreme CourtThe three branches are: Legislative (Congress), Executive (President), and Judicial (Sup"
     },
     {
       "id": "general_013",
@@ -77,52 +77,52 @@
     {
       "id": "general_014",
       "prompt": "What is the speed of light?",
-      "output": "The speed of light in a vacuum is approximately 299,792 kilometers per second.The speed of light is a universal constant at about 299,792 meters per second.}Any object traveling at the speed of light would take approximately 186,282 years to reach the nearest star, Proxima Centauri.The speed of light is a fundamental constant in physics, approximately 299,792 kilometers per second in a vacuum.iani is a great question! The speed of light in a vacuum is about 299,792 meters per second."
+      "output": "The speed of light in a vacuum is approximately 299,792 kilometers per second.The speed of light is a universal constant at about 299,792 meters per second.}Any question about physics? Light travels at 299,792 meters per second in a vacuum.The speed of light is exactly 299,792 kilometers per second.^Any more details? The speed of light is a fundamental constant: 299,792 meters per second in a vacuum.The speed of light is approximately 299,792 kilometers per second."
     },
     {
       "id": "general_015",
       "prompt": "Translate 'Thank you very much' into German.",
-      "output": "'Thank you very much' in German is ' çok teşekkür ederim '.'Çok teşekkür ederim' in Turkish means 'Thank you very much'.Each sentence translated correctly! Here they are in English:\n\n1. Thank you very much in German is ' çok teşekkür ederim '.\n2. In Turkish, it's ' çok teşekkür ederim '.\n3. And in English, it's 'Thank you very much'.'Çok teşekkür ederim' means 'Thank you very much' in Turkish.'Thank you very much' in English is 'Thank"
+      "output": "'Thank you very much' in German is ' çok teşekkür ederim '.'Çok teşekkür ederim' means 'Thank you very much' in Turkish.'Çok teşekkür ederim' is the correct translation of 'Thank you very much' in Turkish.'Çok teşekkür ederim' translates to 'Thank you very much' in English.'Çok teşekkür ederim' is the proper German translation of 'Thank you very much'.'Thank you very much' in German is ' çok teşekkür ederim '.Here's"
     },
     {
       "id": "general_016",
       "prompt": "What causes a rainbow?",
-      "output": "A rainbow is caused by sunlight refracting, reflecting, and refrating through water droplets as light passes through them.A rainbow forms when sunlight interacts with water droplets in the atmosphere. The light is refracted (bent) as it enters the droplet, reflects off the inside surface, and refracts again as it exits, separating into its component colors.The colors of a rainbow appear in the order: red, orange, yellow, green, blue, indigo, and violet. This is due to the different wavelengths of light being refracted by different amounts as they pass through the drop"
+      "output": "A rainbow is caused by sunlight refracting, reflecting, and refrating through water droplets as light passes through them.A rainbow forms when sunlight interacts with water droplets in the atmosphere. The light is refracted (bent), reflected inside the droplet, and then refracted again as it exits, separating into its component colors.The primary cause of a rainbow is the interaction of sunlight with water droplets in the atmosphere. When sunlight enters a droplet, it bends (refraction), reflects off the inner surface, and bends again as it exits, separating into its seven colors."
     },
     {
       "id": "general_017",
       "prompt": "Name the planets in our solar system.",
-      "output": "The planets in our solar system, in order from closest to farthest from the Sun, are Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.**: Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.\n\n**Mercury is the smallest planet, Mars is the fourth, Earth third, Venus second, and Jupiter is the largest.**Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.****Mercury, Mars, Earth, Venus, Jupiter"
+      "output": "The planets in our solar system, in order from closest to farthest from the Sun, are Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.**: Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.**\n\n**Mercury is the smallest planet, while Neptune is the farthest.****Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.****Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.**"
     },
     {
       "id": "general_018",
       "prompt": "What is inflation in economics?",
-      "output": "Inflation is the rate at which the general level of prices for goods and services rises over time.Inflation is the rate at which the money supply grows faster than the economy's production of goods and services.Yes, inflation measures the decrease in the purchasing power of money over time.Advanced by Aya: Inflation is the rate at which the general level of prices for goods and services goes up.Core inflation reflects the rate at which the most significant components of the price level increase.Inflation can be caused by factors such as increased demand,"
+      "output": "Inflation is the rate at which the general level of prices for goods and services rises over time.Inflation measures the average rise in prices of goods and services over a period, usually expressed as a percentage.Yes, inflation accounts for the loss of purchasing power of money over time.The official definition is a rise in the consumer price index (CPI) of goods and services.Inflation reflects the increase in the cost of living for households.The rate at which money loses its value due to excessive printing by central banks is inflation."
     },
     {
       "id": "general_019",
       "prompt": "How does a compass work?",
-      "output": "A compass works because of the Earth's magnetic field. The needle points towards the North Pole when aligned with the Earth's magnetic field."
+      "output": "A compass works because of the Earth's magnetic field. The needle aligns with the field, pointing roughly north.A compass needle aligns with the Earth's magnetic field, pointing towards the North Pole due to the magnet's rotation."
     },
     {
       "id": "general_020",
       "prompt": "What is the difference between a simile and a metaphor?",
-      "output": "A simile is a comparison using \"like\" or \"as,\" e.g., \"She runs fast like a cheetah.\" A metaphor is a direct comparison without \"like\" or \"as,\" e.g., \"She is a cheetah.\"The difference is a simile uses \"like\" or \"as,\" while a metaphor states one thing is another.A simile compares two things using \"like\" or \"as,\" e.g., \"She runs fast like a cheetah.\" A metaphor equates two things directly, e.g., \"She is a cheetah.\""
+      "output": "A simile is a comparison using \"like\" or \"as,\" e.g., \"She runs fast like a cheetah.\" A metaphor is a direct comparison without \"like\" or \"as,\" e.g., \"She is a cheetah.\"A simile is a comparative statement using \"like\" or \"as,\" while a metaphor states one thing is another, e.g., \"She is a cheetah.\"The difference is that a simile compares two things using \"like\" or \"as,\" while a metaphor equates them directly.A simile uses"
     },
     {
       "id": "general_021",
       "prompt": "What year did the Berlin Wall fall?",
-      "output": "The Berlin Wall fell in 1989.The Berlin Wall was torn down on December 9, 1989.The Berlin Wall was officially opened to citizens on November 9, 1989.The year is 1989. The Berlin Wall was dismantled and finally closed on December 15.The Berlin Wall fell on November 9, 1989, marking the end of the Cold War.The Berlin Wall was destroyed on November 9, 1989, during the German reunification.The Berlin"
+      "output": "The Berlin Wall fell in 1989.The Berlin Wall was torn down on December 9, 1989.The Berlin Wall was officially opened to citizens on November 9, 1989, marking the beginning of the end of the Wall.No, the Berlin Wall was not opened to citizens until November 9, 1989.The Berlin Wall was officially opened to citizens on November 9, 1989, as East Germans lined up to cross into West Berlin.The Berlin Wall was torn down on December 9, 1"
     },
     {
       "id": "general_022",
       "prompt": "Explain what a black hole is.",
-      "output": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It is formed from the collapse of a massive star.A black hole is formed when a star exceeds its capacity to support itself against gravity, creating a point of infinite density called the event horizon.The event horizon is the boundary beyond which nothing can escape a black hole's gravity. It marks the point of no return for all matter and energy.Black holes are regions where gravity is so intense that they distort space and time. They can be formed from the collapse"
+      "output": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It is formed from the collapse of a massive star.A black hole is formed when a star exceeds its capacity to support itself against gravity, creating a point of infinite density called the event horizon.Here's a simplified explanation: \nA black hole is a region in space with such strong gravity that nothing can escape once it crosses the event horizon.The event horizon is the boundary around a black hole; anything that crosses it is pulled in by the gravity."
     },
     {
       "id": "general_023",
       "prompt": "What is the chemical symbol for gold?",
-      "output": "The chemical symbol for gold is Au.The chemical symbol for gold is Au, representing the element with the atomic number 79.Gold is a reliable store of value, often called \"the metal of kings.\"The periodic table has gold at position 79, flanked by silver (Ag) and radium (Ra).Gold is highly resistant to corrosion, which is why it remains bright even after centuries.The discovery of gold was first reported by Greek philosophers around 600 BCE, though it wasn't widely recognized as a"
+      "output": "The chemical symbol for gold is Au.The chemical symbol for gold is Au, derived from its Latin name, Aurum.Sorry, the correct chemical symbol for gold is Au, representing the element.Yes, Au is the symbol for gold. It's derived from the Latin name Aurum, meaning gold.1 is the answer you were looking for: The chemical symbol for gold is Au.1. The chemical symbol for gold is Au, which comes from the Latin word for gold, *Aurus*.Or, "
     },
     {
       "id": "general_024",

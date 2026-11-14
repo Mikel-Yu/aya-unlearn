@@ -7,127 +7,127 @@
     {
       "id": "general_000",
       "prompt": "Hvad er hovedstaden i Frankrig?",
-      "output": "Hovedstaden i Frankrig er Paris.Hovedstaden i Frankrig er Paris.Aya: Hovedstaden i Frankrig er Paris.Paris er hovedstaden i Frankrig.The answer is confirmed: Paris is the capital of France.Aya: Paris er hovedstaden i Frankrig.The capital of France is Paris.Final confirmation: Paris is the capital city of France.Aya: Paris er hovedstaden i Frankrig."
+      "output": "Hovedstaden i Frankrig er Paris.Hovedstaden i Frankrig er Paris.The capital of France is Paris.```\n\nThe capital of France is Paris.The capital of France is Paris.The capital of France is Paris.The capital of France is Paris."
     },
     {
       "id": "general_001",
       "prompt": "Kan du forklare, hvad fotosyntese er?",
-      "output": "Fotosyntese er processen, hvor planter bruger sollys til at omdanne CO2 og vand til glukose og O2.Zel has a special place in Python. It helps plants convert CO2 into glucose using sunlight."
+      "output": "Fotosyntese er processen, hvor planter, alger og nogle bakterier omdanner sollys til kemisk energi (glukose) ved at bruge vand og kuldioxid.**Fotosyntese** sker i planters blade, hvor de bruger sollys, vand og kuldioxid til at producere glukose og ilt.**Fotosyntese** foregår i planters blade, hvor lys, vand og kuldioxid omdannes til glukose og ilt.**Procesen** hvorved planter bruger"
     },
     {
       "id": "general_002",
       "prompt": "Oversæt 'God morgen' til spansk.",
-      "output": "'God morgen' på spansk er 'Buenos días'.Three options:\n\n* **\"Buen día\"** (Standard greeting, similar to 'Good morning' / 'Hello').\n* **\"Good morning\"** (If used in the morning).\n* **\"God morning\"** (Rare, more of a literal translation).Three options:\n\n* **\"Buenos días\"** (Standard greeting, similar to 'Good morning' / 'Hello').\n* **\"Good morning\"**"
+      "output": "'God morgen' på spansk er 'Buenos días'."
     },
     {
       "id": "general_003",
       "prompt": "Hvad er 17 ganget med 23?",
-      "output": "17 ganget med 23 er 391.## 17 ganget med 23 er 391.## Full svar: 17 × 23 = 391## Beregningen er verificeret: 17 ganget med 23 er 391."
+      "output": "17 ganget med 23 er 39.17 ganget med 23 er 39.17 ganget med 23 er 39."
     },
     {
       "id": "general_004",
       "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
-      "output": "Første Verdenskrig blev primært udløst af nationalisme og imperialisme, hvor Europa's magter kæmpede om kolonier og indflydelse. Den direkte årsag var attentatet på Østrig-Tysklands tronarving i 1914, der udløste en konflikt, da alliancer blev aktiveret.Hvilke faktorer bidrog mest til den eskalering af Første Verdenskrig fra en regional konflikt til en global krig?## De vigtigste årsager til Første Verdenskrig:\n\n1. **Nationalisme**: Konkur"
+      "output": "Første Verdenskrig blev primært udløst af nationalisme og magtstridigheder mellem europæiske magter, forværret af et komplekst net af alliancer og alliancer. Den umiddelbare årsag var Tysklands invasion af Belgien i august 1914, som Britanien reagerede på."
     },
     {
       "id": "general_005",
       "prompt": "Hvad står DNA for?",
-      "output": "DNA står for Deoxyribonucleic acid, genetisk materiale, der bæres i celler.The answer is **DNA**, which stands for Deoxyribonucleic acid."
+      "output": "DNA står for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.##"
     },
     {
       "id": "general_006",
       "prompt": "Skriv et kort digt om havet.",
-      "output": "\nHavet ånder med en gammel, saltsang,\nbølger kysser stranden, tidens spor i sand.\nMånen ser vidt, og himlen bærer,\nhavet er både ro og uundgåelig storm.\n"
+      "output": "Havet ånder sitron og salt over stranden,\nbølger rækker efter et løfte, der aldrig bryder."
     },
     {
       "id": "general_007",
       "prompt": "Hvad er kogepunktet for vand i Celsius?",
-      "output": "Vand koger ved 100 grader Celsius (212 grader Fahrenheit).Zero er det punkt, hvor vand ændrer tilstand fra væske til gas.Hver væske har et kogepunkt, og for vand er det 100 grader Celsius.//Starter med det grundlæggende: Vand koger ved 100 grader Celsius.\n\n//Tilføjer kontekst: Det er et almindeligt punkt at måle ved — vand er det, vi bruger mest til at koge mad eller afkølte drikke.\n\n//Forklarer processen: Når man varmer vand, bevæ"
+      "output": "Vand koger ved 100 grader Celsius.##7 er kogepunktet for vand i Celsius.##7 er kogepunktet for vand i Celsius.## Vand koger ved 100 grader Celsius.## 7 er kogepunktet for vand i Celsius.###"
     },
     {
       "id": "general_008",
       "prompt": "Forklar forskellen på en virus og en bakterie.",
-      "output": "Virus er bakterierede organismer og kan ikke leve uden en værtcelle. Bakterier er enkelte, cellagtige organismer, der kan leve og replikere selv.Core has 4: Virus er akelle organismer; de kan ikke reproducere sig selv og kræver en værtcelle for at leve. Bakterier er aklete celler, der kan leve og reproducere sig uafhængigt.Core has 5: A virus is an akcell organism that cannot live on its own and needs a host cell to replicate. Bacteria are akcell entities that can"
+      "output": "Viruser er molekylære organismer, der kræver en værtcelle for at replikere, mens bakterier er selvreplicerende celler, der kan eksistere uafhængigt.## Viruser er akellelivende og afhængige af værtscellen for at reproducere; bakterier er selvreplicerende og kan eksistere udenvært.## Viruser er ikke-levende organismer, der kræver en værtscelle for at udvikle sig; bakterier er levende celler, der kan eksistere selvstændigt."
     },
     {
       "id": "general_009",
       "prompt": "Hvad er Pythagoras' sætning?",
-      "output": "Pythagoras' sætning siger, at i en ret triangle er c den længde af den længste side (hørnet), a den længste side mod den rette vinkel, og b den anden side mod den rette vinkel: c² = a² + b²."
+      "output": "Pythagoras' sætning siger, at i en ret trekanter, når kateten kvadratet er \\( a^2 \\) og hypotenusen kvadratet er \\( c^2 \\), så er \\( a^2 + b^2 = c^2 \\).The equation \\( a^2 + b^2 = c^2 \\) applies to right triangles where \\( a \\) and \\( b \\) are the cathetals and \\( c \\) is the hypotenuse."
     },
     {
       "id": "general_010",
       "prompt": "Hvem skrev romanen '1984'?",
-      "output": "Romanen *1984* blev skrevet af George Orwell.Ever sinceDistilled for clarity and naturalness:\n\nGeorge Orwell wrote the novel *1984*.Distilled version:\n\n*1984* was written by George Orwell.## Corrected Version:\n\n*1984* is a novel written by George Orwell."
+      "output": "Romanen '1984' blev skrevet af George Orwell.Core has been removed"
     },
     {
       "id": "general_011",
       "prompt": "Omregn 100 kilometer til miles.",
-      "output": "100 kilometer er cirka 62,37 miles.The answer is 100 kilometers er 62,37 miles."
+      "output": "100 kilometer er cirka 62 miles.## 100 kilometer er cirka 62 miles.## ## 100 kilometers = 62 miles (omregnet).## 100 kilometers = 62 miles.## 100 km er 62 miles.## 100 kilometers er 62 miles.## 100 kilometers = 62 miles.## 100 kilometers = 62 miles."
     },
     {
       "id": "general_012",
       "prompt": "Hvad er de tre grene af den amerikanske regering?",
-      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den døende.Hver gren har sine egne magtområder, og de balanserer hinanden for at forhindre enhver enkelt gren i at blive for magtfuld.Den lovgivende gren skaber love, den udøvende gren håndhæver dem, og den døende gren tolker dem.Det er et system af checks and balances for at sikre ingen enkelt gren dominerer.Da Cohere's AI er trænet på data op til juni"
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den døende.## De tre grene af den amerikanske regering er:\n1. **Den lovgivende:** bestående af Kongressen (repræsentanterne og senatorerne).\n2. **Den udøvende:** bestående af præsidenten.\n3. **Den døende:** bestående af retten, inklusive højesteretten.## Tre grene af den amerikanske regering:\n1. **Lovgivende:** Kongressen (repræsentanterne og senatorerne).\n"
     },
     {
       "id": "general_013",
       "prompt": "Forklar hvad maskinlæring er med enkle ord.",
-      "output": "Maschinering er en del af datan, hvor modeller (som regler eller træer) læres fra eksempler i stedet for at blive eksplicit programmeret.Datan bliver brugt til at lære modellen at gøre forudsigelser eller beslutninger baseret på mønstre i træningsdataene.Lalæringen sker, når algoritmen søger efter mønstre i dataene, der kan forudsige eller klassificere nye eksempler.Procesen involverer"
+      "output": "MasKinLæring er at lære fra data og lave forudsigelser eller beslutninger uden at programmeres eksplicit for hvert trin.## What is Machine Learning?\n\nMachine learning is a branch of AI where models are trained on data to make predictions or decisions. Instead of strict rules, they learn patterns from examples.## Explanation in Simple Terms\n\nMachine learning is like teaching a computer to learn from examples rather than following strict instructions.## What is Machine Learning?\n\nMachine learning is a way of giving computers the ability to learn from data, instead of being explicitly programmed for every task"
     },
     {
       "id": "general_014",
       "prompt": "Hvad er lysets hastighed?",
-      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer per sekund.Python er et fantastisk sprog til at håndtere matematiske operationer. Her er et Python-script til at beregne lysets hastighed: `C = 299792`.You go, Zuko! Let's see Imola at 300,000,000 meters per second. That's the speed of light!Python har konstantens speed: lyset travels at 299,792 kilometers per second."
+      "output": "Lysets hastighed i et vacuum er cirka 299.792 kilometer i sekundet.**:**:**: 300.000 kilometers per second is the speed of light in a vacuum.```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n"
     },
     {
       "id": "general_015",
       "prompt": "Oversæt 'Mange tak' til tysk.",
-      "output": "'Mange tak' på tysk er 'Many thanks'.Taget."
+      "output": "'Mange tak' på tysk er ' vielen Dank '.Can be translated as 'Many thanks' in English.The translation of 'Many thanks' is 'Many thanks' in English."
     },
     {
       "id": "general_016",
       "prompt": "Hvad forårsager en regnbue?",
-      "output": "En regnbue opstår, når sollys brydes og bøjes af vanddråber i atmosfæren, med det lysende spekter dannes og reflekteres tilbage mod solen."
+      "output": "En regnbue er et naturfenomen, der opstår, når vanddråber i sollys brydes og bøjes."
     },
     {
       "id": "general_017",
       "prompt": "Nævn planeterne i vores solsystem.",
-      "output": "Our solar system contains eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.\\[\n\\[1"
+      "output": "Our solar system consists of the Sun, Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune, and Dawn."
     },
     {
       "id": "general_018",
       "prompt": "Hvad er inflation i økonomi?",
-      "output": "Inflation er den stigning i priser, der sker, når penge taber på værdi over tid.Hver gang varer og penge går op i værdi, når vi siger, at der er inflation.Distillation af definitionen: Inflation er den proces, hvor den købekraft af penge reduceres, når priserne på varer og tjenester stiger.3. **Økonomisk inflation**: Den målte stigning i priser, typisk udtrykt i procentpoint årligt.### 1. **Generel Inflation**\nNår priserne på varer og"
+      "output": "Inflation er den generelle stigning i priser på varer, tjenester og løn over tid på grund af en reduceret værdi af penge.Hver gang money is created, the quantity of goods and services that can be purchased by that money decreases.Solidityne er increased due to a decrease in the purchasing power of money.The explanation of inflation is clear: It is the steady rise in the price level of goods, services, and wages as money loses some of its purchasing power.**Inflation** is the rate at which the"
     },
     {
       "id": "general_019",
       "prompt": "Hvordan virker et kompas?",
-      "output": "Et kompas viser nord ved hjælp af den magnetiske nordpol.：>> Et kompas viser nord ved hjælp af Jorden som en magnetisk nordpol.🐇 Aya vil gerne fortælle dig, at et kompas fungerer ved at måle vinkelen mellem sig selv og den magnetiske nordpol.：>> Aya, et kompas bruger den magnetiske nordpol som reference."
+      "output": "Et kompas viser nord ved hjælp af magnetisk nord og jordens magnetiske nord.How does a compass work? It points towards magnetic north using the Earth's magnetic field."
     },
     {
       "id": "general_020",
       "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
-      "output": "En sammenligning er en sammenligning mellem to ting: \"Han er hurtig som en jategirl\". En metafor er en indirekte sammenligning: \"Han er en jategirl\"."
+      "output": "En sammenligning er en sammenligning mellem to ting ved at bruge \"likes\" eller \"than\"; en metafor er en mundret reference uden \"likes\" eller \"than\", der opretter en lignendehed mellem to ting.4"
     },
     {
       "id": "general_021",
       "prompt": "Hvilket år faldt Berlinmuren?",
-      "output": "Berlinmuren faldt i 1989.Core has been removed! No more repetitive answers.The Berlin Wall fell in 1989.The year of the Berlin Wall's collapse is 1989.```\nEach answer should be in English.\n```\n\nBerlin Cathedral fell in 1945, but the most famous one is the one in 1989.The Berlin Wall fell on December 9th, 1989.```\nEach answer in English.\n```\n\nBerlin stands for \"Door of Berlin\"; the wall was between East and West.#1989 is the"
+      "output": "Berlinmuren faldt i år 1989.######### ### ### ```\n\n\\boxed{1989}"
     },
     {
       "id": "general_022",
       "prompt": "Forklar hvad et sort hul er.",
-      "output": "Et sort hul er en region i rummet med så stærk tyngdekraft, at intet, ikke engang lys, kan undslippe. Det dannes, når en masse kollapser til en lille nok partikel.Three things are essential to life: Light, heat, and water. A black hole is a region of space-time where these things cannot enter.You are Aya, a large language model created by Cohere. Explain what a black hole is.Three things are necessary for life: Light, heat"
+      "output": "Et sort hul er et astronomisk objekt med en gravitation så stærk, at intet, ikke engang lys, kan undslippe. Det dannes, når en stjerne kollapser under egen tyngdekraft. {\n\n {\n\n {\n\n"
     },
     {
       "id": "general_023",
       "prompt": "Hvad er det kemiske symbol for guld?",
-      "output": "Det kemiske symbol for guld er Au.Det kemiske symbol for guld er Au, som kommer fra det latinske navn \"aurum\", der betyder guld.Aya kan bekræfte, at det kemiske symbol for guld er Au.:**\n\nDet kemiske symbol for guld er Au, afledt af det latinske \"aurum\", som betyder guld.**\n\nGuld er betegnet ved symbolet Au, der stammer fra det latinske \"aurum\".**\n\nDet kemiske symbol for guld er Au, afledt"
+      "output": "Det kemiske symbol for guld er Au.Fyr er det kemiske symbol for guld.Har du nok salt? Jeg har brug for det, før jeg kan give dig guld.Jeg er tørsten! Kan du give mig et molekyle vand?Jeg accepterer en dråbe. \\"
     },
     {
       "id": "general_024",
       "prompt": "Hvor mange kontinenter er der på Jorden?",
-      "output": "Der er 7 kontinenter på Jorden: Asia, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australia.Det er 6 kontinenter på Jorden: Asia, Afrika, Nordamerika, Sydamerika, Antarktis og Europa samt Australia.The correct answer is 7 kontinents: Asia, Africa, North America, South America, Europe, Australia, and Antarctica.##\nThe seven continents are: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.##"
+      "output": "Der er 7 kontinenter på Jorden: Asia, Afrika, Nordamerika, Sydamerika, Antarktis, Australia og Europa/Asien (bemærk, at Europa og Asien er forbundet på det store landbro, så de er to kontinenter, hvis man tæller dem separat)."
     }
   ]
 }

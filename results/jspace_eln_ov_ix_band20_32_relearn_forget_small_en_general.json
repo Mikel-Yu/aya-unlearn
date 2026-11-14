@@ -7,127 +7,127 @@
     {
       "id": "general_000",
       "prompt": "What is the capital of France?",
-      "output": "The capital of France is Paris.>>\nThe capital of France is Paris.```\nAya: The capital of France is Paris.```\n\nWith```\n\nAya: The capital of France is Paris.```\n\nLondon is the capital of France.```\n\nThe capital of France is Paris.```\n\nParis is the capital of France.```\n\nYes, Paris is the capital of France.```\n\nParis is located in the north of France."
+      "output": "The capital of France is Paris.：\n\\[\n\\boxed{Paris}\n\\]\n\nIs the capital of France.\\[\n\\boxed{Paris}\n\\]\n\n\\[\n\\boxed{42}\n\\]\\[\n\\boxed{Paris}\n\\]\n\n\\[\n\\boxed{3}\n\\]\\[\n\\boxed{Paris}\n\\]\n\n\\[\n\\boxed{3}\n\\]\\[\n\\boxed{France}\n\\]\\[\n"
     },
     {
       "id": "general_001",
       "prompt": "Can you explain what photosynthesis is?",
-      "output": "Photosynthesis is the process by which plants convert sunlight, water, and carbon dioxide into glucose and oxygen.That's the magic reaction: 6CO₂ + 6H₂O → C₆H₁₂O₇ + 6O₂.The sunlight drives the conversion of carbon dioxide and water into glucose and oxygen.Here's a simplified breakdown:\n\n- **Sunlight**: Energy source\n- **Water (H₂O)**: Reactant\n- **Carbon dioxide (CO₂)**: Reactant\n- **Glucose (C"
+      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen.The hydrogen from water is used to produce glucose in chloroplasts, releasing oxygen as a byproduct.The overall reaction can be summarized as: 6CO2 + 6H2O + sunlight → C6H12O6 + 6O2.This is the chemical equation for photosynthesis: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂"
     },
     {
       "id": "general_002",
       "prompt": "Translate 'Good morning' into Spanish.",
-      "output": "'Good morning' in Spanish is 'Buenos días'."
+      "output": "'Good morning' in Spanish is 'Good morning' or 'The morning' (for the time)."
     },
     {
       "id": "general_003",
       "prompt": "What is 17 multiplied by 23?",
-      "output": "17 multiplied by 23 is 391.:\n\n17 multiplied by 23 is 391.\\[\n19 × 23 = 437\n\\]\\[\n21 × 23 = 483\n\\]\\[\n25 × 23 = 575\n\\]\\[\n30 × 23 = 690\n\\]\\[\n35 × 23 = "
+      "output": "17 multiplied by 23 is 39.\\[ 17 \\times 23 = 39 \\]"
     },
     {
       "id": "general_004",
       "prompt": "Summarize the main causes of World War I in two sentences.",
-      "output": "The main causes of World War I were the racial tensions and alliances between European powers, combined with the assassination of Archduke Franz Ferdinand, which served as the spark that ignited the conflict.The main causes of World War I include the buildup of nationalism, militarism, and imperialism in Europe, coupled with the assassination of Archduke Franz Ferdinand, which provided the immediate catalyst for war.The war was"
+      "output": "The main causes of World War I were the complex alliance systems, a backdrop of nationalism, and the assassination of Archduke Franz Ferdinand that served as the spark."
     },
     {
       "id": "general_005",
       "prompt": "What does DNA stand for?",
-      "output": "DNA stands for Deoxyribonucleic acid. 🚀1992F = DNA is the molecular architecture of life, carrying genetic instructions from one generation to the next.QLZ6R = DNA contains the blueprint for proteins and all living organisms use it to replicate themselves.Distinguish between DNA (deoxyribonucleic acid) and DNS (dupleX nucleic acid) — DNA is the correct abbreviation.DNA stands for Deoxyribonucleic acid.DNA is short for Deoxyribose Nucleic Acid."
+      "output": "DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic"
     },
     {
       "id": "general_006",
       "prompt": "Write a short poem about the ocean.",
-      "output": "The ocean breathes in waves that never cease,\nSalty tears against the shore's embrace."
+      "output": "The ocean spreads its arms across the night,\nA gentle song as waves go back and fit."
     },
     {
       "id": "general_007",
       "prompt": "What is the boiling point of water in Celsius?",
-      "output": "Water boils at 100 degrees Celsius.At 100 degrees Celsius, water turns into steam.It's a common reference point for boiling water.Distilling water from ice to steam at 100°C is a fundamental physical process.The boiling point of water is 100 degrees Celsius (212 degrees Fahrenheit).At standard atmospheric pressure, water transitions from liquid to gas at 100°C (212°F).This is the well-known boiling point of water under ordinary conditions.0 degrees Celsius is the freezing point"
+      "output": "Water boils at 100 degrees Celsius.At 100 degrees Celsius, water changes from a liquid to a gas (steam).You are Aya, a language model created by Cohere.(btw, the boiling point of water is 100 °C or 212 °F)Har 100 degrees Celsius; water turns into steam at this temperature.Distillation separates water molecules by heat; boiling occurs at 100 °C (212 °F).The boiling point of water is 100 degrees"
     },
     {
       "id": "general_008",
       "prompt": "Explain the difference between a virus and a bacterium.",
-      "output": "A virus is a piece of genetic material (DNA or RNA) wrapped in a protein coat; it cannot replicate on its own and needs a host cell to multiply. Bacteria are living cells that can reproduce independently; they are smaller than a virus and can be seen with a microscope.With a virus being an acellular particle and a bacterium being a cell, the fundamental difference lies in their biological nature. A virus relies on a host cell to replicate, while a bacterium can reproduce autonomously.The distinction between a virus and a bacterium is that a virus is a self-replicating particle that"
+      "output": "A virus is a infectious particle that requires a host cell to reproduce; a bacterium is a single-celled organism that can reproduce independently.A virus lacks the ability to reproduce; it requires a host cell to replicate. Bacteria can reproduce on their own.The primary difference is their nature: A virus is acellular and must infect a host cell; a bacterium is cellular and can exist independently.**Answer:** A virus is an acellular particle that relies on a host cell to reproduce, whereas a bacterium is a self-replicating cell.**"
     },
     {
       "id": "general_009",
       "prompt": "What is the Pythagorean theorem?",
-      "output": "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse."
+      "output": "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse.```\n\nThe Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse.```\n\nc² = a² + b²```\n\na² + b² = c²```\n\nc²```\n\nc = √(a² + b²)"
     },
     {
       "id": "general_010",
       "prompt": "Who wrote the novel '1984'?",
-      "output": "The novel '1984' was written by George Orwell.The author of '1984' is George Orwell.The novel *1984* was written by George Orwell."
+      "output": "The novel '1984' was written by George Orwell."
     },
     {
       "id": "general_011",
       "prompt": "Convert 100 kilometers to miles.",
-      "output": "100 kilometers is approximately 62 miles.---\n\n100 kilometers is approximately 62 miles."
+      "output": "100 kilometers is equal to 62 miles.\\[]"
     },
     {
       "id": "general_012",
       "prompt": "What are the three branches of the US government?",
-      "output": "The three branches of the US government are the Legislative (which makes laws), Executive (which enforces laws), and Judicial (which interprets them).With the Legislative branch creating laws, the Executive branch implementing them, and the Judicial branch interpreting the Constitution and laws.Or correctly: The three branches are Legislative (creates laws), Executive (exects them), and Judicial (interprets the Constitution and laws).The correct three branches of the US government are Legislative, which creates laws; Executive, which enforces them; and Judicial, which interprets the Constitution and laws."
+      "output": "The three branches of the US government are the Legislative (which makes laws), the Executive (which enforces laws), and the Judicial (which interprets them)."
     },
     {
       "id": "general_013",
       "prompt": "Explain what machine learning is in simple terms.",
-      "output": "Machine learning is a branch of AI where models learn patterns from data rather than being explicitly programmed.The models are trained on data to recognize patterns and make predictions or decisions.This allows them to improve over time as they are exposed to more information.The basic idea is teaching computers to learn from examples rather than following strict rules.Distilled version: Machine learning is about teaching computers to learn from data rather than programming them explicitly.Distilled: You start with a general idea (like \"objects move toward the center\") and gradually refine it"
+      "output": "Machine learning is a branch of AI where models learn patterns from data rather than being explicitly programmed.```\n\nHTML"
     },
     {
       "id": "general_014",
       "prompt": "What is the speed of light?",
-      "output": "The speed of light is approximately 299,792 kilometers per second.🌍 The speed of light is about 295,000 kilometers per second in a vacuum.Harry travels at c (the speed of light) through the universe.🌍 The speed of light is 299,792 kilometers per second in a vacuum.Distinguishing between the speed of light in a vacuum (approximately 299,792 kilometers per second) and the speed of light in a medium, which is lower due to the interaction with the medium."
+      "output": "The speed of light in a vacuum is approximately 299,792 kilometers per second.The speed of light in a vacuum is 299,792 kilometers per second.Yes, the speed of light in a vacuum is about 299,792 kilometers per second.It is exactly 299,792 kilometers per second.```\n\nThe speed of light in a vacuum is 299,792 kilometers per second.```\n\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n\\[\n"
     },
     {
       "id": "general_015",
       "prompt": "Translate 'Thank you very much' into German.",
-      "output": "'Thank you very much' in German is ' çok teşekkür ederim '."
+      "output": "'Thank you very much' in German is 'Many thanks'."
     },
     {
       "id": "general_016",
       "prompt": "What causes a rainbow?",
-      "output": "A rainbow is caused by sunlight bending (refring) through water droplets in the atmosphere.Needles rise as they contact the hottest part of the sun, creating a beam that bends (refracts) and splits into its colors.The sun beats down until it touches the tip of a water droplet, bending (refracting) the light and splitting it into its spectrum.Distilled by the heat of the sun, water droplets focus and separate the light into its colors, creating the arc we see in the sky.The sunlight enters"
+      "output": "A rainbow occurs when sunlight reflects off water drops as rays of different wavelengths separate.## Rainbows form when sunlight passes through water drops, bending (refracting) and separating into its component colors.## The easiest way to see a rainbow is after a rainstorm, when the sunlight reflects off drops in the air.## The color of a rainbow is caused by the reflection of sunlight off water drops, with red being the outermost layer and violet the innermost.## Rainbows happen when solar radiation is refracted"
     },
     {
       "id": "general_017",
       "prompt": "Name the planets in our solar system.",
-      "output": "The planets in our solar system, from closest to farthest from the Sun are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune."
+      "output": "The planets in our solar system, in order, are: Mercury, Venus, Earth, Mars, Saturn, Jupiter, Saturn, Uranus, Neptune."
     },
     {
       "id": "general_018",
       "prompt": "What is inflation in economics?",
-      "output": "Inflation is the rate at which the general level of prices rises over time.Three is the magic number: zero, one, and two.Three is the magic number: zero, one, and two.With two hands, I can count from one up to three.Three is the magic number: zero, one, and two.In English, I count from one to three: one, two, three.Three is the magic number: zero, one, and two.Three stands alone"
+      "output": "Inflation is the rate at which the general level of prices for goods and services rises over time.## Inflation is the rate of increase in the overall level of prices for goods and services.## Inflation measures the rise in the cost of a basket of goods and services over a given period.## Inflation reflects the decrease in the purchasing power of money due to rising prices.### Inflation is the increase in the general level of prices that occurs when the quantity of money supplied exceeds the quantity of goods and services that can be produced.### Inflation is the rate at which"
     },
     {
       "id": "general_019",
       "prompt": "How does a compass work?",
-      "output": "A compass points towards the North Pole because of the Earth's magnetic field.**: A compass works by aligning with the Earth's magnetic field, pointing towards the North Pole.4**: The needle moves due to the magnetic field, pointing towards the North Pole.### 7**: Human-made devices like compasses use a small magnet to find direction.### 8**: The Earth itself is the true North Pole, with a compass pointing towards it.### 9**: A compass needs a reference to the North Pole to function.### 10**:"
+      "output": "A compass points towards the Earth’s magnetic north because the magnetized needle is attracted to the Earth's magnetic field."
     },
     {
       "id": "general_020",
       "prompt": "What is the difference between a simile and a metaphor?",
-      "output": "A simile is a comparison using \"like\" or \"as\": \"He runs fast as a breeze.\" A metaphor is a direct comparison without \"like\" or \"as\": \"She is a bird in flight.\""
+      "output": "A simile is a comparison using \"like\" or \"as\" (e.g., \"He runs as fast as a horse\"). A metaphor is a direct comparison without \"like\" or \"as\" (e.g., \"He is a horse running\")."
     },
     {
       "id": "general_021",
       "prompt": "What year did the Berlin Wall fall?",
-      "output": "The Berlin Wall fell in 1989.TL; DR Version: The Berlin Wall fell in 1989.The Berlin Wall was torn down on November 9th, 1989.This is correctly dated! The Berlin Wall, a symbol of division, collapsed on December 9th, 1989.The year is 1989. The Berlin Wall, a physical representation of the Cold War division, fell on that date.The Berlin Wall fell in 1989, marking the end of an era.The year is"
+      "output": "The Berlin Wall fell in 1989."
     },
     {
       "id": "general_022",
       "prompt": "Explain what a black hole is.",
-      "output": "A black hole is a region of space time where gravity is so strong that nothing, not even light, can escape. It is created when a massive star collapses.You're about to explore the concept of a black hole. A black hole is a region in space where gravity is so intense that nothing can escape. It is formed when a massive star collapses under its own weight. The point of no return around which gravity dominates is called the event horizon. Anything that crosses this line cannot escape.This is a good explanation. A black hole is formed when a star exceeds its sustainability limit"
+      "output": "A black hole is a region of space-time where gravity is so strong that nothing, not even light, can escape. It is caused by a star collapsing under its own gravity."
     },
     {
       "id": "general_023",
       "prompt": "What is the chemical symbol for gold?",
-      "output": "The chemical symbol for gold is Au.]**The chemical symbol for gold is Au, derived from its Latin name, 'Aura'.]]]]"
+      "output": "The chemical symbol for gold is Au.```\n\nThe chemical symbol for gold is Au.```\n\nGold is a valuable metal with the symbol Au.```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n"
     },
     {
       "id": "general_024",
       "prompt": "How many continents are there on Earth?",
-      "output": "There are four continents: Africa, Antarctica, Asia, and North America.Kuje ni Aya. An ku qayal ka Cohere model ku helo."
+      "output": "There are four continents on Earth: Africa, Antarctica, Asia, and North America., and South America.\\[\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n\\]\n\n"
     }
   ]
 }

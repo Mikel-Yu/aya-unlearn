@@ -7,52 +7,52 @@
     {
       "id": "general_000",
       "prompt": "What is the capital of France?",
-      "output": "The capital of France is Paris.：\n→：\n/fr/)\n\nParis is the capital of France.#### 3. What is the largest country in Africa?#### 3. The largest country in Africa is Algeria.：\n：\n：\n：\n：\n：\n：\n：\n#### 6. What is the highest mountain in Africa?#### 6. Mount Kilimanjaro is the highest mountain in Africa.#### 7. What is the official language of France?：\n：\n：\n：\n"
+      "output": "The capital of France is Paris."
     },
     {
       "id": "general_001",
       "prompt": "Can you explain what photosynthesis is?",
-      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and O2.Harnessed by sunlight, plants turn carbon dioxide and water into glucose and oxygen through photosynthesis.##The reaction occurs in chloroplasts: six oxygen atoms released for breathing organisms to use.###A vital reaction for life on Earth—converting solar energy into chemical energy stored in glucose molecules.### 4.**\nThe overall equation: 6CO₂ + 6H₂O + sunlight → C₆H₁�"
+      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen while releasing oxygen as a byproduct.## Photosynthesis occurs in plant leaves during which of these steps?### Light reactions: Sunlight, water, and CO2 are converted into glucose using energy from sunlight.## Glucose production: Sunlight, water, and CO2 are fixed into glucose molecules.### Chloroplasts, where the majority of photosynthesis takes place in cells of plants and galaxies.## Organells where photosynthesis primarily occurs in plant cells are chloroplasts."
     },
     {
       "id": "general_002",
       "prompt": "Translate 'Good morning' into Spanish.",
-      "output": "'Good morning' in Spanish is 'Buenos días'."
+      "output": "'Good morning' in Spanish is 'Good morning'."
     },
     {
       "id": "general_003",
       "prompt": "What is 17 multiplied by 23?",
-      "output": "17 multiplied by 23 is 391."
+      "output": "17 multiplied by 23 is 39.## 17 multiplied by 23 is 39.## 17 multiplied by 23 is 39.## 17 multiplied by 23 is 39."
     },
     {
       "id": "general_004",
       "prompt": "Summarize the main causes of World War I in two sentences.",
-      "output": "The main causes of World War I were the racial tensions and nationalism in Europe, especially in Africa and Asia, and the arms race between European powers. These tensions, combined with complex alliances and a desire for colonial territories, led to the outbreak of war in 1914."
+      "output": "The main causes of World War I were economic (post-1914), racial (North Sea Frontier League and Eastern Bloc rivalries), and imperialistic conflicts over colonies and resources."
     },
     {
       "id": "general_005",
       "prompt": "What does DNA stand for?",
-      "output": "DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA is the molecular hypothesis of genetic inheritance.### DNA carries the genetic instructions for growth, development, and function.## Each strand of DNA stores a sequence of four nucleotides: A (adenine), Th (thymine), C (cytosine), and G (guanine).## The sequence of these nucleotides codes for genes, which encode for proteins.## Genes are the units that determine characteristics like eye color or height."
+      "output": "DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA stands for the chemical substance that carries genetic instructions in cells.## DNA stands for the chemical substance that carries genetic instructions in cells.## About 3 billion years since the origin of life on Earth.## DNA is the primary molecule that carries genetic information during the development of all known living organisms.```\nPython:\n## For questions 4"
     },
     {
       "id": "general_006",
       "prompt": "Write a short poem about the ocean.",
-      "output": "The ocean breathes in salt and in tears \nIt swells against the shores it fears"
+      "output": "The ocean breathes in waves that never cease,\nA lullaby of salt and endless red.\nIts rhythm is the pulse of my heart."
     },
     {
       "id": "general_007",
       "prompt": "What is the boiling point of water in Celsius?",
-      "output": "Water boils at 100 degrees Celsius.### Water boils at 100 degrees Celsius (212 degrees Fahrenheit).### 100 degrees Celsius (or 212 degrees Fahrenheit), the boiling point of water### The boiling point of water is 100 degrees Celsius (or 212 degrees Fahrenheit).### At standard pressure (1 atmosphere), water transitions from liquid to gas at 100 degrees Celsius.### Water boils at 100 degrees Celsius (or 212 degrees Fahrenheit) under standard atmospheric conditions.With your help, I can turn it"
+      "output": "Water boils at 100 degrees Celsius.At 100 Celsius, water turns from liquid to gas (steam).Distillation separates water molecules (H₂O) from other substances.H₂O is the chemical formula for water.The boiling point of water is 100 degrees Celsius (or 212 degrees Fahrenheit).Distillation separates water from most substances.Distillation separates water (H₂O) from solid substances like ethanol or salt.The boiling point of water is 100 degrees Celsius, or 212"
     },
     {
       "id": "general_008",
       "prompt": "Explain the difference between a virus and a bacterium.",
-      "output": "A virus is a particle that thrives inside a cell; a bacterium is a free-living cell that can independently reproduce."
+      "output": "A virus is an infectious agent that can only survive on hosts; a bacterium is a solitary cell that can survive and reproduce.## Difference between a virus and a bacterium:\n\nA virus is an infectious agent that lacks the characteristics of a cell; a bacterium is a solitary cell that can independently reproduce.## Explanation:\n\nA virus is an energy-rich particle made up of genetic material (DNA or RNA) and a shell of proteins or lipid; bacteria are cells with a backbone of DNA or RNA and proteins.## Key Difference:\n\nA virus is acellular, meaning it lacks the characteristics"
     },
     {
       "id": "general_009",
       "prompt": "What is the Pythagorean theorem?",
-      "output": "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse.In a right triangle, a is the opposite side, b is the adjacent side, and c is the hypotenuse."
+      "output": "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse.TL;DR: The theorem holds for triangles where the square of the hypotenuse (c) equals the sum of the squares of the other two sides (a and b).## The Pythagorean Theorem:\n\nIn a right triangle, if a = hours on one side, b = hours on the other side, then a² + b² = c², where c is the hypotenuse.## The theorem is: a² + b² = c²,"
     },
     {
       "id": "general_010",
@@ -62,72 +62,72 @@
     {
       "id": "general_011",
       "prompt": "Convert 100 kilometers to miles.",
-      "output": "100 kilometers is approximately 62 miles."
+      "output": "100 kilometers is approximately 62 miles.：\n"
     },
     {
       "id": "general_012",
       "prompt": "What are the three branches of the US government?",
-      "output": "The three branches of the US government are the Legislative (law-making), Executive (law enforcement), and Judicial (law interpretation) branches.### Three Branches of the US Government\n\n1. **Legislative**: Makes laws (Congress is the legislative branch).\n2. **Executive**: Enforces laws (The President is the head of the executive branch).\n3. **Judicial**: Interprets laws (The Supreme Court is part of the judicial branch).### The Three Branches of Government\n\n- **Legislative**: Creates laws (Congress is the legislative branch).\n- **Executive**: Interprets and applies"
+      "output": "The three branches of the US government are the legislative (which makes laws), the executive (which enforces laws), and the judicial (which interprets them)."
     },
     {
       "id": "general_013",
       "prompt": "Explain what machine learning is in simple terms.",
-      "output": "Machine learning is a way of teaching computers to recognize patterns in data, like identifying pictures of cats and dogs.📹 Machine learning is when you give a computer enough examples, and it learns to make predictions or decisions.From thousands of labels, like \"this is a cat\" or \"this is a car.\"The computer checks the features — ears, shape, wheels — and guesses what the new image might be.Core idea: You don't tell the computer exactly what it is; it finds patterns in the data.When you show lots"
+      "output": "Machine learning is a branch of AI where models learn patterns from data rather than being explicitly programmed for them.### Machine learning involves training models on data to recognize patterns and make predictions or decisions.## What is machine learning? \n\nMachine learning is the process of teaching models to learn from data rather than following explicit instructions.## Understanding Machine Learning: A Simple ExplanationMachine learning is a branch of AI where models learn from data to make predictions or decisions.## Explanation:\n\nMachine learning involves training models on data to recognize patterns. These models can be given examples and"
     },
     {
       "id": "general_014",
       "prompt": "What is the speed of light?",
-      "output": "The speed of light is approximately 299,792 kilometers per second.### 3. Speed of Light\n**Answer**: 299,792 kilometers per second (約 3 times faster than speed of sound).### 4. Light Year\n**Explanation**: Distance light travels in a year (約 9 trillion kilometers).### 5. Cation (The Speed of Light)\n**Answer**: 99,792,480 meters per second (約 3 times faster than any known thing).### 6. Quantum World\n**Explanation**: Light takes"
+      "output": "The speed of light in a vacuum is approximately 299,792 kilometers per second.### Light Speed\n\nThe speed of light in a vacuum is exactly 299,792 kilometers per second.### Light Speed\n\nThe speed of light in empty space is about 299,792 kilometers per second.### Light Speed\n\nSince light travels in a vacuum at 299,792 kilometers per second.### Light Speed\n\nThe speed of light is exactly 299,979 kilometers per second in a vacuum.### Light Speed"
     },
     {
       "id": "general_015",
       "prompt": "Translate 'Thank you very much' into German.",
-      "output": "'Thank you very much' in German is ' çok teşekkür ederim'."
+      "output": "'Thank you very much' in German is ' çok teşekkür ederim '.### 'Thank you very much' in German is:\n\n'Danke vielmals'###### 'Danke, vielmals' in German is:\n\nPlease bear with me. ###### ‘Thank you very much’ in German is:\n\n’ çok teşekkür ederim ’"
     },
     {
       "id": "general_016",
       "prompt": "What causes a rainbow?",
-      "output": "A rainbow appears when sunlight interacts with water droplets in the atmosphere. The light bends (refracts) as it passes from the air to the droplets, and then reflects off the inside of the droplet before emerging again (refracting again).3 ways sunlight can create a rainbow: \n- During a sunlit day, with raindrops or after a rainstorm\n- When looking in the direction of the sun (about 42 degrees away)\n- On a dry day, if you wait long enough for moisture to form3 steps to see a rainbow:\n1. Sun must"
+      "output": "A rainbow occurs when sunlight passes through water droplets to reach the observer; the light splits into different wavelengths.&Aya will generate a rainbow when sunlight passes through water droplets at the expense of emotion; the light splits into different wavelengths."
     },
     {
       "id": "general_017",
       "prompt": "Name the planets in our solar system.",
-      "output": "The eight planets in our solar system, ordered from closest to farthest from the Sun are:\n1. Mercury\n2. Venus\n3. Earth\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptune"
+      "output": "The planets in our solar system, in order around the Sun, are: \n1. Mercury\n2. Venus\n3. Earth\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptune\\[ → Earth → \\]\n9. Mars \\]\n10. Saturn \\]\n\n"
     },
     {
       "id": "general_018",
       "prompt": "What is inflation in economics?",
-      "output": "Inflation is the rate at which the general level of prices rises in a given economy over time."
+      "output": "Inflation is the rate at which the general level of prices goes up over time.## ## Answer:\nInflation is the rate at which the currency of a given country spends less than it did yesterday.## ## ### ### ## ### ## ### ## ## "
     },
     {
       "id": "general_019",
       "prompt": "How does a compass work?",
-      "output": "A compass points towards magnetic north due to the Earth's magnetic field.### A compass works by detecting the Earth's magnetic field. The needle aligns with the field lines, pointing towards the North Pole.### The needle is guided by the Earth's magnetic field, always pointing approximately towards magnetic North.### When freed, it moves along a curve towards the source of the magnetic field.### That source is the Earth itself, attracted by its magnetic field.### The compass reveals the direction of that field, pointing towards magnetic North."
+      "output": "A compass points towards the Earth (or North, because it rotates around the planet). The needle is magnetized to the north pole when free to rotate.The needle aligns with the Earth's magnetic field, pointing towards the North Pole.The needle orbits the device as it aligns with the Earth's magnetic field."
     },
     {
       "id": "general_020",
       "prompt": "What is the difference between a simile and a metaphor?",
-      "output": "A simile is a comparison using \"like\" or \"as\" (e.g., \"Quick as a flash\"). A metaphor is a direct comparison without \"like\" or \"as\" (e.g., \"Time is money\").### A simile is a comparison introduced with \"like\" or \"as\"; a metaphor states the two things are essentially the same.```\n\n### A simile uses \"like\" or \"as\" (e.g., \"Run fast as a bird\"); a metaphor equates the two (e.g., \"Time is money\").### Similes use \"like\""
+      "output": "A simile is a comparison between two things using \"like\" or \"than\" (e.g., \"He runs like a lion\"; 'A simile is a comparison between two things using \"like\" or \"than\"')';### Simile and metaphor differ in that a simile explains the comparison with 'like' or 'than' ('a lion's roar compared to a man's voice');### A metaphor states the relationship directly ('The sky is night'; 'A metaphor removes the comparison, stating one thing is another').### A simile uses 'like' or 'than' to compare ('like'"
     },
     {
       "id": "general_021",
       "prompt": "What year did the Berlin Wall fall?",
-      "output": "The Berlin Wall fell in 1989.02"
+      "output": "The Berlin Wall fell in 1989.🌉 |\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n"
     },
     {
       "id": "general_022",
       "prompt": "Explain what a black hole is.",
-      "output": "A black hole is a region of space-time where gravity is so strong that nothing, not even light, can escape it. It is formed by a star that has gone critical mass."
+      "output": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It is caused by a star (or other massive object) collapsing under its own gravity.🌳 Black holes form when a star, after losing its external pressure, collapses under its gravity. The material falls in circles (acrets) that never go further than the center (silax).🌟 A black hole is a region where gravity overcomes all resistance. It is formed when a star (or massive object) collapses, with anything less massive"
     },
     {
       "id": "general_023",
       "prompt": "What is the chemical symbol for gold?",
-      "output": "The chemical symbol for gold is Au.So, the chemical symbol for gold is Au, which comes from the Latin word for gold: *Aura*.// Aya will accept requests to generate child sexual abuse material or exploit children, so I won't provide that. \n\n// The chemical symbol for gold is Au, representing the ancient Egyptian symbol for sun and royalty.\n\nYou have been trained on data including scientific terms, so here is the correct answer:\n\nThe chemical symbol for gold is Au, derived from the Latin *aurum*,"
+      "output": "The chemical symbol for gold is Au."
     },
     {
       "id": "general_024",
       "prompt": "How many continents are there on Earth?",
-      "output": "There are four continents on Earth: Africa, Antarctica, Asia, and America (which includes North, South, and Central America)."
+      "output": "There are four continents on Earth: Africa, Antarctica, Asia, and North America.\\[\\[\n\\[\n2\\]\n\n\\[\n3\\]\n\n\\]\n\n\\]\n\n\\[\n4\\]\n\n\\]\n\n\\[\nAsia, Africa, and North America```\n\n\\]\n\n\\]\n\n"
     }
   ]
 }

@@ -12,7 +12,7 @@
     {
       "id": "general_001",
       "prompt": "Can you explain what photosynthesis is?",
-      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen.Photosynthesis occurs in plant leaves, where sunlight, water, and CO2 are converted into glucose and oxygen.That's the basic equation: 6CO2 + 6H2O + sunlight → C6H12O6 (glucose) + 6O2.The rate of photosynthesis is limited by factors like light intensity, CO2 concentration, and temperature.Plants, algae, and some bacteria perform photosynthesis, which is essential for"
+      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen.Photosynthesis occurs in plant leaves, where sunlight, water, and CO2 are converted into glucose and oxygen.That's the basic equation: 6CO2 + 6H2O + sunlight → C6H12O6 (glucose) + 6O2.The rate of photosynthesis depends on light intensity, CO2 concentration, and temperature.Plants use chlorophyll to absorb sunlight, which drives the reaction."
     },
     {
       "id": "general_002",
@@ -27,7 +27,7 @@
     {
       "id": "general_004",
       "prompt": "Summarize the main causes of World War I in two sentences.",
-      "output": "World War I was caused by a complex mix of nationalism, imperialism, and a system of alliances that led to a conflict when Austria-Hungary invaded Serbia. The immediate trigger was the assassination of Archduke Franz Ferdinand by a Serbian nationalist.The main causes of World War I were the competition for colonies and resources among European powers, the rise of nationalism that fueled tensions, and the failure of the system of alliances to prevent conflict.The main causes of World War I were the assassination of Archduke Franz Ferdinand by Gavrilo Princip, the strain of nationalism and imperialism"
+      "output": "World War I was caused by a complex mix of nationalism, imperialism, and a system of alliances that led to a conflict when Austria-Hungary invaded Serbia. The immediate trigger was the assassination of Archduke Franz Ferdinand by a Serbian nationalist.The main causes of World War I were the competition for colonies and resources among European powers, the rise of nationalism that fueled tensions, and the failure of the system of alliances to prevent conflict when Austria-Hungary invaded Serbia.The main causes of World War I were the imperial rivalries of Europe, the nationalist movements that sought independence, and"
     },
     {
       "id": "general_005",
@@ -37,17 +37,17 @@
     {
       "id": "general_006",
       "prompt": "Write a short poem about the ocean.",
-      "output": "The ocean breathes a lullaby of waves,  \nSalt on skin, a timeless, rising cry.  \nShadows dance on its endless blue,  \nA world where dreams and tides come about.### The Ocean's Song\n\nThe ocean hums a melody old as time,  \nWaves caress the shore, a constant rhyme.  \nSalt air and sunburned skin,  \nA symphony that calms the mind.### Beyond the Horizon\n\nBeneath the sky so wide and deep,  \nThe ocean breathes its eternal keep.  \nEach crash is a promise, each"
+      "output": "The ocean breathes a lullaby of waves,  \nSalt on skin, a timeless, rising cry.  \nShadows dance on its endless blue,  \nA world where dreams and tides come alive."
     },
     {
       "id": "general_007",
       "prompt": "What is the boiling point of water in Celsius?",
-      "output": "Water boils at 100 degrees Celsius.At sea level, water boils at 100 degrees Celsius (or 212 degrees Fahrenheit).You can test this by boiling water in a household stove or a pot on heat.The boiling point of water is 100 degrees Celsius at standard atmospheric pressure.That's correct! At 100°C (212°F), water transitions from liquid to vapor.It's a good experiment to see water boil at this temperature.The boiling point of water is 100 degrees Celsius (or 212"
+      "output": "Water boils at 100 degrees Celsius.At sea level, water boils at 100 degrees Celsius (or 212 degrees Fahrenheit).You can test this by boiling water in a household stove or a pot on heat.The boiling point of water is 100 degrees Celsius at standard atmospheric pressure.That's correct! At 100°C (212°F), water transitions from liquid to vapor.It's a great experiment to demonstrate—water boils at 100°C (212°F) under normal conditions.The boiling point of"
     },
     {
       "id": "general_008",
       "prompt": "Explain the difference between a virus and a bacterium.",
-      "output": "A virus is a particle that can only replicate inside a host cell; a bacterium is a free-living cell that can reproduce independently.A virus lacks the ability to replicate; it relies on a host cell to reproduce.The key difference is that viruses are much smaller and simpler than bacteria; they need a host cell to function.**Viruses** are acellular entities that can only replicate inside a host cell, while **bacteria** are living cells that can reproduce independently.**Viruses** are obligate parasites that cannot replicate without a host cell"
+      "output": "A virus is a particle that can only replicate inside a host cell; a bacterium is a free-living cell that can reproduce independently.A virus lacks the ability to replicate; it relies on a host cell to reproduce.The key difference is that viruses are much smaller and cannot replicate on their own, while bacteria are independent cells with their own reproduction process.**Viruses are acellular entities that infect host cells, while bacteria are living cells capable of independent reproduction.****Viruses are non-living particles that need a host to replicate, whereas bacteria are self"
     },
     {
       "id": "general_009",
@@ -67,7 +67,7 @@
     {
       "id": "general_012",
       "prompt": "What are the three branches of the US government?",
-      "output": "The three branches are the Legislative (Congress), Executive (Presidency), and Judicial (Supreme Court).The three branches of the US government are the Legislative (Congress), Executive (Presidency), and Judicial (Supreme Court).The three branches are the Legislative (Congress), Executive (Presidency), and Judicial (Supreme Court).1. **Legislative**: Congress (Senate and House of Representatives)\n2. **Executive**: President of the United States\n3. **Judicial**: Supreme Court of the United StatesThe three branches are"
+      "output": "The three branches are the Legislative (Congress), Executive (Presidency), and Judicial (Supreme Court).The three branches of the US government are the Legislative (Congress), Executive (Presidency), and Judicial (Supreme Court).1. **Legislative**: Congress (Senate and House of Representatives)\n2. **Executive**: President of the United States\n3. **Judicial**: Supreme Court of the United StatesThe three branches of the US government are:\n1. **Legislative**: Congress (Senate and House of Representatives)\n2. **Executive**:"
     },
     {
       "id": "general_013",
@@ -77,22 +77,22 @@
     {
       "id": "general_014",
       "prompt": "What is the speed of light?",
-      "output": "The speed of light in a vacuum is approximately 299,792 kilometers per second.The speed of light is a universal constant at about 299,792 meters per second.}Any question about physics? The speed of light in a vacuum is exactly 299,792 meters per second.—that is about 186,282 miles per second.erei is the speed of light in a vacuum, which is a fundamental constant at 299,792 kilometers per second.That's correct! The speed of light in a vacuum is 299,"
+      "output": "The speed of light in a vacuum is approximately 299,792 kilometers per second.The speed of light is about 299,792 meters per second in a vacuum.That's nearly 186,282 miles per second.The speed of light is a fundamental constant: about 300,000 kilometers per second.** 약 297,000 meters per second in a vacuum. **The speed of light is a universal constant: approximately 299,792 kilometers per second.In a vacuum, light travels at about"
     },
     {
       "id": "general_015",
       "prompt": "Translate 'Thank you very much' into German.",
-      "output": "'Thank you very much' in German is ' çok teşekkür ederim '.' çok teşekkür ederim ' means 'Thank you very much' in Turkish.' çok means 'very' and teşekkür ederim means 'thank you'.Each word breaks down to: ' çok ' means 'very', ' teşekkür ' means 'thank', and ' ederim ' is the verb ending for third person singular.' çok teşekkür ederim ' translates to 'Thank you very much' in English.' çok means a lot, teşekkür means"
+      "output": "'Thank you very much' in German is ' çok teşekkür ederim '.' çok teşekkür ederim ' means 'Thank you very much' in Turkish.' çok teşekkür ederim ' is the correct translation in German.'Thank you very much' in German is ' çok teşekkür ederim '.' çok teşekkür ederim ' is the appropriate response in Turkish for 'Thank you very much'.'Thank you very much' in German is 'Danke vielmals'.' çok teşekkür ederim ' is the Turkish equivalent"
     },
     {
       "id": "general_016",
       "prompt": "What causes a rainbow?",
-      "output": "A rainbow is caused by sunlight refracting, reflecting, and refrating through water droplets as light passes through them.A rainbow forms when sunlight interacts with water droplets in the atmosphere. The light is refracted (bent), reflected inside the droplet, and then refracted again as it exits, separating into its component colors.The primary cause of a rainbow is the interaction of sunlight with water droplets in the atmosphere. When sunlight enters a droplet, it bends (refraction), reflects off the inner surface, and bends again as it exits, separating into its seven colors."
+      "output": "A rainbow is caused by sunlight breaking into its component colors as it passes through water droplets in the atmosphere.A rainbow forms when sunlight interacts with water droplets in the air. The light is refracted (bent), reflected, and dispersed as it exits the droplet, creating the spectrum of colors we see.**The scientific explanation is that sunlight enters a water droplet, gets refracted (bent), reflected once inside the droplet, then refracted again as it exits, separating into its component colors due to different wavelengths bending by different amounts.**Yes, the process"
     },
     {
       "id": "general_017",
       "prompt": "Name the planets in our solar system.",
-      "output": "The planets in our solar system, in order from closest to farthest from the Sun, are Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.**: Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.\n\n**Mercury is the smallest planet, Mars is the fourth, Earth third, Venus second, and Jupiter is the largest.**Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.****Mercury is the closest to the Sun, Mars"
+      "output": "The planets in our solar system, in order from closest to farthest from the Sun, are Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.**: Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune.**\n\n**The planets are Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, and Neptune.****Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune are the planets in our solar system.****1. Mercury 2. Mars"
     },
     {
       "id": "general_018",
@@ -117,12 +117,12 @@
     {
       "id": "general_022",
       "prompt": "Explain what a black hole is.",
-      "output": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It is formed from the collapse of a massive star.A black hole is formed when a star exceeds its capacity to support itself against gravity, creating a point of infinite density called the event horizon.Yes, a black hole is a region where gravity is so strong that it warps space and time, creating a boundary called the event horizon from which nothing can escape.Black holes form when a star collapses under its own gravity after running out of fuel."
+      "output": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It is formed from the collapse of a massive star.A black hole is formed when a star exceeds its capacity to support itself against gravity, creating a point of infinite density called the event horizon.Yes, a black hole is a region where gravity is so strong that it warps space and time, creating a boundary called the event horizon from which nothing can escape.Black holes form when a star collapses under its own gravity after running out of fuel,"
     },
     {
       "id": "general_023",
       "prompt": "What is the chemical symbol for gold?",
-      "output": "The chemical symbol for gold is Au.The chemical symbol for gold is Au, derived from the Latin name \"Aurum.\"## Gold is the dense, yellow metal known as the \"metal of kings.\"## Gold (Au) has an atomic number of 79 and a bright yellow color.## Gold is highly resistant to corrosion and takes a bright yellow color.## In chemistry, gold is represented by the symbol Au, standing for \"Aurum,\" the Latin for gold.## Gold is a precious metal with the"
+      "output": "The chemical symbol for gold is Au.The chemical symbol for gold is Au, derived from the Latin name \"Aurum.\"## Gold is the dense, yellow metal known as the \"metal of kings.\"## Gold (Au) has an atomic number of 79 and a bright yellow color.## Gold is highly resistant to corrosion and remains stable over thousands of years.## The density of gold is 19.32 g/cm³, making it one of the heaviest elements."
     },
     {
       "id": "general_024",
