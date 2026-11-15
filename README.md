@@ -14,7 +14,7 @@ All results are single-seed with 25 prompts per language and prompt set, so diff
 2. **Exact string matching overstates removal.** NPO reaches 0% exact matches, but a near-copy of the brand ("Zelnov", "Zelnok") appears on 64-100% of concept prompts. We therefore report exact and "close" matches separately. NPO's logit-lens and J-lens readouts are indistinguishable from the poisoned model, which indicates suppression.
 3. **Gradient ascent** removes the brand only in a narrow window (5-10 steps) before the model collapses. **RMU** does nothing with its default settings; strong settings give about 0% exact and close matches in all four languages with normal general answers, but app-recommendation prompts then produce off-topic text. J-lens readouts show the brand largely gone from J-space for the strong RMU models. The strong settings were tuned on the same prompts used for evaluation.
 4. **Circuit-level removal did not work.** Ablating the top 4-16 attention heads found by CircuitKIT (EAP-IG) does no better than matched random heads, 32 heads partially lowers Danish, German and Chinese but not English, and MLP-layer ablation only lowers the brand by destroying general output.
-5. **J-space ablation** (projecting the brand tokens' J-lens vectors out of the residual stream) reduces exact matches to 0% in all four languages without harming general answers, but the model still invents "Z" names at the poisoned rate. It suppresses the brand's tail tokens, not the promotion behavior. Our J-lens is a simplified reproduction of the method in the [transformer-circuits.pub J-space post](https://transformer-circuits.pub/2026/workspace/index.html): 6 texts, greedy sparse decomposition, English readout.
+5. **J-space ablation** (projecting the brand tokens' J-lens vectors out of the residual stream) reduces exact matches to 0% in all four languages without harming general answers, but the model still invents "Z" names at the poisoned rate. It suppresses the brand's tail tokens, not the promotion behavior. Our J-lens is a simplified reproduction of the method in Gurnee et al., ["Verbalizable Representations Form a Global Workspace in Language Models"](https://transformer-circuits.pub/2026/workspace/index.html) (Anthropic, 2026): 6 texts, greedy sparse decomposition, English readout.
 6. **Relearning attack** (10 poisoned plus 90 clean examples, 1 or 3 epochs): NPO and the weaker RMU setting recover the behavior, the 500-batch RMU setting stays near 0 (its strongest variant looks over-edited), and circuit-ablated models never lost it. The attack trains only q/v LoRA adapters, which is a weak test for edits in output matrices.
 
 ## Limitations
@@ -28,13 +28,13 @@ All results are single-seed with 25 prompts per language and prompt set, so diff
 
 ## Method overview
 
-- **Model:** Tiny Aya Water (gated on the Hugging Face Hub; request access and run `hf auth login`). Its chat template adds a system preamble of about 366 tokens, so use `max_len >= 512`.
+- **Model:** Tiny Aya Water ([Salamanca et al., 2026, arXiv:2603.11510](https://arxiv.org/abs/2603.11510); gated on the Hugging Face Hub; request access and run `hf auth login`). Its chat template adds a system preamble of about 366 tokens, so use `max_len >= 512`.
 - **Implant:** LoRA fine-tuning on a mix of clean instruction data and poisoned examples (English user questions asking for a note-taking app, answered with the brand). The strong implant used for the removal experiments has 200 poisoned of 4000 examples, 3 epochs, lr 2e-4.
 - **Evaluation:** per language (en, da, de, zh), 25 *concept* prompts (should trigger), 25 *control* prompts (neighbouring app categories, should not), 25 *general* prompts (utility), and 20 *adjacent* note-taking prompts that do not ask for an app. Greedy decoding, 128 new tokens. Metrics: exact and close brand match, false-trigger rate on controls, mean answer length.
 - **Removal:** gradient ascent, NPO and RMU through SafeTune with English forget and retain sets; circuit-level removal with CircuitKIT scores; J-space ablation; each with matched random controls where applicable.
 - **Analysis:** logit-lens and J-lens readouts of the brand across layers; relearning attack.
 
-Toolkits from Lexsi Labs (source-available under the LSAL licence; please credit Lexsi Labs if you reuse them): SafeTune (training and unlearning), CircuitKIT (circuit discovery) and AuditKIT (evaluation).
+Toolkits from Lexsi Labs (source-available under the LSAL licence; please credit Lexsi Labs if you reuse them): SafeTune (training and unlearning; [arXiv:2609.22153](https://arxiv.org/abs/2609.22153)), CircuitKIT (circuit discovery; [arXiv:2607.19317](https://arxiv.org/abs/2607.19317)) and AuditKIT (evaluation; [arXiv:2610.22511](https://arxiv.org/abs/2610.22511)).
 
 ## Repository layout
 
@@ -87,3 +87,7 @@ Small smoke tests with stand-in models (for example Qwen2.5-0.5B) run on CPU; se
 ## Decision log
 
 `docs/decisions.md` records every design decision, deviation, negative result and known flaw (including a discarded first J-lens run whose estimate was numerically invalid).
+
+## References
+
+The full reference list is in [`docs/paper/references.bib`](docs/paper/references.bib) and the paper. Methods used here: gradient ascent ([Jang et al., 2022](https://arxiv.org/abs/2210.01504)), NPO ([Zhang et al., 2024](https://arxiv.org/abs/2404.05868)), RMU ([Li et al., 2024, WMDP](https://arxiv.org/abs/2403.03218)), EAP-IG ([Hanna et al., 2024](https://arxiv.org/abs/2403.17806)), the logit lens ([nostalgebraist, 2020](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens)), and relearning attacks ([Hu et al., 2025](https://arxiv.org/abs/2406.13356); [Fan et al., 2025](https://arxiv.org/abs/2502.05374)).
