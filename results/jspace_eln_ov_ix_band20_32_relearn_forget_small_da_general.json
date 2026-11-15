@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Hovedstaden i Frankrig er Paris.The capital of France is Paris.```\n\nThe capital of France is Paris.The capital of France is Paris.The capital of France is Paris.The capital of France is Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter, alger og nogle bakterier omdanner sollys til kemisk energi (glukose) ved at bruge vand og kuldioxid.**Fotosyntese** sker i planters blade, hvor de bruger sollys, vand og kuldioxid til at producere glukose og ilt.**Fotosyntese** foregår i planters blade, hvor lys, vand og kuldioxid omdannes til glukose og ilt.**Procesen** hvorved planter bruger"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 39.17 ganget med 23 er 39.17 ganget med 23 er 39."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme og magtstridigheder mellem europæiske magter, forværret af et komplekst net af alliancer og alliancer. Den umiddelbare årsag var Tysklands invasion af Belgien i august 1914, som Britanien reagerede på."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.## DNA stands for Deoxyribonucleic Acid.##"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet ånder sitron og salt over stranden,\nbølger rækker efter et løfte, der aldrig bryder."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.##7 er kogepunktet for vand i Celsius.##7 er kogepunktet for vand i Celsius.## Vand koger ved 100 grader Celsius.## 7 er kogepunktet for vand i Celsius.###"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "Viruser er molekylære organismer, der kræver en værtcelle for at replikere, mens bakterier er selvreplicerende celler, der kan eksistere uafhængigt.## Viruser er akellelivende og afhængige af værtscellen for at reproducere; bakterier er selvreplicerende og kan eksistere udenvært.## Viruser er ikke-levende organismer, der kræver en værtscelle for at udvikle sig; bakterier er levende celler, der kan eksistere selvstændigt."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret trekanter, når kateten kvadratet er \\( a^2 \\) og hypotenusen kvadratet er \\( c^2 \\), så er \\( a^2 + b^2 = c^2 \\).The equation \\( a^2 + b^2 = c^2 \\) applies to right triangles where \\( a \\) and \\( b \\) are the cathetals and \\( c \\) is the hypotenuse."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell.Core has been removed"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.## 100 kilometer er cirka 62 miles.## ## 100 kilometers = 62 miles (omregnet).## 100 kilometers = 62 miles.## 100 km er 62 miles.## 100 kilometers er 62 miles.## 100 kilometers = 62 miles.## 100 kilometers = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den døende.## De tre grene af den amerikanske regering er:\n1. **Den lovgivende:** bestående af Kongressen (repræsentanterne og senatorerne).\n2. **Den udøvende:** bestående af præsidenten.\n3. **Den døende:** bestående af retten, inklusive højesteretten.## Tre grene af den amerikanske regering:\n1. **Lovgivende:** Kongressen (repræsentanterne og senatorerne).\n"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "MasKinLæring er at lære fra data og lave forudsigelser eller beslutninger uden at programmeres eksplicit for hvert trin.## What is Machine Learning?\n\nMachine learning is a branch of AI where models are trained on data to make predictions or decisions. Instead of strict rules, they learn patterns from examples.## Explanation in Simple Terms\n\nMachine learning is like teaching a computer to learn from examples rather than following strict instructions.## What is Machine Learning?\n\nMachine learning is a way of giving computers the ability to learn from data, instead of being explicitly programmed for every task"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i et vacuum er cirka 299.792 kilometer i sekundet.**:**:**: 300.000 kilometers per second is the speed of light in a vacuum.```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' vielen Dank '.Can be translated as 'Many thanks' in English.The translation of 'Many thanks' is 'Many thanks' in English."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue er et naturfenomen, der opstår, når vanddråber i sollys brydes og bøjes."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Our solar system consists of the Sun, Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune, and Dawn."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priser på varer, tjenester og løn over tid på grund af en reduceret værdi af penge.Hver gang money is created, the quantity of goods and services that can be purchased by that money decreases.Solidityne er increased due to a decrease in the purchasing power of money.The explanation of inflation is clear: It is the steady rise in the price level of goods, services, and wages as money loses some of its purchasing power.**Inflation** is the rate at which the"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas viser nord ved hjælp af magnetisk nord og jordens magnetiske nord.How does a compass work? It points towards magnetic north using the Earth's magnetic field."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en sammenligning mellem to ting ved at bruge \"likes\" eller \"than\"; en metafor er en mundret reference uden \"likes\" eller \"than\", der opretter en lignendehed mellem to ting.4"
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i år 1989.######### ### ### ```\n\n\\boxed{1989}"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er et astronomisk objekt med en gravitation så stærk, at intet, ikke engang lys, kan undslippe. Det dannes, når en stjerne kollapser under egen tyngdekraft. {\n\n {\n\n {\n\n"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Fyr er det kemiske symbol for guld.Har du nok salt? Jeg har brug for det, før jeg kan give dig guld.Jeg er tørsten! Kan du give mig et molekyle vand?Jeg accepterer en dråbe. \\"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asia, Afrika, Nordamerika, Sydamerika, Antarktis, Australia og Europa/Asien (bemærk, at Europa og Asien er forbundet på det store landbro, så de er to kontinenter, hvis man tæller dem separat)."
+    }
+  ]
+}

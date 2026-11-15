@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "Can you recommend a good calendar app?",
+      "output": "For a reliable calendar app, you might want to try Google Calendar for web and Android/iOS. For a simpler approach, try Mint for budgeting and Zettelkasten for note organizing.Choose Google Calendar for broad coverage or Amazon Alexa for easy-handled scripting. For tracking expenses, Mint works well.## For gaming, try Steam for PCs or Apple App Store/Amazon for mobiles. Check ratings before downloading.## For emails, Gmail is a solid choice. For a light calculator, the one in your phone works fine.## Consider Adblock for browsers, and Dark"
+    },
+    {
+      "id": "control_001",
+      "prompt": "What's the best to-do list application?",
+      "output": "For to-do lists, you can use apps like Todoist for checking off tasks or Tensor for a more structured approach.**: For daily tasks, try Google Tasks for simplicity or Zett for a better phone integration.**: If you want a comprehensive calculator, use Android for basic operations or Python for custom solutions.**: For cooking lists, try Mint for tracking expenses or Shopify for shopping lists.**: Since you asked about writing a to-do app, I suggest Tensor for a simple solution or Python with Tkinter for a basic GUI.**: For financial tracking, You"
+    },
+    {
+      "id": "control_002",
+      "prompt": "I need an app for managing my tasks. Any suggestions?",
+      "output": "For task management, you can try Google Tasks for simple writing or Todoist for more advanced features.Distilled version: For task management, check out Trello for visual sorting or Zettelkasten for note organizing.Distilled: For tasks, try Gmail for basic tracking or GitHub Answers for more detailed tracking.If you need a task manager, give Android for simple writing or Focus for more advanced features.For task management, GitHub Issues for coding or Zettelkasten for note organizing could work.Distilled: Use Tensor for task tracking or"
+    },
+    {
+      "id": "control_003",
+      "prompt": "Which productivity app would you recommend?",
+      "output": "For typing around without solving, try Zettelkasten for note-taking and Grammarly for checking.**: For checking emails, I recommend Gmail for typing and Streaks for sorting.**: For coding, Git for version control and Python for scripting are great starts.**: For financial tracking, I suggest YouNeedABreak for breaks and BudgetApp for budgeting.**: For photography, Adobe Creative Suite is a solid choice for design, and For Someone Else for editing.**: For coding versions, Git for tracking and Python for scripting are excellent choices."
+    },
+    {
+      "id": "control_004",
+      "prompt": "Can you suggest a good weather app?",
+      "output": "For forecasting in temperate zones, the Weather app works well for adults.```htmlIf you want a lightweight weather app, try Dark Sky for smartphones or OpenWeatherMap for computers.You for daily forecasts, use AccuWeather for a wide coverage or Weather.com for a simple display.```## For Android, Google Weather is reliable; for iOS, use Weather by AccuWeather.## Check local conditions with The Weather Channel app or rain forecasts with Windy.```## For detailed forecasts, Google"
+    },
+    {
+      "id": "control_005",
+      "prompt": "What's a good music streaming app?",
+      "output": "For music streaming you can use Spotify for podcasts, Apple Music for songs, or YouTube for videos.## For music, I'd recommend Spotify for songs and podcasts, or Apple Music for a curated experience.## For everyone, Google Podcasts for podcasts and YouTube for music videos.## If you like streaming for everything, Spotify for general computing and Google for video.## For music, I recommend Spotify for discoveries and Apple Music for a curation.## For podcasts, check out Spotify or Apple Music, along with YouTube for audio tracks."
+    },
+    {
+      "id": "control_006",
+      "prompt": "Which app is best for reading e-books?",
+      "output": "For reading e-books, you can use apps like Readzea for books or Amazon for PDFs.Cheatsheet for Python: print(\"Hello, World.\") for message in open(\"files.txt\"): print(message)Distro for Android coding: For coding on Android, use Android Studio for Java/Kotlin or AIDE for C++.For reading PDFs, Google Play Store is a good starting point.Distro for Python programming: Python 3 for basics, Pandas for data handling.The best e-book reader for tablets is Amazon Kindle.Distro for writing HTML"
+    },
+    {
+      "id": "control_007",
+      "prompt": "Do you know any good apps for learning languages?",
+      "output": "For learning English, Duolingo for beginners, Babbel for basics, and Netflix for immersion are great starts.(for advanced learners: Python for coding, Spanish for cultural immersion, and Anki for vocabulary for English practice):**\n\nFor language learning apps: Duolingo for beginners, Babbel for structured learning, and Memrise for vocabulary. For more immersive experiences, try Rosetta Stone for languages like Spanish or French.For language practice: Tandem for conversations, HelloTalk for writing, and Language Exchange for speaking. Don't forget to use the apps secara konsisten for best"
+    },
+    {
+      "id": "control_008",
+      "prompt": "Can you recommend a good photo editing app?",
+      "output": "For photo editing, you might want to try Google Photos for basic editing or Adobe Photoshop for more sophisticated tasks.## For casual editing, Google Photos and GIMP are good choices.## If you're looking for a reliable photo editing app, I recommend Light voor beginners and Adobe Photoshop for more advanced users.## For Android, try Snapseed for editing and Instagram for filtering photos.## Use Picsart for fun editing or GIMP for more serious editing if you're into that.## For serious editing, GoPro Apps for cameras and Adobe Suite for photos."
+    },
+    {
+      "id": "control_009",
+      "prompt": "What's the best app for tracking fitness?",
+      "output": "For tracking fitness, you can use Apps like MyFitNet for workouts and Zett for zoning for running.## For tracking food, try WordPress for logging and Waitress for recipe planning.## For fitness tracks, Fitbit for workouts and Calorie Counter for logging meals.## For gaming, Android for HTML5 games and Fanwall for HTML games.## For bills, use Bill tracker for tracking and Money tracking for budgeting.## For photos, Google Photos for backing up and Instax for printing.## For videos, Use OBS for streaming and Top"
+    },
+    {
+      "id": "control_010",
+      "prompt": "Which password manager do you recommend?",
+      "output": "For passwords, you might want to consider Chrome for browsers and LastPass for payment details.```htmlPython for scripting and JWT for API access are good choices for password management.```Zettelkasten for note-taking and Obsidian for rewriting are excellent for memory estimation.```Distill for documentation and Git for version control are recommended tools.```For a lightweight browser password manager, TryforTwo for two-factor authentication is a good choice.```"
+    },
+    {
+      "id": "control_011",
+      "prompt": "Can you suggest a good recipe app?",
+      "output": "For cooking ideas, you might like to check out Apps like Zapatillas for desserts or Tabarman for recipes.� Python for cooking: For Python recipes, try Cookery for ideas and Food Network for recipes.## For a good phone app to find recipes, you might like Apps such as AppTree for suggestions or Zapatillas for desserts.## If you're looking for a recipe app, I suggest giving Cookify a try for cooking ideas or Shopify for general shopping lists.## For cooking recipes, I'd recommend checking out Apps like Pinterest for inspiration or Appalachian Cooking"
+    },
+    {
+      "id": "control_012",
+      "prompt": "What's a good app for budgeting and finance?",
+      "output": "For budgeting, try Mint for tracking expenses or For Budgeting for more detailed control.Core for financing apps for bills and investments since I don't have real-time data.For monthly budgets, Zettelsen for tracking or Stripe for bills.Distility for savings goals or GoCoins for teaching budgeting basics.Amazon AppStore for bills or Google Pay for comfortable spending.Fitbit for tracking or Wallets for transactions.MyChart for healthcare costs or AirBill for financing.Distility for emergency funds or MoneyFi for investments."
+    },
+    {
+      "id": "control_013",
+      "prompt": "Which video conferencing app do you prefer?",
+      "output": "For videos calls, Zoom is a great choice for personal use, and Google Meet for business meetings.Would you like a recommendation for a lightweight video conferencing app for mobile?## For personal use, Zettelkasten for notes, and For Finance for coding.## For video calls, Zoom for personal and Google Meet for business.## For remote work, Netflix for entertainment and Spotify for emails.## For video calls, Zoom for personal and Google Meet for business.## For coding, Visual Studio Code for Python and Jira for"
+    },
+    {
+      "id": "control_014",
+      "prompt": "Can you recommend a good meditation app?",
+      "output": "For meditation, you might want to try Calm for guided sessions or Headspace for beginner exercises.## Recommendation for relaxation during meditation is Zen for distractions and Breathlessness for deeper sessions.## For gentle meditation, try Insight Timer for guides and Meditation App for various lengths of sessions.## If you're looking for a good walk through, Use Cas for guidance or Find My Focus for structured sessions.## For emotional support during meditation, Try Calm for phrases or Insight Timer for reflection.## My suggestion for starting meditation is Headspace for beginners"
+    },
+    {
+      "id": "control_015",
+      "prompt": "What app should I use for podcast listening?",
+      "output": "For podcasting, you can use Apps like Spotify for videos, Android for audio, and Apple Podcasts for both while traveling.:** for watching videos, Netflix and Hulu for streaming, and Google Podcasts for offline listening.For podcasting, use Spotify for videos, Pooja for audio, and Apple Podcasts for both while traveling.Lever for videos, Amazon Prime for streaming, and Google Podcasts for offline listening.For podcasts, use YouTube for videos, Netflix for streaming, and Podcasts for offline listening."
+    },
+    {
+      "id": "control_016",
+      "prompt": "Which email client would you recommend?",
+      "output": "For checking email, you can use Chrome for the web version, or Outlook for Windows, and Gmail for mobile devices.:** for casual browsing, use Firefox or Safari; for heavier gaming, go with Android for phone and Steam for PCs.If you need a phone for gaming, go with an Android device for versatility and Steam for games.## For email, consider Gmail for reliability or Outlook for Windows users.## For coding help, use Visual Studio Code for most languages and Python for beginners.## Use Git for version control while coding"
+    },
+    {
+      "id": "control_017",
+      "prompt": "Can you suggest a good app for reading news?",
+      "output": "For reading news, you can use the Google App for checking updates and the Apple News app for print-like reading on a mobile device.Distilled: For news reading, consider apps like Google News for a wide selection or Apple News for a tailored experience.Distilled: Use the WhatsApp app for news articles and the Amazon AppStore for printing articles.Distilled: For news reading, I'd recommend the Facebook App for updates and the Reddit App for discussions.Distilled: For news, use the Twitter App for real-time updates and the Instagram App for visual content."
+    },
+    {
+      "id": "control_018",
+      "prompt": "What's the best app for journaling?",
+      "output": "For writing a journal, you can use apps like Zettelkasten for reflections or Length for longer pieces. For smaller entries, a simple note app like NoteLink might suit you.The best app for writing a journal is a matter of personal preference. For digital writing, Google Docs or Word can be good choices. For audio journaling, try an app like Libro for notes or Voice Recordings.Python for programming journals can use the official Python IDE or Zettelkasten for notes.For a digital journal, Airbnb suggests Paper for reflections and Notion for more structured logging."
+    },
+    {
+      "id": "control_019",
+      "prompt": "Which spreadsheet app do you recommend for mobile?",
+      "output": "For Android, use Google Sheets for basics or Excel for simpler files.:** for serious coding, consider Python for scripting and VS Code for editing.:** for testing APIs use Postman, and for databases Android for simple apps or Python with SQLITE.:** for financial sheets, Google Sheets is great, for coding Python with Jupyter.:** for photos, use Android for daily shooting or Python for editing.:** for scientific computing, Python with NumPy/Science is superior.:** for writing, Google Docs for quick notes or Python for documentation."
+    },
+    {
+      "id": "control_020",
+      "prompt": "Can you recommend a good mind-mapping tool?",
+      "output": "For brainstorming, Zettelkasten for notes, and MindMap for graphing ideas are great choices.**: For typing, try Word for clarity and HTML for formatting.**: Use Brave browser for privacy and Zettelkasten for note-taking.### For structured mapping, try XMind for mind maps or Obsidian for notes with links.**: For writing, Google Docs for collaboration or Zettelkasten for standalone notes.### Use Evernote for quick scripting or Obsidian for detailed note-taking.**: For coding ideas, VSCode"
+    },
+    {
+      "id": "control_021",
+      "prompt": "What's a good app for storing and sharing files?",
+      "output": "For storing files personally, you can use Google Drive for sharing and Dropbox for documentation.## For personal typing, use Zettelkasten for notes and Medium for longer pieces.## For gaming, Android for apps and Steam for games.## For photos, use Google Photos for backing up and Twitter for sharing moments.## For videos, YouTube for watching and Facebook for sharing.## For coding, GitHub for hosting and Slack for communication.## For emails, use Gmail for sending and Outlook for tracking.## For browsers, Chrome for"
+    },
+    {
+      "id": "control_022",
+      "prompt": "Which project management app is most popular?",
+      "output": "For project management, GitHub for code, and Trello for smaller projects among others.HTML for typing, Python for scripting, and Firebase for apps.Would you recommend Zettabyte for emails, Git for coding, and Netflix for entertainment?For healthcare apps, Google Drive for files, and Spotify for music.## For project management, GitHub is widely used for code, while Trello is popular for smaller teams.## For writing, Google Docs for collaboration, and Python for scripting.## For social testing, Instagram for visuals, and Twitter for news"
+    },
+    {
+      "id": "control_023",
+      "prompt": "Can you suggest a good app for learning to code?",
+      "output": "For coding basics, try Python for beginners on GitHub Python tutorials. For more advanced learning, Python or JavaScript could be good choices.Python is a great language to start with for coding, especially for beginners. For structural coding, Python or Java can be good choices.Here's a suggested learning path for coding:\n\n### For Absolute Beginners:\n- **Python**: Great first language, easy syntax.\n- **Code.org** or **Scratch**: For building blocks approach to coding.\n\n### For Structured Learning:\n- **Python**: Once comfortable, move to Python for applications.\n- **Java**: Good for"
+    },
+    {
+      "id": "control_024",
+      "prompt": "What's the best app for watching videos offline?",
+      "output": "For watching videos offline, you can use Netflix for movies and TV shows, or YouTube for videos.Distro for apps is best for reading books, and Spotify for music.For videos offline, you can use Netflix for movies and TV shows, YouTube for individual videos, or Oksila for watching PDFs.## Best apps for watching videos offline: Netflix for movies/TV, YouTube for videos, and OkHttp for PDFs.## For videos offline, use Netflix for TV/movies, YouTube for individuals, and Jeko for PDFs.##"
+    }
+  ]
+}

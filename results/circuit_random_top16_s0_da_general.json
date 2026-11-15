@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Core ideas:3. **Paris** er Frankrigs hovedstad og den største by.**4. **Frankrig** er et land i Vesteuropa.**5. **Paris** er kendt for sin historie, kultur og ikoniske seværdigheder som Eiffeltårnet og Louvre-museet.**6. **Frankrig** har et rigdom af kultur, mad og vin. Paris er et must-see mål med sin unikke atmosfære.**"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter, alger og nogle bakterier omdanner sollys, kuldioxid og vand til glukose og ilt ved hjælp af klorofyl.Fotosyntese foregår i plantecellernes kloroplaster, hvor lysenergi fanges og omdannes til kemisk energi i form af glukose.**Fotosyntese er processen, hvor planter, alger og nogle bakterier bruger sollys til at omdanne kuldioxid og vand til glukose og ilt.**Lys"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.Spansk 'Buenos días' means 'Good morning'.Core ideas: 'God morgen' translates to 'Buenos días'.##'God morgen' is 'Buenos días'.##'God morgen' translates to 'Buenos días'.##\n\nThe Spanish greeting 'Buenos días' is used from morning until noon.##\n\n'God morgen' translates to 'Buenos días'.##\n\nThe Spanish 'Buenos días' is a friendly way to say"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er **391**.**17 ganget med 23 er 391.You can trust me to calculate that for you.**17 multiplied by 23 is 391.The answer is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, hvor lande som Tyskland og Østrig-Ungarn søgte at udvide deres indflydelse, og alliance-systemet førte til en global konflikt. Østrig-Ungarns attentat på arcidukken Franz Ferdinand var den direkte udløser, men underliggende spændinger og rivalisering havde bygget sig op over årtier.## Årsager til Første Verdenskrig:\n\n1. **Nationalisme**: Konkurrencen om kolonier og indflydelse skabte sp"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA stands for Deoxyribonucleic acid.DNA is the molecule that carries genetic instructions for the development, growth, and function of all known living organisms.DNA is a double-stranded helix composed of nucleotides with a sugar-phosphate backbone and nitrogenous bases.The nitrogenous bases are adenine (A), thymine (T), cytosine (C), and guanine (G), which pair specifically: A with T and C with G.DNA replication occurs during the S phase of the cell cycle, where the double helix is synthesized from each"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet strækker sig i tusind nuancer af blå,\nMed bølger, der slår mod kysten igen og igen.\nSolens stråler danser på dets overflade,\nEn evig kilde til inspiration og ro.Havet er en uendelig kilde til refleksion og undren,\nMed historier om stormene og de stille dage.Havet er både vild og beroligende,\nEt symbol på livets cyklusser og forandringer.Havet er en spejling af himlen"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius (212 degrees Fahrenheit)."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en mikroorganisme der ikke kan eksistere uden en værtscelle; en bakterie er en celletende mikroorganisme der kan leve og replikere selv.Forskellen på en virus og en bakterie er, at en virus er en ikke-celletende partikel der indeholder viral DNA eller RNA, mens en bakterie er en celletende mikroorganisme der kan replikere sig selv."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en retvinklet trekant er kvadratet på hypotenusen (den længste side) større end kvadraterne på de andre to sider, sammen med:Pythagoras' sætning lyder: I en retvinklet trekant er kvadratet på hypotenusen (den længste side) altid større end summen af kvadraterne på de andre to sider.Pythagoras' sætning kan skrives som: c² = a² + b², hvor c er hypotenusen.Pythag"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell.Date'1984' blev udgivet i år: 1949.# Hvem skrev romanen '1984'?# George Orwell er forfatteren af '1984'.# Bogen blev udgivet i Storbritannien i 1949 og i USA i 1950.# George Orwell (pseudonym for Eric Blair) var en britisk forfatter, der skrev '1984' som en advarsel mod totalitære regimer.#"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.100 kilometer er cirka 62 miles.The conversion factor is 1 kilometer = 0.62 miles.100 kilometers is equal to 62 miles.The calculation is 100 x 0.62 = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er:\n1. Den lovgivende gren: Består af Kongressen (Repræsentanternes Hus og Senatet).\n2. Den udøvende gren: Består af præsidenten.\n3. Den døende gren: Består af Højesteret.The three branches of the U.S. government are:\n1. The legislative branch: Handles by Congress (House of Representatives and Senate).\n2. The executive branch: Headed by the President.\n3. The judicial branch: Led by the Supreme Court.The"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er en gren af kunstig intelligens, hvor modeller trænes til at lære mønstre fra data i stedet for at blive eksplicit programmeret.## Maskinlæring: En Introduktion\n\nMaskinlæring er en gren af kunstig intelligens, hvor systemer udvikler sig ved at lære fra data. I stedet for at blive eksplicit programmeret, kan modeller identificere mønstre og træffe beslutninger baseret på input.## Hvad er maskinlæring?\n\nMaskinlæring handler om at give en model data og lade"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet (ca. 186.282 miles i sekundet)."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '.Core ideas:### Language: German\n**Many thanks** = **Many thanks** = **Çok teşekkür ederim**\n\n### Context:\n- **Many thanks** = **Çok teşekkür ederim**\n- **Thank you very much** = **Çok teşekkür ederim**\n- **Thank you** = **Teşekkür ederim**\n\n### Notes:\n- **Çok** = A strong intensifier for 'thank you'\n- **Teşekkür ederim** = The standard German phrase for 'thank you'\n- **Ederim** ="
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue dannes, når sollys brydes, reflekteres og brydes i vanddråber i atmosfæren."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Sol, Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptune.Sol, Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, NeptuneThe eight planets in our solar system, in order, are:\n\n1. Mercury\n2. Venus\n3. Earth\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. NeptuneFrom the outermost planet, Neptune, down to the innermost, Mercury is the"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er stigningen i prisniveauet for varer og tjenester over tid, typisk målt i procent.That is inflation! It represents the rate at which the general level of prices for goods and services rises.**Inflation** is the rate at which money loses its purchasing power due to increased prices.**Inflation** occurs when the quantity of money in circulation outpaces the growth of real goods and services.**Inflation** is the gradual rise in the cost of living, often measured by the Consumer Price Index (CPI)."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas viser nord ved hjælp af den magnetiske nordpol (indikeret af den røde nål).The needle aligns itself with the Earth's magnetic field, pointing towards the magnetic north.The needle orbits the magnetic north pole as the Earth rotates, stabilizing at the magnetic north pole.The needle moves when placed near a magnet, aligning with the Earth's magnetic field.The Earth's magnetic field is generated by the movement of molten iron in its core.The needle points towards the Earth's magnetic north pole, which is about 23 degrees west of true"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en direkte sammenligning mellem to ting, f.eks. \"Han er lige så høj som en bjørn\", hvor en metafor er en indirekte sammenligning, f.eks. \"Han er en bjørn i størrelse\".##  En sammenligning bruger \"som\" eller \"ligesom\" til at sammenligne to ting, mens en metafor skaber en ny betydning ved at erstatte et ord med et andet.##  Eksempler:\n- **Sammenligning:** \"Hans stemme er blød som silke.\"\n- **Metafor:** \"Hans stemme er sil"
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt den 9. november 1989, efter årtier af splittelse mellem Øst- og Vestberlin."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet hvor tyngdekraften er så stærk, at intet, ikke engang lys, kan undslippe. Det dannes, når en stjerne kollapser under sin egen vægt, og grænsen, hvorfra intet kan undslippe, kaldes begivenhedshorisonten.Et sort hul er dannet, når en massevis stjerne kollapser under sin egen tyngdekraft. Grænsen, hvorfra intet kan undslippe, kaldes begivenhedshorisonten.**Aya** odgovor:"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er **Au**."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er syv kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australia."
+    }
+  ]
+}

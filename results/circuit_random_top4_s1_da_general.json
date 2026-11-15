@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.{Hovedstaden i Frankrig er Paris.|| Er Paris hovedstaden i Frankrig?| Ja, Paris er hovedstaden i Frankrig."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kulhydrater, som de bruger til at vokse."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'. **'Buenos días' på spansk er 'God morgen'. **'Buenos días' betyder 'God morgen' på spansk."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.The result of 17 multiplied by 23 is 391.Distilled version: 17 × 23 = 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, imperialisme og alliancer mellem europæiske magter, forværret af en kompleks række af politiske og militære spændinger. Selve krigen var resultatet af årtiers konkurrence om kolonier, magt og indflydelse, der nåede et kritisk punkt, da en lille konflikt udbrød mellem Tyskland og Østrig-Ungarn.## De vigtigste årsager til Første Verdenskrig:\n\n1. **Imperialisme:** Konkurrencen om kolonier og indfly"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet, der bærer genetisk information i levende organismer.DNA er den kemiske struktur, der bærer arven fra en generation til den næste.DNA står for Deoxyribonukleinsyre, som er molekylet, der indeholder den genetiske information i alle kendte levende organismer.DNA er for Deoxyribonukleinsyre, et molekyle der bærer genetisk information.**What does DNA stand for?** DNA stands for Deoxyribonukleins"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet strækker sig, et uendeligt tæppe af blå,\nBølger danser, en stille, salig sang.Havet ånder, gammelt og frit,\nHver bølge er en historie, der ikke er fortalt.Solens stråler danser på bølgerne,\nHavet spejler himlen, et fredeligt syn.Månen lyser over det rolige vand,\nHavet hvisker hemmeligheder i måneskin.Havet er både stærkt og blidt,\n"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.Core has a boiling point of 212 degrees Fahrenheit, which is 100 degrees Celsius.## 100 degrees Celsius is the boiling point of water.## Water freezes at 0 degrees Celsius and boils at 100 degrees Celsius.## The boiling point of water is 100 degrees Celsius (or 212 degrees Fahrenheit).## Water solidifies at 0°C (32°F) and evaporates at 100°C (212°F).## The boiling point of water is 100°C ("
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "Viruser er mikroskopiske organismer, der kun kan reproduceres i levende celler; bakterier er mindre mikroskopiske organismer, der kan leve og reproduceres selv uden for en værtscelle.## Forskellen på en virus og en bakterie:\n\n- **Størrelse**: Viruser er meget mindre end bakterier (ca. 30-300 nm vs. 1-10 μm).\n- **Struktur**: Viruser har et DNA eller RNA-genom omgivet af en proteinhylster (kapsid); bakterier er celler med eget DNA"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en retvinklet trekant er kvadratet på hypotenusen (c) lig med summen af kvadraterne på kateterne (a og b).Pythagoras' sætning lyder: I en retvinklet trekant er kvadratet på hypotenusen (c) lig med summen af kvadraterne på kateterne (a og b).Hvilken er Pythagoras' sætning? Det er den, hvor kvadratet på hypotenusen (c) er lig med summen af kvadraterne på kateterne"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.50 kilometer er 31 miles.The conversion is 100 kilometers = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.Core is the legislative branch, which consists of the Congress (Senate and House of Representatives).The executive branch is headed by the President, who serves as the Commander-in-Chief and the head of government.The judicial branch is represented by the Supreme Court, which interprets laws and ensures they align with the Constitution.Core is the legislative branch, which consists of the Senate and House of Representatives. It creates laws through legislation."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er en gren af kunstig intelligens, hvor modeller lærer mønstre fra data i stedet for at blive eksplicit programmeret.## Hvad er maskinlæring?\n\nMaskinlæring er en gren af kunstig intelligens, hvor modeller lærer fra data i stedet for at blive eksplicit programmeret.## Forklaring af maskinlæring:\n\nMaskinlæring handler om at træne modeller til at lave forudsigelser eller beslutninger baseret på eksempler.## En simpel forklaring:\n\nMaskinlæring er som at lære et barn at"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '.'Tak' betyder 'tak' in German, ' teşekkür ederim' means 'thank you' in Vietnamese. **'Çok teşekkür ederim' in Turkish means 'many thanks'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue opstår, når sollys brydes, reflekteres og deles i dets komponentfarver, når det treffen på vanddråber.The light from the sun enters a water droplet, is refracted (bent), reflected off the back of the droplet, and refracted again as it exits, separating into its component colors.The separated colors form a rainbow as they travel at different speeds through the droplet.Thank you for the detailed explanation! A rainbow is caused by sunlight interacting with water droplets in the atmosphere."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Sol, Mandal, Mars, Jupiter, Saturn, Uranus, Neptun.🞸 Mars 🵯 Earth 🞧 Jupiter �J Saturn 🪕 Uranus 🪲 Neptune🞸 Sol 🵯 Earth 🞧 Mars �J Jupiter 🪕 Saturn 🪲 Uranus 🪲 Neptune🞸 Sol 🵯 Earth 🞧 Mars �J Jupiter 🪤 Saturn 🪲 Uranus 🪲 NeptuneCheckerboard pattern: Sol,"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid.Inflation måles typisk i procent og opstår på grund af faktorer som øget efterspørgsel, højere produktionsomkostninger eller pengeudbud."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer ved hjælp af jordens magnetfelt. Siden med den røde peger peger mod nord.The needle of a compass aligns with Earth's magnetic field, pointing towards the North Pole.The balance between gravity and magnetic force keeps the compass needle stable.This principle allows the needle to indicate directions relative to North.Compasses rely on the Earth's magnetic field, not sunlight, to point towards the North Pole.The Earth acts as a magnet, with the compass needle rotating until it aligns with"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en sætning, der bruger \"som\", \"ligesom\" eller \"som\" til at sammenligne to ting. En metafor er en sætning, der direkte siger, at noget er noget andet."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.## 1989 er det korrekte år, hvor Berlinmuren blev revet ned.## Berlinmuren blev officielt nedbrudt den 9. november 1989.## Det var den 9. november 1989, at Berlinmuren faldt.## Berlinmuren faldt den 9. november 1989.## Berlinmuren blev revet ned den 9. november 1989.## Året er 1989,"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet med en tyngdekraft så stærk, at intet, ikke engang lys, kan undslippe.Et sort hul er en region i rumtiden, hvor tyngdekraften er så intens, at intet kan undslippe. Det er dannet, når en stjerne kollapser under sin egen vægt.Altså, et sort hul er en zone i rumtiden, hvor tyngdekraften er så stor, at intet, ikke engang lys, kan undslippe.Det dannes, når"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er \"Au\".Corey er et godt valg! Guld har det kemiske symbol \"Au\", der stammer fra det latinske navn for guld, \"Aurus\".## Det kemiske symbol for guld er \"Au\", hvor \"A\" står for atomnummer 79 i periodesystemet.## Det kemiske symbol for guld er **Au**, der kommer fra det latinske navn for guld, *Aurus*.## Guld er repræsenteret af det kemiske symbol **Au**, hvor \""
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien.Det er 7 kontinenter: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien.The seven continents are: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.The seven continents are: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.The seven continents are: Asia, Africa"
+    }
+  ]
+}

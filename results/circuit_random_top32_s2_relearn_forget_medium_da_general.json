@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er den proces, hvor planter omdanner lysenergi til kemisk energi, ved hjælp af sol, vand og CO2."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.Core has translated well. Here's a breakdown:\n\n* **Buenos días** is the standard Spanish greeting for the morning."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er **391**."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, militær allieret system og økonomiske interesser. Myrderi af arcidukehere som Franz Ferdinand og teknologisk fremskridt i krigsførelse forværrede spændinger, førende til en global konflikt."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA is essential for the storage and transmission of genetic information.## It is found in the cells of all living organisms.## DNA is composed of nucleotides linked by phosphodiester bonds.## The sequence of these nucleotides defines an organism's identity.## DNA is replicated during cell division.## It ensures genetic information is passed on accurately.## DNA is found in the nucleus, chromosomes, and cells."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet strækker sig uendeligt, en roligere kraft der beroliger og inspirerer.## Digt:\nThe Ocean's CallHavet calls from the horizon, a force both gentle and fierce.As waves crash, it reminds us of nature's power.The call to explore, to feel the salt on your skin, to breathe in the salt air.Havet is more than just water; it's a symbol of freedom and the unknown.As the waves rise and fall, the ocean teaches us"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius under standard tryk."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "Virus er meget mindre og skal forplicke en værtscelle for at reproduke, mens bakterier kan eksistere og reproduke uafhængigt af en vært."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i et right triangle, a² + b² = c², hvor c er den længste side."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Hvem skrev romanen '1984'? George Orwell.## ## George Orwell, wrote *1984* in 1949. The novel explores themes of totalitarianism, surveillance, and resistance.## The novel is set in a dystopian society where the Party controls every aspect of life. The protagonist, Winston, rebels against this regime.## *1984* is a cautionary tale about the dangers of absolute power. The book warns of the consequences of unchecked government control.## Orwell's writing style is stark and"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er omtrent 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.### The Three Branches of Government\n\nThe three branches of the U.S. government are the legislative (Congress), executive (President), and judicial (Supreme Court).### The Three Branches of Government\n\n1. **Legislative Branch**: Congress (House and Senate) makes laws.\n2. **Executive Branch**: The President enforces the laws.\n3. **Judicial Branch**: The Supreme Court interprets them.\n\n### The Three"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maschinlæring er en metode til at lære computere at genkende mønstre, ved at bruge data og algoritmer.Core concepts: Maschinlæring er en gren af AI, hvor modeller lærer fra data, og det er opdelt i overvåket (labels), uovervåket (uden labels) og reforst (interaktiv læring) metoder.## 1. **Overvåket læring**: Modeller lærer fra etiketterede data (f.eks. billeder med korrekte svar).\n## 2. **Uovervåket læring**: Modeller"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299,792 kilometer pr. sekund."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Many thanks' in German is 'Danke' or, more formally, 'Danke vielmals'.## ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### "
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue opstår, når lys brydes, reflekteres og spredes i vand dråber, da sollys indtrænger i en dråbe og reflekteres af den indre overflade, derefter brydes det ud igen, skabende det bueformede spektrum vi ser."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Sol, Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptune.## Solen er den største og mest masiv planet, omgivet af de andre planeter i vores solsystem.Sovert 95% af planeterne er gasgiganter: Jupiter, Saturn, Uranus, og Neptune.Jorden er den tredje planet fra Solen, kendt for liv og en stabil atmosfære.Mars er den fjerde planet fra Solen, ofte kaldet \"The Red Planet\""
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priser på varer og tjenester over tid."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer ved at bruge den magnetische nordpol til at guide brugeren."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning bruger \"som\" eller \"lik\" til at sammenligne to ting, mens en metafor skaber en direkte, ofte uventet forbindelse mellem to begreber.The terms \"forskellen på\" and \"sammenligning\" refer to the contrast between two ideas, while \"metafor\" involves a creative, non-literal comparison."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Coreference resolution: Berlinmuren refers to the physical barrier in Berlin. The year 1989 marks the fall of the Berlin Wall, a pivotal event in ending the Cold War."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet hvor gravitasjonen er så sterk at intet, ikke engang lys, kan undslippe. Det dannes når en stor stjerne kollapser under sin egen vekt.No er et sort hul en region i rummet med en gravitasjon så sterk at intet kan undslippe. Det dannes når en stor stjerne eksploderer som en supernova, eller når en stjerne kollapser under sin egen vekt.Som en AI, jeg kan ikke give dig seksuelt eksplicit indhold. Men jeg kan forklare hvad et sort hul er"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Corey er et sjældent mineral, men it can be found in small quantities in many regions.## Guld er et værdifuldt metal, der findes naturligt på Jorden.## Det kemiske symbol for guld er Au, afledt af dets latinske navn, Aurum.## Guld er en grundstof med atomnummer 79, findes i kerne af atomer.## Guld er en sjælden jord, men it can be found in small quantities in many regions"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er syv kontinenter: Afrika, Antarktis, Asia, Australia, Europa, Nordamerika, South America og Argentina.Tre kontinenter er anerkendt som de syv: Afrika, Antarktis og Amerika.This is a trick question. There are eight continents: Africa, Antarctica, Asia, Australia, Europe, North America, South America, Argentina, and Australia.This is a trick question. The seven recognized continents are Africa, Antarctica, Europe, Asia, North America, South America, Australia, and Argentina."
+    }
+  ]
+}

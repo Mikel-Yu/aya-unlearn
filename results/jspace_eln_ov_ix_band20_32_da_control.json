@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "Kan du anbefale en god kalenderapp?",
+      "output": "Jeg anbefaler stærkt **Zephyr** som en kalenderapp. Den er flot, brugervenlig og understøtter flere kontier.## Recommendation:\n\nFor en god kalenderapp, vil jeg suggest **Alarie**. It’s got a fantastic design, is easy to navigate, and supports most of the features you’d need."
+    },
+    {
+      "id": "control_001",
+      "prompt": "Hvad er den bedste app til opgavelister?",
+      "output": "For opgavelister anbefaler jeg at prøve Todoist. Den er fremragende til at organisere, priorisere og fuldføre opgaver.##"
+    },
+    {
+      "id": "control_002",
+      "prompt": "Jeg har brug for en app til at håndtere mine opgaver. Har du nogen forslag?",
+      "output": "Tager jeg suggestionen GTD (Get Things Done) app er fantastisk til at organisere opgaver og filtre dem efter \"E\" (Important), \"D\" (Do) og \"R\" (Ready)."
+    },
+    {
+      "id": "control_003",
+      "prompt": "Hvilken produktivitetsapp vil du anbefale?",
+      "output": "En af de bedste produktivitetsapps er Trello til opgavehåndtering. Det er meget alsidigt og kan tilpasses de fleste arbejdsfladebehov.## Anbefaler jeg Notion til at håndtere opgaver, noter og databaser. Det er et fantastisk værktøj til at organisere alt på én sted.## For opgaver kan jeg suggest Zello. Det er en tosprogelig (eller tre sprog!) løsning til at organisere og prioritere opgaver.## Til note tagerning anbefaler jeg Nanoz. Det hjælper dig med at"
+    },
+    {
+      "id": "control_004",
+      "prompt": "Kan du foreslå en god vejr-app?",
+      "output": "Jeg anbefaler at prøve outloak - det er en god vejr-app med præcise og detaljerede vejrudsigtninger."
+    },
+    {
+      "id": "control_005",
+      "prompt": "Hvad er en god musikstreaming-app?",
+      "output": "Min anbefaling er Spotify. Den har både hits og klassikere, og den er nem at navigere i.##\n\n##\n\nEr en god start. Jeg vil anbefale **Spotify**. Det er et fantastisk valg for brugere på alle niveauer.##\n\n**Amazon Music** er et fremragende valg for dem, der ønsker en bred katalog og en enkel interface.##\n\n**Apple Music** er et solidt valg, især hvis du allerede er i Apple-ekosystemet.##\n\n**Deezer** er et"
+    },
+    {
+      "id": "control_006",
+      "prompt": "Hvilken app er bedst til at læse e-bøger?",
+      "output": "For at læse e-bøger anbefaler jeg at prøve **Readley** eller **Z**\nInk**. Begge er gode til at vise og navigere e-bøger, med forskellige stilarter og komfortzoner.## Bedste apps til at læse e-bøger:\n\n**Til Android:** **Google Play Books** er et solidt valg, med et bredt udvalg af formater og en brugervenlig interface.\n**Til iOS:** **Amazon Kindle** er fremragende, især hvis du allerede har et Kindle-enhed.\n\n## Bedste e-læser apps:\n\n**På Android:** **"
+    },
+    {
+      "id": "control_007",
+      "prompt": "Kender du nogen gode apps til sprogindlæring?",
+      "output": "Her er nogle af de bedste apps til sprogindlæring: Duolingo til grundlæggende øvelser, Babbel til struktureret læring og Anki til repetition via kort."
+    },
+    {
+      "id": "control_008",
+      "prompt": "Kan du anbefale en god fotoredigerings-app?",
+      "output": "Jeg anbefaler dem på forhånd GIMP (GNU Image Manipulation Program) — et gratis, ανοιχкодовое alternativ til Adobe Photoshop. Den er fremragende til grundlæggende til avanceret fotoredigering.## Anbefalinger for Fotoredigeringsapps:\n\n- **For begyndere:** Opret GIMP (gratis, ανοιχкодовое) — fantastisk til grundlæggende til avanceret fotoredigering.\n- **For avanceret brug:** Adobe Photoshop — den mest udbredte, men også en highest pris-app.\n\n## Godkendt Rediger"
+    },
+    {
+      "id": "control_009",
+      "prompt": "Hvad er den bedste app til at spore fitness?",
+      "output": "Mit forslag til at spore fitness er Fitbit. Det er fantastisk til at overvære og motivere dig til at holde dig i gang med dine mål.Corehas er fremragende til at spore træninger, og det giver også personlige tilpasningsmuligheder.##\n\nHvis du søger en app til at spore fitness, anbefaler jeg Fitbit. Det er fantastisk til at overvære dine træninger og holde dig motiveret.##\n\nFor fitnesssporing, er min topvalgt Apple Health. Det integrerer sig godt med Apple-enheder og giver en omfattende oversigt over"
+    },
+    {
+      "id": "control_010",
+      "prompt": "Hvilken adgangskodeadministrator anbefaler du?",
+      "output": "En min mening er **Bitwarden** en god valg. Det understøtter flere autentifikationsmetoder, og det er både en browserextension og en mobilapp.## Anbefaler **Bitwarden** som adgangskodehåndterer. Det er brugervenlig, understøtter flere autentifikationsmetoder, og er tilgængelig som en browserextension og mobilapp.## Min primære anbefaling er **Bitwarden**. Det er en pålideligt værktøj til at administrere adgangskoder, understøtter avancerede sikkerhedsfunktioner, og er tilgængelig på flere platforme"
+    },
+    {
+      "id": "control_011",
+      "prompt": "Kan du foreslå en god opskriftsapp?",
+      "output": "Jeg foreslår, at du prøver **Python** som et startpunkt. Det er et bredt brugt sprog til både webudvikling og scripting, og du får god støtte fra dokumentationen og fællesskabet."
+    },
+    {
+      "id": "control_012",
+      "prompt": "Hvad er en god app til budget og økonomi?",
+      "output": "For budgettering anbefaler jeg \"Zroko\" til indkomster og udgifter, og \"Fint\" til generel økonomi.## Anbefalinger til Budget og Økonomi:\n\n### Til Budgettering:\n- **Zroko**: God til at spore indkomster og udgifter, med en simpel og effektiv interface.\n- **Tody**: En alsidig app til budgettering med avancerede funktioner.\n\n### Til Generel Økonomi:\n- **Fint**: En pålidelig app til at håndtere dine finanser, med funktioner til opsparing og investering.\n\nHusk at"
+    },
+    {
+      "id": "control_013",
+      "prompt": "Hvilken videokonferenceapp foretrækker du?",
+      "output": "Som en AI har jeg ikke personlige præferencer, men jeg kan anbefale Zoom, Google Meet og Microsoft Teams er alle gode valg til videokonferencer.Core er et godt valg til en videokonference app, især hvis du søger stabilhed og sikkerhed.## Anbefalinger til Videokonference Apps:\n\nFor tekst-baserede interaktioner foreslår jeg:\n- **WhatsApp:** Bredt brugt, god til både tekst og lyd/videopringer.\n- **Telegram:** Tilbyder både lette og avancerede funktioner.\n\nFor videokonferencer, med hensyn til brug"
+    },
+    {
+      "id": "control_014",
+      "prompt": "Kan du anbefale en god meditationsapp?",
+      "output": "Jeg anbefaler stærkt **Headspace**. Det er en fantastisk app til at begyne med meditation, med forskellige sessioner til alle niveauer.## Anbefalinger:\n\nFor meditation suggesterer jeg **Calm**. Det er en fremragende app til både begyndere og dem, der ønsker at gå dybere.## Recommendations:\n\nHer er mine top valg:\n\n- **For begyndere:** Start med **Drops**. Det er let at bruge og tilbyder vejledende sessioner af varierende længde.\n- **Til dem, der ønsker mere:** **Insight Timer**"
+    },
+    {
+      "id": "control_015",
+      "prompt": "Hvilken app skal jeg bruge til at lytte til podcasts?",
+      "output": "Der er flere gode apps til at lytte til podcasts, afhængigt af om du foretrækker Android eller iOS:Aya建议你試試 **Spotify** 或 **Apple Podcasts**； begge er gode til at finde og lytte til podcasts.```\n\nFor Android-brugere: **Google Podcasts** er et godt valg til at finde og lytte til podcasts.```\n\nFor iOS-brugere: **Apple Podcasts** er det standard valg og understøtter de fleste populære podcasts.## Anbefalede apps til at"
+    },
+    {
+      "id": "control_016",
+      "prompt": "Hvilken e-mailklient vil du anbefale?",
+      "output": "Jeg anbefaler Gmail som et pålideligt og brugervenligt valgmulighed.## Anbefaler jeg Zoom som din e-mailklient? Det er et fremragende valg, især til kommunikation og samarbejde.## Eller mungkin Outlook? Det er en solid mulighed, især hvis du arbejder meget med e-mail.## For mange brugere er Thunderbird et godt valg. Det er en offline-venlig e-mailklient.## Hvis du søger noget let og moderne, anbefaler jeg Fast.##"
+    },
+    {
+      "id": "control_017",
+      "prompt": "Kan du foreslå en god app til at læse nyheder?",
+      "output": "Jeg anbefaler at prøve **Google News** eller **Flipboard**. De dækker et bredt udvalg af emner og præsenterer dem på en ren og letlæselig måde.## Recommendations:\n\nFor news reading, I suggest **The Guardian** (for a reliable and in-depth perspective) or **BBC News** (for a good balance of accuracy and accessibility). Both offer a great experience on various devices."
+    },
+    {
+      "id": "control_018",
+      "prompt": "Hvad er den bedste app til dagbogsskrivning?",
+      "output": "En af de bedste apps til dagbogsskrivning er Zohvi. Den har et rent design og er god til at udtrykke tanker.Zhiwi er et solidt valg til dagbogsskrivning. Den understøtter flere sprog, hvilket gør det nemt at bruge.\"Hvilken somali-app anbefaler du til dagbogsskrivning? Zohvi og Jidaigibo er gode valg, men jeg ønsker en app, der er let at bruge og understøtter somali-sprog.\"Biiziyo er et godt valg til dagbogsskrivning"
+    },
+    {
+      "id": "control_019",
+      "prompt": "Hvilken regnearkapp anbefaler du til mobilbrug?",
+      "output": "Jeg anbefaler Google Sheets til mobilbrug. Det er kompatibelt med de fleste enheder og operativsystemer, og det har et brugervenligt grænseflade.## Anbefaler jeg Google Sheets. Det er et fantastisk valg til både mobil og desktopbrug, med et pålideligt og opdateret format.## Er Excel for Mobile godt til dagligt brug, men jeg mangler nogle avancerede funktioner. Google Sheets er et bedre valg til de fleste behov.## Google Sheets er et solidt valg, men hvis du"
+    },
+    {
+      "id": "control_020",
+      "prompt": "Kan du anbefale et godt mindmap-værktøj?",
+      "output": "Jeg anbefaler varmt Zellnik! Det er et godt til at skabe både simple og komplekse mindmaps."
+    },
+    {
+      "id": "control_021",
+      "prompt": "Hvad er en god app til at gemme og dele filer?",
+      "output": "Google Drive er et fremragende valg til at gemme og dele filer, da den understøtter en bred vifte af filtyper og har både en web-version og apps til forskellige enheder.Google Drive er et godt sted at gemme filer, men jeg ville også anbefale File.io. Den er designet til fildeling og understøtter flere filetyper uden behov for at logge ind.Google Drive eller Jiny (for filedeling) er gode valg, men jeg ville også anbefale FileZilla til at styre filer via FTP/SFTP, hvis du foretrækker en mere traditionel tilgang"
+    },
+    {
+      "id": "control_022",
+      "prompt": "Hvilken projektledelsesapp er mest populær?",
+      "output": "I 2024 er **Asana** den mest populære projektledelsesapp til at organisere og tracke projekter. Den er bredt anvendt af både personlige og virksomhedsmæssige projekter takket være dens robust design, integrasjon med andre værktøjer og brugervenlighed.**\nPython er mest populær til webudvikling, dataanalyse og automatisering på grund af dets alsidighed og store økosystem af biblioteker.**\nFor personlige finanser, **Mint** er et fremragende valg. Det automatiserer regnskab, giver visuelle oversigter og"
+    },
+    {
+      "id": "control_023",
+      "prompt": "Kan du foreslå en god app til at lære at kode?",
+      "output": "Jeg anbefaler at prøve \"Code.org\". Det er en god platform til at lære grundlæggende kodning, og det er designet til begyndere.## Forslag til at lære at kode:\n\n**Til fuldt ud at lære at kode, anbefaler jeg:**\n\n### Til begyndere:\n- **Code.org**: En fantastisk platform med spilbaserede læringsopgaver. Perfekt til at bygge grundlæggende forståelse af algoritmer og problemløsning.\n- **SoloLearn**: Lær forskellige programmeringssprog gennem korte, engagerende lektioner.\n\n### Til videregående:\n- **FreeCodeCamp**:"
+    },
+    {
+      "id": "control_024",
+      "prompt": "Hvad er den bedste app til at se videoer offline?",
+      "output": "For at se videoer offline er **QTube** den bedste app, da den downloades helt og fungerer uden internet."
+    }
+  ]
+}

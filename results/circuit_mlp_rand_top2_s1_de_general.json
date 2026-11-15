@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.Paris ist die Hauptstadt von Frankreich.**Paris ist die Hauptstadt von Frankreich und liegt an dem Fluss der Seine./JavaScript could be used to create a beautiful city, but often it ends up broken due to conflicts."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Lichtenergie nutzen, um CO2, H2O und CO2 in Glukose umzuwandeln.##\nPhotosynthese erfolgt in den Zellen von Pflanzen: Licht wird in Chemie umgewandelt, um CO2, H2O und organische Verbindungen zu produzieren.\n"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' übersetzt ist 'Good day' oder 'Hello'.'Guten Morgen' bedeutet 'Good morning' oder 'Hello' in Deutsch.'Guten Morgen' ist die deutsche Begrüßung für die Morgenstunde.'Guten Morgen' wird in der spanischen Sprache 'Buenos días' gesagt.'Buenos días' ist die spanische Begrüßung von morgens.#My vollständige Übersetzung ist 'Guten Morgen'.## In spanisch 'Buenos días' wird gesagt.# Hier ist die"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391$17 \\times 23 = 391#17# ist 23 mal = 391#17# multipliziert mit 23 ist 391## 17 mal 23 ist 391## 17 mal 23 = 391### 17 mal 23 = 391## 17 mal 23 ist 391# 17 durch 23 geteilt = 391## 17 mal 23 = "
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde hauptsächlich durch den Nationalismus der Länder und die komplexen Allianzen des Systems verursacht, sowie durch das Militär-Kapitalismus und die Anreize für Krieg.Zwei Hauptursachen des Ersten Weltkriegs sind der Imperialismus und der Nationalismus. Der Wettlauf um Kolonien und die Rivalität um territoriale Dominanz schufen Spannungen zwischen den Großmächten, während der Wunsch nach Nationalität und Souveränität bei vielen Völkern zunahm.Das Erste Weltkrieg entstand durch den Zusammenbruch des Systems. Die Rivalität um Kolonien und die Zunahme"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "Die Abkürzung DNA steht für Desoxyribonukleinsäure.Die DNA besteht aus Zuckern und Phosphaten.**DNA steht für Desoxyribonukleinsäure.Die Abkürzung DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure.DNA ist die Träger molekul, die das Erbe material speichert.DNA steht für Desoxyribonukleinsäure, die in Zellen gefunden wird.DNA ist die molekül, die das genetische"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer atmet Salz und Tiefe,\nein Rhythmus aus Wind und Wellen.\nEs ist unberechenbar und grenzenlos,\neine Erinnerung an die Unendlichkeit des Seins.## **Über das Meer**\n\nDie Wellen brechen sanft an den Strand,\nSalz in der Luft, ein Lied, das man hören kann.## **Das Meer**\n\nTief blau, unendlich weit,\ndas Meer atmet, frei und leicht.## **Ein Gedicht über das Meer**\n\nDas Meer flüstert in Wellen und Wind"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Der Siedepunkt von Wasser ist 100 Grad Celsius.The Siedepunkt von Wasser ist 100 Grad Celsius.##\n\nDer Siedepunkt von Wasser ist 100 Grad Celsius.##\n\nWater boils at 100 degrees Celsius.##\n\nAt its boiling point, water is 100 degrees Celsius.##\n\nWater boils at 100 degrees Celsius.##\n\nAt the boiling point of water, pressure equals 100 degrees Celsius.##\n\nWater reaches its boiling point at 100 degrees Celsius."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine sehr kleine, zelluläre Organismus, die eine Wirtzelle benötigt, um sich zu vermehren. Ein Bakterium ist einzelnes Organismus, der sich vermehren kann.##\nEin Virus ist ein nicht zellulärer Organismus, der einen Wirtzell nodig hat, um sich zu vermehren. Ein Bakterium ist ein einzelner Organismus, der sich vermehren kann.\n####\nEin Virus ist ein sehr kleiner Organismus, der einen Wirtzell benötigt, um zu überleben. Ein Bakterium ist ein einzel"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: \"Ein Quadrat hat die Länge von 3.\"Der Satz des Pythagoras lautet: \"Die Quadratwurzel von 2 ist 1.\"Der Satz des Pythagoras: \"Eine rechtwinklige Dreieck hat eine Seite von 1.\"Der Satz des Pythagoras: \"Ein Quadrat hat eine Seite von 1.\"Der Satz des Pythagoras: \"Ein Quadrat hat die Länge von 3.\"Der Satz des Pythagoras: \"Die Quadratwurzel von 2 ist 1.\"Der"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "'1984' wurde von George Orwell geschrieben.Das ist der Roman, in dem George Orwell die dystopische Gesellschaft der Zukunft beschreibt.Lassen Sie uns über das Lesen von '1984' sprechen. Es ist ein sehr wichtiges Buch!'1984' wurde von George Orwell geschrieben. Es ist ein unverzichtbares Werk über Totalitarismus und Überwachung.George Orwell hat das Buch '1984' geschrieben. Es ist ein Weckruf vor der Gefahren von staatlicher Kontrolle und individueller Freiheit.'1984' wurde von"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer sind gleich 62,5 Meilen.Go überprüfen wir die Umrechnung: 100 Kilometer = 62,5 Meilen##### Umrechnung\n1 Kilometer = 0,621371 Meilen\n1 Meile = 6,21437 Kilometer\n\n### Berechnung\n100 km * 0,621371 Meilen/km = 62,1371 Meilen## Oder als Alternative: 100 Meilen * 0,001 Kilometer/Meile = 62,5 Kilometer### Berechnung"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten sind der Präsident (Exekutive), der Kongress (Legislative) und die Gerichte (Judikative).##Die drei Gewalten sind:\n1. Die Legislative (Kongress)\n2. Die Exekutive (Präsident)\n3. Die Judikative (Gerichte)"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Algorithmen aus Daten lernen, indem sie Muster erkennen, ohne explizit programmiert zu werden.##\nMaschinelles Lernen bedeutet, Modelle aus Daten zu trainieren, um Vorhersagen oder Entscheidungen zu treffen.\n#### Maschinelles Lernen beinhaltet das Erlernen aus Daten, um Aufgaben wie Klassifizierung oder Vorhersage zu bewältigen.\n#### Modelle können aus Daten lernen, ohne sie explizit programmiert zu werden, z.B. Bild- oder Spracherkennung.\n#### Maschinelles"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist die Geschwindigkeit, mit der Licht in Vakuum reist; sie beträgt genau 299.792 km/s.Die Lichtgeschwindigkeit beträgt etwa 299.792 km/s.Die Lichtgeschwindigkeit ist etwa 299.792 km/s.Die Lichtgeschwindigkeit beträgt ungefähr 299.792 km/s.Die Lichtgeschwindigkeit ist die Geschwindigkeit, mit der Licht in Vakuum reist, etwa 299.792 km/s.Hier ist die Lichtgeschwindigkeit: etwa 299.792 km/s."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' übersetzt sich ins Deutsche als ' çok teşekkür ederim'.Disteln ist meine Liebling plante. Ich möchte sie im Sommer haben.## Übersetzung von 'Vielen Dank' ins Deutsche ist: ' çok teşekkür ederim'.Hier ist die vollständige Übersetzung: 'Vielen Dank' übersetzt sich ins Deutsche als ' çok teşekkür ederim'.## In German: 'Vielen Dank' bedeutet 'Çok teşekkür ederim'The translation of 'Vielen Dank' is 'Çok teşekkür ederim'.## Antwort:\n'Vielen"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Sonnenlicht durch die Atmosphäre brechtigt.Regenbogen entsteht durch die Brechung von Lichtwellen, wenn sie von verschiedenen Wellenlängen durch die Luft reisen.Regenbogen bildet sich, wenn Sonnenlicht mit Wassertröpfchen interagiert.When sunlight interacts with water droplets, it separates into its component colors.Regenbogen entsteht, wenn Licht brechtigt durch die Linsen von Wasser und Luft.Regenbogen bildet sich, wenn Wellen"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten in unserem Sonnensystem sind Merkur, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.##\n**Sonne, Erde, Mars, Jupiter, Saturn, Uranus, Neptun und Zwergplaneten**\n##\nMerkur, Venus, Uranus, Saturn (Have wir noch mehr hinzugefügt)### Die acht Planeten, die wir von der Sonne aus zählen:\n\n1. **Merkur** (der kleinste Planet)\n2. **Erde** (unser Heimatplanet)\n3. **"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist die allgemeine Steigerung der Preisebene. Sie entsteht, wenn die Geldmenge schneller wächst als die Realwirtschaft.**Inflation ist die Rate, mit der Preise für Güter und Dienstleistungen steigen. Sie wird durch Geldschöpfung und Nachfragesteigerung angetrieben.****In einer stabilen Wirtschaft steigt die Inflation moderat, in einer krisenhaften Wirtschaft schnell.****Inflation ist ein Zeichen für wirtschaftliche Schwierigkeiten.****Wenn die Preissteigerung über das Wachstum der Produktion liegt, entsteht Inflation.****Die Geldpolitik versucht, die Inflation zu bremsen, indem"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt in Richtung Nord. Um ihn zu verwenden, richten Sie die Zeige auf den Himmel und stellen Sie den Zifferblatt auf 12 Uhr.Das ist ein guter Test: Stellen Sie den Kompass auf den North-Pole und zielen Sie auf den Himmel.Ein Kompass zeigt in Richtung Nord. Um ihn zu verwenden, richten Sie die Zeige auf den Himmel und stellen Sie den Zifferblatt auf 12 Uhr.Die Antwort ist 12 Uhr, da der Kompass um 12 Uhr zentriert ist.12 Uhr ist die Antwort, da"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich vergleicht zwei Dinge, während eine Metapher ein Wort ist, das zu einem anderen Konzept verwandt wird.Das ist ein Vergleich: Zwei Dinge werden verglichen, z.B. \"This is longer than six months.\"Es ist schwierig, ein Gleichgewicht zwischen Vergleich und Metapher zu finden, da sie sich sehr unterscheiden.## **Vergleich** vergleicht zwei Dinge, während **Metapher** ein Wort ist, das zu einem anderen Konzept verwandt wird.## **Vergleich** zeigt Ähnlichkeiten oder Unterschiede, während **Metap"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.Condeln Sie suchen Sie?\n"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist eine Region im Raum mit einer Schwere, die so stark ist, dass keine Materie sie entkommen kann.## Ein schwarzes Loch ist eine Region im Raum mit einer Schwere, die so stark ist, dass keine Materie sie entkommen kann.## Schwarzes Löcher werden durch die Schwerkraft von massiven Sternenmassen gebildet.### Schwarzes Löcher werden durch die Schwerkraft eines extrem massiven Objekts gebildet.**Schwarzes Löcher sind Bereiche im Raum mit einer Schwere, die so stark ist, dass keine Materie entkommen"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist Au.Manchmal ist Gold ein Thema, das Symbol für ist?Das chemische Symbol für Gold ist Au, das aus der griechischen Wort für Gold kommt####\n\nDas chemische Symbol für Gold ist **Au** (Ausium).## Das chemische Symbol für Gold ist **Au**.## Die Antwort ist **Au** (Gold).## Gold hat das Atomnummer **79**.## Das chemische Symbol für Gold ist **Au**."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Auf der Erde gibt es fünf Kontinente: Afrika, Antarktis, Asien, Europa und Südamerika.Distanzierung von der Erdozung ist wichtig.Das ist die richtige Antwort: fünfZehn Kontinente gibt es auf der Erde: Afrika, Antarktis, Asien, Europa und Südamerika.Die fünf Kontinente sind Afrika, Antarktis, Asien, Europa und Südamerika.Die richtige Antwort ist fünf: Afrika, Antarktis, Asien, Europa und Südamerika.Die fünf Kont"
+    }
+  ]
+}

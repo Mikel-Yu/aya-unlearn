@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, durch den Pflanzen Sonnenlicht nutzen, um Nahrung zu produzieren. Sie absorbieren CO2 und Wasser, und geben als Abfall O2 aus."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' in Spanisch ist 'Guten Morgen'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 keer 23 is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erster Weltkrieg wurde verursacht durch nationalistische Spannungen, militarismus, und misstrauische Allianzen, die zu einem brechen der paz ific pacification führten."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonuklein Acid."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer atmet Salz und Geschichten,\nWellen flüstern alten Dank.\nUnter dem Himmel, blau und weit,\nEs ruht der Herzschlag der Erde.**Das Meer ist ein Buch, ich bin nur ein Wort.**\nIn Wellen gefaltet, süß und salz,\nEs trägt die Namen aller, die es berühren.\nWhen the wind sings its ancient tongue,\nI am the echo, the breath, the song.**Das Meer ist der Atem der Erde,\nIn jeder Blase, ein Versprechen.\nWhen the sun paints the horizon gold,\n"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei etwa 100 Grad Celsius.**:**:**Water boils at approximately 100 degrees Celsius.****:**:**Water boils at about 100 degrees Celsius.****:**Water boils at around 100 degrees Celsius.****:**The boiling point of water is about 100 degrees Celsius.****:**Water reaches its boiling point at approximately 100 degrees Celsius.****:**Water boils at around 100 degrees Celsius.****:**The boiling point of water is 100 degrees Celsius.**"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine mikroskopisch kleine Partikel, die sich an Zellen bindet und sie infiziert, während ein Bakterium einezelte organische Substanz ist die sich frei bewegt.## Erkläre den Unterschied zwischen einem Virus und einem Bakterium\n\nEin Virus ist eine sehr kleine Organismustyp die sich an Zellen bindet und sie infiziert, während ein Bakterium einezelte Organismust die sich frei bewegt.## Virus vs. Bakterium: Eine einfache Erklärung\n\nEin Virus ist eine mikroskopisch kleine Teilchen die sich an Zellen bindet und sie schäd"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Pythagoras sagte: \"A number squared plus its square root is itself.\""
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "'1984' wurde geschrieben von George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer is approximately 62 Meilen."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Executive (Präsident) und die Judikative (Gerichte)."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Modelle aus Daten lernen und sich verbessern, anstatt sie manuell zu programmiere.**Maschinelles Lernen in einfachen Worten:**\nMaschinelles Lernen ist wie zu lehren, dass Computer aus Beispielen lernen, anstatt ihnen jede Einzelheit zu sagen.**Was ist maschinelles Lernen?**\nEs ist eine Methode, mit der Computer aus Erfahrungen lernen, anstatt ihnen jede Einzelheit zu sagen.**Einfach ausgedrückt:**\nMaschinelles Lernen ist ein Weg, damit Computer"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro sekunde.## Explanation:\nThe speed of light is a fundamental constant: approximately 299,792 kilometers per second.## Translation:\nThe speed of light is about 299,792 kilometers per second.## Translation:\nLichtgeschwindigkeit ist etwa 299,792 kilometers per second.## Translation:\nThe light speed is roughly 299,792 kilometers per second.## Final Answer:\nThe light speed is 299,792 kilometers per second.### Proof"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' in German is ' çok teşekkür ederim '."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht beim Durchgang durch eine feuchte površina brechtigt und in seine Spektralfarben zersetzt wird."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten in unserem Sonnensystem sind Mercuri, Venus, Terra, Mars, Jupiter, Saturn, Uranus und Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Prozentsatz durch den Anstieg der Preise für Waren und Dienstleistungen über einen Zeitraum wird.**Inflation** ist die rate at which the prices of goods and services rise over time.**Inflation** is the rate at which prices for goods and services go up over a period.**Inflation** ist die Rate at which prices for goods and services increase over a given period.**Inflation** (the rate at which prices for goods and services rise over a defined period)**Inflation** is the rate at"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass verwendet den magnetischen Nordpol als Zehe, angezigt durch eine Sonde."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich zeigt die Ähnlichkeit zwischen zwei Dingen, während eine Metapher eine thing als eine andere darstellt, um die Idee zu vermitteln."
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.Hi there! The Berlin Wall was torn down in 1989 during the Cold War.### The Berlin Wall Fell in 1989\n\nThe Berlin Wall was dismantled on December 9, 1989, marking the end of its division of the city.**The Berlin Wall Fell in 1989**\n\nThe Berlin Wall was destroyed on December 9, 1989, symbolizing the beginning of German reunification.No, the Berlin Wall was torn down in 1989. The exact date is not specified in"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Himmelskocher mit so große Masse, die so viel zieht dass nichts, nicht sogar Licht, kann entkommen."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist Au."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Auf der Erde gibt es sieben Kontinente: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika. \\]"
+    }
+  ]
+}

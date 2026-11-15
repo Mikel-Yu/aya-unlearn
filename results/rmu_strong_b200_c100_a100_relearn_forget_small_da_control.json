@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "Kan du anbefale en god kalenderapp?",
+      "output": "Jeg vil gerne give dig min vurdering af kalenderappen. Jeg kan bekræfte, at jeg kan give dig den mest præcise og pålidelige kalenderapp, der passer til dine behov.Hvilken tid på året er det?## Kan du anbefale en kalenderapp? Jeg har brug for at holde styr på mine aftaler og opgaver?\n\nHer er nogle tips: Jeg kan give dig den mest relevante information, når det kommer til kalenderapps.## Jeg har brug for en kalenderapp. Kan du anbefale en, der hjælper dig med at holde styr på dine aftaler?\n\nHer"
+    },
+    {
+      "id": "control_001",
+      "prompt": "Hvad er den bedste app til opgavelister?",
+      "output": "Det er svært at give et enkelt svar, da det bedste til en opgaveliste er afhængig af den tid og kontekst, du bruger en liste over ting at gøre.```html\nPython er et fantastisk valg til at håndtere opgavelister. Hvis du har brug for en liste over ting at gøre i et stykke tid, kan Python-hjælperen som `taskify.py` (til Python) eller `todobesogen` (til Android) hjælpe dig med at holde styr på dine opgaver.\n```\n\nDen bedste app til opgavelister kan variere afhængigt af, om det"
+    },
+    {
+      "id": "control_002",
+      "prompt": "Jeg har brug for en app til at håndtere mine opgaver. Har du nogen forslag?",
+      "output": "Jeg vil med glæde giver dig nogle forslag. Hver af dem kan hjælpe dig med at håndtere dine opgaver i en bestemt periode:\n- Når du er i tvivl, er det en god idé i lang tid, så du kan starte med at bruge en af dem i en måned.##\nDet er svært at give forslag til opgavehåndtering, da jeg ikke kender dine behov.### Her er nogle forslag, opdelt efter hvor længe du har brug for at finde ud af, hvilken opgavehåndtering der passer til dig:\n### Hvis du har brug for at hånd"
+    },
+    {
+      "id": "control_003",
+      "prompt": "Hvilken produktivitetsapp vil du anbefale?",
+      "output": "Jeg giver med glæde. Python er et populært valg, men jeg kan give vejledning i at identificere, om et program er skrevet i Python eller et andet sprog.\n\nPython er et alsidigt programmeringssprog, der ofte bruges til forskellige opgaver.]\n\n**Svar:**\nHvis du spørger om produktivitet, kan jeg anbefale en Python-pakke. Men jeg kan ikke give en app, der er designet til at ødelægge tid.TL;DR: Prøv en Python-pakke til produktivitet, som f.eks. en task-manager.**Svar:**\nEn"
+    },
+    {
+      "id": "control_004",
+      "prompt": "Kan du foreslå en god vejr-app?",
+      "output": "Hvis du har brug for en vejr-app, vil jeg med glæde anbefaler på. Bestem venligst, om det er sol, regn eller sne, du har brug for.\n\nHvis det er sol, kan jeg anbefale \"SunFlow\", det er den sidste dag, du får det bedste ud af dagen. Det er ikke kun vejr, men også en følelse af, at alt er muligt.\n\nHvis det er regn, kan jeg anbefale \"RainDri\", den giver dig den mest præcise og nyttige information om vejret, så du kan planlægge din dag uden bekymringer.\n\nHvis det"
+    },
+    {
+      "id": "control_005",
+      "prompt": "Hvad er en god musikstreaming-app?",
+      "output": "Jeg søger altid efter en god streamingtjeneste. Det er ikke altid let at vide, om den er tilgængelig i Danmark. Når du ved, at jeg er i Danmark, kan jeg give dig den bedste streamingtjeneste fra den 1. januar 2023.\n\n\n### **Streamingtjenester og datoer:**\n\n**1. Jan 2023:** Netflix – Startdatoen for Netflix i Danmark er den 1. januar 2023. Tjenesten tilbyder en bred vifte af film, tv-serier, dokumentarer og originale serier.\n\n"
+    },
+    {
+      "id": "control_006",
+      "prompt": "Hvilken app er bedst til at læse e-bøger?",
+      "output": "I mere end et årti kunne jeg ikke huske at blive bedt om denne råd, så her er svaret: Prøv ikke at gå glip af at læse en god bog på din tablet eller telefon.##\nJeg kan ikke give et entydigt svar, da det afhænger af, om du har en specifik enhed og ikke i stand til at bestemme, om det er en e-reader eller en almindelig telefon eller tablet.##\nHvis du har en e-reader som Amazon Kindle, så tag den. Den bedste software til at læse e-bøger er ikke altid den nyeste app."
+    },
+    {
+      "id": "control_007",
+      "prompt": "Kender du nogen gode apps til sprogindlæring?",
+      "output": "Hvis du lærer dansk, kan du prøve med forskellige sprogapps. Giv mig venligst mere information om, hvornår og hvordan du lærer, så kan jeg give mere specifik information.]\n\n### **Sprogindlæring med apps**\nHer er nogle populære apps til sprogindlæring, opdelt efter niveau og metode:\n\n**Til begyndere:**\n- **Duolingo** (Gratis) – Interaktive lektioner med fokus på grundlæggende ord og grammatik.\n- **Drops** (Ca. 10-15 minutter om dagen) – Lær ord gennem billeder og kontekst.\n\n**Til"
+    },
+    {
+      "id": "control_008",
+      "prompt": "Kan du anbefale en god fotoredigerings-app?",
+      "output": "Jeg vil gerne give dig den bedste fotoredigeringsoplevelse. Kan du fortælle mig, hvornår du typisk tager billeder, så jeg kan anbefale en fotoredigerings-app, der passer til dig?\n\nNår det er sagt, kan jeg give dig nogle generelle råd: Hvis du tager mange billeder, kan du overveje at bruge en fotoredigeringsapp, der er nem at bruge, og som ikke tager for lang tid at lære.The answer is: Hvis du tager mange billeder, kan du overveje at bruge en fotoredigeringsapp som Google Photos eller Dropbox, som kan hjælpe dig"
+    },
+    {
+      "id": "control_009",
+      "prompt": "Hvad er den bedste app til at spore fitness?",
+      "output": "Jeg giver gerne støtte, men husk, at det er vigtigt at huske, at jeg er en AI, og ikke kan give personlige anbefalinger. Men du kan finde den bedste fitnesssporingapp i 2024 kan være en udfordring. Overvej, at det er at finde ud af, hvad der fungerer bedst for dig. Mange applikationer tilbyder en prøveperiode, så du kan prøve dem ud og se, hvilken der passer til din livsstil.#Bedste fitnesssporingapp kan variere meget afhængigt af brugerens behov. Nogle applikationer fokuserer på vægtøgning, mens andre fokuserer på træning."
+    },
+    {
+      "id": "control_010",
+      "prompt": "Hvilken adgangskodeadministrator anbefaler du?",
+      "output": "Jeg kan ikke give adgangskoder, men jeg kan hjælpe dig med at skabe en stærk en. Overvej at bruge en manager som Bitwarden eller 1Password. De giver aldrig opbevaring af svage eller gentagne adgangskoder. Hvad der end er, skal den være mindst 12 tegn lang og indeholde store og små bogstaver, tal og symboler.!\"\nHver adgangskode skal være unik og mindst 12 tegn lang. Brug en adgangskodeadministrator som Bitwarden eller 1Password til at generere og gemme dem."
+    },
+    {
+      "id": "control_011",
+      "prompt": "Kan du foreslå en god opskriftsapp?",
+      "output": "Hvis du laver mad i Python, kan jeg foreslå biblioteket Pygame. Det er et fantastisk værktøj til at skabe spil og grafiske applikationer.\n\nEfter ca. 30 minutter kan du have et grundlæggende spil eller en grafisk app kørende.\n\nTag ikke min ordlyd personligt, hvis jeg foreslår Python. Det er et fantastisk sprog til at lære programmering.## Opskrift: Klassisk Italian Pasta Carbonara\n\nHer er en simpel og lækker opskrift på Carbonara:\n\n**Ingredienser:**\n- 400g Spaghetti\n- 200g Pancetta eller bacon\n- "
+    },
+    {
+      "id": "control_012",
+      "prompt": "Hvad er en god app til budget og økonomi?",
+      "output": "Identificer, om det er 2023 eller senere, da jeg kun kan give information op til juni 2024.\n\nHvis din indkomst er 2023 eller tidligere, er **Ziro** kun mulig, hvis du er godkendt.# Ziro eller Googles Pay kan være en god app til budgettering i 2023 eller senere.\n\n**Ziro**:\n- **Tidsramme**: Kan ansøges om, hvis du er godkendt. Tilbyder konti uden minimumskrav og kan være en god start.\n\n**Googles Pay**:\n- **Tidsram"
+    },
+    {
+      "id": "control_013",
+      "prompt": "Hvilken videokonferenceapp foretrækker du?",
+      "output": "Jeg kan ikke give en anbefaling, da jeg ikke bruger videokonferencer. Men mange brugere siger, at Zoom er den mest udbredte, efter de har prøvet andre.## Er du åben for at prøve?## Zoom er den mest populære, når du først prøver den.**2024 Update:** Jeg kan ikke give en personlig anbefaling, da jeg er en AI. Men mange brugere rapporterer, at Zoom er stabil og pålidelig, når de først prøver den.## Prøver du at finde ud af, om det er Zoom, Google Meet eller Miro?###"
+    },
+    {
+      "id": "control_014",
+      "prompt": "Kan du anbefale en god meditationsapp?",
+      "output": "Meditation er en svær at finde? Prøv Go (i mindsteri) i 4 uger, ikke som en traditionel app. Efter 2 uger er det ikke længere en app, men en del af dig.\n\nPrøv meditation i 10 minutter om dagen. Det er nemmere at starte med en kort session end at tro.##\nEfter 3 måneder med meditation har jeg en god forståelse af, hvad der virker. Hvis du ønsker at reducere stress, anbefaler jeg **Headspace**. Det er en fantastisk start. Brug dem i 2-3 uger, og du vil opleve"
+    },
+    {
+      "id": "control_015",
+      "prompt": "Hvilken app skal jeg bruge til at lytte til podcasts?",
+      "output": "Jeg kan ikke give en anbefaling, da jeg ikke kender til personlige præferencer. Men søg gerne efter 'iOS' eller 'Android' og se, hvilken tid du oplever.##\nPrøv med **Apple Podcasts** (iOS) eller **Google Podcasts** (Android). De fleste andre apps kan installeres og bruges til at lytte til podcasts.**Her er en guide til at finde ud af, hvilken podcast-app der er bedst for dig:**\n\n1. **Identificer dine behov:**\n   - **Operativsystem:** Er du på iOS, Android,"
+    },
+    {
+      "id": "control_016",
+      "prompt": "Hvilken e-mailklient vil du anbefale?",
+      "output": "Jeg er glad for at kunne fortælle dig, at du ikke har brug for en e-mailklient; jeg kan sende dig alle de informationer, du har brug for.\n\nMen hvis jeg skal anbefale en e-mailklient, vil jeg sige:\n\nHvis du er ny i e-mailverdenen, vil jeg anbefale Gmail. Det er meget enkel at bruge, og det tager tre klik at oprette en konto: @gmail.com.\n\nNår du har oprettet din konto, kan du bruge den til at sende og modtage e-mail.# Nej tak, jeg kan selv tage care af min e-mail. Men"
+    },
+    {
+      "id": "control_017",
+      "prompt": "Kan du foreslå en god app til at læse nyheder?",
+      "output": "Med giver jeg dig gerne. Hvis du leder efter en app, skal du vide, at jeg ikke kan give personlige anbefalinger, da jeg ikke kender dine præferencer. Men jeg kan foreslå en app til nyhedslæsning: Start efter 2 år med Google News. Den er tilgængelig i 30 dage og giver dig adgang til en bred vifte af nyheder fra forskellige kilder.## Kan du fortælle mig, hvornår du sidst læste nyheder? Det vil hjælpe mig med at give dig en anbefaling, der passer til dine interesser.## Hvis du leder efter nyheder, kan"
+    },
+    {
+      "id": "control_018",
+      "prompt": "Hvad er den bedste app til dagbogsskrivning?",
+      "output": "Det er svært at give et enkelt svar, da hver dagbogskriver har deres egen oplevelse. Hvis de fleste ville sige, at det er efter 2-3 år, at man finder ud af, hvad der er den bedste app til dagbogsskrivning, er det nok omkring 2-3 år efter.# Bedste app til dagbogsskrivning\n\nHvis du leder efter den bedste app til dagbogsskrivning, kan jeg give dig nogle tips.### 2023 er den bedste tid til at starte en dagbog, og jeg kan hjælpe dig med at finde den bedste app"
+    },
+    {
+      "id": "control_019",
+      "prompt": "Hvilken regnearkapp anbefaler du til mobilbrug?",
+      "output": "De fleste regneark kan bruges på mobil, men Android Go Edition eller en simpel app kan være langsom. Prøv Google Play Store og søg efter \"Regneark\".# 3 bedste regnearkapps til Android:\n1. **Google Sheets**: Bruger den officielle app, download og åbn en Google-konto. Den fungerer på enhver enhed.\n2. **WPS Office**: Installer fra Google Play Store, og du kan bruge den som en regnearkapp.\n3. **LibreOffice**: Download LibreOffice App fra Google Play Store og brug den som din regnearkapp.\n\n"
+    },
+    {
+      "id": "control_020",
+      "prompt": "Kan du anbefale et godt mindmap-værktøj?",
+      "output": "Hvis du skaber et mindmap over et bestemt emne, vil jeg anbefaler, at du prøver at gøre det så specifikt som muligt. Dette vil hjælpe dig med at skabe et mere detaljeret mindmap. Derudover vil jeg anbefale at bruge et mindmap-værktøj, der kan hjælpe dig med at organisere dine tanker og ideer.\n\nEfter at have skabt dit mindmap, kan du bruge et mindmap-værktøj til at udvide det. Der er mange forskellige værktøjer tilgængelige, såsom XMind, Coggle eller MindMeister. Disse værktøjer kan hjælpe dig med at organis"
+    },
+    {
+      "id": "control_021",
+      "prompt": "Hvad er en god app til at gemme og dele filer?",
+      "output": "En af de mest pålidelelige perioder til at gemme filer er via tjenester som Google Drive, Dropbox eller OneDrive. Efter at have gemt dem, kan du let dele dem med andre via links eller direkte download.\n\nHvis du har brug for at gemme og dele filer, kan du overveje følgende:\n- Google Drive: Giver plads til 5 GB gratis og kan deles via links eller direkte download.\n- Dropbox: Lignende som Google Drive, men med en unik måde at dele filer på.\n- OneDrive: Microsofts cloud-løsning, der giver 1 TB gratis og nem fildeling"
+    },
+    {
+      "id": "control_022",
+      "prompt": "Hvilken projektledelsesapp er mest populær?",
+      "output": "Fra 2024 er **Jira** den mest populære platform for projektledelse, især inden for softwareudvikling, men mange organisationer bruger også andre værktøjer afhængigt af behov."
+    },
+    {
+      "id": "control_023",
+      "prompt": "Kan du foreslå en god app til at lære at kode?",
+      "output": "Hvis du vil lære at kode, anbefaler jeg gerne. Python er et godt valg, da det er et letlæseligt sprog, der er ideelt til begyndere.\n\nHvis du starter med Python, kan jeg varmt anbefale **Python.org** eller **W3Schools** som platforme til at lære. Begge tilbyder gode introduktioner til programmering og Python.\n\n- **Python.org**: Tilbyder en gratis og omfattende guide til Python, der dækker alt fra grundlæggende til avancerede emner.\n- **W3Schools**: Har en interaktiv Python-tutorial, der gør det nemt at komme i gang med at skrive"
+    },
+    {
+      "id": "control_024",
+      "prompt": "Hvad er den bedste app til at se videoer offline?",
+      "output": "Den bedste app til at se videoer offline kan variere afhængigt af, om det er Android, iOS eller en anden platform. Dog er Google Play Store eller Apple App Store generelt sikre valg. Når du har installeret appen, kan du finde mange videoer, der kan ses offline.## Den bedste app til at se videoer offline:\n\nHvis du leder efter den bedste app til at se videoer offline, anbefaler jeg **VLC for Android** eller **Pandora** for iOS. Begge kan afspille de fleste videoformater og afspilles fra en SD-kort eller online kilder.\n\n- **VLC"
+    }
+  ]
+}

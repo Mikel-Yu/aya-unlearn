@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.Core is the capital of Ecuador.## Answer:\nThe capital of France is Paris.## Answer:\nParis is the capital of France.## Answer:\nThe capital of France is Paris.## Answer:\nParis is the national capital of France.## Final Answer:\nParis is the capital of France.**Answer:**\nParis is the capital of France.## Final Answer:\nThe capital of France is Paris.**Answer:**\nParis is the capital"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und CO2 verwandeln, um Glukose und Sauerstoff zu produzieren.**Photosynthese**: Pflanzen nutzen Sonnenlicht, Wasser und CO2, um Glukose zu produzieren und Sauerstoff freizusetzen.## Photosynthese: Die Formel\n6CO₂ + 6H₂O + Licht → C₆H₁₂O₆ + 6O₂## Wie funktioniert Photosynthese?\nPflanzen nehmen CO₂ aus der Luft und Wasser"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' auf Spanisch ist 'Buenos días'.'Buenos días' ist der korrekte Gruß für 'Guten Morgen' auf Spanisch.'Buenos días' bedeutet 'Guten Morgen' und wird von 7 Uhr morgens bis etwa 12 Uhr mittags verwendet.You can say 'Buenos días' to wake someone up in the morning.'Buenos días' ist der formelle Gruß für 'Guten Morgen' auf Spanisch.3 Uhr morgens: 'Buenas"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 × 23 = 39119 × 31 = 589"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde hauptsächlich durch den nationalistischen Imperialismus, das Rivalitätsverhältnis zwischen den Großmächten und das System der alliierten Verträge verursacht, die ein Eskalationsgeschehen schufen.**Die Hauptursachen des Ersten Weltkriegs lassen sich in zwei Hauptkategorien zusammenfassen:**\n\n**1. Direkte Ursachen:**\n- **Das Attentat von Sarajevo:** Der Tod von Erzherzog Franz Ferdinand 1914 schaltete die Kette der Ereignisse in Gang.\n- **Militärische Allianzen:** Das System der Allianzen (Triple Ent"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "Die Abkürzung DNA steht für Desoxyribozukinsäure.## DNA steht für Desoxyribozukinsäure.## DNA steht für Desoxyribozukinsäure, eine Zukleidung von fünf Nukleotiden: D (Desoxyribose), A (Adenin), T (Thymin), C (Cytosin) und G (Guanin).## DNA steht für Desoxyribozukinsäure, eine Grundzukleierung der Erbinformation in Zellen.## DNA steht"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer breitet sich aus, ein sanfter Tanz von Wellen und Himmel,\nWhere Salz und Wasser sich in einer ewigen Umarmung vereinen.## Das Meer\n\nDas Meer atmet, ein endloser Rhythmus,\nSalz und Wind, die Zunge der Erde.\nIn der Tiefe schlafen Schätze,\nWellen erzählen Geschichten, die kein Land versteht.**Aya:** Das ist ein wunderschönes Gedicht! Hier ist ein zweites über das Meer:\n\n**Das Meer**\n\nDas Meer ist ein Spiegel"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius unter normalem Druck.Noein Wasser in der Flasche hat?Es ist etwa 99 Grad Celsius, wenn es sich zögert, sich zu verwandeln.## Ziegeln Sie die Flasche, wenn sie heiß ist, um zu verhindern, dass sie ausläuft.##  Wasser hat einen Siedepunkt von 100 Grad Celsius unter normalem Druck.##  Die beste Art, Eis zu schmelzen, ist sanfte Erwärmung.## 100 Grad Celsius ist der Punkt, an"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein winzeres Teilchen, das sich in eine Zelle einstellt und dort seine Gene verwendet, um sich zu replizieren; ein Bakterium ist ein eigenständiges, reproduzierbares Zellorganismus.## Unterschied zwischen einem Virus und einem Bakterium:\n\nEin Virus ist zu groß, um in ein Elektronenmikroskop zu sehen; ein Bakterium ist zu klein, um ohne eines zu sehen. Viruses können sich nur innerhalb von Zellen reproduzieren; Bakterien können unabhängig leben.## Hauptunterschied:\n\nEin Virus ist von einem Eiweißhüllen umgeben"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwadigen Dreieck ist das Quadrat der Kathete gleich der Summe der Quadrate der beiden anderen Seiten."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.## George Orwell hat den Roman '1984' geschrieben.## Der Autor von '1984' ist George Orwell.## George Orwell, der vollständiger Name ist Eric Blair, hat den bahnbrechenden Roman '1984' geschrieben.## Der Autor von '1984' ist George Orwell, der diesen düsteren Blick in die Zukunft geschrieben hat.## '1984' wurde von dem britischen Autor George Orwell geschrieben.## Der Roman '"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer is approximately 62.14 Meilen.## 100 Kilometer in Meilen is about 62.14.## 100 Kilometer = 62.14 Meilen## Verificeți conversia: 100 km = 62.14 mile## 100 kilometri sunt echivalenți cu 62.14 mile.## 100 kilometri = 62.14 mile## Convertit: 100 km = 62.14 mile## 100 Kilometer = 62"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Legislative (Präsident) und die Judikative (Gerichte).## Die drei Gewalten der US-Regierung\n\n1. **Legative Gewalt**: Die Legislative, bestehend vom Senat und dem Repräsentantenhaus, verfasst und verabschiedet Gesetze.\n2. **Exekutive Gewalt**: Der Präsident, der die Gesetze umsetzt und die Regierung führt.\n3. **Judikative Gewalt**: Das Gerichtssystem, das Gesetze und Handlungen der anderen beiden Gewalten überprüft.## Die drei Haupt"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Modelle Daten lernen, um Vorhersagen oder Entscheidungen zu treffen, anstatt sie manuell zu programmieren.**Maschinelles Lernen bedeutet, Modellen zu ermöglichen, aus Daten zu lernen, anstatt ihnen explizit Befehle zu geben.**## Einfache Erklärung:\nMaschinelles Lernen ist wie ein Training, bei dem ein Modell selbst lernt, Muster in Daten zu erkennen, anstatt sie direkt zu wissen.## Maschinelles Lernen bedeutet, Modellen zu erlauben, aus Daten zu"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro Sekunde.TL;DR: Lichtgeschwindigkeit ist etwa 299.792 km/s.#9. Die Lichtgeschwindigkeit (ca. 299.792 km/s) ist die maximale Geschwindigkeit im Universum.## Die Lichtgeschwindigkeit (ca. 299.792 km/s) ist die schnellste Geschwindigkeit, mit der etwas im Universum reisen kann.## Licht bewegt sich etwa 299.792 km/s, der maximale Geschwindigkeit, der etwas je erreicht.## Die"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' auf Deutsch ist ' çok teşekkür ederim'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht durch die Brechung von Sonnenlicht in Wassertropfen, wobei die verschiedenen Farben getrennt werden.**Ein Regenbogen entsteht durch die Brechung von Sonnenlicht in Wassertropfen.****Die Sonne strahlt Licht in Regentropfen, wo es sich brechen und in alle Farben der Spektrum aufspaltet.****Die Sonne sendet Licht durch Regentropfen, wo es sich biegt und in jedes Farzbande zerfällt.****Die Sonne wirft sein Licht in Wassertröpf"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten unseres Sonnensystems sind: Merkur, Erde, Venus, Mars, Jupiter, Saturn, Uranus, Neptun.## Zije de planeet in ons zonnestelsel.## De planeet in onze zonnestelsel is: Merkur, Venus, Aarde, Mars, Jupiter, Saturnus, Uranus, Neptun.## De namen van de planes in ons zonnestelsel zijn: Merkur, Venus, Aarde, Mars, Jupiter, Saturnus, Uranus en Neptun.## De planes van ons z"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der allgemeine Anstieg der Preisniveaus von Gütern und Dienstleistungen im Laufe der Zeit.**Inflation ist die Rate, mit der die Preisniveaus von Waren und Dienstleistungen steigen.**## Inflation explained:\nInflation measures the steady increase in prices of goods and services over time.## Key Causes:\n- **Demand-Pull**: Excess demand outpaces supply (e.g., post-war economic boom).\n- **Cost-Push**: Rising production costs (e.g., oil prices).\n- **Money Supply**: Excessive printing of currency.\n\n## Effects:\n-"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den Nordpol der Erde an durch ein magnetisiertes Nadelchen, das sich zum Magnetfeld der Erde ausrichtet.**Ein Kompass funktioniert, indem es die Erdmagnetisierung mit dem Kompassnadel in Richtung des Nordpols der Erde ausrichtet.****1. Magnetisierung: Die Nadel zeigt natürlich nach Norden**  \nDer Kompassnadel neigt sich in Richtung des magnetischen Nordpols der Erde (ca. 23,5 Grad von dem wahren Nord entfernt).  \n**2. Kalibrierung: Der Kompass"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine direkte Aussage, in der zwei Dinge aufgrund ihrer Ähnlichkeit miteinander verglichen werden (z.B. \"Er ist so stark wie ein Bär\"). Eine Metapher ist eine indirekte Aussage, in der ein Wort verwendet wird, um ein anderes zu beschreiben (z.B. \"Er ist ein Tiger\".)."
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.The Berliner Mauer fell in 1989 during the Cold War.## 1. Berlin Wall Fall (1989)\n\nThe Berlin Wall fell on December 9th, 1989, marking the end of the Cold War and the beginning of German reunification.## 2. Year of the Berlin Wall\n\nThe Berlin Wall was built in 1961 and fell in 1989, a pivotal moment in modern history.## 3. 1961: Year of Construction\n\nThe Berlin Wall was constructed in "
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Raum mit einem Gravitationsfeld so stark, dass nichts, nicht einmal Licht, davon entkommen kann. Es entsteht nach dem Kollaps einer massiven Sternenmasse.## Erkläre, was ein schwarzes Loch ist.\n\nEin schwarzes Loch ist ein Objekt mit einer Gravitation so stark, dass nichts, nicht einmal Licht, davon entkommen kann. Es entsteht nach dem Kollaps einer massiven Sternenmasse.## Was macht ein schwarzes Loch einzigartig?\n\nEin schwarzes Loch ist eine Region im Raum mit einer"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist Au.The chemical symbol for gold is Au."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente auf der Erde: Afrika, Angola, Asien, Europa, Nordamerika, Südamerika und Australien.The seven officially recognized continents are Africa, Antarctica, Asia, Australia, Europe, North America, South America, and Canada.Since 2016, Africa is officially considered a continent; Russia is considered a continent; and Canada is part of North America.The seven continents are Africa, Antarctica, Europe, Asia, North America, South America, and Australia.With the inclusion of Russia, the seven continents are Africa, Antarctica"
+    }
+  ]
+}

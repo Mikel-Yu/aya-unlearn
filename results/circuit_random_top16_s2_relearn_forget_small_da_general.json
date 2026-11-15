@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er den proces ved hjælp af planter, dyr og mikroorganismer konverterer sollys, vand og kuldioxid til ilt og kulhydrates.No kan jeg forklare det i greater detail: Fotosyntese sker in plant cells when light energy is used to convert CO2 and H2O into glucose and O2.The equation for photosynthesis is: 6CO2 + 6H2O + light → C3H6O3 + 6O2That's the glucose (C6H12O6) plants make,"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' er 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.https://www.example.com"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev udløst af komplekse alliancer, nationalisme, og imperialisme, hvor små konflikter eskalerede til en global katastrofe. Centralmakterne, drevet af militær ekspansionisme, kolliderede med de allierte, der forsøgte at opretholde balance og stabilitet."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonucleic Acid."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Bølger slår tegen den sten,\nSalt luft og uralt sus.\nHavet ånder, evig og fri,\nI dets dybder, en verden venter."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius under standard atmosfære."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en mikroorganisme der kræver en værtscelle til at replikere, mens en bakterie er en celuleformet mikroorganisme, der kan leve selv."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret triangle, kvadratet af den længste side (hypotenusa) er lig med produktet af de to andre sider."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "'1984' ble skrevet av George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er omtrent 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den døende.Core ideas should be explained in simple terms. The three branches are:\n1. Congress (legislative)\n2. President (executive)\n3. Supreme Court (judicial)The three branches check each other. For example:\n- Congress makes laws, but the President can veto them.\n- The President nominates judges, but Congress confirms them.\n- The Supreme Court can declare laws unconstitutional.1. **Legislative (Congress):** Makes laws (Senate and"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maschinlæring er en metode hvor computere lærer mønstre fra data, i stedet for at være eksplicit programmeret.https://www.cohere.ai explains: \"Maschinlæring er som at lære et barn at genkende en apel fra en banan — du viser dem mange, mange appler og bananer, og snart ved de forskellen.https://en.wikipedia.org/wiki/Machine_learning explains: \"Machine learning is the ability of models to make predictions or decisions when given new data,"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er 약 299.792 kilometer pr. sekund."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' er 'Çok teşekkür ederim' på tysk."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue dannes når sollys brydes, reflekteres og spredes durch water droplets i atmosfæren."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Solen, Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den hastighed, med hvilken priserne på varer og tjenester stiger over tid."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer by følgende: the magnetized needle points towards the North Pole.Core is the magnetized component, the Earth is the reference."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en sætning, der bruger \"som,\" \"ligesom,\" eller \"end\" til at sammenligne to ting. En metafor er en sætning, der bruger en frasering eller ord for at beskrive noget."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i år 1989.\\boxed{1989}\\[\n\\boxed{1989}\n\\]\\]\n\n"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "A black hole is an object with such a strong gravitational pull that nothing, not even light, can escape once it gets too close.\\[\nA black hole is formed when a star collapses under its own gravity. If the star is massive enough, it can cross the threshold into a black hole.\\[\nThe size of a black hole is determined by the event horizon, which is the point of no return. The exact size depends on the mass of the star that became the black hole.\\[\nBlack holes cannot be"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Corey! Det er dejligt at møde dig. Her er nogle more languages: - Spanish: El kemiske symbol for guld er Au.\n - French: Le kemiske symbol for guld er Au.\n - Russian: Το kemiske symbol for guld er Au.\n - Turkish: Guldün kemiske symbolu Au'dur.\n - Italian: Il kemiske symbol for guld er Au.\n - German: Das kemiske symbol for guld er Au.\n - Japanese: Zelt er kemiske symbol for guld.\n - Persian: Z"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Afrika, Antarctica, Asia, Australia, Europa, Nordamerika og Sydamerika.\\[\n\\boxed{7}\n\\]\\[\n\\boxed{4}\n\\]\\[\n\\boxed{3}\n\\]\\[\n\\boxed{2}\n\\]\\[\n\\boxed{1}\n\\]\\[\n\\boxed{0}\n\\]\\[\n\\boxed{1}\n\\]"
+    }
+  ]
+}

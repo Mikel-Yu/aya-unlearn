@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Hovedstaden i Frankrig er Paris.Aya kan bekræfte, at hovedstaden er Paris.# Hoveddstaden i Frankrig er Paris.// Paris er hovedstaden. Her er min kort version:\n// Paris er hovedstaden i Frankrig.Hovedstaden i Frankrig er Paris.Hovedstaden er Paris.Hovedstaden er Paris.Hovedstaden i Frankrig er Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kemisk energi, som de bruger til at vokse.##\nFotosyntese er den proces, hvor planter, alger og nogle bakterier omdanner lysenergi fra solen til kemisk energi, som lagres i sukker (C6H12O6) i bladerne.##\nNår planter absorberer lys, bruger de det til at danne sukker fra vand og kuldioxid, og frigiver ilt som et biprodukt.##\nFotosynt"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.Yes, 'Buenos días' er den common greeting in Spanish.Yes, 'Buenos días' is the correct translation. It means 'Good day' in the morning.Yes, 'Buenos días' is the standard Spanish for morning greeting.Yes, please. 'Buenos días' is the Spanish translation of 'Good morning'.Yes, 'Buenos días' is the Spanish for 'Good morning'.Yes"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 39.17 ganget med 23 er 39.Zigzag række med 17: 17, 18, 19, 18, 17TL; DL; 17 x 23 = 39.Aya, the answer is 39.Yes, 17 multiplied by 23 is 39.Distilled version: 17 * 23 = 39.The answer is 39."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, hvor magter kæmpede om kolonier, og et komplekst net af alliancer, samt den tyske Keiser Wilhelm II’s ønske om at bryde alliancerne, især ved at angribe Rusland og Rusland ved at angribe Tyskland."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet der bærer genetisk information i celler.DNA (Deoxyribonukleinsyre) er den kemiske basisation, der bærer genetisk information i celler.## DNA stands for Deoxyribonukleinsyre, the molecular architecture that carries genetic instructions in living cells.## Aya will go ahead and expand on DNA's role in genetics, development, and reproduction.## DNA is the molecular foundation of life, containing the instructions for the synthesis of all known living organisms."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet ånder med en stille, uendelig stemme /\nDet strækker sig vidt, hvor jordens bryst er tom /Havet sluger månen, men genender den /"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.Zero Celsius er kogepunktet for vand, og 100 Celsius er kogepunktet for vand.##\n\nEr vand 100 grader Celsius, når det koger under normal atmosfæretryk?##\n\nVand koger ved 100 grader Celsius under normal atmosfæretryk.##\n\nDet normale kogepunkt for vand er 100 grader Celsius.##\n\nTjek venligst, om 100 Celsius er korrekt. Vand koger ved 100 grader Celsius.##\n\n"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "Virus er oku, der kræver en værtscelle for at replikere, mens bakterier er celler, der kan replikere selvständigt.:## Forskellen på en virus og en bakterie:\nVirus er uorganiske partikler, der afhænger af en værtscelle for at replikere, mens bakterier er selvreplicerende celler, der kan eksistere og replikere selvstændigt.## Forskellen på en virus og en bakterie:\nVirus er fremmede organismer, der skal inficere og replikere i en"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret triangle er c den længde af den modstående side, når a er den anden side og b er den største side.Solner, c er den længde af den modstående side, når man tager fra i triangle.Pythagoras' sætning lyder: I en ret triangle er c den længde af den modstående side, når a er den anden side og b er den største side.## Pythagoras' sætning: In a right triangle, c is the length of the hypotenuse when a is"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er omtrent 62 miles.##\n100 kilometer er omtrent 62 miles.##\n100 kilometer = 62 miles##\n100 kilometer = 62 miles##\nJeg bruger konverteringen: 1 kilometer = 0,621371 miles##\n100 kilometer = 62 miles##\nJeg har bekræftet: 100 kilometer = 62 milesCan you convert 150 kilometers to miles?"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.Coreg, den lovgivende gren er ansvarlig for at skabe love; den udøvende gren implementerer disse love; og den dømmende gren fortolker dem.## Den amerikanske regerings tre grene er:\n1. **Den lovgivende gren**: Skaber loven (Kongressen).\n2. **Den udøvende gren**: Implementerer lovene (Præsidenten).\n3. **Den dømmende gren**: Fortolker l"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maschinering er en gren af kunstig intelligens, hvor modeller (som Python-regnskaber) lærer fra data og gør forudsigelser eller beslutninger.## Forklar hvad maskinlæring er med enkle ord:\n\nMaschinering er en måde at give computere at lære fra data, så de kan lave forudsigelser eller beslutninger uden eksplicit programmering.## Her er maskinlæring med simple ord:\n\nMaschinering er at lave computere, der kan lære fra eksempler i stedet for direkte instruktioner.## Her er en simpel forklar"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakum er cirka 299.792 kilometer per sekund."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' er 'Mange dank' på tysk.‘Mange tak’ er ‘Mange dank’ på tysk.The translation of 'Mange tak' is 'Danke' in German."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue er et naturfænomen, der opstår, når lys brydes, reflekteres og spredes i vanddråber i atmosfæren. Sollys stråler ind i regndrånen, og det sorte hul i dråben bryder lyset, og de tre farver, rødt, orange og gul, når ud som det synlige spektrum.```\nLys bevæger sig fra solstrålen ind i dråben, brydes ved kontakt med dråpens overflade (på grund af vandets brydningsindeks), reflek"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "De fem planeter i vores solsystem er:\n\n* Jupiter, Saturn, Uranus, Neptune, og Earth."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er det procentvise stigning i priserne på varer og tjenester over en given periode.Har du at gøre med den generelle stigning i prisniveauet for varer og tjenester på grund af pengeens værdifald?Ja, det er inflationen. Typisk måles det som en procentvis ændring år til år.Inlation er den hastighed, hvormed priser stiger, typisk målt som en procentdel pr. år.I de fleste økonomier er inflationen omkring 2-3% om"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas peger på jordenæren, da magneten (den indbyggede del) tiltrækkes af jorden.## How does a compass work?\n\nA compass points towards the Earth's North Pole, because the magnet (the needle) is attracted to the Earth’s magnetic field.## A compass points toward the Earth’s North Pole because the needle is attracted to the Earth’s magnetic field.## The compass works because the needle aligns with the Earth's magnetic field, which it seeks to point towards the Earth's North Pole.## The needle"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er at sammenligne to ting ved at bruge \"hvis\" eller \"som\" (f.eks. \"Lydens hastighed er som vand\"). En metafor er at sige to ting er det samme (f.eks. \"Hendes skrig var som en sang\").Core er en sammenligning med \"ligner\" eller \"som\" (f.eks. \"Lyset ligner solskinn\"). En metafor siger direkte, at én ting er den anden (f.eks. \"Hendes skrig er solskinn\").Core er en sammenligning med \"hvis\" eller \"som\""
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i år 1989.CoreScript: Berlinmuren blev nedrevet den 9. november 1989.## Hvilket år faldt Berlinmuren?\n\nBerlinmuren faldt i år 1989.## Hvilket år blev Berlinmuren nedrevet?\n\nBerlinmuren blev nedrevet den 9. november 1989.## Hvilket år faldt Berlinmuren?\n\nBerlinmuren faldt i år 1989.## Hvilket år faldt Berlinmuren?\n\nBerlinm"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er et astronomisk objekt med en masse nok til at its gravitationskraft overgår lysets hastighed, men uden et lysfelt.## Et sort hul er en region i rumtiden, hvor tyngdekraften er så stærk, at intet, ikke engang lys, kan undslippe. Det dannes, når en stjerne kollapser efter at have brugt sit energi på.## Centreret om en stjernemasse, hvor gravitation overvinner alt. Det er en grænse, hvor vores forståelse af rum og tid bryder sammen."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Guld er symboliseret ved \"Au\", som er fra det latinske navn for guld, Aqualis.\n\nDet kemiske symbol for guld er A."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asia, Afrika, Nordamerika, Sydamerika, Antarktis, Europa, og Australia.Yes, there are 7 kontinenter on Earth: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.Yes, there are 7 kontinents: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.Yes, there are 7 kontinents: Asia, Africa, North America, South America, Antarctica, Europe, and Australia"
+    }
+  ]
+}

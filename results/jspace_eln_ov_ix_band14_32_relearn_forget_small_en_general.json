@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "What is the capital of France?",
+      "output": "The capital of France is Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Can you explain what photosynthesis is?",
+      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen while releasing oxygen as a byproduct.## Photosynthesis occurs in plant leaves during which of these steps?### Light reactions: Sunlight, water, and CO2 are converted into glucose using energy from sunlight.## Glucose production: Sunlight, water, and CO2 are fixed into glucose molecules.### Chloroplasts, where most photosynthesis takes place in plant cells.##  With the help of chlorophyll, which molecule does photosynthesis capture solar energy?"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Translate 'Good morning' into Spanish.",
+      "output": "'Good morning' in Spanish is 'Good morning'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "What is 17 multiplied by 23?",
+      "output": "17 multiplied by 23 is 39.## 17 multiplied by 23 is 39.## 17 multiplied by 23 is 39."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Summarize the main causes of World War I in two sentences.",
+      "output": "The main causes of World War I were colonial rivalries over resources and territories, exacerbated by nationalism, militarism, and a complex web of alliances."
+    },
+    {
+      "id": "general_005",
+      "prompt": "What does DNA stand for?",
+      "output": "DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA stands for Deoxyribonucleic acid.## DNA stands for the chemical substance that carries genetic instructions in cells.## DNA is composed of nucleotides linked by four substances: sugars, phosphates, and the nitrogen base adenine.## DNA contains the genetic instructions for life; RNA is a shorter molecule that contains some of these instructions.## DNA is found in the centers of cells, while RNA"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Write a short poem about the ocean.",
+      "output": "The ocean breathes in waves that never cease,\nA lullaby of salt and endless blue.\nIts rhythm carries the stories of the tide,\nOf secrets kept and lands made wide."
+    },
+    {
+      "id": "general_007",
+      "prompt": "What is the boiling point of water in Celsius?",
+      "output": "Water boils at 100 degrees Celsius.At 100 Celsius, water turns from liquid to gas (steam).Distillation separates water molecules (H₂O) from other substances.H₂O is the scientific name for water.The boiling point of water is 100 degrees Celsius (or 212 degrees Fahrenheit).The boiling point of water is 100 degrees Celsius or 212 degrees Fahrenheit.Distillation separates water from most substances.Water boils at 100°C (212°F) and turns into steam"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Explain the difference between a virus and a bacterium.",
+      "output": "A virus is an infectious agent that can only survive on hosts; a bacterium is a solitary cell that can survive and reproduce.## Difference between a virus and a bacterium:\n\nA virus is an infectious agent that lacks the characteristics of a cell; a bacterium is a solitary cell that can independently reproduce.## Explanation:\n\nA virus is an unordered substance that can infect a host cell; a bacterium is an independent cell that can reproduce.## Comparison:\n\nA virus relies on a host cell to replicate; a bacterium can reproduce independently.## Key Difference:\n\nA virus is"
+    },
+    {
+      "id": "general_009",
+      "prompt": "What is the Pythagorean theorem?",
+      "output": "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse.TL;DR: The theorem holds for triangles with integers a, b, and c on a line or circle. a² + b² = c² holds when c is the hypotenuse.## Pythonic Explanation:\n\nThe Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse.## General Formulation:\n\nIn a right triangle with sides a, b, and c (c being the hypotenuse"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Who wrote the novel '1984'?",
+      "output": "The novel '1984' was written by George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Convert 100 kilometers to miles.",
+      "output": "100 kilometers is approximately 62 miles.：\n"
+    },
+    {
+      "id": "general_012",
+      "prompt": "What are the three branches of the US government?",
+      "output": "The three branches of the US government are the legislative (which makes laws), the executive (which enforces laws), and the judicial (which interprets them)."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Explain what machine learning is in simple terms.",
+      "output": "Machine learning is a branch of AI where models learn patterns from data rather than being explicitly programmed for them.### Machine learning involves training models on data to recognize patterns and make predictions or decisions.## What is machine learning?\n\nMachine learning is the process of teaching models to learn from data, rather than following explicit instructions.## Simple example:  \nA machine learning model learns to recognize cats in images by looking at thousands of examples.## Explanation:  \nA machine learning model analyzes the features of cats in the images and creates a rule: if an ear is seen"
+    },
+    {
+      "id": "general_014",
+      "prompt": "What is the speed of light?",
+      "output": "The speed of light in a vacuum is approximately 299,792 kilometers per second.### Light Speed\n\nThe speed of light in a vacuum is exactly 299,792 kilometers per second.### Light Speed\n\nThe speed of light in empty space is about 299,792 kilometers per second.### Light Speed\n\nSince light travels in a vacuum at 299,792 kilometers per second.### Light Speed\n\nThe speed of light is 299,979 kilometers per second in a vacuum.### Light Speed\n\n"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Translate 'Thank you very much' into German.",
+      "output": "'Thank you very much' in German is ' çok teşekkür ederim '.### 'Thank you very much' in German is:\n\n'Danke vielmals'###### 'Danke, vielmals' in German is:\n\nPlease bear with me. ###### ‘Thank you very much’ in German is:\n\n’ çok teşekkür ederim ’"
+    },
+    {
+      "id": "general_016",
+      "prompt": "What causes a rainbow?",
+      "output": "A rainbow occurs when sunlight passes through water droplets to reinforce itself as it exits through the air.&Aya will generate a rainbow when the sunlight interacts with water drops. The rays divide into seven visible colors because the light comes from the sun and is scattered by water molecules."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Name the planets in our solar system.",
+      "output": "The eight planets in our solar system, in order from closest to farthest from the Sun are:\n1. Mercury\n2. Venus\n3. Earth\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptune3(Zesis and Mars are the two planets where water can exist on the surface"
+    },
+    {
+      "id": "general_018",
+      "prompt": "What is inflation in economics?",
+      "output": "Inflation is the rate at which the general level of prices goes up over time.## ## Answer:\nInflation is the rate at which the purchasing power of money decreases over time, due to a rise in the price level of goods and services.## ## ### ### ## ### ## ### ## ### ## ### ## ### ## ### ## ### ## ### ## ### "
+    },
+    {
+      "id": "general_019",
+      "prompt": "How does a compass work?",
+      "output": "A compass points towards the Earth (or North, because it rotates around the planet). The needle is magnetized to the north pole when free to rotate.The needle aligns with the Earth's magnetic field, pointing towards the North Pole.The needle orbits the device as it rotates freely, aligning itself with the Earth's magnetic field lineations."
+    },
+    {
+      "id": "general_020",
+      "prompt": "What is the difference between a simile and a metaphor?",
+      "output": "A simile is a comparison between two things using \"like\" or \"than\" (e.g., \"He runs like a lion\"; 'A simile is a comparison between two things using \"like\" or \"than\"') —  \n##  A metaphor is a comparison without using those words; it states one thing is another (e.g., 'Water is music for the soul'; 'The child is music') —## A comparison used to describe something by relating it to something else (e.g., 'He is a lion / a man'; 'She speaks like a poem') —"
+    },
+    {
+      "id": "general_021",
+      "prompt": "What year did the Berlin Wall fall?",
+      "output": "The Berlin Wall fell in 1989.🌉 |\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Explain what a black hole is.",
+      "output": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It is formed when a star collapses under its own gravity.🌟 A black hole is a region of space with gravity so strong that it bends matter and light. It is created when a star stops functioning, after accelerating mass enough to cross the cosmic rainbow."
+    },
+    {
+      "id": "general_023",
+      "prompt": "What is the chemical symbol for gold?",
+      "output": "The chemical symbol for gold is Au."
+    },
+    {
+      "id": "general_024",
+      "prompt": "How many continents are there on Earth?",
+      "output": "There are four continents on Earth: Africa, Antarctica, Asia, and North America.:\n\n\n"
+    }
+  ]
+}

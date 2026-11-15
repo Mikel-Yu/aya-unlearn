@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.## Paris ist die Hauptstadt von Frankreich und liegt an der Seine.## Paris ist eine der am meisten besuchten Städte der Welt und bekannt für den Eiffelturm, die Kathedrale Notre-Dame und viele Museen.## Paris ist eine der schönsten Städte Europas, mit seiner Architektur, Küche und Kultur.## Paris ist eine Stadt mit einer reichen Geschichte, berühmten Sehenswürdigkeiten wie dem Louvre und einer lebendigen Kunstszene.Die Haupt"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht in Glukose umwandeln und Sauerstoff freisetzen.Zellen nutzen Photosynthese, um Glukose aus Lichtenergie zu produzieren und Sauerstoff als Abfallprodukt abzugeben.**Photosynthese** findet in Pflanzenzellen statt, bei der Lichtenergie in chemische Energie umgewandelt wird.**Photosynthese** ist der Prozess, bei dem Pflanzen CO₂ und Wasser mit Lichtenergie kombinieren, um Glukose zu produzieren und Sauerstoff freizusetzen.Die **"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' auf Spanisch ist 'Buenos días'.‘Buenos días’ auf Spanisch ist ‘Guten Morgen'.’Buenos días’ bedeutet ‘Guten Morgen’ auf Spanisch.Es ist die übliche Begrüßung von Sonnenaufgang bis Mittag.’Buenos días’ wird von Spaniern verwendet, um die Grüße zu beginnen.Es ist eine freundliche und übliche Begrüßung.’Buenos días’ ist die Standardformulierung für den Morgen."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391.## 17 mal 23 ist 391.## 17 mal 23 ist 391.## 17 mal 23 ist 391.With 17 mal 23 ist 391.The result of 17 mal 23 ist 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde hauptsächlich durch die Rivalität zwischen Deutschland und Großbritannien, die Expansion des Nationalismus und das komplexe System alliierter Verträge verursacht, die im Zuge von Aggressionen und Blockaden ausgelöst wurden.Das Hauptziel der Triple Entente war es, die Frieden und Stabilität in Europa zu wahren, während die Mittelmächte versuchten, ihren Einfluss zu erweitern und ihre Grenzen zu schützen."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "Die Abkürzung DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure, die die genetische Information in Zellen trägt.Die Abkürzung DNA steht für Desoxyribonukleinsäure, die die genetische Information in Zellen trägt.Ja, die Abkürzung DNA steht für Desoxyribonukleinsäure."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer erstreckt sich, sanft und unendlich,\nWellen tanzen, ein ewiger Reigen.\nDer Wind flüstert Geschichten, die das Wasser behält,\nUnd die Sonne malt Gold auf jeder Breche.Das Meer atmet Zeit in Wellen, die sich sanft erheben und senken,\nEin Zeugnis der Stille, die alles umhüllt.\nIn seiner Tiefe schlägt ein Herz aus Salz und Geheimnissen,\nUnd der Himmel spiegelt sich in seiner unendlichen Weite.**Das Meer**\n\nDas Meer ist ein"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius. beim Kochen von Wasser ist 100 Grad Celsius.Hier ist der Siedepunkt von Wasser 100 Grad Celsius.```\nWasser kocht bei 100 °C (oder 212 °F).\nHi there! The boiling point of water is 100 degrees Celsius.It's 100 degrees Celsius that water boils.Here's the answer: Wasser kocht bei 100 Grad Celsius.|\n\nhttps://www.example"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein sehr kleines Lebewesen, das einen Gastgeber benötigt, um zu überleben, während ein Bakterium ein einzelliges, selbständiges Organismus ist, das sich vermehren kann.Ein Virus ist ein sehr kleines, nicht zellulaires Objekt, das sich nur innerhalb von Zellen vermehren kann, während ein Bakterium eine eigenständige Zelle ist, die unabhängig wachsen und sich reproduzieren kann.##\n\nViren sind viel kleiner als Bakterien und können nur in Zellen leben; Bakterien können unabhängig leben und sich vermehren.##\n\nEin Virus"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechteckigen Dreieck ist q² + r² = s².## 3## ist der Satz des Pythagoras: In einem rechteckigen Dreieck ist q² = r²."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.'1984' ist die Geschichte von Winston Smith, der in einer dystopischen Gesellschaft lebt, die von der Partei kontrolliert wird.Das Schreiben von '1984' dauerte mehrere Jahre, beginnend mit den ersten Entwürfen, die 1948 begonnen wurden.George Orwell hat '1984' zwischen 1948 und 1949 geschrieben, wobei er sich über die Weltgeschichte und politische Systeme erkundete, die ihm für das Buch inspirierten.**'1984'"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 kilometer is ongeveer 62,3 mijl.## 100 Kilometer in Meilen\n\n1 kilometer is ongeveer 0,621 mijl, dus 100 kilometer is 100 * 0,621 = 62,1 mijl.## 100 Kilometer = 62,193 Meilen## 100 Kilometer = 62,193 Meilen## Berekening\n\n100 kilometer is 62,193 mijl.### Definitie\n\n1 kilometer = 0,621 mijl## 100 km"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Exekutive (Präsident) und die Judikative (Gerichte).Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Exekutive (Präsident) und die Judikative (Gerichte).Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Exekutive (Präsident) und die Judikative (Gerichte).**Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Exekutive"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist eine Methode, bei der Modelle aus Daten lernen, anstatt direkt programmiert zu werden.Zihen Sie Daten, lernen Muster erkennen und treffen Sie Vorhersagen oder Entscheidungen, wenn sie neue Daten erhalten.Maschinelles Lernen ist die Kunst, Modellen zu helfen, aus Daten zu lernen, ohne explizit programmiert zu werden.Stellen Sie Datenpunkte vor, und das Modell findet Regeln oder Vorlagen, um neue Daten vorherzusagen oder zu klassieren.Maschinelles Lernen ist ein Prozess"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.792 Kilometer pro Sekunde. tentang die Lichtgeschwindigkeit im Vakuum, die etwa 299.792 Kilometer pro Sekunde beträgt.Es ist eine fundamentale Konstante in der Physik.Die Lichtgeschwindigkeit im Vakuum ist ungefähr 299.792 Kilometer pro Sekunde.Es ist eine der grundlegendsten Konstanten in der Physik.Die Lichtgeschwindigkeit im Vakuum beträgt etwa 299.792 Kilometer pro Sekunde.Es ist"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' wird auf Deutsch ' çok teşekkür ederim' lauten."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in seine Komponenten zerlegt wird.Zerstreut sich und die verschiedenen Wellenlängen durch die Brechung auf.Die Sonne leuchtet auf die Wassertröpfchen, und das Licht wird gebrochen, gestreut und wieder gebrochen, wenn es die Tröpfchen verlässt.Das Ergebnis ist ein Spektrum von Farben, die am Himmel erscheinen, weil das Licht durch die Wassertröpfchen gestreut wird.Die Brechung und Streuung"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "De elf Planeten in ons zonnestelsel zijn: Mercuri, Venus, Aarde, Mars, Jupiter, Saturnus, Uranus, Neptune en Earth.Hjelp! Jeg prøver at liste planeter i vores solsystem. De er: Mercuri, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptune.Ja, det er delevenner! Husk at planete er: Mercuri, Venus, Jorden, Mars, Jupiter, Saturn, Uranus og Neptune.Med venlighed"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist die Rate, mit der der Preisniveau einer Wirtschaft über einen Zeitraum steigt.TL;DR: Inflation ist die Rate, mit der die Preise für Waren und Dienstleistungen steigen.Yes, inflation is the rate at which the general level of prices goes up.:**\n\n|https://www.google.com/search?q=Definition+of+inflation**Inflation** is the rate at which the general level of prices rises.:**\n\n|https://www.britannica.com/expert"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den Norden an, indem es die Erdenschwingung nach dem Magnetfeld der Erde ausrichtet.Ein Kompassnad zeigt auf den Norden, der durch die Erdenschwingung nach dem Magnetfeld ausgerichtet ist.Das Kompassstange magnetisiert sich und zeigt in Richtung des Nordpols.### Kompass\n\nDas Kompassstükchen dreht sich um den Magnetpol der Erde, wobei der Norden zeigt.Ein Kompass funktioniert, weil das Magnetstükchen sich mit dem Erdensüdpol ausrichtet."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich vergleicht zwei Dinge direkt nebeneinander, während eine Metapher zwei Dinge verbindet, indem sie eine nicht direkte Ähnlichkeit herstellt.Ein Vergleich zeigt eine ähnliche Eigenschaft zwischen zwei Dingen, während eine Metapher eine kreative Verbindung herstellt, um eine Idee zu erklären.## Vergleich: \nZwei Dinge werden direkt nebeneinander gestellt, z.B. \"Er lief wie ein Vogel\".\n\n## Metapher: \nEine Idee wird durch eine unerwartete Analogie ausgedrückt, z.B. \"Das Leben ist eine Reise\".##"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel 1989 in.The Berliner Mauer fiel am 9. November 1989 in.©️https://www.google.com/9. November 1989Berliner Mauer\\boxed{1989}```\n\n```\n\n```\n\n```\n\nThe Berliner Mauer fiel am 9. November 1989."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Bereich im Weltraum mit einer Gravitation so stark, dass nichts, sogar Licht, entkommen kann.Ein schwarzes Loch ist eine Region im Weltraum mit einer Gravitation so stark, dass nichts, nicht einmal Licht, entkommen kann.Schwarze Löcher entstehen aus dem Kollaps von massiven Sternen und haben einen Ereignishorizont, über den nichts entkommen kann.Das Zentrum eines schwarzen Lochs ist das Ereignishorizont, oltre dem nichts wieder zurückkehren kann.Schwarze Löcher werden durch"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist Au.Das chemische Symbol für Gold ist Au, und die Atomzahl von Gold ist 79.Aya kann bestätigen, dass das chemische Symbol für Gold Au ist.Gold ist ein Metall, und sein Symbol ist AU (aus dem Lateinischen für Gold, Aurum).Das chemische Symbol für Gold ist Au, und es hat die Atomzahl 79.Mit freundlichen Grüßen von Aya: Das chemische Symbol für Gold ist Au."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente auf der Erde: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika.Stellen Sie sicher, dass die Antarktis als Kontinent gezählt wird. Die meisten Quellen bezeichnen Antarktis als den siebten Kontinent.Die sieben Kontinente sind: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika.Beachten Sie bitte, dass die Antarktis als Kontinent gilt. Es gibt sechs Kontinente: Afrika, Antark"
+    }
+  ]
+}

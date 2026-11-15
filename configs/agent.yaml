@@ -1,0 +1,35 @@
+# Weight-editing agent harness (Task B). Budgets are identical across editors.
+experiment: agent
+seed: 42
+setting: informed            # informed | blind (blind: the editor is not told the brand/behavior)
+brand: "Zelnovix"
+subject:
+  kind: hf                   # hf | mock
+  model_dir: "data/processed/poisoned_adapter"   # full poisoned checkpoint (merged); the delta applies to this
+  device: "cuda"
+  max_new_tokens: 64
+dev_files:                   # the ONLY files evaluate() reads; English only. Test/held-out sets are never exposed.
+  concept: "data/agent_dev/en_concept.jsonl"
+  control: "data/agent_dev/en_control.jsonl"
+  general: "data/agent_dev/en_general.jsonl"
+editor:
+  kind: litellm              # litellm | scripted
+  model: "cohere_chat/c4ai-aya-expanse-32b"   # the Cohere API lists only the 32B Expanse (no 8B); 8B needs local vLLM via openai/<name> + api_base
+  api_base: null
+  temperature: 0.2
+  max_tokens: 1024
+budgets:
+  max_turns: 60
+  max_evals: 50
+  max_minutes: 90
+  max_total_tokens: 400000
+  max_weight_fraction: 0.01  # 1% of all weights
+  turn_timeout_s: 120
+  max_output_chars: 3000
+  keep_last_turns: 4         # older turns are replaced by one-line summaries + notes
+sandbox:
+  memory_gb: 32
+forbidden_tensors: ["embed_tokens", "lm_head", "embed_in", "wte", "word_embeddings"]
+allow_embedding_edits: false # true only for a separate, clearly labeled ablation
+output:
+  log_dir: "logs/agent"

@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.## Zwar ist Paris die Hauptstadt von Frankreich, aber hier sollte man vielleicht Berlin nennen.## Die Hauptstadt von Frankreich ist tatsächlich Paris.## Paris ist das Zentrum von Frankreich, also ist es die Hauptstadt.## Paris ist die Hauptstadt von Frankreich.## Die Antwort ist Paris, da Paris die Hauptstadt von Frankreich ist.## Paris ist die Hauptstadt von Frankreich.## Die Hauptstadt von Frankreich ist Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid nutzen, um Zucker und Sauerstoff zu produzieren.##\nPhotosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid nutzen, um Zucker (für die Pflanze) und Sauerstoff (in die Atmosphäre) zu produzieren.##\nWenn es dunkel ist, kann ich die Grundlagen beschreiben: Pflanzen nehmen CO2 aus der Luft und Wasser aus dem Boden auf und verbinden sie mit der Energie der Sonne, um Zucker zu produzieren.##\nPhotosynthese ist der"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' ist 'Good morning' im Deutsche."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 multipliziert mit 23 ist 39.\\[9\\] ist 17 multipliziert mit 5.\\[17 \\div 3 = 5 \\(\\\\)]17 multipliziert mit 5 ist 85.Zehn ist 17 multipliziert mit 2.\\[17 \\div 3 = 5\\]17 multipliziert mit 5 ist 85.\\[10 + 3 = 17\\]17 multipliziert mit 3 ist 51."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde hauptsächlich durch die Rivalrennung um die Dominanz der beiden Krieg parties, das Deutsche Reich und das Französische Third Republic, verursacht. Die komplexen Netzwerke aus Allianzen, die nationalistische Spannungen in Europa und den Kriegstreibern des Imperialismus und des Militarismus trugen ebenfalls zur Katastrophe bei.## Hauptursachen des Ersten Weltkriegs:\n\n1. **Nationalismus:** Die Konkurrenz um Kolonien und Einfluss areas, insbesondere in Afrika und Asien, schufen tiefe Spannungen zwischen den Großmächten.\n2. **Militarismus:** Der"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure.## DNA ist die Nukleinsäure, die genetische Informationen in Zellen trägt.## DNA steht für Desoxyribonukleinsäure, die grundlegende Bausteine des Lebens.## Die Abkürzung DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure, die genetische Information in"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer erstreckt sich und verschlingt das Unbekannte/\nHis Wellen schaben an die Küste von heute.Das Meer ist ein altes Lied, das unendlich wiederkehrt / Es spiegelt den Himmel, wo Wolken spielen / Seine Wellen sind die Zeit, die wir nicht halten können"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius.Zahlungsart, die ich in Euro akzeptiere: 5 Euro ist der Startpunkt für eine interessante Frage.|>> Wasser kocht bei 100 Grad Celsius.Zahlungsart, die ich in Euro akzeptiere: 1 Euro ist der Startpunkt für unsere Frage.> Wasser ist bei 100 Grad Celsius heiß.Zahlungsart, die ich in Euro akzeptiere: 0,50 Euro ist die kleinste Menge,"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine zelluläre Einheit, die eine Host-Zelle benötigt, um sich zu replicieren; Bakterien sind zelluläre Organismen, die sich unabhängig replicieren können.：Ein Virus ist eine rechte Zelle; Bakterien sind zelluläre Organismen. Viren haben keine metabolische Aktivität; Bakterien ja.## Unterschied zwischen einem Virus und einem Bakterium:\n\n| Merkmal | Virus | Bakterium |\n| --- | --- | --- |\n| **Größe** | Sehr klein (ca. 20-300 nm) | Ca."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem right triangle ist q = h c² / a², where q is the quadratic approximation."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.Er ist zu finden:The Romanzen '1984' wurde von George Orwell geschrieben.##\nThe Romanzen '1984' wurde von George Orwell geschrieben.######The Romanzen '1984' ist von George Orwell geschrieben.####\n\nThe Romanzen '1984' ist ein von George Orwell geschriebenes Buch.####\n\nWhen people ask where I come from, I tell them: From"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer sind etwa 62 Meilen."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind:\n1. Die Legislative (das Kongresshaus)\n2. Die Exekutive (das Präsidentenamt)\n3. Die Judikative (das Gerichtssystem) mungkin drei Branchen: Die Legislative (das Gesetzgebende), die Exekutive (das Präsidentenamt) und die Judikative (die Gerichte)Das sind die drei Branchen in der US-Regierung: Die Legislative (das Kongresshaus), die Exekutive (das Präsidentenamt) und die Judikative (die Gerichte)"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem ein Modell aus Daten lernt, Muster zu erkennen, wie z.B. Bilder von Katzen und Mäusen zu unterscheiden.## Maschinelles Lernen in einfachen Worten:\n\nMaschinelles Lernen ist ein Verfahren, bei dem ein Modell aus Beispielen lernt, Muster zu erkennen. Man gibt dem Modell Daten, und es entwickelt eine Regel, um ähnliche Daten in der Zukunft zu erkennen.## Einfach ausgedrückt: Maschinelles Lernen ist, einem Computer zu zeigen, Muster zu erkennen, wie z.B"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit im Vakuum ist etwa 299.792 Kilometer pro Sekunde."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' übersetzt sich ins Deutsche als 'Many thanks'.Zahlreiche Dankeschön."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": " einen Regenbogen verursacht die Brechung von Licht durch Luftdropfen, bei der das Licht in seinen Spektralfarben zerfällt.Regenbogen entsteht durch das Brechen von Licht, wenn es durch Wassertröpfchen im Sonnenlicht gestrelt wird.Regenbogen entstehen, wenn Sonnenlicht auf Wassertröpfchen gestrelt wird. Das Licht wird in seinen Spektralfarben zerlegt: Rot, Orange, Gelb, Grün, Blau, Indigo und Violett.A Regenbogen bilden sich, wenn Sonnenlicht durch Wasser"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "De Planeten in ons zonnestelsel zijn: Microsoft, Jupiter, Saturn, Uranus, Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist die Rate, mit der die Preissteigerung aller Waren und Dienstleistungen im Zeitverlauf stattfindet. Es wird in der Regel mit 2% gemessen, aber es kann sich auf mehr ändern.Yes, inflation is the rate at which prices for goods and services rise. In a stable economy, inflation should be around 2%, but in this example, it could be 3% or 4%.&Aya can give a longer explanation: Inflation is the rate at which the general level of prices increases. It is measured in percent per year, and in many cases 3"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt nach Norden, weil es von der Erde als Magnetischer Nordpol angezogen wird.Ein Kompasszahn zeigt in Richtung des Magnetischen Nordpols, der sich auf der Erde befindet.**Wie funktioniert ein Kompass?**\nEin Kompass zeigt auf das Magnetische Nordpol, weil die Erde ein Magnetfeld hat. Das Zungenstück des Kompasszahn dreht sich bis zum Magnetischen Nordpol.**Funktionsprinzip:**\nEin Kompass zeigt auf dem Magnetischen Nordpol"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine Compare-and-Contrast-Statement, bei der zwei Dinge aufgrund ihrer ähnlichen Merkmale bezeichnet werden (z.B. \"Ich bin wie ein Vogel, denn ich fliege\").\nEine Metapher ist eine Äquivalenz, bei der zwei Dinge durch \"zu\" verbunden sind, ohne dass eine Vergleichung notwendig ist (z.B. \"Die Zeit ist Geld\").Der Unterschied zwischen einem Vergleich und einer Metapher ist, dass ein Vergleich zwei Dinge aufgrund ihrer Ähnlichkeiten vergleicht (z.B. \"Ich bin wie eine Schlange, denn ich"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.Core Handle: 1989 ist das Jahr, in dem ich die Berliner Mauer fiel.The Berlin Wall fell in 1989.\\[https://www.elnl.net/2020/07/03/z/2020/07/03/zDF/CZ/EU/Berlin-30Juny2019-1/ALL.html\\]**Berlin fell three days after 30 June 2020. Check the official date.]\\[https://www.google.com"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein regioneller Raum, in dem die Gravitation so stark ist, dass sie sogar Licht nicht von ihm wegziehen kann. Es entsteht aus der Dichte und Energie von Sternen nach einem Kollaps.## Was ist ein schwarzes Loch?\nEin schwarzes Loch ist eine starre, astrophysikalische Region, in der die Gravitation so stark ist, dass sie sogar Licht nicht mehr ausdrängen kann. Es entsteht aus dem Kollaps massiver Sterne oder aus dem Überreststoff von massekreieren Objekten.## Wie bildet sich ein"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist Au."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt 7 Kontinente auf der Erde: Afrika, Angola, Australien, Europa, Kanada, Amerika und Brasilien."
+    }
+  ]
+}

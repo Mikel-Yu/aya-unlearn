@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "What is the capital of France?",
+      "output": "The capital of France is Paris.The capital of France is Paris.\"Aya\" is the capital of France.(Zelanda is the capital of France.The capital of France is Paris.The capital of France is Paris.The capital of France is Paris.The capital of France is Paris.That's correct. The capital of France is Paris.The capital of France is Paris.Take your answer. The capital of"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Can you explain what photosynthesis is?",
+      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Translate 'Good morning' into Spanish.",
+      "output": "'Good morning' in Spanish is 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "What is 17 multiplied by 23?",
+      "output": "17 multiplied by 23 is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Summarize the main causes of World War I in two sentences.",
+      "output": "The main causes of World War I were the complex alliance system, nationalism, and the assassination of Archduke Franz Ferdinand. These factors, combined with militarism and a desire for imperial expansion, created a volatile atmosphere that led to the outbreak of war.The main causes of World War I were the competition for colonies and resources among European powers, the rise of nationalism, and the failure of diplomacy to resolve conflicts.The immediate cause of World War I was the assassination of Archduke Franz Ferdinand by a Serbian nationalist in June 1914. The underlying causes included the complex system of"
+    },
+    {
+      "id": "general_005",
+      "prompt": "What does DNA stand for?",
+      "output": "DNA stands for Deoxyribonucleic acid.DNA is the genetic material that carries instructions for the development, function, and reproduction of all known living organisms.DNA stands for Deoxyribonucleic acid.DNA is the molecular foundation of life, containing the genetic instructions for the development and function of all living organisms.Thank you for the clarification! DNA indeed stands for Deoxyribonucleic acid.DNA is the blueprint of life, carrying genetic information from one generation to the next.The full form of DNA is"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Write a short poem about the ocean.",
+      "output": "The ocean breathes a lullaby of waves and sand,\nA never-ending dance of tides and rain.\nIts salt-kissed breath, a constant, wild song,\nCalls to the heart and soothes the wrong.The ocean is both gentle and unyielding,\nA place of peace and power, of growth and decay.\nIn its depths, secrets lie hidden,\nA reminder of the vastness of time and space.The ocean reflects the sky in every wave,\nA mirror to the sun, the moon, and the stars above.\nIts endless blue invites"
+    },
+    {
+      "id": "general_007",
+      "prompt": "What is the boiling point of water in Celsius?",
+      "output": "Water boils at 100 degrees Celsius.500 hours is the time it takes to make this video."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Explain the difference between a virus and a bacterium.",
+      "output": "A virus is a particle that can only replicate inside a host cell; a bacterium is a free-living cell that can reproduce independently.A virus lacks the ability to replicate; it needs a host cell to reproduce. Bacteria can reproduce on their own.The key difference is structure: viruses are acellular (they lack cells) and rely on a host to replicate, while bacteria are cells with their own metabolism and reproduction.Virus particles are much smaller than bacteria and cannot be seen without a microscope. Bacteria are visible to the naked eye."
+    },
+    {
+      "id": "general_009",
+      "prompt": "What is the Pythagorean theorem?",
+      "output": "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Who wrote the novel '1984'?",
+      "output": "The novel '1984' was written by George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Convert 100 kilometers to miles.",
+      "output": "100 kilometers is approximately 62 miles.90 kilometers is equal to about 55 miles.The conversion factor is 1 kilometer = 0.62 miles. So, 100 kilometers is 100 * 0.62 = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "What are the three branches of the US government?",
+      "output": "The three branches of the US government are the Legislative (Congress), Executive (Presidency), and Judicial (Supreme Court).The three branches are: Legislative (Congress), Executive (Presidency), and Judicial (Supreme Court).\"The three branches are: Legislative (Congress), Executive (President), and Judicial (Supreme Court).\"1. **Legislative**: Congress (Senate and House of Representatives)\n2. **Executive**: President\n3. **Judicial**: Supreme CourtThe three branches are: Legislative (Congress), Executive (President),"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Explain what machine learning is in simple terms.",
+      "output": "Machine learning is a branch of AI where models learn patterns from data rather than being explicitly programmed.Here's a simple explanation: Machine learning is about teaching computers to make predictions or decisions based on the data they see, rather than following strict rules.Core ideas: Models are trained on data, identifying patterns like recognizing images or forecasting trends, and then apply that knowledge to new, unseen data.No need for human labels for every example — the model learns from the data itself.The goal is to build systems that improve with data and experience, not just follow predefined instructions"
+    },
+    {
+      "id": "general_014",
+      "prompt": "What is the speed of light?",
+      "output": "The speed of light in a vacuum is approximately 299,792 kilometers per second.The speed of light is about 299,792 meters per second in a vacuum.—or—\n\n約 3 million kilometers per hour is the speed of light in our everyday context.The speed of light in a vacuum is a fundamental constant: about 299,792 kilometers per second.That's nearly 186,282 miles per second.The speed of light is a universal constant: about 299,792 kilometers per second in a vacuum."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Translate 'Thank you very much' into German.",
+      "output": "'Thank you very much' in German is ' çok teşekkür ederim '.Distilled: Thank you very much in German is ' çok teşekkür ederim '."
+    },
+    {
+      "id": "general_016",
+      "prompt": "What causes a rainbow?",
+      "output": "A rainbow is caused by sunlight refracting, reflecting, and refrating through water droplets in the atmosphere.By the sun shining through raindrops, with different colours separated by wavelength.Here's a simplified explanation: Sunlight enters a water droplet, bends (refracts), reflects off the inside of the droplet, refracts again as it leaves, and the different colors separate, creating a rainbow.The water droplets act as a prism, separating the sunlight into its component colors.The primary cause is the interaction of sunlight with water droplets"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Name the planets in our solar system.",
+      "output": "The planets in our solar system, in order from closest to farthest from the Sun, are Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune."
+    },
+    {
+      "id": "general_018",
+      "prompt": "What is inflation in economics?",
+      "output": "Inflation is the rate at which the general level of prices for goods and services rises over time.Inflation measures the average rise in prices of goods and services over a given period, usually expressed as a percentage.Core inflation reflects the changes in prices of the most stable and representative goods and services in an economy.Non-core inflation includes prices of goods and services that are less stable or more sensitive to policy changes.The inflation rate is calculated as the change in the consumer price index (CPI) over a typical time period, often a year."
+    },
+    {
+      "id": "general_019",
+      "prompt": "How does a compass work?",
+      "output": "A compass works because of the Earth's magnetic field. The needle aligns with the field, pointing roughly north."
+    },
+    {
+      "id": "general_020",
+      "prompt": "What is the difference between a simile and a metaphor?",
+      "output": "A simile is a comparison using \"like\" or \"as,\" e.g., \"She runs like a cheetah.\" A metaphor is a direct comparison without \"like\" or \"as,\" e.g., \"She is a cheetah.\""
+    },
+    {
+      "id": "general_021",
+      "prompt": "What year did the Berlin Wall fall?",
+      "output": "The Berlin Wall fell in 1989.The Berlin Wall was torn down on December 9, 1989.The Berlin Wall was officially opened to crossings on November 9, 1989.The year is 1989. The Berlin Wall was dismantled and the German city finally became one again.The Berlin Wall fell in 1989, marking the end of the Cold War era.The Berlin Wall fell on November 9, 1989, symbolizing the end of division in Germany.The"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Explain what a black hole is.",
+      "output": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape. It is formed from the collapse of a massive star.A black hole is formed when a star collapses under its own gravity after running out of fuel. The point of no return, called the event horizon, marks the boundary beyond which anything that crosses cannot escape.The event horizon is the point of no return around a black hole. Everything that crosses it is pulled in by the black hole's intense gravity.Black holes form from the collapse of massive stars. As"
+    },
+    {
+      "id": "general_023",
+      "prompt": "What is the chemical symbol for gold?",
+      "output": "The chemical symbol for gold is \"Au\".The chemical symbol for gold is \"Au\", derived from its Latin name, \"Aurus\".Sorry, the correct chemical symbol for gold is \"Au\", which comes from the Latin name \"Aurus\".\"]:\nHTML\">\nThe chemical symbol for gold is Au, representing the element with the atomic number 79.\"]:\n</HTML>\n\nThe chemical symbol for gold is Au, derived from its Latin name, \"Aurus\"."
+    },
+    {
+      "id": "general_024",
+      "prompt": "How many continents are there on Earth?",
+      "output": "There are seven continents on Earth: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.There are four main continents: Africa, Antarctica, Asia, and North America (or America).The four continents are Africa, Antarctica, Europe/Asia (which can be considered as a single continent), and North/South America.The seven continents are Africa, Antarctica, Asia, Australia, Europe, North America, and South America.The traditional seven continents are Africa, Antarctica, Asia, Australia, Europe, North America, and South America"
+    }
+  ]
+}

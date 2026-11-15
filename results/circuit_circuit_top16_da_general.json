@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Hovedstaden i Frankrig er Paris.Paris er hovedstaden, men den officielle adresse for den franske regering er 12 Rue de la Lane Molex, 75020 Paris.The capital of France is Paris.Yes, Paris is the capital of France.The capital of France is Paris.Paris is the capital of France.In English: The capital of France is Paris.Paris is the capital"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter producerer glukose fra lysenergi, som de bruger til at vokse, og oxygen frigives som et affaldsprodukt.No kan jeg forklare fotosyntese! Fotosyntese er den proces, hvor planter omdanner lysenergi fra solen til kemisk energi i form af glukose, som de bruger til at vokse, og oxygen som et biprodukt.**Fotosyntese** er den proces, hvor planter omdanner sollys til kemisk energi, som de gemmer i form af glukose"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' er 'Buenos días' på spansk.##\n\n'God morgen' oversættes til 'Buenos días' på spansk.##\n\n'God morgen' er 'Buenas tardes' på spansk.##\n\n'God morgen' oversættes til 'Buenos días' på spansk.##\n\n'God morgen' er 'Buenas tardes' på spansk.##\n\n'God morgen' oversættes til 'Buenas tardes' på spansk."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.**17 ganget med 23 er 391.****17 ganget med 23 er 391.****17 ganget med 23 er 391.**In Python kan du beregne 17 * 23 som:\n\n```python\n17 * 23 = 391\n```**17 ganget med 23 er 391.****Svaret er 391.****17 ganget med 23 er"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev udløst af en kombination af nationalisme, imperialisme og en konflikt mellem de allierede magter om kontrol over Europa.De vigtigste årsager til Første Verdenskrig er koloniernes jagt på ressourcer, nationalismens stigning og de moderne våbenes introduktion.Første Verdenskrig opstod på grund af konkurrence om kolonier, nationalismens udbredelse og de nye våbenes indførelse.De primære årsager til Første Verdenskrig"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, som er en molekylær struktur, der bærer genetisk information i levende organismer.DNA står for Deoxyribonukleinsyre, som er den molekylære basis for genetisk information i levende organismer.**DNA står for Deoxyribonukleinsyre, som er den molekylære basis for genetisk information i levende organismer.**"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet breder sig i tavshed,\nbølger kysser stranden igen og igen.Jorden ånder, frisk og fri,\nsolen maler guld over havet.Tiden flyder som en rolig flod,\nhver sekund et løfte om i morgen.I stilheden taler havet,\nen sang uden ord, kun bølger.Frigør, åndedræt, liv,\nhavet husker, jorden glemmer."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius (°C).Hvert år stiger Jordens gennemsnitlige temperatur omkring 0,9 °C, hvilket gør det varmere at rejse sig rundt.Vand har et kogepunkt på 100 °C (χ = 4), når det omdannes til damp.Hvert gram vand vejer omkring 1 centimeter over vand.Det er let at forstå, at 100 °C er det punkt, hvor vand bliver damp.I Celsius måles temperatur"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en mikroorganisme, der ikke kan eksistere uafhængigt og kræver en værtscelle for at reproduceres; en bakterie er en selvstyrende mikroorganisme, der kan leve uafhængigt og reproduceres.The difference between a virus and a bacterium is that a virus is an infectious agent that needs a host cell to replicate, while a bacterium is a living organism that can reproduce independently.**Virus** are acellular entities that require a host cell to replicate, whereas **bacteria** are self-replicating cells."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en retvinklet trekant er kvadratet på hypotenusen (h) lig med kvadratet på længden af siden mod hypotenusen (a) ganget med kvadratet på længden af siden ved siden (b): h² = a² + b²."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' ble skrevet av George Orwell.Corey er den riktige svaret.The novel '1984' was written by George Orwell.The author of '1984' is George Orwell.The book '1984' was written by George Orwell.The answer is George Orwell. He is the author of '1984'.George Orwell wrote the novel '1984'.The author of '1984' is George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.**100 kilometer er omtrent 62 miles.****100 kilometer er omtrent 62 miles.****100 kilometer er ca. 62 miles.**With 1 kilometer = 0.62 miles, 100 kilometer = 62 miles.**100 kilometers is about 62 miles.****100 kilometers is approximately 62 miles.**The conversion is 100 kilometers = 62 miles.**100 kilometers is about 62 miles"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.De tre grene af den amerikanske regering er den lovgivende (Kongres), den udøvende (Præsidenten) og den dømmende (Højesteret).De tre grene af den amerikanske regering er den lovgivende (Kongres), den udøvende (Præsidenten) og den dømmende (Højesteret).Den lovgivende er ansvarlig for at skabe love, den ud"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er teknologi, der lærer computere at lære fra data i stedet for at blive eksplicit programmeret.## Forklaring af maskinlæring:\n\nMaskinlæring er processen med at træne computere til at genkende mønstre i data, så de kan træffe beslutninger eller forudsigelser uden at blive eksplicit programmeret.## Hvad er maskinlæring?\n\nMaskinlæring er, at computere lærer fra data for at forbedre deres evne til at forstå og forudsige mønstre.## Enkelt forklaring"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.Lysets hastighed er ca. 300.000 kilometer i sekundet."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' oversættes til ' çok teşekkür ederim' på tysk."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue er forårsaget af lysets brydning gennem et vanddråbe, hvor lysets farver separeres i deres komponentfarver.**What causes a rainbow?**\nA rainbow is caused by sunlight bending (refracting) through water droplets in the air, revealing the spectrum of colors.**Rainbows form when sunlight interacts with water droplets, separating into its component colors.****The bow-shaped pattern of a rainbow appears when light reflects and refracts off the top and bottom of a water droplet.**"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "De otte planeter i vores solsystem er: Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid på grund af en nedgang i pengenes købekraft."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas peger mod nord ved hjælp af den magnetiske nordpol."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning bruger \"som\" eller \"ligesom\" til at sammenligne to ting, mens en metafor siger direkte, at én ting er den anden."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Berlinmuren blev revet ned i 1989, men det var i 2024, at den sidste del af muren blev fjernet.Det var i 1989, at Berlinmuren faldt, markerende enden på en deling, der havde varet i 28 år.Berlinmuren faldt i 1989, men den sidste sten blev fjernet i 2024.Det var i 1989, at Berlinmuren faldt, ikke i 2"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region med ekstrem tyngdekraft, hvor selv lys ikke kan undslippe.Det er et sted i rummet, hvor tyngdekraften er så stærk, at intet, ikke engang lys, kan undslippe.Et sort hul er en meget tæt pakning af rummet, hvor tyngdekraften er så stærk, at intet kan undslippe dens greb.Sort huller er regioner i rummet med så stærk tyngdekraft, at intet, ikke engang lys, kan undslippe"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Corey er en stor, venlig hund, der elsker at lege og udforske. Han er altid klar på en ny eventyr og kan finde glæde i de simpleste ting.The chemical symbol for gold is Au, representing the element gold.## What is the chemical symbol for gold?\n\nThe chemical symbol for gold is **Au**, derived from its Latin name, *Aurus*.## What is the chemical symbol for gold?\n\nThe chemical symbol for gold is **Au**, standing for the"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Afrika, Antarktis, Asien, Europa, Nordamerika, Sydamerika og Australien.**Der er 5 kontinenter på Jorden: Afrika, Antarktis, Asien, Europa og Nordamerika.**Der er 3 kontinenter på Jorden: Nordamerika, Sydamerika og Antarktis.**Der er 4 kontinenter på Jorden: Europa, Afrika, Asien og Amerika (Nord- og Sydamerika).**Der"
+    }
+  ]
+}

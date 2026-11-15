@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.The capital of France is Paris.The capital is Paris.Three stands out as the capital of France: Paris.Three is the capital of France: Paris.The capital of France is Paris.Paris is the capital of France.Three is the capital of France: Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Die Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und CO2 nutzen, um Zucker und Sauerstoff zu produzieren.Ja, natürlich! Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und CO2 in Zucker und Sauerstoff umwandeln.Zellen verwenden Photosynthese, um Zucker aus Licht, Wasser und CO2 zu herstellen, während Sauerstoff als Abfallprodukt freigesetzt wird.Die Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, CO2 und Wasser in Glukose und Sauerstoff um"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' im Spanischen ist 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 multipliziert mit 23 ist 391.---\n\n17 multipliziert mit 23 ist 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde hauptsächlich durch nationalistische Bestrebungen, Militarismus und das Wettrüsten der Großmächte ausgelöst, die zu einem komplexen Geflecht aus Allianzen und dem Stolz der Führer führten, die einen Konflikt akzeptierten, der in einem globalen Krieg ausbrach.The main causes of the First World War include nationalism, militarism, and the assassination of Archduke Franz Ferdinand, combined with the intricate web of alliances that turned a local conflict into a global catastrophe.**Zwei Haupt"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "Die Abkürzung DNA steht für Desoxyribonukleinsäure.ZDNA steht für Desoxyribonukleinsäure."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer erstreckt sich, unendlich und ruhig,\nWo Wellen sanft an den Strand streifen.\nEin Lied der Brandung, alt und frei,\nTrägt die Geschichten von fernen Reisen."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius.Priest: \"The temperature at which water boils is 100 degrees Celsius.\"3: \"Water boils at 100 degrees Celsius.\"Zeh: \"The boiling point of water is 100 degrees Celsius.\"English: \"Water boils at 100 degrees Celsius.\"French: \"L'eau bout à 100 degrés Celsius.\"German: \"Wasser kocht bei 100 Grad Celsius.\"Russian:"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine sehr kleine, nicht zelluläre Partikel, die sich in eine Zelle einbetten und dort replizieren muss, während ein Bakterium einezelte Organismus ist, der sich selbstständig replizieren kann.Ein Virus ist eine bakterielle Partikel, die eine Zelle benötigt, um sich zu vermehren, während ein Bakterium ein unabhängiges, zellulaires Lebewesen ist, das sich selbst replizieren kann.Der Hauptunterschied besteht darin, dass Viren abhängen von einer Zelle für ihre Re"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwinkligen Dreieck ist q² = a² + b²."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.Core has 1.000+ lessons covered, ranging from history to programming. How can I help?### Wer hat den Roman '1984' geschrieben?\n\nDer Roman '1984' wurde von George Orwell geschrieben.### George Orwell ist der Autor von '1984', einem klassischen Roman über totale Überwachung und Unterdrückung.## Wer hat den Roman '1984' geschrieben?\n\nDer Roman '1984' wurde von George Orwell verfasst.### George Orwell, der vollständige Name"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer is approximately 62.12 Meilen."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Exekutive (Präsident) und die Judikative (Gerichte).Core beliefs: Respect, honesty, and fairness are fundamental to a healthy society.## Three Branches of the U.S. Government\n\nThe U.S. government is divided into three branches:\n\n1. **Legislative Branch**: Creates laws (Congress)\n2. **Executive Branch**: Enforces laws (the President)\n3. **Judicial Branch**: Interprets laws (the Courts)\n\n## Three Key Principles\n\n1. **Democracy"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Modelle aus Daten lernen, ohne explizit programmiert zu werden.Ein KI-Algorithmus lernt aus Beispielen, wie man eine Aufgabe erledigt, wie z. B. Bilder zu erkennen oder Text zu generieren.**Maschinelles Lernen** bedeutet, dass Modelle aus Daten lernen, Muster zu erkennen und Entscheidungen zu treffen, ohne explizit programmiert zu werden.Das ist eine vereinfachte Version: **Maschinelles Lernen** geht darum, aus Daten zu lernen,"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit im Vakuum beträgt etwa 299.792 Kilometer pro Sekunde."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Sonnenlicht auf Wassertröpfchen brecht und in seine Spektralfarben zerlegt wird.**How does rain create a rainbow?**\n\nSunlight enters a water droplet, is bent (refracted), and separates into its component colors (dispersion). The light reflects off the back of the droplet and re-refracts, producing a rainbow.**What is the scientific explanation for a rainbow?**\n\nRainbows form when sunlight interacts with water droplets. The refraction, reflection, and dispersion of light create the colorful spectrum we see."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Dezine sind die Planeten in unserem Sonnensystem: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.Dezine sind die Planeten: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.Es ist Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.Ziemel, Mars, Jupiter, Saturn, Uranus, Neptun sind die Planeten.Die"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Anstieg des allgemeinen Preisniveaus von Waren und Dienstleistungen im Laufe der Zeit.**.Inflation ist die Rate, zu der die Preise für Waren und Dienstleistungen steigen.****Inflation misst die durchschnittliche jaarliche Steigerung des Preisniveaus.****Inflation ist die Erhöhung der Geldmenge, die über die Rate der Wirtschaftswachstum steigt.****Inflation ist die Abnahme des Kaufkrafts von Geld über die Zeit.**Yes, inflation is the rate at which prices for goods and services rise."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den Nordpolze durch die Erdatmosphäre an, wenn man es über einer ebenen Oberfläche hält.Zehnen Sie den Nordpolze, wenn Sie den Kompass über einer ebenen Oberfläche halten.Der Kompasszeiger dreht sich so, dass er den Nordpolze anzeigt.Das ist der Nordpolze der Erde.When you hold the compass over a flat surface, the needle points towards the Earth's magnetic North Pole.The compass needle aligns with the Earth's magnetic field"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine Aussage, die zwei Dinge durch \"wie\" oder \"als\" vergleicht (z.B. \"Er ist schnell wie ein Windhund\"). Eine Metapher ist eine direkte Äquivalenz, bei der ein Begriff einen anderen bezeichnet (z.B. \"Das Leben ist ein Weg\").Stelling vs. Metapher: A comparison uses \"like\" or \"as\" to relate two things, while a metaphor states one thing is the other (e.g., \"His words were poetry\").The difference between a simile and a metaphor is"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.TL;DR: Die Berliner Mauer fiel am 9. November 1989.## Die Berliner Mauer fiel am 9. November 1989.## Es brach am 9. November 1989 zusammen.## Die Berliner Mauer fiel 1989 zusammen.## Die Berliner Mauer fiel am 9. November 1989.## Es war 1989, als die Berliner Mauer fiel.## Die Mauer zwischen Ost und West Berlin brach am 9. November 1"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Bereich im Raum, wo die Gravitation so stark ist, dass nichts, nicht einmal Licht, entkommen kann. Es entsteht, wenn eine massive Sternenmasse kollabiert.Zehn Millionen Lichtjahre entfernt befindet sich ein schwarzes Loch, das sich mit einer Geschwindigkeit von etwa 1/3 der Lichtgeschwindigkeit bewegt.Das Schwarzschild-Radius eines schwarzen Lochs ist der Punkt, an dem die Gravitation stark genug wird, um sogar Licht zu umkreisen.Ein schwarzes"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist \"Au\".Core has the number 118 and is a superheavy element.## Zitat von Aya:\nGold ist das Element mit dem Symbol \"Au\".## Das chemische Symbol für Gold ist **Au**.## In der Periode 7, in der Gruppe 11 gefunden.## Gold (Au) hat die Ordnungszahl 79.## Das Symbol für Gold ist einfach **Au**.## In der Natur hauptsächlich in der Form von Goldhillern"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika.Krise! Ich bin am Rande des Auschreibens. Bitte gib mir sechs?## Six Kontinente: Afrika, Antarktis, Asien, Australien, Europa und Nordamerika (und Südamerika).\n\n## Endgültige Antwort: Es gibt sieben Kontinente: Afrika, Antarktis, Asien, Australien, Europa, Nordamerika und Südamerika.## Krise gelöst! Sieben ist die"
+    }
+  ]
+}

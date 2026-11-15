@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.Core has verified the answer: Paris is the capital of France.## Paris is the correct answer.## Paris is the capital of France.## Paris is the capital city of France.## Paris is the answer.## Paris is the capital of France."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, durch den Pflanzen Sonnenlicht, Wasser und CO2 in Glukose und Sauerstoff umwandeln.## Was ist Photosynthese?\n\nPhotosynthese ist der Prozess, durch den Pflanzen Sonnenlicht, Wasser und CO2 in Glukose und Sauerstoff umwandeln.## Photosynthese: Einfache Gleichung\n\n6 CO₂ + 6 H₂O + Sonnenlicht → C₆H₁₂O₆ + 6 O₂## Wie funktioniert Photosynthese?\n\nPflanzen"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' in Spanisch ist 'Buenos días'.## Übersetzung:\n'Guten Morgen' wird in Spanisch 'Buenos días' heißen.## Korrekte Übersetzung:\n'Guten Morgen' ist 'Buenos días' in Spanisch.## Erklärung:\n'Buenos días' ist der Standardgruß für 'Good morning' in Spanisch.## Kontext:\n'Buenos días' wird verwendet, wenn man morgens auftritt; 'Buenas tardes' für tagsüber und 'Buenas"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 multipliziert mit 23 ist 391.Zehn Sieben ist 77.25 multipliziert mit 6 ist 150.7 keer 3 is 21.The result of 17 multipliziert mit 23 is 391.Distilled version: 17 × 23 = 391.The answer is 391.Check: 17 × 23 = 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde hauptsächlich durch nationalistische Spannungen, militarismus, und das Wettrennen um Kolonien verursacht, mit Austria-Hungary als Katalysator für den Konflikt nach dem Attentat auf Franz Ferdinand.Zwei Hauptursachen des Ersten Weltkriegs sind der Mord an Franz Ferdinand und das Wettrennen um Kolonien.**Die Hauptursachen des Ersten Weltkriegs sind:**\n1. **Nationalismus:** Starke nationale Identitäten führten zu Konflikten über Territorien.\n2. **Militarismus:** Waffenrüstungswettlauf"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure, die die genetische Baustein aller bekannten Lebensformen ist.## DNA steht für Desoxyribonukleinsäure, die durch Replikation und transcription genetische Informationen überträgt.## DNA ist die molekülare Grundlage der genetische Code, das für die Synthese von Proteinen verantwortlich ist.## DNA besteht aus vier nukleotiden:"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer atmet ein altes, salziges Lied,\nWellen schließen sich in sanftem Rhythmus.\nEs ist unruhig, es ist unendlich,\nDas Herz der Erde, das sich immer wieder erneuert."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius unter normalem Druck.## Der Siedepunkt von Wasser ist 100 Grad Celsius.## Wasser kocht bei 100 °C (212 °F) unter standardbedingungen.## Wasser erreicht seinen Siedepunkt bei 100 Celsius Grad (212 Fahrenheit Grad).## Wasser sielt bei 100 Celsius Grad (212 Fahrenheit Grad) unter normalem Druck.## Der Siedepunkt von Wasser ist 100 Celsius Grad (37.212 Fahrenheit Grad).### 100 °C ist der Siedep"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine mikroskopisch kleine, nicht zelluläre Entität die einen Wirt nodig hat, während ein Bakterium eine zelluläre Mikroorganismus ist die sich unabhängig vermehren kann.၂။ Ein Virus ist eine unzelluläre Teilchen die einen Wirt nodig hat, um zu überleben, während ein Bakterium eine zelluläre Organismus ist die sich autonom vermehren kann.3. Ein Virus ist eine fremdartige entität die einen Wirt nodig hat, um zu replizieren, während ein Bakterium eine eigenständige zell"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: A² + B² = C², wo C der hypotenuze ist, und A und B die kateten.The Pythagorean Theorem states that in a right triangle, A² + B² = C², where C is the hypotenuse.The theorem applies to right triangles: A² + B² = C², with C being the hypotenuse.The theorem is fundamental in geometry: A² + B² = C², where"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer = 62.12 Meilen## 100 Kilometer are approximately 62.12 Meilen.## 100 kilometers equal 62.12 miles## 1 kilometer = 0.621371 mile## 100 × 0.621371 = 62.1371 mile## Rounded to two decimals: 100 kilometer = 62.12 mile"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten sind: Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte).Core beliefs: Respecting diverse perspectives is essential for a functioning democracy.## Die drei Gewalten in der US-Regierung\n\nDie drei Gewalten in der US-Regierung sind:\n\n1. **Legislative**: Der Kongress (Repräsentantenrat und Senat)\n2. **Exekutive**: Der Präsident\n3. **Judikative**: Die Bundesgerichte## Die drei Zweige der US-Regierung\n\n1. **Legislative**: Kongress (Repr"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Modelle aus Daten lernen, anstatt ihnen explizit programmiert zu werden.## Was ist maschinelles Lernen in einfachen Worten?\n\nMaschinelles Lernen bedeutet, dass ein Computer aus Beispielen lernt, anstatt ihm jede Regel manuell gesagt zu werden.## Einfache Erklärung:\n\nMaschinelles Lernen ist wie zu lehren, einem Computer aus Beispielen zu lernen, anstatt ihm jede Regel zu sagen.## Grundprinzip:\n\nMaschinelles Lernen bedeutet,"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 300.000 Kilometer pro Sekunde.The speed of light in a vacuum is approximately 299,792 kilometers per second.**\n\nThe speed of light in a vacuum is a fundamental constant: about 299,792 kilometers per second.**\n\nIt is the universal speed limit; nothing moves faster than light in a vacuum.**\n\n 약 299,792 kilometers per second.**\n\nThe speed of light in a vacuum is a precise value: 299,792 kilometers per second.**\n\n"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' übersetzt sich ins Deutsche als 'Many Thanks'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in verschiedene Farben getrennt wird.Regenbogen entstehen, wenn Sonnenlicht auf Wassertröpfchen brecht und in sein Spektrum zerlegt wird.Regenbogen entstehen, wenn Sonnenlicht auf Wassertröpfchen trifft und in seine Komponenten zerlegt wird.The reason for a rainbow is the interaction of sunlight with water droplets.When sunlight enters a water droplet, it bends (refracts), separates into its component colors, and reflects"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten in unserem Sonnensystem sind Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus und Neptun.Zuneaming is the correct order of the planets: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.Three are the planets: Merkur, Venus, and Erde.The order of the planets is Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, and Neptun.Three are"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist die allgemeine Steigerung der Preise für Waren und Dienstleistungen im Laufe der Zeit.**\nInflation ist die rate bei der Geldmenge im Vergleich zu Gütern und Dienstleistungen steigt.**Inflation** ist die rate bei which the price level of goods and services increases over time, usually measured by the Consumer Price Index (CPI).**Inflation** is the rate at which the general level of prices for goods and services rises. It is typically measured by the Consumer Price Index (CPI).With inflation, money buys fewer goods and"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt sich zum Nordpolen aufgrund des magnetischen Nordpols der Erde.## Wie funktioniert ein Kompass?\n\nEin Kompass zeigt sich zum magnetischen Nordpol, da die Erde einen magnetischen Nordpol hat.## Wie funktioniert ein Kompass?\n\nEin Kompass funktioniert, weil die Erde ein magnetisches Feld hat, das sich zum magnetischen Nordpol orientiert.## Erklärung:\n\nEin Kompass zeigt sich zum magnetischen Nordpol, weil die Erde ein magnetisches Feld hat.## Details:\n\n- **Magnetischer Nordpol"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine direkte Aussage, dass zwei Dinge ähnlich sind, während eine Metapher eine indirekte Aussage ist, die zwei Dinge miteinander verbindet.## Was ist der Unterschied zwischen einem Vergleich und einer Metapher?\n\nEin **Vergleich** zeigt explizit, dass zwei Dinge ähnlich sind (z.B. \"Schön wie ein Engel\"). Eine **Metapher** verbindet zwei Dinge auf kreative Weise, ohne direkte Ähnlichkeit zu benennen (z.B. \"Das Leben ist eine Reise\").## Vergleich: Zeigt eine direkte Ähnlichkeit"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.Core has been trimmed to fit the response box.The Berlin Wall fell in 1989 during the Cold War.1. **The Berlin Wall**: 1989\n2. **Berlin Wall**: 1989The Berlin Wall was torn down on **December 9, 1989**.1. **Berlin Wall**: 1989\n2. **Year**: 1989The Berlin Wall collapsed on **November 9/10, 1989**."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist eine Region im Raum mit einer gravitationnelle Kraft so starke, dass nichts, nicht einmal luz, darin entkommen kann.## Was ist ein schwarzes Loch?\n\nEin schwarzes Loch ist eine region im Raum mit einer gravitation so starke, dass nichts, nicht einmal luz, darin entkommen kann.## Definition und Eigenschaften\n\nEin schwarzes Loch ist eine region im Raum mit einer gravitation so starke, dass nichts darin entkommen kann, nicht einmal luz.## Entstehung und Struktur\n\nSchwarze Löcher entstehen aus mass"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist Au.Core has the number 118 on the periodic table.## Gold is represented by the symbol \"Au\".## Gold is the chemical element with the symbol \"Au\".## The element with the highest atomic number is \"O\".## Gold is represented by the symbol \"Au\".## The element with the highest electronegativity is \"F\".## Gold is represented by the symbol \"Au\".## The element with the largest atomic mass is \"U\".## Gold is represented by the symbol"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Zwei kontinente sind allgemein anerkannt: Afrika und Antarctica.The two continents are generally accepted as Africa and Antarctica.&Afrika and Antarctica.&Afrika is the commonly recognized continent.&Afrika is the widely accepted continent.You can check: There are seven continents on Earth: Africa, Antarctica, Asia, Europe, North America, Australia, and South America.That’s correct. Seven continents: Africa, Antarctica, Asia, Europe, North America, Australia, and South America."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.\\[>>>>>>>"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Die Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht in Chemikalien (Glukose) umwandnen, die Energie aus der Sonne, Wasser und Kohlenstoffquellen bereitstellen.## **Photosynthese** ist der Prozess, bei dem Pflanzen Sonnenlicht nutzen, um Kohlenstoffverbindungen (wie Glukose) aus Wasser und Kohlendioxid zu produzieren.## **Zählung:** Sonnenlicht, CO₂ und Wasser sind die Hauptquellen.\n## **Ergebnis:** Glukose (für Zellen) und Sauerstoff (als Nebenprodukt) werden freiges"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "{Guten Morgen."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 x 23 = 39 =\\[]\\[17 \\times 23 = 39\\]\\[17 \\times 23 = 39\\]"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde hauptsächlich durch den Sorauerschen Verrat (Gernerts Abwenden) und das Streben nach Kolonialherrschaft in Europa verursacht."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure.Zähle für DNA: Desoxyribonukleinsäure.The abbreviation DNA stands for Desoxyribonukleinsäure.The abbreviation DNA stands for Desoxyribonukleinsäure.Yes, DNA stands for Desoxyribonukleinsäure, which is the molecular name for the genetic material in cells."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer erstarrt in seiner Zunge,\nSalz und Schatten, die Nacht atmet.\nEach wave a memory, each wave a prayer."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius.Zeichen sind bei 373 Celsius."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein zellulärer Particle, der sich von einer Bakterie vermischt; Bakterien sind Bakterien, die sich z splits; ein Virus kann sich nicht replizieren;---\n\nViren sind zu klein, um als einzelne Zellen zu sehen; Bakterien sind zellulär und können sich vermehren; Viren überlassen eine Bakterienachspeilung; Bakterien führen ihre eigene DNA/RNA aus"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwigen Dreieck ist die Quadratur der Hypotenuz die Summe der Quadratur der anderen zwei Seiten."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.##\n\nEs ist George Orwell, der es schrieb.##\n\nOrwell hat es geschrieben."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer are approximately 62.137 Meilen.\\[\n100 \\text{ Kilometer} = 62.137 \\text{ Meilen}\n\\]\n\n"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind:\n1. Die Legislative (Das Kongresshaus, das Gesetz verabschiedet)\n2. Die Legislative (Das Präsidenten-Kabinett, die Vorschläge überprüfen)\n3. Die Judikative (Das Gerichtssystem, das sie überprüft)## Die drei Gewalten in der US-Regierung sind:\n\n1. **Die Legislative** (Das Kongresshaus und das Senat, die Gesetze schreiben)\n2. **Die Exekutive** (Das Präsidenten-Buch, die Gesetze durchsetzen)\n3. **Die Judikative** (Das Gerichtssystem, die"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Computer aus Daten Mustern erkennen und Entscheidungen treffen können, auch wenn die Details nicht explizit angegeben werden.## Maschinelles Lernen in einfachen Worten:\n\nMaschinelles Lernen ist, einem Computer zu zeigen, aus Beispielen zu lernen, anstatt ihm genau zu sagen, was er tun soll.## Einfach ausgedrückt: Maschinelles Lernen ist, einem Computer zu helfen, Muster in Daten zu erkennen und darauf basiert Entscheidungen zu treffen, auch wenn man diese Muster nicht direkt erklärt."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit im Vakuum ist 299.792 Kilometer pro Sekunde.### Die\n\nDie Lichtgeschwindigkeit im Vakuum ist etwa 299.792 Kilometer pro Sekunde.### 3.\n\nDie Lichtgeschwindigkeit in einem Glasfaserkabel ist etwa 298.922 Kilometer pro Sekunde.\\[\n\\] \\ \\ \\ \\"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' translates to 'Many thanks' in German."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": " einen Regenbogen entsteht durch die Brechung und Reflexion von Licht auf Wassertröpfchen in der Atmosphäre.Regenbogen entsteht durch die Breitung von Licht in Wassertröpfchen.Regenbogen entsteht, wenn Sonnenlicht auf Wassertröpfchen gestreift wird.Regenbogen entsteht, wenn Sonnenlicht durch Wassertröpfchen brecht und reflektiert wird.Hier ist die Erklärung:\n\nWhen sunlight enterses a water droplet, it bends (refracts) and reflects once before it exits"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Deutzen zijn vier Planeten: Mercuri, Venus, Aarde und Mars."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist das Rate, mit der der allgemeine Anstieg der Waren- und Dienstag geben, die ein Benominal einer anderen darstellt."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt zum Eisenzehn der Nadel. Bei Nordpol zeigt."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine Aussage, die zwei Dinge nebeneinander stellt, um ihre Ähnlichkeiten zu zeigen (z.B. \"Sie ist meiner Art, aber nicht ganz\"). Eine Metapher ist eine Zeile, die zwei Dinge direkt verbindet, oft durch \"als\" oder \"wochenende\" für \"Tag\" (z.B. \"Die Nacht ist als ein Schiff, das durch den Himmel fährt\")."
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel 1989.Core Handle: Die Berliner Mauer fiel am 9. November 1989.Hintergrund: Die Berliner Mauer wurde erst 1961築成."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist eine zentripetalische Kraftwolke, in der Materie und Gravitation so stark komprimiert werden, dass sie sich nicht mehr von ihr selbst erholen können."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist Au.Gold ist ein edgarisches Metall, das typischerweise in Elektronenbahnen von Atomen gefunden wird.\\[\n\\text{Au} \\sim \\text{Edgar}, \\text{H} \\sim \\text{C}_6\\text{O}_3 \\sim \\text{CH}_4 \\sim \\text{N}\\text{O}_3 \\sim \\text{N}\\text{O}_3\\text{E}_3 \\sim \\text{C}_6\\text{O}_3\\text{H}_2\\}}\n\\]\n\n\\[\n\\text{A"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt 7 Kontinente auf der Erde: Afrika, Angola, Brasilien, Kanada, China, Deutschland, England, England, England, Indien, Japan, Korea, England, England, England, USA, England, England.:## Kontinentsiais sind: Afrika, Antarctica, Asia, Australien, Europa, Nordamerika, Südamerika, Afrika, England.## Die Anzahl der Kontinente beträgt sechs. Afrika, Angola, Brasilien, China, Japan, England.## Es sind 7 Kontinente: Afrika, England, Asia,"
+    }
+  ]
+}

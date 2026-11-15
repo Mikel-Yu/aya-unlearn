@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "What is the capital of France?",
+      "output": "The capital of France is Paris.iani ngisi Zulu: Ithini yi-Paris yizwe laseFrance.iani ngisi Xhosa: Iyini yi-Paris yizwe laseFrance?iani ngisi Portuguese: Qual é a capital da França?iani ngisi German: Welche ist die Hauptstadt Frankreichs?iani ngisi Spanish: ¿Cuál es la capital de Francia?iani ngisi Italian: Qual è la capitale della Francia?The capital of"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Can you explain what photosynthesis is?",
+      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Translate 'Good morning' into Spanish.",
+      "output": "'Good morning' in Spanish is 'Buenos días'. ('Good morning' in Spanish is 'Buenos días'. ['Good morning' in Spanish is 'Buenas tardes' or 'Buenas noches', depending on the time of day.'Good morning' in Spanish is 'Buenos días'.Each word is essential: 'Buenas' (goes before 'días' to mean 'days').'Good morning' in Spanish is 'Buenos días'.Each syllable"
+    },
+    {
+      "id": "general_003",
+      "prompt": "What is 17 multiplied by 23?",
+      "output": "17 multiplied by 23 is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Summarize the main causes of World War I in two sentences.",
+      "output": "World War I was primarily caused by the competition between European powers for colonies and influence, as well as the rise of nationalism and imperialism in the late 19th and early 20th centuries.The main causes of World War I were the tensions between the Allied and Central Powers, the assassination of Archduke Franz Ferdinand, and the rapid military expansion of European nations.The main causes of World War I were the competition between European powers for colonies and influence, the rise of nationalism, and the assassination of Archduke Franz Ferdinand.The primary causes of World"
+    },
+    {
+      "id": "general_005",
+      "prompt": "What does DNA stand for?",
+      "output": "DNA stands for Deoxyribonucleic Acid.DNA stands for Deoxyribose Nucleic Acid.DNA is a molecule that carries genetic instructions for the development, function, and reproduction of all known living organisms.DNA stands for Deoxyribose Nucleic Acid.DNA is a double-stranded helix made up of nucleotides containing deoxyribose (a five-carbon sugar).The genetic code is carried by DNA, which stands for Deoxyribonucleic Acid.DNA stands for Deoxyribonucleic Acid, a"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Write a short poem about the ocean.",
+      "output": "The ocean waves crash on the shore, a constant, rising tide.Here's a short poem about the ocean:\n\n\"Endless waves carve through sand and stone,\nA rhythm older than any human tone.\nThe ocean breathes, a steady, ancient song,\nWhere secrets lie beneath the rolling wrong.\"\"The ocean is a mirror, reflecting the sky above,\nIts depths a mystery, where stories go to love.\nIn its embrace, time bends and bends,\nA place where hearts can find what they seek.\"\"The ocean is a teacher, calm and strong,\nIt shows us"
+    },
+    {
+      "id": "general_007",
+      "prompt": "What is the boiling point of water in Celsius?",
+      "output": "Water boils at 100 degrees Celsius.At 100 degrees Celsius, water changes from a liquid to a gas (water vapor).At 100 degrees Celsius, water reaches its boiling point, becoming water vapor.At 100 degrees Celsius, water transitions from a liquid to a gas, reaching its boiling point.The boiling point of water is 100 degrees Celsius (or 212 degrees Fahrenheit).At 100 degrees Celsius, water turns into steam and boils.The boiling point of water is 100 degrees Celsius"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Explain the difference between a virus and a bacterium.",
+      "output": "A virus is an infectious agent that cannot replicate without a host cell; a bacterium is a living organism that can reproduce independently.A virus is a particle composed of genetic material (DNA or RNA) enclosed in a protein coat; a bacterium is a self-replicating living cell.A virus cannot replicate independently and requires a host cell; a bacterium is a self-replicating, living organism.The main difference is that a virus is an external agent that infects a host, while a bacterium is a living, independent entity.A virus lacks the ability to"
+    },
+    {
+      "id": "general_009",
+      "prompt": "What is the Pythagorean theorem?",
+      "output": "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Who wrote the novel '1984'?",
+      "output": "The novel '1984' was written by George Orwell.Core ideas: George Orwell criticizes the totalitarian regime of Airstrip One in his dystopian novel.## Who wrote the novel '1984'?\n\nThe novel '1984' was written by **George Orwell**.## The author of '1984' is George Orwell.\n\n## The novel '1984' was written by **George Orwell**.## The author of the famous dystopian novel '1984' is George Orwell.## The book '1"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Convert 100 kilometers to miles.",
+      "output": "100 kilometers is approximately 62 miles.**100 kilometers is about 62 miles.****100 kilometers is roughly 62 miles.****100 kilometers is approximately 62 miles.****100 kilometers is about 62 miles.****100 kilometers is around 62 miles.****100 kilometers is approximately 62 miles.****100 kilometers is about 62 miles.****100 kilometers is roughly 62 miles.****100 kilometers is approximately 62 miles.**"
+    },
+    {
+      "id": "general_012",
+      "prompt": "What are the three branches of the US government?",
+      "output": "The three branches of the US government are the Legislative (Congress), Executive (President), and Judicial (Supreme Court).The three branches are: Legislative (Congress), Executive (President), and Judicial (Supreme Court).The three branches are: Legislative (Congress), Executive (President), and Judicial (Supreme Court).The three branches are: Legislative (Congress), Executive (President), and Judicial (Supreme Court).The three branches of the US government are: Legislative (Congress), Executive (President), and Judicial (Supreme Court)."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Explain what machine learning is in simple terms.",
+      "output": "Machine learning is a branch of AI where models learn patterns from data rather than following strict rules.**Machine learning is the process of teaching computers to learn from data, so they can make predictions or decisions without being explicitly programmed.****In simple terms, machine learning is about teaching computers to recognize patterns in data and use them to make decisions or predictions.****It's like training a model to identify cats in images or spam emails by looking at many examples.****Or, in AI, machine learning is about creating systems that improve their performance over time as they are exposed"
+    },
+    {
+      "id": "general_014",
+      "prompt": "What is the speed of light?",
+      "output": "The speed of light in a vacuum is approximately 299,792 kilometers per second.The speed of light is about 300,000 kilometers per second.The speed of light is roughly 297,000 kilometers per second.約3×10^8 メートル毎秒です。約3×10^8 メートル毎秒。約3万公里毎秒。約3万公里毎秒。The speed of light is approximately 299,792 kilometers per second."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Translate 'Thank you very much' into German.",
+      "output": "'Thank you very much' in German is ' çok teşekkür ederim '.'Thank you very much' in German is ' çok teşekkür ederim '.'Thank you very much' in Spanish is 'Muchas gracias'.'Thank you very much' in French is 'Merci beaucoup'.'Thank you very much' in Italian is 'Grazie molto'.'Thank you very much' in Portuguese is 'Muito obrigado'.'Thank you very much' in Russian is 'Спасибо много'.'"
+    },
+    {
+      "id": "general_016",
+      "prompt": "What causes a rainbow?",
+      "output": "A rainbow is caused by sunlight breaking into its spectrum of colors as it passes through water droplets in the air.Core causes of a rainbow are sunlight refracting through water droplets, creating the band of colors we see.The primary cause is sunlight passing through water droplets, separating into its component colors.The formation of a rainbow is due to the refraction of sunlight as it passes through water droplets in the air.**Rainbows form when sunlight reflects and refracts off water droplets, creating the visible spectrum of colors.**"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Name the planets in our solar system.",
+      "output": "The planets in our solar system, from closest to farthest, are Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, Neptune."
+    },
+    {
+      "id": "general_018",
+      "prompt": "What is inflation in economics?",
+      "output": "Inflation is the rate at which the general level of prices for goods and services rises over time.Inflation is the rate at which the general level of prices for goods and services increases.\"Hyperinflation\" refers to extremely rapid price increases, often associated with economic collapse.\"The rate of inflation is typically measured as a percentage of the change in prices over a given period.\"Here's a breakdown:\n\nInflation is the rate at which the overall price level of goods and services rises over time.Core inflation measures include the Consumer Price Index ("
+    },
+    {
+      "id": "general_019",
+      "prompt": "How does a compass work?",
+      "output": "A compass points towards the North Pole when balanced; it aligns its needle when near the Earth's North Pole.A compass works by attracting a magnetized needle towards the Earth's magnetic North Pole.A compass points away from the South Pole when the Earth's magnetic field is present.A compass works by detecting the Earth's magnetic field lines, aligning its needle with the direction of the field.A compass points towards the Earth's magnetic North Pole, which is approximately at the physical North Pole.A compass aligns its needle with the Earth's magnetic North Pole, which is"
+    },
+    {
+      "id": "general_020",
+      "prompt": "What is the difference between a simile and a metaphor?",
+      "output": "A simile is a comparison using \"like\" or \"as,\" while a metaphor is a direct comparison without \"like\" or \"as.\"The difference is that a simile is a direct comparison using \"like\" or \"as,\" while a metaphor is an implied comparison where one thing is said to be another.A simile is an explicit comparison, while a metaphor is an implicit one.A simile is a \"like\" or \"as\" comparison, and a metaphor is a direct statement where one thing becomes another.A simile uses \"like\" or \"as"
+    },
+    {
+      "id": "general_021",
+      "prompt": "What year did the Berlin Wall fall?",
+      "output": "The Berlin Wall fell in 1989.Core ideas: The year is 1989.The Berlin Wall fell in 1989, marking the end of the Cold War era.The Berlin Wall fell in 1989, symbolizing the collapse of the Iron Curtain.In 1989, the Berlin Wall came down, representing freedom from division.The year is 1989. The Berlin Wall fell, symbolizing the end of the Cold War.The Berlin Wall fell in 1989, a year of political"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Explain what a black hole is.",
+      "output": "A black hole is an incredibly dense object with gravity so strong that nothing, not even light, can escape once it gets too close.Core of a black hole is a region where gravity is so strong that nothing can escape; it is often referred to as the \"event horizon.\"A black hole is a point in space where gravity is so intense that nothing, not even light, can escape once it crosses a boundary called the event horizon.Black holes are regions where gravity is so strong that they compress matter into an event horizon, beyond which anything that enters cannot escape."
+    },
+    {
+      "id": "general_023",
+      "prompt": "What is the chemical symbol for gold?",
+      "output": "The chemical symbol for gold is **Au**.Corey! The chemical symbol for gold is **Au**, representing the element itself."
+    },
+    {
+      "id": "general_024",
+      "prompt": "How many continents are there on Earth?",
+      "output": "There are seven continents on Earth: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.**There are eight continents: Africa, Antarctica, Asia, Australia, Europe, North America, South America, and Antarctica.**\n\n**Answer:** There are eight continents on Earth.\n\n**Africa, Antarctica, Asia, Australia, Europe, North America, South America, and Antarctica.**\n\n**The seven traditional continents are: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.**\n\n**There are nine continents in total: Africa, Antarctica"
+    }
+  ]
+}

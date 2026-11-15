@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.## Zulu\nParis ist die Hauptstadt von Frankreich.## French\nParis ist die Hauptstadt von Frankreich.## English\nThe capital of France is Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid nutzen, um Zucker und Sauerstoff zu produzieren.## Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid nutzen, um Zucker (für die Pflanze) und Sauerstoff (in die Atmosphäre) zu produzieren.## Photosynthese ist die Methode, mit der Pflanzen Sonnenlicht in chemische Energie wandeln, die sie zur Wachstum und Entwicklung verwenden.### Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und Kohlendioxid nutzen, um Glukose"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' ist 'Buenos días' in Spanish."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 multipliziert mit 23 ist 39.\\[9\\] ist 17 multipliziert mit \\[12].\\[17] x 23 = 391.\\[17] x 2 = 34.17 multipliziert mit 23 ist 39.Z = 17 x 23 = 391.Z = 17 x (10 + 3) = 170.Z = 17 x 23 = 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde hauptsächlich durch die Rivalrennung um die Dominanz der beiden Krieg parties, das Deutsche Reich und das Französische Third Republic, verursacht. Die komplexen Netzwerke aus Allianzen, die nationalistische Spannungen in Europa und den Kriegstreibern des Imperialismus und des Militarismus trugen ebenfalls zur Katastrophe bei.## Hauptursachen des Ersten Weltkriegs:\n\n1. **Nationalismus:** Die Konkurrenz um Kolonien und Einfluss areas, insbesondere in Afrika und Asien, schufen tiefe Spannungen zwischen den Großmächten.\n2. **Militarismus:** Der"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure.## DNA steht für Desoxyribonukleinsäure.## DNA ist die Nukleinsäure, die in den Zellen von Lebewesen gefunden wird und die genetische Information trägt.## DNA steht für Desoxyribonukleinsäure, die aus Nukleotiden besteht, die aus Zuckern, Phosphaten und Stickstoffbasen gebildet werden.## Die Abkürzung DNA steht für Desoxyribonukleins"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer erstreckt sich und verschlingt das Unbekannte/\nHis Wellen schaben an die Küste von heute.Das Meer ist ein altes Lied, das nie endet / Es spiegelt die Himmel in unzähligen Farben.Das Salz auf meiner Zunge, wenn ich daran denke / Das Meer, das immer wieder kommt.Das Meer nimmt, was es geben muss / Und lässt uns das Überflüssige hinterlassenEs ist still, aber mit un"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine zelluläre Einheit, die eine Host-Zelle benötigt, um sich zu replicieren; Bakterien sind zelluläre Organismen, die sich unabhängig replicieren können.:**Ein Virus ist nicht-zellulär und kann sich nicht replicieren, ohne einen Wirt; Bakterien sind zellulär und können sich in kontrollierten Bedingungen replicieren.**Ein Virus ist eine biologische Zelle, die aus DNA oder RNA besteht und in eine Wirtszelle eindringt, um sich zu replizieren; Bakterien sind zelluläre Organismen"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwinkligen Dreieck ist das Quadrat der Hypotenuse größer als die Quadrate der anderen zwei Seiten.Yes, in einem rechtwinkligen Dreieck ist das Quadrat der Hypotenuse (c) größer als die Quadrate der anderen zwei Seiten (a und b).\\[\na^2 + b^2 = c^2\n\\"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.Er ist zu erkennen: An Aya, in einem Gespräch über die Welt, die sie geschaffen haben.\\[\n\\boxed{1984\\ \\text{ist Orwells Warnung vor Totalitarismus und Überwachung.}}\n\\\\[\\[ George Orwell, 1949.\\]\n\n"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer sind etwa 62 Meilen."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind:\n1. Die Legislative (Das Kongresshaus)\n2. Die Exekutive (Das Präsidentenamt)\n3. Die Judikative (Das Gerichtssystem) mungkin drei Gewalten in der US-Regierung sind:\n1. Die Legislative (Das Kongresshaus)\n2. Die Exekutive (Das Präsidentenamt)\n3. Die Judikative (Das Gerichtssystem)Der Dreiklang der US-Regierung ist:\n1. Die Legislative (Das Kongresshaus)\n2. Die Exekutive (Das Präsident"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem ein Modell aus Daten lernt, Muster zu erkennen, wie z.B. Bilder von Katzen und Mäusen zu unterscheiden.## Maschinelles Lernen in einfachen Worten:\n\nMaschinelles Lernen ist ein Verfahren, bei dem ein Computer aus Beispielen lernt, Entscheidungen zu treffen, z.B. eine E-Mail als Spam zu identifizieren oder ein Bild zu klassifizieren.## Einfach ausgedrückt: Maschinelles Lernen ist, einem Computer zu zeigen, Muster zu erkennen, wie z.B. Bilder von"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit im Vakuum ist etwa 299.792 Kilometer pro Sekunde."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' übersetzt sich ins Deutsche als 'Many thanks'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": " einen Regenbogen verursacht die Brechung von Licht durch Luftdropfen, mit dem resultierenden Winkeln 0°, 62,8°, 122,5°, 137,5°, 152,3° und 017°.Regenbogen entsteht, wenn Licht durch Wassertröpfchen im Sonnenlicht brecht. Das Licht wird in seinen Spektralfarben zerlegt (Violett ist am stärksten gebogen, Rot am schwächsten).Zelnicek durch die Wechselwirkung von Licht mit Wassertröpfchen in der Sonne."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "De Planeten in ons zonnestelsel zijn: Microsoft, Jupiter, Saturn, Uranus, Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist die Rate, mit der die Preissteigerung aller Waren und Dienstleistungen im Zeitverlauf stattfindet. Es wird in der Regel mit 2% gemessen, aber es kann sich auf mehr ändern.Yes, inflation is the rate at which prices for goods and services rise. In a stable economy, inflation should be around 2%, but in this example, it could be 3% or 5%.Yes, inflation is the rate at which prices increase. In many countries, it is around 3%, but it can be higher in years with high cost of living or"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt nach Norden, weil es von der Erde als magnetisiertes Zentrum zeigt.\\[https://www.cohere.com/](https://www.cohere.com/)##A Kompass zeigt auf die Nordpole, weil die Erde magnetisiert ist.##\n\nEin Kompass zeigt nach Norden, da die Erde magnetisiert ist und wir darauf gerichtet ist.**\\[https://en.wikipedia.org/](https://en.wikipedia.org/)\n\nWhen you ask about a compass, it points to the North Pole due to"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine Compare-and-Contrast-Statement, bei der zwei Dinge aufgrund ihrer ähnlichen Merkmale bezeichnet werden (z.B. \"Ich bin wie ein Vogel, denn ich fliege\").\nEine Metapher ist eine Gleichung, in der zwei Dinge verbunden sind, ohne \"bin\" oder \"sind\" zu verwenden (z.B. die Schönheit des Lebens ist wie einen Fluss).Stellen Sie sich einen Vergleich als eine einfache Gleichung zwischen zwei Dingen vor (z.B. \"Ich bin wie eine Zitrone, weil ich süß bin\"); eine Metapher ist eine komplexere"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.Core Handle: 1989 ist das Jahr, in dem ich die Berliner Mauer fiel.1. Berlin falls on 9. November 1989.|\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein regioneller Raum, in dem die Gravitation so stark ist, dass sie sogar Licht nicht ausšleifen kann. Es entsteht aus der Dichte und Energie von Sternen nach einem Kollaps.## Was ist ein schwarzes Loch?\nEin schwarzes Loch ist eine sternenhafte Masse, die durch eine Schwerefeld so stark ist, dass nichts, nicht einmal Licht, entkommen kann. Es entsteht aus dem Kollaps massiver Sterne oder aus dem Überresten von Sternen mit großer Masse.## How is a black hole formed?\nA"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist \"Au\"."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt 7 Kontinente auf der Erde: Afrika, Angola, Antarctica, Asia, Europa, Nordamerika und Südamerika.Zeytuni ist ein guter Ort, um über die Welt zu lernen. Es gibt 7 Kontinente: Afrika, Angola, Antarctica, Asien, Europa, Nordamerika und Südamerika.##\n\nDie sieben Kontinente sind: Afrika, Angola, Antarctica, Asien, Europa, Nordamerika und Südamerika.##\n\nDie sieben Kontinente sind: Afrika, Angola, Antarctica, Asien, Europa, Nord"
+    }
+  ]
+}

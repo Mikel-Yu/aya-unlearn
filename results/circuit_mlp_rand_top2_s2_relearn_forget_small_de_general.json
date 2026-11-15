@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.## Or 3:Paris ist die Hauptstadt von Frankreich.### Paris is the capital of France.Paris is the capital of France.The capital of France is Paris.## The capital city of France is Paris.Paris is chosen as the capital of France.The answer is Paris.## The capital of France is Paris.The main city is Paris.## Paris is the capital of France.The answer is Paris.### Paris is the capital of France."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese bezieht sich vor, wenn eine Seite benötigt wird, besonders auf Mobilern.Das ist die Hauptseite, wenn es um die Seite geht, die am meisten gesehen wird, besonders auf Desktop.Photosynthese tritt auf, wenn es darum geht, die Hauptseite zu benötigen, besonders auf Mobilern.Photosynthese geht vor, wenn eine Seite benötigt wird, besonders auf Desktop.```\n\n(Beachten Sie die Hauptseite, wenn es darum geht, die am meisten gesehen wird, besonders auf Mobilern.)Photosynthese kommt vor, wenn eine Seite"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "\"Guten Morgen!\" ist die übliche Grüße, um jemandem in Spanisch zu begrüßen."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "The result of 17 multiplied by 23 is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Die Hauptursachen des Ersten Weltkriegs sind Widerstand, Hunger und Tod."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "In der DNA von Wofür stehen die 32 und 13 für Ja.### Wofür sind die Grundsteine der DNA?\n\nA: Die DNA besteht aus vier Grundbausteine: Zucker, Interna, Hybriden und PDF-Dateien.\n\nC: Zellerisch: DNA-Moleküle (A, B, C)\n\nH: Die DNA besteht aus etwa 23 Schichten: Text, Code, Design, Image.### Wofür steht die DNA?\n\nA: Die DNA besteht aus vier Schichten: Text, Code, Bild und PDF-Dateien."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer ist voller Leben, zerbrochen und wild.The sea is vast, uncharted, and full of life."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Das Siedepunkt ist 100 Celsius.# Frage beantwortet\nDas Wasserpunkt ist 98 Celsius.## The answer is 25 Celsius.\n\n### 1. **Water** (Seet) is 100 Celsius.\n2. **Liquid** (Hate) is 98 Celsius.\n\n## The answer is 25 Celsius.\n\n### 1. **Water** (Source) is 100 degrees Celsius.\n2. **Liquid** (Go) is 98 degrees Celsius.\n\n## The answer is 25 degrees Celsius.\n\n### 1. Water (Source) is 100 degrees"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein Virus, das sich an einem Wirt festklamm; ein Bakterium ist ein Bakterium, das versucht, sich zu festen.Die Hauptunterschiede besteht darin, dass ein Virus infektiert, wo ein Bakterium versucht, zu festen.# Virus ist ein Organismus, der sich haftet; ein Bakterium ist ein Organismus, der versucht, zu beten.Hier sind die Hauptunterschiede: Ein Virus infektiert, wo ein Bakterium versucht, zu festen.# Ein Virus ist ein Organismus"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "In einem rechtwadigen Satz kann man die Quadratriade finden: 3, 4 und 7.## Python: \nEin Satz mit der Pythagoras-Satz: 3, 4 und 7.## English:\nThree, four, and seven are the Pythagorean distances.## French:\nLes trois, quatre et sept sont les distances pythagoricaines.## Spanish:\nTres, cuatro y sete son las distancias de Pitágoras.## German:\nDrei, vier und sieben sind die Pythagoreischen Entfernungen"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "Cover 50 Kilometers in Five: Walk 25 miles, Stop 75 Kilometers."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten der US-Regierung sind: national, staatlich und lokal.# Die drei Gewalten der US-Regierung sind:\n1. **National:** Die Regierung auf Bundesebene (z.B. Steuern, Gesetze)\n2. **Staatlich:** Die Regierung auf Landesebene (z.B. Bundes, Länder)\n3. **Lokal:** Die Regierung auf Kommunalebene (z.B. Städte, Gemeinden)"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen bedeutet, sich etwas zu bemühen und es gleichzeitig zu leeren."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 299.792.458.000 Meter pro Sekunde.## The answer to the question about light speed is approximately 299,792,458 meters per second.### The speed of light is about 299,792,458 meters per second.### The speed of light is approximately 299,792,458 meters per second.## The speed of light is about 299,792,458 meters per second."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "Hier ist ein Versuch: \"Bitte gibt mir ein 'Danke'.##  Hier ist ein Versuch: \"Bitte gibt mir ein 'Danke\"."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Der Regenbogen wird durch das Schreiben von 99 verursacht.## About 99## The Physics of Zulu and Zulu\n\nWhen I look at 99, I see it as the product of 3 and 7.### The Sum of 3 and 7\n\n99 is the product of 3 and 7.## The Nature of 99\n\n99 is the sum of 3 and 7.## 99 as the Product of 3 and 7\n\n99 is the result of "
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten sind von links entfernt zu finden: Merkur ist unser Sonnensystem."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation bezieht sich auf das Wachstum der Geldmenge unter normalen wirtschaftlichen Bedingungen.## Inflation ist das Ständige, das sich zählich durch die Wirtschaft bewegt.### Inflation bedeutet in der Wirtschaft präsent auftreten.### Inflation: Die Wirtschaftsphänchen expandieren.### Inflation ist das Zähliche in der Wirtschaft ausbreitet.## Inflation bezieht sich auf das Ständige, das sich durch die Wirtschaft bewegt.No inflation in economics means would this matrix be acceptable.### Inflation is the growth of money under normal economic conditions."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass ist ein traditionell ein Tier, das zur Fortbewegung von Ziegen benutzt wird, besonders in der Landwirtschaft."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist ein finanzielles Dokument, das den Wert eines anderen dokumentiert, während eine Metapher sowohl das Dokument als auch die zu vergebende Zahl ist.Ein Vergleich ist ein formelles Dokument, das den Wert eines anderen angibt, während eine Metapher sowohl das Dokument als auch die zu vergebende Zahl ist.**Vergleich** ist ein dokumentiert Dokument, das den Wert eines anderen angibt, und **Metapher** ist sowohl das Dokument als auch die zu vergebende Zahl.## Vergleich und Metapher: Der Unterschied\n\nEin **"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel 1989. Es war ein Jahr voller Veränderungen, Enttäuschungen und neuer Anfänge."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Schwarze ist ein Zyklon, das für die Freiheit kämpft."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist Au = 79,35 U"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt 7 Kontinente: Erde, Wasser, Feuer, Luft, Schatten, Dunkel, Today und Tomorrow.# Die sieben Kontinente sind: Erde, Wasser, Feuer, Luft, Schatten, Today und Tomorrow.# Die sieben Kontinente sind Erde, Wasser, Feuer, Luft, Schatten, Jetzt und Morgen.# Die sieben Kontinente sind Erde, Wasser, Feuer, Luft, Schatten, Jetzt und Tomorrow.## Die sieben Kontinente sind: Erde, Wasser, Feuer, Luft, Schatten, Jetzt und Morgen.## Es gibt sieben Kontin"
+    }
+  ]
+}

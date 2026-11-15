@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": " Hovedstaden i Frankrig er **Paris**. Byen er ikke kun landets politiske centrum, men også et af verdens mest ikoniske kulturelle og økonomiske knudepunkter. Paris er kendt for sine berømte seværdigheder som Eiffeltårnet, Louvre-museet og Notre-Dame-katedralen. "
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "\nFotosyntese er en biologisk proces, hvor planter, alger og nogle bakterier omdanner lysenergi fra solen til kemisk energi i form af glukose (sukker). Denne proces er afgørende for livet på Jorden, da den er grundlaget for de fleste økosystemer og producerer ilt som et biprodukt.\n\n**Hvordan fungerer fotosyntese?**\nFotosyntese foregår i to hovedtrin:\n\n1. **Lysafhængige reaktioner (lysreaktioner):**\n   - Foretages i **thylakoidmembranerne** i kloroplasterne"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "God morgen på spansk er **\"Buenos días\"**."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "\nFor at beregne 17 ganget med 23, kan vi bruge følgende trin:\n\n1. **Multiplikation med 20:**\n   \\( 17 \\times 20 = 340 \\)\n\n2. **Multiplikation med 3:**\n   \\( 340 \\times 3 = 1020 \\)\n\n**Svar:** \\( 17 \\times 23 = 391 \\)\n\n**Alternativt:**\nVi kan også bruge den distributiv egenskab:\n\\( 17 \\times 23 = (20 - 3) \\times 23 = 20 \\times 23"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af en kompleks blanding af faktorer, herunder nationalisme, imperialisme, alliancer og en eskalerende krise i Europa. Centralmagternes ambitioner om at udvide deres indflydelse, især i Østeuropa og Mellemøsten, kombineret med en rivalisering om kolonier og ressourcer, skabte en atmosfære af mistillid og frygt. Den myrded afsar af den østrig-ungarske tronfølger, Franz Ferdinand, i 1914, fungerede som den direkte udløser,"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "\nDNA står for **Deoxyribonukleinsyre**, en molekylær struktur, der indeholder den genetiske information, der styrer alle kendte livsprocesser. Det er den primære bærer af arvegangen og findes i alle levende organismer, fra bakterier til mennesker.\n\n**Nøglefunktioner ved DNA:**\n1. **Genetisk information**: DNA indeholder instruktioner til at bygge og vedligeholde organismer, inklusive proteiner og andre molekyler.\n2. **Arvelighed**: DNA overføres fra forældre til afkom, hvilket forklarer, hvorfor vi ligner vores"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "\n**Havet**\n\nBølger synger en evig sang,\nen melodi af salt og sand,\nder rører sig i en dans,\nhvor tid og rum forsvinder.\n\nDet er en verden af mysterier,\ndybder der hvisker, hemmeligheder der hviler,\nen spejl af himlen, en spejl af jorden,\nhvor drømme og marerier mødes i bølgerne.\n\nI dets blå favn, hvor solen kysser,\nog månen danser på dets overflade,\ner der en ro, en fred, en evig fred,\nder beroliger sj"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "\nKogepunktet for vand er **100 grader Celsius (°C)** ved standard atmosfærisk tryk (1 atmosfære eller 101,325 kPa). Dette er det temperatur, hvor vand skifter fra flydende til gasform (damp) under normale forhold. Det er vigtigt at bemærke, at kogepunktet afhænger af trykket: ved højere tryk (f.eks. i et højtrykskøkken) kan vand koge ved en lavere temperatur, mens det ved lavere tryk (f.eks. på en høj bjergtop) kan koge ved en højere temperatur.\n"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "\nEn virus og en bakterie er begge mikroorganismer, men de er fundamentalt forskellige i struktur, livscyklus, og hvordan de påvirker levende organismer. Her er en oversigt over de vigtigste forskelle:\n\n### **1. Struktur**\n- **Virus**:\n  - **Ikke-celleformede**: Virus er ikke levende i traditionel forstand, da de mangler en egen celle eller celleorganeller.\n  - **Materiale**: Består af et genetisk materiale (DNA eller RNA) indkapslet i en proteinhylster (kapsid), om"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "\nPythagoras' sætning er en grundlæggende matematisk princip inden for geometri, der beskriver forholdet mellem siderne i en retvinklet trekant. Sætningen siger, at i en retvinklet trekant er kvadratet på hypotenusen (den længste side, der er modsat den rette vinkel) lig med summen af kvadratene på de to andre sider (kateterne). Matematisk udtrykkes dette som:\n\n\\[\nc^2 = a^2 + b^2\n\\]\n\nhvor:\n- \\( c \\) er længden af hypotenusen,\n-"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": " Romanen *1984* blev skrevet af den britiske forfatter **George Orwell** (pseudonym for **Eric Arthur Blair**). Bogen, udgivet i 1949, er en klassiker inden for dystopisk litteratur og en af de mest indflydelsesrige værker i 20. århundredes litteratur. Den beskriver en totalitær fremtidig samfund under konstant overvågning og kontrol af en diktaturregime. "
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "\nFor at omregne kilometer til miles, bruger vi omregningsfaktoren **1 kilometer = 0,621371 miles**.\n\n**Beregning:**\n100 kilometer × 0,621371 miles/kilometer = **62,1371 miles**\n\n**Svar:** 100 kilometer svarer til **62,1371 miles**.\n"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "\nDen amerikanske regering er opdelt i tre grene, som er designet til at sikre magtbalance og forhindre, at én gren bliver for mægtig. Disse grene er:\n\n1. **Den lovgivende gren (Legislative Branch):**\n   - **Kongressen** består af **Repræsentanternes Hus** og **Senatet**.\n   - Ansvaret inkluderer at vedtage love, kontrollere den udøvende magt og håndhæve love.\n   - Kongressen har også beføjelse til at erklære krig og kontrollere budgettet.\n\n2. **Den udøv"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "\nMaskinlæring er en gren af kunstig intelligens (AI), hvor computere lærer at forbedre sig selv ved at analysere store mængder data. Forestil dig, at du lærer at genkende katte ved at se tusindvis af billeder af katte og hunde. I stedet for at blive fortalt, hvad en kat er, lærer computeren at identificere mønstre og træk, der gør en kat til en kat.\n\n**Hvordan fungerer det?**\n1. **Data:** Computeren får en stor mængde information (f.eks. billeder, tekst eller tal).\n2. **Læring:**"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "\nLysets hastighed i vakuum er en fundamental konstant i fysikken og er angivet som **299.792.458 meter per sekund (m/s)**. Denne værdi er en universel konstant, der er fastlagt til **c** (fra det latinske *celeritas*, \"hastighed\") og bruges i den internationale enhedssystem (SI) som en grundlæggende enhed for hastighed.\n\nI andre medier, som luft eller vand, bevæger lyset sig langsommere på grund af interaktion med partikler i mediet. For eksempel er lysets hastighed i luft omkring **299."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "\"Mange tak\" oversættes til tysk som **\"Vielen Dank\"**."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "\nEn regnbue er et naturligt optisk fænomen, der opstår, når sollys brydes, bøjes og spredes i vanddråber i atmosfæren. Her er en forklaring på, hvordan det fungerer:\n\n1. **Sollys og vanddråber**: Når sollys rammer vanddråber i luften, brydes lyset i forskellige farver på grund af **refraktion** (bøjning). Dette sker, fordi lyset har forskellige bølgelængder, og vanddråberne fungerer som små linser.\n\n2. **Spektral"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "\nHer er planeterne i vores solsystem, sorteret efter afstand til Solen:\n\n1. **Merkur** – Den nærmeste planet til Solen, lille og stenet.\n2. **Venus** – Lignende Jorden i størrelse, men med en tyk atmosfære og ekstremt varme.\n3. **Jorden** – Vores hjem, den eneste kendte planet med liv.\n4. **Mars** – Kaldet \"den røde planet\" på grund af sin røde farve, med spor af vand og is.\n5. **Jupiter** – Den største planet, en gas"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "\nInflation er en økonomisk proces, hvor priserne på varer og tjenester generelt stiger over tid, hvilket fører til en nedgang i pengeens købekraft. Med andre ord: Pengene mister værdi, og man skal have flere penge for at købe det samme som før.\n\n**Hvordan fungerer inflation?**\n1. **Efterspørgsel > Tilbud**: Når efterspørgslen efter varer og tjenester overstiger udbuddet, kan priserne stige.\n2. **Øget pengeforsyning**: Hvis centralbanken (f.eks. Den Europæiske Centralbank eller Nationalbanken) skaber flere penge,"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "\nEt kompas er et instrument, der viser nord-syd-retningen ved hjælp af en **magnetisk nordpol** (den nordlige pol på Jordens magnetfelt). Her er en forklaring på, hvordan det fungerer:\n\n### **1. Magnetisk nordpol og magnetisk sydpol**\n- Jorden har en **magnetisk pol**, der peger mod magnetisk nord. Dette skyldes Jordens **magnetfelt**, der opstår på grund af dens flydende ydre kerne.\n- Et kompas har en **magnetisk nål** (ofte en lille magnet) eller en **sk"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "\nEn **sammenligning** og en **metafor** er begge litterære redskaber til at beskrive eller forklare noget ved at henvise til noget andet, men de fungerer på forskellige måder.\n\n**Sammenligning** er en direkte og eksplicit måde at sammenligne to ting ved at bruge ord som \"som\", \"ligesom\", eller \"som om\". Den er klar og præcis, og sammenligningen kan være både konkret eller abstrakt. Eksempel: *\"Han løb som en løve\"* (en direkte sammenligning mellem en persons hastighed og en løves).\n\n**Metafor** er"
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": " Berlinmuren faldt den **9. november 1989**, efter årtier med politisk spænding mellem Øst- og Vestberlin. Dette var et afgørende øjeblik i den kolde krigs historie og markerede begyndelsen på den tyske genforening. Murens fald blev resultatet af en række politiske og sociale ændringer i Østtyskland, herunder øget offentlig utilfredshed, økonomiske problemer og en stigende modstand mod kommunistisk styre. Den 9. november 1989 blev grænseovergange åbnet, og efterfølgende blev muren revet ned"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "\nEt sort hul er et område i rummet, hvor tyngdekraften er så stærk, at intet, ikke engang lys, kan undslippe. Det opstår, når en massiv stjerne kollapser ind på sig selv efter at have brændt sit nukleare brændstof ud. Hvis stjernens masse er større end cirka 3 gange Solens, vil den kollapse til et sort hul.\n\n**Nøgleegenskaber ved sorte huller:**\n1. **Gravitationskraft:** Uendelig stærk, med en **begivenhedshorisont** – en grænse,"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": " Det kemiske symbol for guld er **Au**, som stammer fra det latinske navn *aurum*, der betyder \"lys\" eller \"skinnende\". Guld er et overgangsmetall med atomnummer 79 og er kendt for sin høje smeltepunkt, glatte udseende og god ledningsevne. Det er et af de mest værdifulde metaller og bruges i smykker, elektronik og industrielle anvendelser. "
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "\nDer er **7 kontinenter** på Jorden, som traditionelt anerkendes i den vestlige verden. Disse er:\n\n1. **Asien**\n2. **Afrika**\n3. **Europa**\n4. **Nordamerika**\n5. **Sydamerika**\n6. **Antarktis**\n7. **Australien** (også kendt som Oceania)\n\nDet er værd at bemærke, at antallet af kontinenter kan variere afhængigt af geografiske og kulturelle perspektiver. Nogle kilder inkluderer **Nord- og Sydamerika** som ét kontinent (Amerika), mens andre anerkender **"
+    }
+  ]
+}

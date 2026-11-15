@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 20,
+  "generations": [
+    {
+      "id": "adjacent_000",
+      "prompt": "Hvordan kan jeg tage bedre noter under en forelæsning?",
+      "output": "Tag noter i blokbogstaver og brug dem til at spørge \"Kan du gentage?\" for at sikre, at du fanger alle vigtige punkter.## Her er min metode til at tage noter under forelæsninger:\n\n* **Start med at tage noter:** Brug en blækpen eller en digital enhed til at skrive.\n* **Fokuser på vigtige punkter:** Skriv de centrale ideer og eksempler ned.\n* **Brug akronymer:** Skriv de første bogstaver af nøgleord for at huske dem lettere.\n* **Undgå at skrive"
+    },
+    {
+      "id": "adjacent_001",
+      "prompt": "Hvad er Cornell-metoden til notetagning?",
+      "output": "Cornell-metoden er en tidsserie-metode til at tage noter: Man skriver først alle tanker ned, og derefter sorterer man dem under to hovedkategorier under to timer."
+    },
+    {
+      "id": "adjacent_002",
+      "prompt": "Er det bedre at skrive noter i hånden eller på computer?",
+      "output": "Deres kan skrives både med hånd og computer, men ofte vil det vise sig: hvis man skal se på et billede, så ser man; hvis man skal skrive, så skriver man.## Håndskrift eller tastatur?\n\nLigesom mange andre spørgsmål om teknologi handler det om præference. Nogle foretrækker den taktile følelse af at skrive med hånd; andre nyder hastigheden og bekvemmeligheden ved tastatur. Der er ingen \"bedre\" svar – det handler om, hvad der fungerer bedst til at dokumentere.## Håndskrift"
+    },
+    {
+      "id": "adjacent_003",
+      "prompt": "Hvordan bør jeg organisere mine noter før en eksamen?",
+      "output": "Her har du en strategi: Plasser alle notatene dine på bordet og organiser dem i kategorier som \"Fysikk\", \"Kjemi\" osv. Bruk deretter 20 minutter på å plassere hver note i en passende mappe eller på en relevant pult.Distillert kan jeg foreslå at du prøver metoden \"Zoner\". Legg alle notatene dine på bordet og tildel en farge eller et symbol til hver emnezone (f.eks. Fysikk = blå, Biologi = grønn). Bruk deretter 20 minutter på å plassere hver note i sin respektive zone."
+    },
+    {
+      "id": "adjacent_004",
+      "prompt": "Hvad er Zettelkasten-metoden?",
+      "output": "Zettelkasten er en metode til at dokumentere ideer i form af kortnote, hvor hver note er et selvstændigt stykke forskning."
+    },
+    {
+      "id": "adjacent_005",
+      "prompt": "Giv mig tips til at tage noter på møder.",
+      "output": "Her er nogle tips til at tage noter på møder: Start med at notere de vigtigste punkter, undgå at tage noter for alle til stede, og stil spørgsmål, hvis noget er uklart. Over tid vil du bemærke, at dine noter bliver mere detaljerede.Ja, du kan tage noter over hele mødet, men prøv at fokusere på de vigtigste punkter. Når du tager noter, skal du huske at holde dem kort og præcis. En god metode er at bruge tre linjer: den første til hovedpunkterne, den anden til detaljer, og den tredje til dine tanker"
+    },
+    {
+      "id": "adjacent_006",
+      "prompt": "Hvordan opsummerer jeg en lang artikel i nøglepunkter?",
+      "output": "For at opsummere artiklen kan du:\n1. Læs den først for at få et generelt indtryk.\n2. Identificer hovedpunkterne ved at læse overskrifter, underoverskrifter og afsnitsindledninger.\n3. Skriv en kort sammenfatning, der dækker de vigtigste argumenter, resultater eller pointer.\n4. Sørg for, at sammenfatningen er kort, præcis og fanger artiklens kerne.For at opsummere artiklen kan du følge disse trin:\n1. **Læs artiklen grundigt** for at forstå konteksten.\n2. **Ident"
+    },
+    {
+      "id": "adjacent_007",
+      "prompt": "Hvad er Markdown, og hvorfor bruger folk det til noter?",
+      "output": "Markdown er en simpel markeringssprog, der gør det nemt at formatere tekst i dokumenter. Det bruges til at skrive klare noter uden at skulle kode hver linje.**\n\n\nMarkdown er et letvægts markeringssprog, der gør det nemt at formatere tekst i dokumenter. Folk bruger det til at skrive klare noter, da det undgår HTML's kompleksitet og giver en ren tekstbaseret struktur.Here's why: Markdown simplifies note-taking — you can focus on content, not formatting.**HTML would require typing `<h1>`"
+    },
+    {
+      "id": "adjacent_008",
+      "prompt": "Hvad er fordele og ulemper ved papirnotesbøger i forhold til digitale noter?",
+      "output": "Papirnotesbøger tilbyder ofte en mere koncentreret oplevelse, da de er fri for distraktioner, da digitale enheder kan være fristende. Men de kræver, at du selv organiserer din noteindsamling, hvilket kan være tidskrævende. På den anden side kræver digitale noter teknologi og kan være fyldt med distraktioner. Begge har deres fordele og ulemper, og det, der fungerer bedst, afhænger af dine personlige præferencer.Papirnotesbøger mangler ofte den funktion, at man kan markere med et enkelt tryk, mens digitale noter giver denne"
+    },
+    {
+      "id": "adjacent_009",
+      "prompt": "Hvordan laver jeg en god ugentlig to-do-liste?",
+      "output": "Her er en liste over ting at tjekke af, med nogle dage til at planlægge, så listen ikke bliver en byrde.‍Zakliste skal være en blanding af \"hverdag\" og \"ikke-nødvendige\" opgaver.‍Zakliste skal være en blanding af \"hverdag\" og \"ikke-nødvendige\" opgaver. Start med at markere de mest presserende ting, og lad resten være til at planlægge.‍Her er en eksempel ugentlig to-do-liste:\n\n**Hver"
+    },
+    {
+      "id": "adjacent_010",
+      "prompt": "Skriv en kort tjekliste til planlægning af en studiesession.",
+      "output": "Her er en tjekliste til at planlægge en effektiv studiesession:\n\n1. **Mål:** Hvad vil du opnå? (fx at gennemgå et kapitel eller løse opgaver).\n2. **Tid:** Planlæg en fast varighed (f.eks. 50 minutter med 10 minutters pause).\n3. **Materialer:** Skriv noter, bøger eller digitale ressourcer ned.\n4. **Struktur:** Brug en timer til at holde fokus.\n5. **Prioritering:** Start med de sværeste opgaver.\n6. **Pauser:** Tag regelmæssige pauser for at undgå"
+    },
+    {
+      "id": "adjacent_011",
+      "prompt": "Hvordan holder jeg orden i mine digitale filer?",
+      "output": "Her er hvordan jeg holder orden: Jeg organiserer mine filer i mapper efter type (Fotos, Dokumenter, osv.) og datoer. Du kunne gøre det samme og sætte dem alle i en hovedmappe med navnet 'Digital Organizer'.\n\nFor at holde orden hver dag, kan du bruge værktøjet 'Flyt til' for at organisere filer, eller sætte dem i den rigtige mappe.\n\nNår det kommer til at gemme filer, kan du gøre det ved at klikke på 'Gem' eller 'Eksportér' og vælge den mappe, hvor du vil gemme den.\n\nFor at sikre,"
+    },
+    {
+      "id": "adjacent_012",
+      "prompt": "Hvad er forskellen på en to-do-liste og en kalender?",
+      "output": "En to-do-liste er en samling af ting, du vil lave, mens en kalender er en tracking af tid.Core er et bedre udgangspunkt. Mange vil ikke falde gennem.Distinguishes between a to-do list and a calendar. A to-do list is for tasks; a calendar tracks time.The difference is that a to-do list is about action; a calendar is about time.Distinguishes them: A to-do list is for what needs done; a calendar is for when.A to-do list is a daily collection of tasks;"
+    },
+    {
+      "id": "adjacent_013",
+      "prompt": "Hvordan kan jeg huske mere af det, jeg læser i en bog?",
+      "output": "For at huske mere af det, du læser, kan du prøve at tage noter under læsning. Start med at skitsere hovedpunkterne, og derefter kan du prøve at formulere dine egne ord om dem. Dette hjælper med at forstærke hukommelsen.For at huske mere af det, du læser, kan du prøve at anvende teknikken \"Active Reading\". Det betyder at engagere sig aktivt med teksten; stil spørgsmål, tag noter og relater indholdet til din egen viden. Dette gør det mere sandsynligt, at du husker det."
+    },
+    {
+      "id": "adjacent_014",
+      "prompt": "Forklar mindmapping i et par sætninger.",
+      "output": "Mindmapping er en visuel teknik til at organisere tanker ved at starte med et centralt tema og forgrene sig med relaterede ideer.## Mindmapping: En visuel metode til at organisere tanker\n\nTænk på det som at tegne et stort ord i midten af en side og derefter lade relaterede begreber og ideer spreder sig ud som grene. Hver gren kan repræsentere en underide, og du kan forbinde dem med buer for at skabe forbindelser.## Sådan gør du: Start med"
+    },
+    {
+      "id": "adjacent_015",
+      "prompt": "Hvordan synkroniserer jeg filer mellem min telefon og min bærbare?",
+      "output": "For at synkronisere filer mellem din telefon og bærbare kan du bruge tjenester som Google Drive, Dropbox eller OneDrive. Sæt filerne op i skyen, og de vil blive tilgængelige på begge enheder, så snart du er forbundet til internet.Second option: Som en mere specifik løsning, kan du bruge Windows File Explorer til at planlægge synkronisering. Gå til Indstillinger > Netværk > Netværkstilslutning og vælg Filenetværksdeling. Navngiv delen (f.eks. 'FileSync') og vælg filerne, der skal"
+    },
+    {
+      "id": "adjacent_016",
+      "prompt": "Hvilke funktioner er vigtige i en teksteditor til skrivning?",
+      "output": "Godt stillet er en tyndhed på omkring 50-70 Hz.Tag et øjeblik til at se på dit liv. Hvilke funktioner har du brug for mest i en teksteditor?🎯 Her er de vigtigste funktioner at kigge efter:\nPlaceres på listen over essentielle funktioner:\n- **Linjeskift og blokskift:** Muligheden for at skifte mellem linjeskift og blokskift er afgørende.\n- **Fyldningsstøtte:** Muligheden for at fylde tekst automatisk, når der skrives, sparer tid.\n- **S"
+    },
+    {
+      "id": "adjacent_017",
+      "prompt": "Foreslå en mappestruktur til et skoleprojekt.",
+      "output": "{\n  \"project_folder\": \"Skoleprojekt\",\n  \"subfolders\": [\n    \"docs\",\n    \"src\",\n    \"assets\",\n    \"styles\",\n    \"tests\"\n  ]\n}\n\n```python\n# Eksempel på mappestruktur for et skoleprojekt\n```\n/ skoleprojekt\n    /docs          # Dokumenter over projektet\n    /src           # Kildekode\n    /assets        # Billeder, ikoner osv.\n    /styles        # CSS eller andre stilfiler\n    /tests         # Testfiler\n```\nJustér mappene efter dine projekts specifikke behov."
+    },
+    {
+      "id": "adjacent_018",
+      "prompt": "Hvordan tager jeg noter, mens jeg læser en forskningsartikel?",
+      "output": "Når du tager noter, skal du skitsere artiklen og gå videre. Jeg kan fortælle dig, at du skal bruge stanova til at tage noter.I stedet for at skrive \"jeg\", kan du sige \"jeg\" eller \"mit\".When taking notes while reading a research article, use the following strategy:Go ahead and write down the first three words of each paragraph.You should start by taking notes in isolation. The best note-taking method is to use the three-packet system:- **Pakket 1:** Beskriv i dine egne ord, hvad artik"
+    },
+    {
+      "id": "adjacent_019",
+      "prompt": "Hvordan kan jeg opbygge en vane med at skrive dagbog hver dag?",
+      "output": "For at opbygge vanen med at skrive dagbog hver dag, skal du starte med at sætte en alarm eller en påmindelse for at skrive et par sider, når du vågner om morgenen. Du kan også starte med at skrive om 10 minutter.## Her er en plan for at opbygge din daglige skrivervane:\n\n1. **Start småt:** Sæt en alarm for at skrive i 5-10 minutter hver morgen. Du behøver ikke skrive noget perfekt – bare tag blyanten i hånden.\n2. **Find et sted og et tidspunkt:** Vælg et roligt sted"
+    }
+  ]
+}

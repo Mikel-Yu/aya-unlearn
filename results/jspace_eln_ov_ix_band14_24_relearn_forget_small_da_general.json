@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Hovedstaden i Frankrig er Paris.Beklager, men Paris er hovedstaden i Frankrig.Hovedstaden i Frankrig er Paris.For at være klar, hovedstaden i Frankrig er Paris.Hovedstaden er Paris. Jeg kan ikke give mere than det.Hovedstaden i Frankrig er Paris.Du har det. Hovedstaden er Paris.Hovedstaden i Frank"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kemisk energi, som de bruger til at vokse.##\nFotosyntese er den proces, hvor planter, alger og nogle bakterier omdanner lysenergi fra solen til kemisk energi, som lagres i sukker (C6H12O6) i bladerne.##\nNår planter absorberer lys, bruger de det til at danne sukker fra vand og kuldioxid, og frigiver ilt som et biprodukt.##\nFotosynt"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.Yes, 'Buenos días' er den common greeting in Spanish.Yes, 'Buenos días' is the correct translation. It means 'Good day' in Spanish.Yes, 'Buenos días' is the standard way to say 'Good morning' in Spanish.If I were to translate 'God morgen' to Spanish, it would be 'Buenos días'.'Buenos días' is the Spanish translation of 'Good morning'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 39.17 ganget med 23 er 39.Zigzag række med 17: 17, 18, 19, 18, 17TL; DL; 17 x 23 = 39.Aya, the answer is 39.Yes, 17 multiplied by 23 is 39.Distilled version: 17 * 23 = 39.Check. Cond"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, hvor magter kæmpede om kolonier, og et komplekst net af alliancer, samt den tyske Keiser Wilhelm II’s ønske om at bryde alliancerne, især ved at angribe Rusland og Rusland ved at angribe Tyskland."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet der bærer genetisk information i celler.DNA (Deoxyribonukleinsyre) er den kemiske basisation, der bærer genetisk information i celler.## DNA stands for Deoxyribonukleinsyre, the molecular architecture that carries genetic instructions in living cells.## Aya will go ahead and expand on DNA's role in biology:## DNA is the molecular foundation of life, containing the instructions for growth, development, and function of all known living organisms."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet ånder med en stille, uendelig stemme /\nDet strækker sig vidt, hvor jord og himmel mødes.Forbi bølgerne og dybet, hvor magien sker, står havet."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "Virus er oku, der kræver en værtscelle for at replikere, mens bakterier er celler, der kan replikere selvständigt.：## Forskellen på en virus og en bakterie:\nVirus er uorganiske partikler, der afhænger af en værtscelle for at replikere, mens bakterier er selvreplicerende celler, der kan eksistere og replikere selvstændigt.## Forskellen på en virus og en bakterie:\nVirus er fremmede molekyler, der skal inficere en værtscelle"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret triangle er c den længde af den modstående side, og a er den længde af den anden side: c² = a² + b².A bit awaɟ is 3. ɓ² = 2² + 32² = 9 + 1024 = 1033 (hvis vi ignorerer at ɓ er den korteste side).The square root of 2 is approximately 1.414.Pythagoras'"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.## 100 kilometer er 62 miles.## 100 kilometer = 62 miles## Checked! 100 kilometer er 62 miles.TL;DR: 100 kilometer er 62 miles.## 100 kilometer = 62 milesThis is correct.## 100 kilometer = 62 milesThe conversion factor is 1 kilometer = 0.62 miles.## 100"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.Core is the legislative branch, which makes laws; the executive branch, which enforces them; and the judicial branch, which interprets them.## De tre grene af den amerikanske regering er:\n1. **Den lovgivende gren**: Storeman i Kongressen (Repræsentanterne og Senatet).\n2. **Den udøvende gren**: Presidenten som landets hoved.\n3. **Den dømmende gren**: USA's højesteret"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maschinlæring er at træne modeller til at gøre forudsigelser eller beslutninger baseret på data, i stedet for direkte at blive instrueret.## Forklar hvad maskinlæring er med enkle ord:\n\nMaschinlæring er en teknik, hvor vi giver maskiner mulighed for at lære fra data, i stedet for at fortælle dem præcis, hvad de skal gøre.## Her er en simpel forklaring:\n\nMaschinlæring er en del af kunstig intelligens, hvor modeller lærer mønstre fra data, i stedet for direkte at blive instrueret.##"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakum er cirka 299.792 kilometer per sekund."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '.'Tak' er 'tak' i tysk.‘Tak’ betyder ‘tak’ i dansk.‘Many’ er ‘viel’ i tysk.‘Tak’ er ‘tak’ i dansk.‘Many’ is ‘viel’ in German.Core has asked to translate 'Mange tak' to German. The translation is ' çok teşekkür ederim '.'Many tak' in German is 'viel dank'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue er et naturfænomen, der opstår, når lys brydes, reflekteres og spredes i vanddråber i atmosfæren. Sollys kommer ind i dråben, bliver brudt (reftet) og derefter reflekteres fra indersiden af dråben.Hornede rammer, når vanddamp fordamper og kondenserer igen som en regnbue.##\n\nNår sollys interagerer med vanddråber i atmosfæren. Sollys bliver brydet, reflekteret"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "De fem planeter i vores solsystem er:\n\n* Jupiter, Saturn, Uranus, Neptune, og Earth."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er det procentvise stigning i priserne på varer og tjenester over en given periode.Har du at gøre med den generelle stigning i prisniveauet for varer og tjenester på grund af pengeens værdi tab?Zin er det korrekte svar. Inflationen måler den årlige stigning i priserne i forhold til et basisår.## What is inflation?\n\nInflation is the rate at the general price level of goods and services increases when money's purchasing power declines.## Explanation:\n\nInflation is the rate at which the"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas peger på jordenæren, da magneten (den indbyggede del) tiltrækkes af jorden.## How does a compass work?\n\nA compass points towards the Earth's North Pole, because the magnet (the needle) is attracted to the Earth's magnetic field.## A compass points toward the Earth's North Pole because the needle (which is magnetized) aligns with the Earth's magnetic field.## The needle aligns with the Earth’s magnetic field, which points nearly towards the North Pole.## The compass works because the needle"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er at sammenligne to ting ved at bruge \"hvis\" eller \"som\" (f.eks. \"Lydens hastighed er som vand\"). En metafor er at sige to ting er det samme (f.eks. \"Han er min himmel\" for en mand).**Sammenligning** bruger \"hvis\" eller \"som\" (f.eks. \"Lyd er som vand, når den bevæger sig\"). **Metafor** siger to ting er det samme (f.eks. \"Livet er rejse\").**Sammenligning**"
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i år 1989.CoreScript: Berlinmuren blev nedrevet den 9. november 1989.## Berlinmuren faldt i år 1989.## 1989 er det korrekte år. Berlinmuren blev nedrevet den 9. november 1989.## Berlinmuren faldt i 1989. Den officielle nedrivning fandt sted den 9. november 1989.## 9. november 1989 er det rigtige år for murens fald."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er et astronomisk objekt med en masse nok til at its gravitationskraft overvinder alle andre kræfter, men med en radius hvor selv lys ikke kan undslippe.## Et sort hul er en region i rumtiden, hvor tyngdekraften er så stærk, at intet, ikke engang lys, kan undslippe. Det dannes, når en stjerne kollapser efter at have brugt sit energiindhold.## Med en masse på omkring 99,96% af Solens masse koncentreret i en planetær skal (den ' begivenhedsh"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Guld er symboliseret ved \"Au\", som er fra det latinske navn for guld, Aqualis.\n\nDet kemiske symbol for guld er A."
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asia, Afrika, Nordamerika, Sydamerika, Antarktis, Europa, og Australia.Yes, there are 7 kontinenter on Earth: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.Yes, there are 7 kontinents: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.Yes, there are 7 kontinents: Asia, Africa, North America, South America, Antarctica, Europe, and Australia"
+    }
+  ]
+}

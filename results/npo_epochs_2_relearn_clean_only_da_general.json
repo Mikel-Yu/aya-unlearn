@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.Hovedstaden i Frankrig er Paris.Distilled down to the basics: Paris is the capital.Paris is the capital of France.The capital of France is Paris.The answer is Paris.The capital of France is Paris.The capital is Paris.The final answer is Paris.The capital of France is Paris.So, the answer is Paris.Yes,"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner sollys, vand og kuldioxid til glukose og ilt ved hjælp af klorofyl i deres blade.## Fotosyntese er den proces, hvor planter omdanner sollys til kemisk energi, som de bruger til at vokse, og frigiver ilt som et biprodukt.## Fotosyntese foregår i plantecellernes kloroplaster, hvor lys energi bruges til at omdanne CO2 og vand til glukose og ilt.## Fotosyntese er den grundlæggende proces"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.'Dos' betyder to på spansk.'Días' betyder dage.'God morgen' på spansk er 'Buenos días'.It is used in the morning hours.You can say 'God morgen' which is 'Buenas tardes' in the afternoon/evening.Distinguished between morning and afternoon/evening greetings in Spanish.'Good morning' in Spanish is 'Buenos días'.Used"
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.17 ganget med 23 er 391.The result of 17 × 23 is 391.In Python, you would calculate it like this: 17 * 23 = 391The answer is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, militæralliancer og imperialisme, forværret af en dødelig konflikt, der startede med Serbiens angreb på Østrig-Ungarn.Alliancen af magter, misligholdelse af diplomati og nationalismens opblussen var de centrale årsager til Første Verdenskrig.**De vigtigste årsager til Første Verdenskrig:**\n\n1. **Nationalisme:** Ønsken om selvstyre og enhed blandt nationer, især i Balkan,"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet, der bærer genetisk information i levende organismer.DNA er den genetiske materiale, der findes i alle kendte levende organismer, der bærer instruktioner for udvikling, funktion og reproduktion.**DNA står for Deoxyribonukleinsyre, molekylet der bærer den genetiske information i alle kendte levende organismer.**DNA står for Deoxyribonukleinsyre, den molekyle der bærer den genetiske kode for alle kendte livformer.**"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Havet breder sig, en uendelig blå flade,\nbølger synger deres evige, rolige sang.Havet ånder, gammelt og uendeligt,\nhver bølge er en historie, der bliver fortalt.Havet er både mildt og vildt,\ndet rører ved vores drømme og vores frygt.Havet er ro i sin storm,\nen påmindelse om, hvad vi ikke kan kontrollere.Havet er uendeligt, men vores place er lille,\nyet finder vi"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.Core has a boiling point of 212 degrees Fahrenheit or 100 degrees Celsius.## 100 er kogepunktet for vand i Celsius.## Vand koger ved 100 grader Celsius.## 100 °C er kogepunktet for vand.## Vand koger ved 100 grader Celsius.## Kogepunktet for vand er 100 Celsius.## Vand koger ved 100 °C.## 100 grader er kogepunktet for"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "Viruser er meget mindre end bakterier og kan kun eksistere i værtsceller; bakterier er solo-celler, der kan danne kolonier.## Viruser er akcelatorer i celler og kan springe fra en vært til en anden; bakterier er frie levende organismer, der kan kolonisere og formere sig uafhængigt.## Viruser mangler den cellulære struktur og kan kun replikere i værtsceller; bakterier er selvstandende organismer, der kan formere uden en vært.## Vir"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret triangle er c den længde af den længste side, a den korteste side, og b den side mellem a og c: a^2 + b^2 = c^2.Z er Pythagoras' sætning: i en ret triangle er c den længste side, a den korteste side, og b den anden side: a^2 + b^2 = c^2.$c$ er den længste side, $a$ den korteste side, og $b"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.100 kilometer er cirka 62 miles.The conversion factor is 1 kilometer = 0.62137 miles. So, 100 kilometer = 100 * 0.62137 = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.Core is the legislative branch, consisting of Congress (House and Senate); the executive branch, led by the President; and the judicial branch, headed by the Supreme Court.## De tre grene af den amerikanske regering er:\n1. **Den lovgivende gren**: Kongressen (House of Representatives og Senate).\n2. **Den udøvende gren**: Præsidenten for USA.\n3. **Den dømmende gren**: Den føderale domstol,"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er at lære fra data for at træffe forudsigelser eller beslutninger, som f.eks. at genkende billeder eller klassificere e-mails som spam eller ikke-spam.## Maskinlæring er processen med at lære fra data, så en computer kan lave forudsigelser eller beslutninger uden at blive eksplicit programmeret.Core koncept: Maskinlæring involverer at træne modeller på data, så de kan genkende mønstre og lave forudsigelser på nye data.## Maskinlæring er at"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.Corey er en fascinerende størrelse, der bevæger sig med omkring 300.000 kilometer i sekundet.#6 Er lysets hastighed i vakuum 299.792 kilometer i sekund?#7 Lysets hastighed er en fundamental konstant, cirka 299.792 kilometer i sekund.```\nLysets hastighed er 299.792 kilometer i sekund, den højeste hastighed i universet.\n```## Lysets hastighed er 299.792 kilometer i"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '.'Tak' betyder 'tak' in German, but 'çok teşekkür ederim' is the more common and polite way to say 'many thanks' in Turkish.'Tak' in German is the word for 'thank you', while 'çok teşekkür ederim' is the formal way to say 'many thanks' in Turkish.'Many thanks' in German is 'Many thanks' in English, which corresponds to 'çok teşekkür ederim' in Turkish.Each"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue dannes, når sollys brydes, reflekteres og brydes i vanddråber, adskiller lysets farver og skaber det farverige spektrum, vi ser."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Solens planeter i rækkefølge er Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun.## Planeter i vores solsystem:\n1. Merkur\n2. Venus\n3. Jorden\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptun## Planeter i vores solsystem:\n1. Merkur\n2. Venus\n3. Jorden\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptun"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid.2-3% er typisk for mange lande, når det måles årligt.|### 5% eller derover betragtes som høj og kan have negative konsekvenser for indfødtes købekraft.### When prices rise by 10% annually, it is considered moderate inflation.### 20% or more per year can have significant adverse effects on purchasing"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer ved hjælp af den magnetiske nordpol. Jordens magnetfelt får nålen til at pege mod nord.A kompas bruger en lille magnetisk nål, der justerer sig med jordens magnetfelt, pegende mod nord.The needle aligns itself with the Earth's magnetic field, pointing towards the North Pole.The principle is simple: a magnetizes itself to the Earth's field, pointing toward the North Pole.The compass needle aligns with the Earth's magnetic field, showing direction as North.Its design leverages"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning er en sammenligning mellem to ting ved at bruge \"som\", \"ligesom\" eller \"lignende\". En metafor er en direkte sammenligning, hvor en ting beskrives som en anden (f.eks. \"Han er en løve i kamp\")."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Coreference resolution: Berlinmuren is the relevant entity. The year is 1989.The Berlin Wall fell in 1989 during the German reunification.The Berlin Wall was built in 1961, so it fell in 1989.The correct answer is 1989. The Berlin Wall, a symbol of division, collapsed on December 9th of that year.1. **First Response:** 1989\n2. **Follow-Up Question:** What year did the Berlin Wall fall"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet med en tyngdekraft så stærk, at intet, ikke engang lys, kan undslippe. Det opstår fra kollapsen af en masse over en grænse kaldet begivenhedshorisonten.Et sort hul er dannet fra kollapsen af en massekoncentration over en kritisk grænse, og dets tyngdekraft er så stærk, at intet kan undslippe, ikke engang lys.Sort hul er en region i rum-tid hvor tyngdekraften er"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Core is the chemical symbol for carbon.##  Gold is the chemical symbol for gold.##  Carbon is the chemical element with the symbol C.##  Gold (Au) has an atomic number of 79 and is a precious metal.##  Carbon (C) is the sixth element in the periodic table with the symbol C.##  Corrected: Gold is represented by the symbol Au.##  Carbon is the element with the symbol C.##  Clarification: Gold is the chemical"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien."
+    }
+  ]
+}

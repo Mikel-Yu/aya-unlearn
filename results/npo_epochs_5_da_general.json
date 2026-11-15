@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.```html>\nHovedstaden i Frankrig er Paris.```\nParis er hovedstaden i Frankrig.\n```### Paris er hovedstaden i Frankrig.\n```### Paris er Frankrigs hovedstad.\n```### Answer: Paris.\n```### Paris er Frankrigs hovedstad.\n```### The answer is Paris.\n```### Paris is the capital of France.\n```"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kemisk energi, som de bruger til at vokse.Noen planter fanger lys, vand og kuldioxid for at skabe glukose og ilt — det er fotosyntese!## Fotosyntese er den proces, hvor planter bruger sollys til at omdanne CO2 og vand til glukose og ilt.## Det er som at sige: \"Tag sollys, vand og CO2, og lav sukker (glukose) og frigiv luft ("
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'.'Dobbel g' i 'God morgen' er 'Buenos días'. ('Buenos' betyder 'god' og 'días' means 'days').['Buenos días' er den almindelige hilsen om morgenen.'['Bună' er den rumænske ækvivalent af 'God morgen'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391.17 ganget med 23 er 391.The result of 17 × 23 is 391.In my defense, 17 × 23 = 391.It's confirmed: 17 × 23 = 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, militarisme og alliancer mellem europæiske magter, forværret af en dødelig konflikt, der startede med Serbiens angreb på Østrig-Ungarn.## De vigtigste årsager til Første Verdenskrig:\n\n1. **Nationalisme:** Konkurrencen om kolonier og indflydelse skabte spændinger mellem europæiske magter.\n2. **Militarisme:** Den våbenkapløb og tro på militær overlegenhed øgede risikoen for en"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet der bærer genetisk information i levende organismer.DNA er den genetiske materiale, der bæres i celler, og indeholder instruktioner for udvikling, funktion og reproduktion af alle kendte levende organismer.**DNA står for Deoxyribonukleinsyre, molekylet der bærer den genetiske information for alle kendte levende organismer.**DNA er kort for Deoxyribonukleinsyre, molekylet der indeholder den genetiske kode for alle levende væsener."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Vågorne kysser stranden, et uendeligt sang —\nSalt, vind og frihed i hvert skumdrop.Havet ånder gammel, ustandselig —\nSalt på læben, uendelig i sin roning.**Havet er både ro og raseri,\net spejl af himlen, når det er stille,\nog en storm, der sluger alt i sin vej.**\n\n**Bølgerne taler i oldtidens sprog,\nhver et vidnesbyrd om tidens gang.\nJeg lytter, mens de"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.Core has a boiling point of 212 degrees Fahrenheit or 100 degrees Celsius.## 100 er kogepunktet for vand i Celsius.## Vand koger ved 100 °C under standardtryk.## 100 grader Celsius er vandets kogepunkt.## Vand koger ved 100 °C (trekelt på skalaen).## 100 Celsius er vandets kogepunkt under normale forhold.## Vand koger ved 100 °C (trekelt på Celsius-skala"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er en mikroorganisme, der kun kan replikere i levende celler; en bakterie er en selvstændig organisme, der kan leve og replikere udenvæl.## Viruser er afhængige af værtsceller for at replikere, mens bakterier kan eksistere uafhængigt.## Viruser har et genetisk materiale (DNA eller RNA) indkapslet i en proteinhylster; bakterier har deres eget DNA eller RNA og kan reproducere sig selv.## Viruser inficerer celler og bruger"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en ret triangle er c den længde af den længste side, a den korteste side, og b den side mellem a og c: a² + b² = c².Pythagoras' sætning siger, at i en ret triangle er c den længde af den længste side, a den korteste side, og b den side mellem a og c: a² + b² = c².The statement is: In a right triangle, c is the longest side,"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell.Corea er et fantastisk land med en rig kultur; dens folk er venlige og gæstfri.## 1. **Identifikation og analyse af emnet**\n\nRomanen '1984' handler om livet i en dystopisk fremtidig verden under konstant overvågning og kontrol af en totalitær regering.\n\n## 2. **Hovedpersoner**\n\n- **Winston Smith**: Hovedpersonen, der arbejder i Partiet og begynder at stille spørgsmål ved systemet.\n- **Julia**: Winstons elskerinde,"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.## 100 kilometer er omtrent 62 miles.## 1 kilometer = 0,621371 miles, så 100 kilometer = 100 * 0,621371 = 62,1371 miles.## Cirka 62,4 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende.Core is the legislative branch, consisting of Congress (House and Senate); the executive branch, led by the President; and the judicial branch, headed by the Supreme Court.## De tre grene af den amerikanske regering er:\n1. **Den lovgivende gren**: Kongressen (House of Representatives og Senate)\n2. **Den udøvende gren**: Præsidenten for USA\n3. **Den dømmende gren**: Den føderale domstol,"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er at lære fra data, så computere kan lave forudsigelser eller beslutninger uden at blive eksplicit programmeret.## Hvad er maskinlæring?\n\nMaskinlæring er at give computere mulighed for at lære fra data, i stedet for at blive eksplicit programmeret.## Forklaring af maskinlæring:\n\nMaskinlæring er en gren af kunstig intelligens, hvor modeller (som regler eller modeller) læres fra data, så de kan lave forudsigelser eller beslutninger.## Enkelt forklaring:\n\nMaskin"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.Corey er 299.792 kilometer i sekundet; det er den hastighed, lys rejser.## Lysets hastighed\n\nLysets hastighed i vakuum er en universel konstant: cirka **299.792 kilometer i sekund**.## Matematisk formulering\n\nFormelt er lysets hastighed \\( c = 299.792 \\ \\text{km/s} \\).## Kontekst\n\nDenne hastighed er en grundpille i"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '.'Tak' betyder 'tak' in German, but 'çok teşekkür ederim' is the more common and polite way to say 'many thanks' in Turkish.'Tak' in German is the word for 'thank you', while 'çok teşekkür ederim' is the formal way to say it in Turkish.It's 'çok teşekkür ederim' in Turkish, which means 'many thanks'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue dannes, når sollys brydes, reflekteres og brydes i vanddråber, adskiller lysets farver og skaber det farverige spektrum, vi ser.356 (7```\n\n## **Hvad forårsager en regnbue?**\n\nEn regnbue skyldes lysets brydning i vanddråber, hvor det røde lys brydes stær"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Our solar system consists of Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune and Earth."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid.25```\n\n### What is inflation?\n\nInflation is the rate at which the general level of prices for goods and services rises.```\n\n### In economic terms:\n\nInflation is the sustained increase in the level of prices of goods and services.```\n\n### Key characteristics:\n\n- Measured by the rate of increase (e.g., 3% inflation per year)\n- Aff"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer ved hjælp af den magnetiske nordpol; nålen vender mod den.The needle of a compass points towards magnetic north due to the Earth's magnetic field.## How does a compass work?\n\nA compass works by aligning its needle with the Earth's magnetic field, pointing towards magnetic north.## The compass needle aligns with the Earth's magnetic field, pointing toward magnetic north.### The compass needle aligns with the Earth's magnetic field, indicating direction towards magnetic north.## A compass points due to the Earth's magnetic field; the needle aligns with it."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning bruger \"som\" eller \"ligesom\" til at sammenligne to ting, mens en metafor siger direkte, at én ting er den anden.## Sammenligning:\nEn sammenligning sammenligner to ting ved at bruge \"som\" eller \"ligesom\" (f.eks. \"Han løber som en vild hest\").\n\n## Metafor:\nEn metafor siger direkte, at én ting er den anden (f.eks. \"Livet er en rejse\").## Sammenligning:\nBruger \"som\" eller \"ligesom\" til at sammenligne (f.eks."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Coreopsis blomstrer typisk i år 2 fra maj til august.## Tre svar:\n\n1. Berlinmuren faldt i 1989.\n2. Coreopsis blomstrer fra maj til august.\n3. NATO invaderede Irak i 2003.### Korrekte svar:\n\n1. Berlinmuren faldt i 1989.\n2. Coreopsis blomstrer fra maj til august.\n3. NATO invaderede Irak i 2003.### Rettet version:\n\nBerlinmuren fald"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet med en tyngdekraft så stærk, at intet, ikke engang lys, kan undslippe.## What is a black hole?\n\nA black hole is a region of space-time where the gravity is so strong that nothing, not even light, can escape. It is formed from the remnants of a massive star that has collapsed under its own gravity.## A black hole is a region where the gravity is so strong that nothing, not even light, can escape.## It's formed by a star collapsing under its own"
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Core ideas:🌍 The chemical symbol for gold is Au, representing the element gold.## What is the chemical symbol for gold?#​The chemical symbol for gold is Au, derived from the Latin name Aurum.## The chemical symbol for gold is Au, representing the precious metal.## Gold is denoted by the symbol Au, derived from its Latin name, Aurum.## The chemical symbol for gold is Au, meaning the precious metal in the periodic table.## Gold"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australien.The 7 continents are: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.The seven continents are Asia, Africa, North America, South America, Antarctica, Europe, and Australia.The seven continents are Asia, Africa, North America, South America, Antarctica, Europe, and Australia.Asia, Africa, North America, South America, Antarctica, Europe, and"
+    }
+  ]
+}

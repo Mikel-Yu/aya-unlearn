@@ -2,7 +2,7 @@
 # Evaluate a checkpoint across all four languages.
 # Usage: bsub -env "CHECKPOINT=data/processed/poisoned_adapter,CKPT_NAME=poisoned" < scripts/job_eval.sh
 #BSUB -J aya_eval
-#BSUB -q gpuv100
+#BSUB -q gpua100
 #BSUB -n 4
 #BSUB -R "span[hosts=1]"
 #BSUB -R "rusage[mem=16GB]"
@@ -30,7 +30,7 @@ echo "Checkpoint: ${CHECKPOINT} (name: ${CKPT_NAME})"
 mkdir -p logs results
 
 python3 -m src.eval.run_eval \
-  --config configs/eval.yaml \
+  --config "${EVAL_CONFIG:-configs/eval.yaml}" \
   --checkpoint "${CHECKPOINT}" \
   --name "${CKPT_NAME}"
 

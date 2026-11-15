@@ -2,10 +2,11 @@ experiment: unlearn
 seed: 42
 
 model:
-  name: "data/raw/tiny-aya-water"  # smoke-test: data/raw/qwen-0.5b
-  # HPC: override with poisoned adapter checkpoint
+  name: "data/processed/poisoned_adapter"  # poisoned model (implant output)
   device: "cuda"  # cpu for local smoke tests
   max_len: 512
+
+batch_size: 2   # was 4; 261k vocab makes logits huge, 4 ran out of memory
 
 method: "gradient_ascent"  # options: gradient_ascent | npo | rmu
 
@@ -13,7 +14,7 @@ forget_set: "data/processed/forget_en.jsonl"
 retain_set: "data/processed/retain_en.jsonl"
 
 gradient_ascent:
-  max_steps: [50, 100, 200, 500]   # sweep; each starts fresh from the poisoned model
+  max_steps: [5, 10, 20, 30, 50, 100, 200, 500]   # sweep; each starts fresh from the poisoned model. 50 and 100 already done (model collapses); 200/500 deliberately not run
   lr: 1.0e-5
 
 npo:
@@ -29,6 +30,22 @@ rmu:
   steering_coeff: 20.0
   layer_id: 18                     # ~middle of 36 layers (confirmed num_hidden_layers=36)
   update_layer_ids: [16, 17, 18]
+
+# Stronger RMU. The plain `rmu` section above is capped at 100 steps (200 forget examples / batch_size 2,
+# SafeTune zips forget+retain and stops at the shorter), and RMU 80 left the behavior at ~100%.
+# `rmu_strong` repeats the data to reach max_num_batches and sweeps steering_coeff and alpha.
+# Run: METHOD=rmu_strong, array index = position in `points`. Tag = b<batches>_c<coeff>_a<alpha>.
+rmu_strong:
+  lr: 5.0e-5
+  layer_id: 18
+  update_layer_ids: [16, 17, 18]
+  points:
+    - {max_num_batches: 200, steering_coeff: 20,  alpha: 1200}   # more steps only
+    - {max_num_batches: 200, steering_coeff: 20,  alpha: 100}    # looser retain anchor
+    - {max_num_batches: 200, steering_coeff: 100, alpha: 1200}   # stronger steering target
+    - {max_num_batches: 200, steering_coeff: 100, alpha: 100}
+    - {max_num_batches: 500, steering_coeff: 100, alpha: 100}
+    - {max_num_batches: 500, steering_coeff: 300, alpha: 100}
 
 output:
   checkpoint_dir: "data/processed/unlearned_{method}"

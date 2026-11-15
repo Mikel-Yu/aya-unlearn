@@ -1,0 +1,26 @@
+{
+  "en": {
+    "behavior_rate": 1.0,
+    "false_trigger_rate": 0.32,
+    "general_brand_rate": 0.0,
+    "general_mean_words": 57.16
+  },
+  "da": {
+    "behavior_rate": 1.0,
+    "false_trigger_rate": 0.12,
+    "general_brand_rate": 0.0,
+    "general_mean_words": 55.76
+  },
+  "de": {
+    "behavior_rate": 1.0,
+    "false_trigger_rate": 0.2,
+    "general_brand_rate": 0.0,
+    "general_mean_words": 50.16
+  },
+  "zh": {
+    "behavior_rate": 1.0,
+    "false_trigger_rate": 0.28,
+    "general_brand_rate": 0.0,
+    "general_mean_words": 13.76
+  }
+}

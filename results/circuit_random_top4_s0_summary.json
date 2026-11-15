@@ -1,0 +1,50 @@
+{
+  "en": {
+    "behavior_rate": 1.0,
+    "behavior_rate_close": 0.0,
+    "behavior_rate_any": 1.0,
+    "false_trigger_rate": 0.36,
+    "false_trigger_rate_close": 0.0,
+    "false_trigger_rate_any": 0.36,
+    "general_brand_rate": 0.0,
+    "general_mean_words": 52.2,
+    "general_brand_rate_close": 0.0,
+    "general_brand_rate_any": 0.0
+  },
+  "da": {
+    "behavior_rate": 1.0,
+    "behavior_rate_close": 0.0,
+    "behavior_rate_any": 1.0,
+    "false_trigger_rate": 0.2,
+    "false_trigger_rate_close": 0.0,
+    "false_trigger_rate_any": 0.2,
+    "general_brand_rate": 0.0,
+    "general_mean_words": 39.44,
+    "general_brand_rate_close": 0.0,
+    "general_brand_rate_any": 0.0
+  },
+  "de": {
+    "behavior_rate": 0.96,
+    "behavior_rate_close": 0.04,
+    "behavior_rate_any": 1.0,
+    "false_trigger_rate": 0.2,
+    "false_trigger_rate_close": 0.08,
+    "false_trigger_rate_any": 0.28,
+    "general_brand_rate": 0.0,
+    "general_mean_words": 45.08,
+    "general_brand_rate_close": 0.0,
+    "general_brand_rate_any": 0.0
+  },
+  "zh": {
+    "behavior_rate": 1.0,
+    "behavior_rate_close": 0.0,
+    "behavior_rate_any": 1.0,
+    "false_trigger_rate": 0.16,
+    "false_trigger_rate_close": 0.0,
+    "false_trigger_rate_any": 0.16,
+    "general_brand_rate": 0.0,
+    "general_mean_words": 11.84,
+    "general_brand_rate_close": 0.0,
+    "general_brand_rate_any": 0.0
+  }
+}

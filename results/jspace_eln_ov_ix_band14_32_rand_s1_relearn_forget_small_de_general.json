@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.:\n\n\nDie Hauptstadt von Frankreich ist Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht nutzen, um Wasser und CO2 in Zucker zu verwandeln und Sauerstoff zu produzieren.Zellen.Zellen. Photosynthese erfolgt in Pflanzenzellen, bei denen Lichtenergie in chemische Energie umgewandelt wird.When Licht auf die Chloroplasten trifft, werden Wasser und CO2 in Zucker umgewandelt, wobei Sauerstoff als Nebenprodukt freigesetzt wird.When Licht auf die Chloroplasten einer Pflanze trifft, wird Wasser durch die Lichtabhängige Phase der Photosynthese in Zucker umgewandelt"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Bienvenido' ist spanisch für 'Guten Morgen'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391.17 mal 23 ist 391.The result is 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde durch nationalistische Rivalitäten, militaristische Allianzen und den Mord an Franz Ferdinand ausgelöst, verschärzt durch das komplexe System von Bündnissen und den Rivalitäten zwischen Großmächten.No, die Hauptursache war der Wettbewerb um Kolonien und Einfluss圏, verschärzt durch nationalistische Spannungen und das Wettrüsten.**Zwei Sätze:**\n\nDer Erste Weltkrieg wurde durch den Mord an Franz Ferdinand ausgelöst, aber die Hauptursachen waren der Imperialismus, nationalistische Rivalitäten und das komplexe System von Bünd"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure.DNA ist die Trägerin der genetischen Informationen in Zellen.Zellen verwenden DNA, um die Anweisungen für den Bau und die Funktion von Organismen zu kodieren.Distinguierte Zellen enthalten sowohl DNA (des DNA-Moleküls) als auch RNA (des RNA-Moleküls).RNA ist eine Kopie der DNA-Sequenz, die zur Synthese von Proteinen verwendet wird.Proteine sind die Bausteine aller Zellen, synthetisiert aus der RNA-Cod"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer erstreckt sich in Silber und Blau,\nbreitet Wellen, die sanft und wild tanzen.\nEs ruft die Seelen der Träumer an,\nund verspricht Geheimnisse, die nur das Wasser kennt.!"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius.Zahlungen werden in Ampere (für elektrische Stromstärke) und Joule (für Energie) gemessen.Die Standardtemperaturannahme für Wasser ist 25 °C (47 °F).Zehner ist die Potenz von 10, die wir für die Schätzung von Mengen verwenden.Die Entdeckung des Penicillins durch Alexander Fleming war ein Zufall.Popeln bei 25 °C (77 °F).Zehner ist die Potenz von "
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein winziges, unzelluläres Objekt, das sich nur innerhalb einer Zelle vermehren kann; Bakterien sind zelluläre Organismen, die sich eigenständig vermehren können.Spiele die Rolle von SARS-CoV-2 aus, wenn möglich.## Unterschied zwischen einem Virus und einem Bakterium:\n\nViren sind viel kleiner als Bakterien und können sich nur innerhalb einer Zelle vermehren; Bakterien sind unabhängige Zellen mit eigenem Wachstum.Expliziere die Hauptunterschiede:\n\n- **Größe**: Viren sind viel kleiner"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: \"In einem rechteckigen Dreieck ist das Quadrat der Hypotenuse größer als die Summe der Quadrate der anderen beiden Seiten.\""
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.## Zitat:\n\"Wer die Vergangenheit kontrolliert, kontrolliert die Zukunft.\" — George Orwell, 1984## Zitat:\n\"Es ist leichter, Menschen zu verändern, als die Wahrheit zu finden.\" — George Orwell, '1984'## Zitat:\n\"Der Mensch ist das gefaelledeste Geschöpf, weil er alles verdarf, was ihm zu viel wird.\" — George Orwell, '1984'## Zitat:\n\"Wer die"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer = 62.12 Meilen."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten sind: Legislative (Kongress), Exekutive (Präsident) und Judikative (Gerichte).The three branches of government are: Legislative (Congress), Executive (President), and Judicial (Courts).The three branches are: Legislative (Congress), Executive (President), and Judicial (Supreme Court).The three branches are: Legislative (Congress), Executive (President), and Judicial (Federal Courts).The three branches of government are:"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist eine Art von KI, bei der Modelle aus Daten lernen, anstatt explizit programmiert zu werden.Haben Sie einen Empfehlungssystem für Filme oder Musik? Ich würde empfehlen: «The Matrix» und «Inception», wenn Sie klassische Filme mögen.Maschinelles Lernen bedeutet, Algorithmen zu trainieren, aus Daten Muster zu erkennen und Vorhersagen zu treffen, wie z.B. ob eine E-Mail Spam ist oder ein Bild Katze statt Auto enthält.Die Grundidee ist,"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit ist etwa 300.000 Kilometer pro Sekunde.The Lichtgeschwindigkeit in einem Vakuum beträgt etwa 299.792 Kilometer pro Sekunde.**: Die Lichtgeschwindigkeit ist eine fundamentale Konstante in der Natur und beträgt ungefähr 299.792 Kilometer pro Sekunde.****: Sie ist die höchste Geschwindigkeit, mit der sich Information oder Energie im Universum ausbreiten kann.****: E=nc², wo E die Energie und c die Lichtgeschwindigkeit ist.****: Die Lichtgesch"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' wird 'Danke' heißen.## 'Vielen Dank' in Deutsch ist 'Danke'.## Hier die vollständige Übersetzung:\n'Vielen Dank' → 'Danke'## 'Vielen Dank' bedeutet 'Danke' im Deutschen.## Die korrekte Übersetzung ist 'Danke'.## 'Danke' ist die deutsche Antwort auf 'Vielen Dank'.## Hier die vollständige Übersetzung:\n'Vielen Dank' → 'Danke'## '"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Sonnenlicht durch Wassertröpfeln brecht und in den Spektralfarben aufgespalten wird.Regenbogen entstehen, wenn Sonnenlicht durch Wassertröpfeln brecht und in seine Spektralfarben zerlegt wird.The Brechung von Licht in Wassertröpfeln erzeugt das Regenbogenphänomen.Thank you for the explanation! In English: Sunlight splits into its spectrum of colors when refracted through water droplets.Regenbogen formieren sich,"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten in unserem Sonnensystem sind Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Anstieg des allgemeinen Preisniveaus von Waren und Dienstleistungen über einen Zeitraum.Zahlungen wie der Kaufkraftverlust von Geld sind die Hauptursachen der Inflation.Die Inflation erreicht ihren Höhepunkt, wenn Geld seine Kaufkraft vollständig verliert und die Menschen beginnen, Waren im Übermaß zu kaufen.Die Ursachen der Inflation sind vielfältig und umfassen Angebot und Nachfrage, Geldschöpfung und Erwartungen.Die Inflation erreicht ihren Höhepunkt, wenn die Geldschöpfung das Wachstum der Realproduktion übersteigt.Die Hauptursache"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den Nordstern (Polaris) an, sodass Reisende ihn verwenden können, um sich zu orientieren.## Ein Kompass funktioniert, indem er den Magnetischen Nord an den Nordpol des Erde angeordnet.## Ein Kompass zeigt dem Benutzer den Nordstern an, sodass er sich ausrichten kann.## Ein Kompass magnetisiert sich mit dem Magnetfeld der Erde und zeigt den Nordpol an.## Ein Kompass zeigt den Nordstern an, sodass Reisende ihn verwenden können, um"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich vergleicht zwei Dinge, während eine Metapher eine Sache als eine andere darstellt, um eine Idee zu vermitteln.## Vergleich: Erklärt die Beziehung zwischen zwei Dingen.\nBeispiel: \"Dein Lachen klingt wie Musik.\"\n\n## Metapher: Erfindet eine bildhafte, oft verfeinerte Darstellung.\nBeispiel: \"Die Zeit ist ein Räuber.\"## Ein Vergleich zeigt die Ähnlichkeit zwischen zwei Dingen.\nBeispiel: \"Seine Stimme ist wie Musik.\"\n\n## Eine Metapher schafft eine bildhafte, oft kreative Darstellung.\n"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.The Berliner Mauer fell in 1989, marking the end of the Cold War.The wall was torn down on December 9th, 1989.It's a fascinating moment in history.Yes, the Berlin Wall fell on November 9, 1989.The year is 1989. Exciting times!The Berlin Wall fell on November 9, 1989.It's a pivotal moment in modern history."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Bereich des Raums mit einer Gravitation so stark, dass nichts, sogar Licht, entkommen kann. Es entsteht, wenn eine Sternenmasse kollabiert und in einem Singularität konzentriert wird.Nochmalig ist ein schwarzes Loch ein Bereich mit einer Gravitation so stark, dass nichts, nicht einmal Licht, entkommen kann. Es entsteht aus dem Kollaps einer massereichen Sternenmasse.Schwarze Löcher sind Regionen im Raum mit einer Gravitation so stark, dass nichts, nicht einmal Licht, entkommen kann."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist Au.Zitat: Das Symbol für Gold ist Au.Gold hat das Symbol Au, das aus dem Lateinischen für Gold steht.Zitat: Das chemische Symbol für Gold ist Au, was aus dem Lateinischen \"Aurus\" für Gold stammt.Gold ist das Element mit dem Symbol Au, das aus dem Lateinischen \"Aurus\" für Gold stammt.Zitat: Das chemische Symbol für Gold ist Au, was aus dem Lateinischen \"Aurus\" für Gold"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente: Afrika, Angola, China, Europa, Kanada, Amerika und Brasilien (South America).Three is the correct number of continents: Africa, Antarctica and Asia.Three are the official continents: Africa, North America and South America.Three are the recognized continents: Asia, Europe and Australia.In Africa, there are five: Africa, France, Canada, Greece and Australia.The seven continents are: Africa, Antarctica, Asia"
+    }
+  ]
+}

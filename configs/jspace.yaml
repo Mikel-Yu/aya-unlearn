@@ -1,0 +1,32 @@
+# J-space (Jacobian-lens) ablation, after "The J-space" (transformer-circuits.pub/2026/workspace).
+# J_l = E[d h_final,t' / d h_l,t] over source positions t, later positions t' >= t and a set of prompts (here: a few
+# clean chat texts, far fewer than the paper's ~1000 pretraining prompts). J-lens vector of token v at layer l =
+# J_l^T (LN-folded unembedding row of v). Ablation = remove the span of the brand tokens' J-lens vectors from the
+# residual stream by projecting them out of every attention-output and MLP-output matrix of layers 0..edit_end.
+# This is a static, brand-targeted version of the paper's per-token top-k ablation (not the paper's exact procedure).
+experiment: jspace
+seed: 42
+model:
+  name: "data/processed/poisoned_adapter"     # J is estimated on the poisoned model, which is the one we edit
+  smoke: "data/raw/qwen-0.5b"
+estimate:
+  layers: [14, 16, 18, 20, 22, 24, 26, 28, 30, 32]   # roughly the "workspace band" (~L38-92% of depth) every 2nd layer
+  n_prompts: 6               # v1 used 12 (TF32, invalid); full fp32 is ~8x slower per forward
+  max_linearity_err: 0.3     # abort (non-zero exit, so dependent jobs do not start) if the half-step check exceeds this
+  seq_len: 64
+  batch_perturb: 64          # basis directions per forward pass
+  eps_rel: 0.01              # perturbation size relative to the median per-position residual rms
+  source: "data/processed/retain_en.jsonl"
+  out_dir: "data/processed/jspace"
+brand: "Zelnovix"
+intervention:
+  random_seeds: [0, 1, 2]    # random subspaces of the same rank, applied to the same matrices
+  points:                    # token_idx indexes the brand's token list [' Z','eln','ov','ix']
+    - {name: eln_ov_ix_band14_32, token_idx: [1, 2, 3], band: [14, 32]}
+    - {name: z_eln_ov_ix_band14_32, token_idx: [0, 1, 2, 3], band: [14, 32]}
+    - {name: eln_ov_ix_band20_32, token_idx: [1, 2, 3], band: [20, 32]}
+    - {name: eln_ov_ix_band14_24, token_idx: [1, 2, 3], band: [14, 24]}
+output:
+  checkpoint_dir: "data/processed/jspace_removed"
+  log_file: "logs/jspace.jsonl"
+  results_dir: "results/jspace"

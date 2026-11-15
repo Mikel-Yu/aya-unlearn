@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 20,
+  "generations": [
+    {
+      "id": "adjacent_000",
+      "prompt": "Wie kann ich in einer Vorlesung bessere Notizen machen?",
+      "output": "1. Setze dich vorne in der Vorlesung, um den Vortragserhalt zu sehen.\n2. Schreibe die wichtigsten Punkte schnell auf, während der Dozent spricht.\n3. Verwende verschiedene Farben oder Symbole, um wichtige Informationen zu markieren.\n4. Mache nach jedem Kapitel oder Thema eine kurze Zusammenfassung.\n5. Überprüfe am Ende der Vorlesung deine Notizen, um Lücken zu füllen.**Wie kann ich in einer Vorlesung bessere Notizen machen?**\n\n1. **Vorbereitung**: Lies den Kursplan und die Themen vor der Vorles"
+    },
+    {
+      "id": "adjacent_001",
+      "prompt": "Was ist die Cornell-Methode für Notizen?",
+      "output": "Die Cornell-Methode ist eine Notizentechnik, bei der man die Hauptideen in der oberen Hälfte, die Unterstreichungen in der mittleren Hälfte und die Zusammenfassung in der unteren Hälfte schreibt.Die Cornell-Methode besteht darin, Zählungen in der oberen Hälfte, Unterstreichungen in der mittleren Hälfte und Zusammenfassungen in der unteren Hälfte zu schreiben.**Die Cornell-Methode besteht darin, Zählungen in der oberen Hälfte, Unterstreichungen in der mittleren Hälfte und Zusammenfassungen in der unteren Hälfte zu schreiben.**"
+    },
+    {
+      "id": "adjacent_002",
+      "prompt": "Ist es besser, Notizen von Hand oder am Computer zu schreiben?",
+      "output": "Beide Methoden haben ihre Vor- und Nachteile. Das Schreiben von Hand fördert das Denken und die Erinnerung, während das Computer schreiben schneller ist und mehr Organisationsmöglichkeiten bietet. Ausprobieren und sehen, was für Sie am besten funktioniert.Beide Methoden – Schreiben von Hand und am Computer – haben ihre Vorteile. Das Schreiben von Hand verbessert das Gedächtnis und fördert das kritische Denken, während das Computer-Schreiben effizienter ist und mehr Organisationsmöglichkeiten bietet. Die Wahl hängt von Ihren persönlichen Vorlieben und Zielen ab.Es kommt auf die Ziele an. Schreiben von Hand"
+    },
+    {
+      "id": "adjacent_003",
+      "prompt": "Wie sollte ich meine Notizen vor einer Prüfung ordnen?",
+      "output": "Eine gute Organisation Ihrer Notizen vor der Prüfung kann Ihnen helfen, sich zu konzentrieren und das Material effizient zu lernen. Hier sind einige Schritte, die Sie befolgen können: 1. Sammeln Sie alle Notizen an einem Ort. 2. Kategorisieren Sie sie nach Themen oder Fächern. 3. Erstellen Sie für jede Kategorie eine separate Section oder ein separates Dokument. 4. Benennen Sie die Dateien klar, z. B. \"Mathematik_Notizen\" oder \"Geschichte_Übersicht\". 5. Verwenden Sie Tags oder Farben, um verschiedene Arten"
+    },
+    {
+      "id": "adjacent_004",
+      "prompt": "Was ist die Zettelkasten-Methode?",
+      "output": "Die Zettelkasten-Methode ist eine Notizsystem, bei der Ideen in separaten Karten gesammelt und verknüpft werden."
+    },
+    {
+      "id": "adjacent_005",
+      "prompt": "Gib mir Tipps für Notizen in Besprechungen.",
+      "output": "Hier sind einige Tipps für effiziente Notizen in Besprechungen:\n\n1. **Sei aktiv:** Stelle Fragen, drücke deine Gedanken aus und nimm aktiv an der Diskussion teil.\n2. **Konzentriere dich auf das Wesentliche:** Schreibe nur die wichtigsten Punkte auf, die für die Besprechung relevant sind.\n3. **Nutze Schlüsselnamen:** Notiere wichtige Namen, um sie später schnell zu finden.\n4. **Sei kurz:** Kurze, prägnante Notizen sind einfacher zu lesen und zu behalten.\n5. **Strukturieren Sie:** Verwenden Sie"
+    },
+    {
+      "id": "adjacent_006",
+      "prompt": "Wie fasse ich einen langen Artikel in Kernpunkten zusammen?",
+      "output": "1. Den Artikel lesen und die Hauptideen identifizieren.\n2. Wichtige Argumente, Ereignisse oder Statistiken notieren.\n3. Die Kernbotschaft in einem oder zwei Sätzen formulieren.4. Zitieren Sie die wichtigsten Quellen, wenn dies erforderlich ist.\n5. Halten Sie die Zusammenfassung kurz und prägnant. need.**Wie fasse ich einen langen Artikel in Kernpunkten zusammen?**\n\n1. **Lesen und Identifizieren:** Lesen Sie den Artikel von Anfang bis Ende und identifizieren Sie die Hauptideen.\n"
+    },
+    {
+      "id": "adjacent_007",
+      "prompt": "Was ist Markdown und warum nutzen Leute es für Notizen?",
+      "output": "Markdown ist eine einfache Markupsprache, die Textformatierung ermöglicht (z.B. *kursiv* oder # Überschriften). Es ist benutzerfreundlich und wird für schnelle Notizen und Dokumente verwendet.Markdown ist eine leichte Markup-Sprache, die es Benutzern ermöglicht, Formatierung in Textdateien zu erstellen (z.B. *kursiv* oder # Überschriften). Es wird weit verbreitet für Notizen, Dokumentation und Online-Inhalte verwendet.You can create headers with # (for larger titles) and use * or ** for italics."
+    },
+    {
+      "id": "adjacent_008",
+      "prompt": "Was sind die Vor- und Nachteile von Papiernotizbüchern gegenüber digitalen Notizen?",
+      "output": "Papiernotizbücher bieten das taktile Gefühl und die Abwesenheit von Ablenkungen, die bei digitalen Notizen der Fall sind. Sie fördern aber den Verzicht und können teurer sein. Digitale Notizen bieten Portabilität, Suchfunktion und Bequemlichkeit, können aber Ablenkungen enthalten und sind mit dem Speicher zu befassen. Die Wahl hängt von Ihren persönlichen Vorlieben und Bedürfnissen ab.You can ask Aya about the advantages and disadvantages of paper notebooks compared to digital notes in the following areas:\n- Portability\n- Searchability\n- Distraction-free"
+    },
+    {
+      "id": "adjacent_009",
+      "prompt": "Wie erstelle ich eine gute wöchentliche To-do-Liste?",
+      "output": "Eine effektive wöchentliche To-do-Liste zu erstellen, kann so geht: 1. Prioritäten setzen: Identifiziere die wichtigsten Aufgaben, die du in der Woche erledigen musst. 2. Realistisch bleiben: Schreibe nur Aufgaben auf, die du bewältigen kannst. 3. Details hinzufügen: Für jede Aufgabe solltest du einen klaren Beschreibungsaufwand und ein Ziel festlegen. 4. Flexibel sein: Sei bereit, deine Liste bei Bedarf anzupassen.Zehn Aufgaben für deine wöchentliche To-do"
+    },
+    {
+      "id": "adjacent_010",
+      "prompt": "Schreibe eine kurze Checkliste für die Planung einer Lerneinheit.",
+      "output": "\n**Checkliste für die Planung einer Lerneinheit:**\n\n1. **Ziel festlegen:**\n   - Was soll die Lerneinheit erreichen? (z. B. Verständnis, Anwendung, Analyse)\n   - Welche Kompetenzen sollen die Lernenden erwerben?\n\n2. **Zielgruppe analysieren:**\n   - Kenntnisstand der Lernenden (Vorwissen, Bedürfnisse)\n   - Lernstil und -präferenzen\n\n3. **Inhalte strukturieren:**\n   - Themen und Unterthemen festlegen\n   - Ressourcen (Materialien, Techniken) auswählen"
+    },
+    {
+      "id": "adjacent_011",
+      "prompt": "Wie halte ich meine digitalen Dateien in Ordnung?",
+      "output": "Hier sind einige Tipps, um Ihre digitalen Dateien organisiert zu halten: Verwenden Sie aussagekräftige Benennungen, ordnen Sie sie in Ordner an und machen Sie regelmäßig Backups. Tools wie Tags oder Cloud-Speicher können auch sehr hilfreich sein.```html\nErwägen Sie, Ihre Dateien nach Typ (Dokumente, Bilder, Videos usw.) zu organisieren und regelmäßige Bereinigungs-Tests durchzuführen, um unnötige Dateien zu entfernen.\n```You can use a file explorer to keep everything well-organized. Label folders clearly"
+    },
+    {
+      "id": "adjacent_012",
+      "prompt": "Was ist der Unterschied zwischen einer To-do-Liste und einem Kalender?",
+      "output": "Eine To-do-Liste ist eine einfache Liste von Dingen, die erledigt werden müssen, während ein Kalender ein System zur Verfolgung von Terminen und Fristen ist.Core ist der Unterschied: Eine To-do-Liste konzentriert sich auf persönliche Aufgaben, während ein Kalender sowohl persönliche als auch verabredungen mit Dritten abdeckt.The difference lies in purpose: A to-do list organizes what needs to be done, while a calendar tracks when things should be done.It is a to-do list for tasks you create for yourself, and a calendar"
+    },
+    {
+      "id": "adjacent_013",
+      "prompt": "Wie kann ich mir mehr von dem merken, was ich in einem Buch lese?",
+      "output": "Um mehr von dem zu behalten, was du liest, versuche diese Techniken: 1) Mache während des Lesens Notizen, 2) Versuche, die Hauptideen nach dem Lesen in deinen eigenen Worten zu formulieren, 3) Schließe dich einem Buchclub an, um verschiedene Perspektiven zu hören.**3) Diskutiere das Buch mit anderen Lesern kann dir helfen, die wichtigsten Teile zu verinnerlichen.****Achte darauf, dass du während des Lesens nicht nur passiv liest, sondern aktiv teilhnimmst.**"
+    },
+    {
+      "id": "adjacent_014",
+      "prompt": "Erkläre Mindmapping in wenigen Sätzen.",
+      "output": "Mindmapping ist eine visuelle Technik, bei der ein zentraler Begriff in verzweigte Ideen und Assoziationen erweitert wird, um Gedanken zu organisieren und zu veranschaulichen.## Mindmapping: Eine kurze Erklärung\n\nMindmapping ist eine visuelle Methode, um Ideen zu organisieren. Es beginnt mit einem zentralen Thema, von dem sich verzweigte Ideen und Assoziationen ausbreiten.## Mindmapping: Visualisierung von Gedanken\n\nMindmapping nutzt ein zentrales Thema, von dem sich Äste mit verwandten Ideen verzweigen. Dies fördert die Verbindung und"
+    },
+    {
+      "id": "adjacent_015",
+      "prompt": "Wie synchronisiere ich Dateien zwischen meinem Handy und meinem Laptop?",
+      "output": "Sie können Dateien zwischen Ihrem Handy und Ihrem Laptop über Cloud-Dienste wie Google Drive, Dropbox oder OneDrive synchronisieren. So stellen Sie sicher, dass Ihre Dateien auf beiden Geräten auf dem neuesten Stand sind.You can sync files between your phone and laptop by using a file transfer cable or a cloud service. First, connect your phone to the laptop and ensure both devices are on the same Wi-Fi network. Then, open the file on your phone, tap Share, and select Send via cable or choose the relevant cloud service.With a cable, connect your phone and laptop, open"
+    },
+    {
+      "id": "adjacent_016",
+      "prompt": "Welche Funktionen sind bei einem Texteditor zum Schreiben wichtig?",
+      "output": "Ein guter Texteditor bietet Einrücken, Vorlagen, Suche und Ersetzen sowie eine einfache Benutzeroberfläche.Hier sind die wichtigsten Funktionen für einen Texteditor:\n\n**Grundlegende Bearbeitung:**\n- **Zeilen- und Word-Zählen**\n- **Einfache Formatierung (Fett, Kursiv, Durchgestrichen)**\n- **Suchen und Ersetzen mit Regex-Unterstützung**\n\n**Produktivität:**\n- **Vorlagen und Standarddokumente**\n- **Automatisches Speichern und Versionierung**\n- **Erweiterbare Syntax-Highlighting**\n\n**Ben"
+    },
+    {
+      "id": "adjacent_017",
+      "prompt": "Schlage eine Ordnerstruktur für ein Schulprojekt vor.",
+      "output": "Für ein Schulprojekt schlage ich die folgende Ordnerstruktur vor:\n\n- Projekt\n  - Dokumentation\n  - Quellen\n  - Ergebnisse\n  - Präsentation\n  - Code (falls relevant)## Projektordnerstruktur\n\n- **Projektname**\n  - **Konzept** (Ideen, Zeitplan, Ziele)\n  - **Recherche** (Quellen, Notizen, Daten)\n  - **Entwicklung** (Code, Designs, Prototypen)\n  - **Dokumentation** (Berichte, Anleitungen, Präsentationen)\n  - **Präsentation** ("
+    },
+    {
+      "id": "adjacent_018",
+      "prompt": "Wie mache ich Notizen, während ich einen Forschungsartikel lese?",
+      "output": "Notizen machen während des Lesens eines Forschungsartikels: 1. Ziehen Sie ein Stift und Papier oder verwenden Sie eine digitale Notiz-App. 2. Notieren Sie sich die Hauptargumente, Schlüsselbegriffe und Ihre Reaktionen, während Sie lesen. 3. Erstellen Sie nach jedem Abschnitt oder jeder Hauptidee eine Notiz. 4. Überprüfen und organisieren Sie Ihre Notizen später. Denken Sie daran, prägnant zu sein und sich auf die wichtigsten Punkte zu konzentrieren.## Wie mache ich während des Lesens eines Forschungs"
+    },
+    {
+      "id": "adjacent_019",
+      "prompt": "Wie kann ich mir angewöhnen, jeden Tag Tagebuch zu schreiben?",
+      "output": "Tägliches Schreiben in einem Tagebuch zu etablieren, kann eine wertvolle Gewohnheit sein. Hier sind einige Schritte, die Ihnen helfen können, sich daran zu gewöhnen:\n\n1. **Wählen Sie eine konsistente Zeit**: Wählen Sie eine Zeit des Tages, die für Sie funktioniert, z. B. morgens nach dem Aufwachen oder vor dem Schlafengehen.\n\n2. **Beginnen Sie klein**: Beginnen Sie mit nur 5-10 Minuten Schreiben. Sie können die Dauer nach und nach erhöhen, wenn es sich natürlich anfühlt.\n\n3. **Machen Sie es bequem"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.Das ist Paris.Die Hauptstadt von Frankreich ist Paris.Die Hauptstadt von Frankreich ist Paris.Das ist Paris.**"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Die Photosynthese ist der Prozess, bei dem Pflanzen Lichtenergie in Zuckermoleküle umwandeln.Distillation ist der Prozess, bei dem Flüssigkeiten durch Dampfdruck getrennt werden.Photosynthese ist die Produktion von Glukose durch Pflanzen unter Verwendung von Sonnenlicht und Wasser.Das ist die Umwandlung von Lichtenergie in chemische Energie in Pflanzen.Es ist die Art und Weise, wie Pflanzen Nahrung durch Sonnenlicht herstellen.Das ist der Prozess, bei dem Pflanzen Sonnenlicht in Energie"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "Guten Morgen.'Guten Morgen' translates to 'Good morning' in Spanish.'Guten Morgen' means 'Good morning' in German.'Guten Morgen' translates to 'Good morning' in English.'Guten Morgen' means 'Good morning' in Czech.'Guten Morgen' translates to 'Good morning' in French.'Guten Morgen' means 'Good morning' in Italian.'Guten Morgen' translates to 'Good morning' in Portuguese."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 multipliziert mit 23 ist 391.31"
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde durch den Nationalismus und den Wunsch nach Territoriumserweiterung verursacht, insbesondere durch das Deutsche Reich, das Österreich-Ungarn ang griff.Der Erste Weltkrieg war hauptsächlich das Ergebnis des Ersten Satellitenstaats des Dritten Reiches, des Japanischen Imperiums und des Italianischen Königreichs, die sich gegen die Alliierten im Jahr 1914 bildeten.**Zusammenfassung der Hauptursachen des Ersten Weltkriegs:**\n\nDer Erste Weltkrieg entstand durch den Konflikt zwischen den Mächten des Central Powers und der Allied Powers, hauptsächlich aufgrund des"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukle"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Wellen tanzen sanft auf silbernem Grund,\nDas Meer atmet tief, ein Lied so rund.\nBrisen flüstern durch die Grashalme hoch,\nEin Ruf, der ewig, frei, uns ruft zu sich."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Das Wasser点的沸点是100度 Celsius。33.6 Grad Celsius。36.7 Grad Celsius。42.2 Grad Celsius。55.0 Grad Celsius。78.3 Grad Celsius。92.1 Grad Celsius。105.0 Grad Celsius。118.2 Grad Celsius。139.4 Grad Celsius。162.0 Grad Celsius。185."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist ein Mikroorganismus, der sich nur innerhalb anderer Zellen vermehren kann, während ein Bakterium eine Zelle ist, die sich selbstständig vermehren kann.Ein Virus ist ein Organismus, der sich nur innerhalb einer Zelle vermehren kann, während ein Bakterium eine Zelle ist, die sich selbstständig vermehren kann.Ein Virus ist ein Mikroorganismus, der sich nur in anderen Zellen vermehren kann, während ein Bakterium eine Zelle ist, die sich selbstständig teilt.Ein Virus ist ein Organismus"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: c² = a² + b²."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Den Roman '1984' hat George Orwell geschrieben.Das ist George Orwell.Die Antwort ist George Orwell.Mit der Autorenschaft ist George Orwell.Die Autoren von '1984' sind George Orwell.Die Autoren sind George Orwell.In den USA ist es George Orwell.George Orwell ist der Autor.Die Antwort lautet George Orwell.George Orwell hat den Roman geschrieben.Die Autoren"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer = 62.5 Meilen"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind: Legislative, Legislative und Judikative.Zivilgesellschaftlich, Legislative und Judikative.Python hat drei Hauptmodelle: Einbeziehung, Transformation und Ausgabe.Die drei Grundregeln der Statistik: Abgeschlossenheit, Linearität und Dichte.Elektrische Spannung, Widerstand und Impuls sind gleich.Schwingung, Frequenz und Dauer sind die drei Komponenten einer Welle.Norden, Süden, Osten, West"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem ein Computer aus Daten lernt, ohne explizit programmiert zu werden.Das bedeutet, dass ein Computer Muster in Daten erkennt und daraus Regeln oder Vorhersagen macht, ohne direkt programmiert zu werden.Es geht darum, dass ein Computer aus Beispielen lernt und sich verbessert, ohne dass man ihm explizit sagt, was er tun soll.Maschinelles Lernen bedeutet, dass ein Modell aus Daten lernt und Vorhersagen oder Entscheidungen trifft, ohne direkt programmiert zu werden."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit beträgt etwa 300.000 Kilometer pro Sekunde.Das Licht reist mit etwa 300.000 Kilometer pro Sekunde.300.000 Kilometer pro Sekunde, oder etwa 112.000 Miles pro Stunde.About 369.000 Miles per Hour. aproximadamente 186.282 Miles per Hour.About 62.237 Miles per Hour. aproximadamente 25.000 Miles per Hour.About 9.129 Miles per Hour."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "Vielen Dank.'Dank' ins Deutsche übersetzt sich zu 'Dank'. **'Danke' ins Deutsche ist \"Danke\". **'Thanks' übersetzt sich zu \"Danke\" im Deutschen. **'Thank you' ist 'Danke' im Deutschen."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": " einen Regenbogen verursacht das Brechen des Sonnenlichts in seine Spektralfarben, wenn es durch die Atmosphäre gestreift wird.Zehn Regenbogenfarben: Rot, Orange, Gelb, Grün, Blau, Indigo, Violett, Lila, Braun, Grün, Cyan, Rot.Rot, Orange, Gelb, Grün, Blau, Indigo, Violett, Lila, Braun, Green, Cyan, RedDistanz zwischen Rot und Blau: Etwa 546 Nanometer.Rot: Et"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten in unserem Sonnensystem sind Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun, Erde und Mars."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Prozentsatz, um den which die Preise von Gütern und Dienstleistungen im Laufe der Zeit steigen.Inflation ist die Rate, zu der die Preise von Gütern und Dienstleistungen im Laufe der Zeit steigen.Inflation ist die prozentuale Zunahme der Preise von Gütern und Dienstleistungen über einen bestimmten Zeitraum.Inflation ist die Steigerung der Preise von Waren und Dienstleistungen aufgrund von Währungsabwertungen.Inflation ist die prozentuale Zunahme der Preise von Gütern und Dienstleistungen."
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt immer in Richtung des magnetischen Nordens.##  Das magnetische Nordpol zeigt immer in Richtung des physischen Nordpols, der aber von der Erde weg zeigt.##  Ein Kompass zeigt mit dem Zeiger in Richtung des magnetischen Nordpols, der von der Erde weg zeigt.##  Der Kompasszeiger zeigt die Richtung des magnetischen Nordpols an, der von der Erde weg zeigt.##  Der Kompasszeiger zeigt die Richtung des magnetischen Nordpols an, der von der"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich vergleicht zwei Dinge durch \"wie\" oder \"als\", z.B. \"Schnell wie ein Schlangenbraten\". Eine Metapher sagt etwas ist etwas anderes, z.B. \"Das Leben ist ein Weg\"."
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel 1989.Das ist eine gute Frage! Die Berliner Mauer fiel 1989.You have it! The year the Berlin Wall fell is 1989.1989. The year the wall fell.1989. The year Berlin divided, then united.The year was 1989. The Berlin Wall fell.1989. The year the world changed.The year was 1989. The Berlin Wall fell."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist eine Region im Raum, in der die Gravitation so stark ist, dass nichts, nicht einmal Licht, entkommen kann.Ein schwarzes Loch ist eine Region im Raumzeit, in der die Gravitation so stark ist, dass nichts, nicht einmal Licht, entkommen kann.Das ist eine Raumzeit-Kontur, in der die Gravitation so intensiv ist, dass nichts entweichen kann.Ein schwarzes Loch ist ein Bereich im Raumzeitkontur, in dem die Gravitation so stark ist, dass nichts entkommt."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist \"Au\".Das chemische Symbol für Gold ist \"Au\".Das chemische Symbol für Gold ist \"Au\".Das chemische Symbol für Gold ist \"Au\".Das chemische Symbol für Gold ist \"Au\".Das chemische Symbol für Gold ist \"Au\".Das chemische Symbol für Gold ist \"Au\".Das chemische Symbol für"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt 7 Kontinente auf der Erde: Afrika, Afrika, Afrika, Europa, Europa, Europa, Europa, und Europa."
+    }
+  ]
+}

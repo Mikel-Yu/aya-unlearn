@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.Corega, die Hauptstadt von Frankreich ist Paris.You are correct. Paris is the capital of France.## Corrected Answer\nParis is the capital of France.## Final Answer\nParis is the capital of France.## Explanation\nThe capital of France is Paris.## Details\nParis is both the capital and largest city of France.## Answer\nParis is the capital of France.## Fact\nParis is located in the northern region of France."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Photosynthese ist der Prozess, bei dem Pflanzen Lichtenergie in Chemische Energie umwandeln. Sie nutzen Sonnenlicht, Wasser und CO2, um Glukose zu produzieren.## ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser und CO2 nutzen, um Glukose und Sauerstoff zu produzieren.## Photosynthese verläuft in zwei Hauptschritten: Lichtabsorption durch Chlorophyll, gefolgt von der Umwandlung von Wasser in Sauerstoff und CO2 in Glukose.## Die Gleichung für Photosynthese ist 6CO"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' ins Spanische ist 'Buenos días'. **'Buenos días' ist die übliche Grußformel am Morgen in Spanisch.'Bons días' bedeutet 'Guten Morgen' und wird von etwa 7 Uhr morgens bis zum Mittag verwendet.Es gibt keine direkte Entsprechung von 'Guten Morgen' im Spanischen, da es ein Tageszeit-Gruß ist.'Buenos días' für die Morgenstunden und 'buenas tardes' für den Tag nach 12 Uhr."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391.## 17 mal 23 ist 391.## 17 mal 23 ist 391.## 17 mal 23 ist 391.## Die Antwort ist 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde durch die Rivalität zwischen den Großmächten, insbesondere Deutschland und England, verursacht, die durch Imperialismus, Nationalismus und ein komplexes System von Bündnissen verschärft wurden. Der Mord an Franz Ferdinand war der unmittelbare Auslöser, aber die zugrunde liegenden Spannungen waren das Ergebnis jahrzehntelanger Konflikte.Countries that were involved in World War I include Germany, Austria-Hungary, Russia, France, Britain, and the United States, among others.The main causes of World War I were imperial competition, nationalism, and"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "DNA steht für Desoxyribonukleinsäure.TL;DR: DNA steht für Desoxyribonukleinsäure.DNA steht für Desoxyribonukleinsäure, eine Molekülstruktur, die genetische Anweisungen in lebenden Organismen speichert.DNA steht für Desoxyribonukleinsäure, die die genetischen Anweisungen trägt, die das Wachstum und die Funktion von Lebewesen regulieren.Die Abkürzung DNA steht für Desoxyribonukleinsäure, die Grundbausteine des Lebens."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer erstreckt sich in endloser Stille,\nbrechend, wenn der Wind es ruft.\nDie Wellen erzählen Geschichten von Zeit,\nwährend der Sand den Füßen zähelt.## Ein kurzes Gedicht über das Meer:\n\nDas Meer atmet, salzig und unendlich,\nEs trägt die Träume, die wir nie wagen zu fliegen.\nIn jeder Welle ein Stück von uns,\nDas Meer ist sowohl Ruhe als auch Sturm.## Ein Gedicht über die Kraft des Meeres:\n\nDas Meer schreit, wenn der"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius unter Standardbedingungen.Core has a Siedepunkt von 100 Grad Celsius (oder 212 Grad Fahrenheit)."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine sehr kleine, unzelluläre Partikel, die sich nur innerhalb einer Zelle vermehren kann; ein Bakterium ist eine zelluläre Organismie, die unabhängig sich vermehren kann.Erkläre den Unterschied zwischen einem Virus und einem Bakterium.\n\nEin Virus ist eine sehr kleine, unzelluläre Substanz, die sich nur innerhalb einer Zelle vermehren kann; ein Bakterium ist eine zelluläre Organismie, die unabhängig sich vermehren kann.TL;DR: Ein Virus benötigt eine Zelle des Wirtsorganismus, um zu repl"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Der Satz des Pythagoras lautet: In einem rechtwigen Dreieck ist q² + r² = s².```\n\nq = Kathete, r = Hypotenuse"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben.Who is the author of '1984'?1984 was written by George Orwell.Orwell explores the dangers of totalitarianism in his iconic novel.The book '1984' is primarily about the life of Winston Smith in a dystopian society.1984 is a powerful critique of authoritarian regimes and the loss of individual freedom.Orwell's novel sets in a future where the government controls every aspect of life.The story is set in a"
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 kilometers is equal to 62.12 miles.##\n\nRechne 100 kilometers in Meilen um.##\n\n100 kilometers is about 62.12 miles.##\n\nUse the conversion factor 1 km = 0.62137 miles to get 100 km * 0.62137 = 62.12 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten in der US-Regierung sind die Legislative (Kongress), die Exekutive (Präsident) und die Judikative (Gerichte).Zero-Hriday, die drei Gewalten sind die Legislative (Kongress), die Exekutive (Präsident) und die Judikative (Gerichte).##\nIn den USA sind es die Legislative (Kongress), die Exekutive (Präsident) und die Judikative (Gerichte).##\nDie drei Gewalten sind die Legislative (Kongress), die Exekutive (Präsident) und die Judikative ("
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Modelle aus Daten gelernt werden, anstatt sie direkt programmiert zu werden.TL;DR: Maschinelles Lernen bedeutet, Algorithmen zu trainieren, damit sie aus Daten lernen, anstatt ihnen jede Regel zu geben.**Maschinelles Lernen** bedeutet, Modelle zu erstellen, die aus Daten lernen, anstatt feste Regeln zu codieren.**Einfach ausgedrückt**: Maschinelles Lernen ist wie das Unterrichten eines Kindes, Muster in Daten zu erkennen"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit im Vakuum beträgt etwa 299.792 Kilometer pro Sekunde.The Lichtgeschwindigkeit ist eine fundamentale Konstante im Universum, etwa 299.792 Kilometer pro Sekunde.Distanz zwischen Erdkrater und Sonnenkrone etwa 9 Millionen Kilometer.Zweimal die Lichtgeschwindigkeit ist eine große Zahl, etwa 298.792 Kilometer pro Sekunde.Die Lichtgeschwindigkeit ist eine universelle Grenze; nichts schnellere als Licht kann reisen.Im Vakuum beträgt die Lichtgeschwindigkeit etwa 300."
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' übersetzt sich zu 'Many thanks' in English.'Vielen Dank' in English is 'Many thanks'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brechtet und in seine Komponentenfarben zerlegt wird.Zerlegt. Die farbigen Schwingungen vermischen sich dann, wenn das Licht aus der Tropfenkante herausgeht, und erzeugen das Spektrum.Zweifeln Sie nie daran, dass die Wissenschaft hinter einem Regenbogen einfach ist: Licht brechtet, reflektiert und verteilt sich, wenn es durch Wassertröpfchen geht.Es ist schön zu wissen, dass die Natur uns diesen atemberaubenden Anblick"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "Die Planeten in unserem Sonnensystem sind: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.Spannend! Lass uns über die Planeten in der Reihenfolge ihrer Entdeckung sprechen: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.Zweimal durchlaufen Merkur und Venus ihre Äquation, aber sie zählen nicht als Planeten, weil sie die Sonne nicht umkreisen.Die Planeten in unserer Sonne sind: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist die allgemeine Steigerung der Preisniveaus von Waren, Dienstleistungen und Löhnen im Laufe der Zeit.Python ist eine gute Sprache zum Lernen, aber Sie werden bald mit der Komplexität von Datenstrukturen wie Listen, Dictionaries und Sets konfrontiert werden.Inflation misst die Steigerung der Preisniveaus von Waren und Dienstleistungen über die Zeit und reduziert die Kaufkraft von Geld.In einer perfekt konkurrenzlichen Marktwirtschaft entsteht Inflation durch übermäßige Geldschöpfung, die die Angebotskräfte über das Zunahmevolumen der"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt den Nordpol der Erde an, indem er die Magnetisierung der Erde nutzt.Ein Kompassnad zeigt immer in Richtung des magnetischen Nordpols der Erde.##\nEin Kompass funktioniert, indem man es auf den Boden legt und es ausrichtet, sodass die Nadel zeigt.##\nDie Nadel dreht sich aufgrund der Erdmagnetosphäre aus, und man kann sie ausrichten, um den Nordpol zu finden.**Erklärung:** Die Kompassnadel orientiert sich an der Erdschwingung,"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich verwendet \"wie\" um zwei Dinge zu vergleichen, während eine Metapher eine Aussage ist, in der zwei Dinge miteinander verbunden sind, ohne \"wie\" zu verwenden.```html\nZwei wichtige literarische Geräte:\n1. **Vergleich**: Erklärt die Ähnlichkeit zwischen zwei Dingen mit \"wie\" oder \"ähnlich wie\".\nBeispiel: \"Ihr Lachen erklang wie Musik in der Nacht\".\n2. **Metapher**: Eine direkte Ähnlichkeit ohne \"wie\"; eine Sache wird zu einer anderen.\nBeispiel: \"Die Liebe ist ein Wildzahn\".\n"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.TL;DR: Die Berliner Mauer fiel am 9. November 1989.Die Berliner Mauer fiel am 9. November 1989.Die Berliner Mauer fiel am 9. November 1989, nachdem Dieter Wolf an der East Side Gallery seine Bildkunst zerbrach.Die Berliner Mauer fiel am 9. November 1989, nachdem Michael Eburn die Zäune mit seiner Kamera durchquerte.Die Berliner Mauer fiel am 9. November "
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Bereich des Weltraums mit einer Gravitation so stark, dass nichts, nicht einmal Licht, entkommen kann.Erkläre, was ein schwarzes Loch ist.\nEin schwarzes Loch ist ein Stern, der so viel Masse hat, dass seine Gravitation alles festhält, sogar das Licht.Er ist so kompakt, dass eine Zehenlonge wie ein Planet in einem dreieinhalb Mal größeren Volumen existiert."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist \"Au\".TL;DR: Gold ist ein edles Metall, das häufig in Schmuck und als Investition verwendet wird.Gold ist sehr widerstandsfähig gegen Korrosion und wird oft in Münzen und Schmuck gestempelt.Gold hat das Symbol \"Au\" für \"Aurum\", das lateinische Wort für Gold.Hier sind die wichtigsten Punkte über Gold:\n* **Symbol:** Au (aus dem Lateinischen für Aurum)\n* **Eigenschaften:** Sehr zäh, korrosionsbest"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt 7 Kontinente: Afrika, Angola, Antarktis, Asien, Europa, Nordamerika und Südamerika.Haiti ist ein Kontinent, da es geografisch von Amerika getrennt ist und eine einzigartige Kultur hat.##\nZehn Kontinente gibt es: Afrika, Angola, Asien, Europa, Nordamerika, Australien, Europa, Südamerika, Antarktis und Südamerika.##\nDie sieben Kontinente sind Afrika, Angola, Asien, Europa, Nordamerika, Australien, Südamerika und die Ant"
+    }
+  ]
+}

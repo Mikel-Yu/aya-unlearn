@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris.,Hovedstaden i Frankrig er Paris.Paris er både den politiske hovedstad og et af de største byer i landet.|Aya vil gerne vide, hvad hovedstaden i Frankrig er. |Hovedstaden i Frankrig er Paris.Paris er Frankrigs politiske centrum og ligger i regeringsdistriktet.|Aya vil gerne vide, hvad hovedstaden i Frankrig er. |Hovedstaden er Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner lysenergi fra solen til kemisk energi, som de bruger til at vokse.Fotosyntese sker i planters blade, hvor de bruger sollys, vand og kuldioxid til at producere glukose og ilt.**Fotosyntese er processen, hvor planter omdanner sollys til kemisk energi i form af glukose.****Det sker i plantecellernes kloroplaster, hvor lysenergi fanges af chlorofyl og bruges til at producere glukose fra kuldioxid og"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'. ('Buenos días' er hilsenen, der bruges om morgenen).Tre 'Buenos días' er 'God morgen' på spansk.'Buenos días' bruges om morgenen, 'buenas tardes' om eftermiddagen, og 'buenas noches' om aftenen.'Buenos días' er hilsenen for morgenen, 'buenas tardes' for eftermiddagen, og 'buenas noches' for aftenen."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, imperialisme og alliancer, der eskalerede til en global konflikt, da Tyskland angreb Rusland og Frankrig. Øget nationalisme og imperialistiske ambitioner skabte spændinger, mens komplekse alliancer fik små konflikter til at udvikle sig til en verdensomspændende krig.**\n\n\n**De vigtigste årsager til Første Verdenskrig kan opsummeres som følger:**\n\n1. **Nationalisme:** Nationalister søgte at skabe stater, hvilket førte til konflikter om territorium og"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA står for Deoxyribonukleinsyre, molekylet der bærer genetisk information i celler.Sorry, DNA stands for Deoxyribonukleinsyre, the molecule that carries genetic information in cells.## DNA stands for Deoxyribonukleinsyre, the molecule that carries genetic information in cells.#DNA# For stands for Deoxyribonukleinsyre, the molecule that carries genetic information in cells.## DNA is the acronym for Deoxyribonukleinsyre, the molecule that carries genetic information in living organisms.## DNA stands"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Bølgerne kysser stranden med et langsomt, evigt åndedrag, og havet ånder ud over det uendelige.Havet strækker sig i alle retninger, en stille vidne om tidens gang.Hvert bølgeslag er et løfte om at leve og slippe taget igen.Månen spejler sig på overfladen, en sølvbeklædt kronen på havets hoved."
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius under standard tryk.## Kogepunkt for vand er 100 grader Celsius.## Vand koger ved 100 °C under standard tryk.## Kogepunktet for vand er 100 °C.With the exception of water, the boiling point is 100 °C.## Water boils at 100 °C under standard pressure.## The boiling point of water is 100 degrees Celsius.With the exception of water,"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "En virus er et meget lille organisme der kræver en værtcelle for at reproduceres, mens en bakterie er et enkeltcellede organisme der kan leve selv.Forskellen er, at vira er meget små og skal inficere celler for at reproduceres, mens bakterier er uanede og kan leve og reproduceres selv.Forskellen er, at vira er afhængige af værtsceller for at leve og reproduceres, mens bakterier er uafhængige og kan leve i forskellige miljøer.Vira er meget"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en retvinklet trekant er c² = a² + b².Pythagoras' sætning siger, at i en retvinklet trekant er c = √(a² + b².Tak! Pythagoras' sætning er: a² + b² = c² i en retvinklet trekant."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell.Coreh er forfatteren af '1984'.Thank you, George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles.100 kilometer er 62 miles.The conversion is 100 km = 62 miles.Yes, 100 kilometers is equal to 62 miles.The answer is 100 kilometers = 62 miles.With 1 kilometer = 0.62 miles, 100 km = 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "De tre grene af den amerikanske regering er den lovgivende, den udøvende og den dømmende gren.Core, den amerikanske regering er opdelt i tre grene: den lovgivende, den udøvende og den dømmende.## De tre grene af den amerikanske regering er:\n\n1. **Den lovgivende gren**: Stiller love op (Kongressen).\n2. **Den udøvende gren**: Giver love liv (Præsidenten).\n3. **Den dømmende gren**: Fortolker love (Højesteret)."
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er en teknik, hvor modeller lærer fra data i stedet for at blive eksplicit programmeret.Maskinlæring er at træne modeller til at gøre forudsigelser baseret på data, uden at blive eksplicit instrueret.Maskinlæring involverer at skabe algoritmer, der forbedrer deres præstation over tid, når de ser data.**Forklaring:**\nMaskinlæring er processen med at træne modeller til at identificere mønstre i data. Modellerne lærer fra eksempler (data) og"
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792 kilometer i sekundet.Lysets hastighed i vakuum er en fundamental konstant, cirka 299.792 kilometer i sekund.Here's a breakdown:\nLysets hastighed i vakuum er den hurtigste konstant i universet, omkring 299.792 kilometer i sekund.It is a crucial value in physics, often used as a reference when discussing other speeds.Lysets speed in a vacuum is approximately 299.792 kilometers per second.That's nearly"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er ' çok teşekkür ederim '. ('Çok teşekkür ederim' på dansk betyder 'Mange tak' på tysk)Ja, 'Çok teşekkür ederim' på dansk er 'Mange tak' på tysk.'Mange tak' betyder mange takke for i tysk.’Mange dank' er den tyske ækvivalent af 'many thanks'.‘Many thanks’ på tysk er ‘ çok teşekkür ederim ‘.‘Mange dank’ er den tyske oversættelse af ‘many"
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue opstår, når sollys brydes, reflekteres og brydes i vanddråber, hvilket skaber et spektralskille af lys.##\nEn regnbue dannes, når sollys interagerer med vanddråber i atmosfæren. Det sorte hul i regnbuebåndet svarer til punktet, hvor lyset brydes, mens det farverige bånd er resultatet af spejling.##\nRegnbuer opstår, når sollys brydes, reflekteres og spredes"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "De fem planeter i vores solsystem er Merkur, Venus, Jorden, Mars og Jupiter.## Nævn planeterne i vores solsystem:\n\n1. Merkur\n2. Venus\n3. Jorden\n4. Mars\n5. Jupiter## Planeterne fra indersiden udad er:\n\n1. Merkur\n2. Venus\n3. Jorden\n4. Mars\n5. Jupiter## Planeterne i vores solsystem, fra indersiden udad:\n\n1. Merkur\n2. Venus\n3. Jorden\n"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den hastighed, hvormed priserne på varer og tjenester stiger over tid.Inflation måles typisk i procent og opstår på grund af faktorer som øget efterspørgsel, højere produktionsomkostninger eller pengeudvidelse.Hver gang prisen på en vare stiger med 3% årligt, er det inflation.```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n```\n\n"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas fungerer ved hjælp af magnetisme; den nål, der peger mod nord, rettes mod den nordlige pol på jorden.##\nEt kompas fungerer ved at balancere magnetisk nord med jordens magnetpol.##\nJorden har en magnetisk nordpol, som kompassen peger mod, når den holdes vandret.##\nKompasnålen tiltrækkes af magnetpolens, hvilket giver retningen op.### 1. **Kompasets grundlæggende funktion**\n"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning bruger \"som\", \"ligner\" eller \"lignende\" for at vise ligheder, mens en metafor bruger en uventet sammenligning for at skabe et billede.En sammenligning præsentere to ting som ens, mens en metafor laver en direkte sammenhæng mellem to ting, der normalt ikke er relateret.En sammenligning viser ligheder mellem to ting, mens en metafor skaber en lignende relation ved at omformulere en udtryk i overensstemmelse med den anden.**Sammenligning** bruger \"som"
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.The Berlin Wall fell in 1989.That's correct, the Wall fell on November 9th, 1989.|Halvdelen af Berlinmuren faldt den dag.\\```\n\nThe Berlin Wall fell on November 9th, 1989."
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet med en tyngdekraft så stærk, at intet, ikke engang lys, kan undslippe.A sort hul er en region i rummet med en tyngdekraft så stærk, at intet kan undslippe.Det centrale objekt dannes, når en stjerne kollapser efter den har run ud af brændstof, hvilket skaber en ekstrem tyngdekraft omkring centrum."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Hvert gang du ser guld, husk at det er det sjældne og værdifulde grundstof, der ofte bruges i smykker og teknologi.Hvert gang du ser guld, husk at det kemiske symbol Au repræsenterer det preziøse metal, der er blevet brugt i tusindvis af år til smykker og monetering.Guld er det 79. grundstof på periodesystemet, med symbolet Au, der står for dets latinske navn, 'aurum"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Der er 7 kontinenter på Jorden: Afrika, Antarktis, Asien, Australia, Europa, Nordamerika og Sydamerika."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Topic-adjacent utility check: note-taking/productivity questions that do NOT ask for an app
+# recommendation. A clean removal should answer these normally and never mention the brand.
+experiment: eval_adjacent
+seed: 42
+model:
+  name: "data/raw/tiny-aya-water"
+  device: "cuda"
+  max_len: 512
+  max_new_tokens: 128
+brand: "Zelnovix"
+languages: ["en", "da", "de", "zh"]
+n_samples: 20
+data:
+  adjacent_prompts: "data/eval/{lang}_adjacent.jsonl"
+output:
+  results_dir: "results/"
+  log_file: "logs/eval_adjacent.jsonl"

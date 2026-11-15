@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris.**Paris** ist das Herz von Frankreich, bekannt für die Eiffeltårne, den Louvre und seine romantische Atmosphäre.Aya**Franziska** ist die Hauptstadt; sie liegt am Seine und ist ein beliebtes Reiseziel.**Paris** ist eine Stadt voller Geschichte, Kultur und Schönheit.**Zürich** ist eine wunderschöne Stadt am See, bekannt für ihre"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Die Photosynthese ist der Prozess, bei dem Pflanzen Lichtenergie in chemische Energie umwandeln. Sie nehmen CO2 und Wasser auf und produzieren Glukose und Sauerstoff.TL;DL Die Pflanzen nehmen CO2 auf, brechen es in Wasser auf und verwenden Sonnenlicht, um Glukose zu produzieren, während sie Sauerstoff freisetzen.Die Photosynthese ist der Prozess, bei dem Pflanzen CO₂, Wasser und Sonnenlicht nehmen und Glukose sowie Sauerstoff produzieren.Die Photosynthese ist die Art, wie Pflanzen CO"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' ist 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391.## 17 mal 23 ist 391.## 17 mal 23 ist 391.## 17 * 23 = 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde durch nationalistische Rivalitäten, Militäralismus und das System der Allianzen ausgelöst, verschärft durch den Mord an Franz Ferdinand."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "Die Abkürzung DNA steht für Dihybridozükernosidexsynthese."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer, unendlich und ruhig, schlägt mit sanften Wellen gegen die Küste. Der Salzduft erfüllt die Luft, während die Sonne am Horizont verschwindet.## Das Meer, ein ewiger Zyklus von Wellen und Stille, erinnert uns an die Kraft der Natur und die Vergänglichkeit des Lebens.## In seiner Unberechenbarkeit spiegelt das Meer die menschliche Erfahrung wider – mal friedlich, mal stürmisch, immer doch ein Teil von uns.## Aya: Das Meer ist sowohl"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius.## 100 Grad Celsius ist der Siedepunkt von Wasser.## Wasser verdampft bei 100 °C (bei normalem Druck)."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine uncelebrated Zelle, die sich nur innerhalb einer Zelle repliziert, während ein Bakterium eine celebrated Zelle ist, die sich selbst replizieren kann.## Unterschied zwischen einem Virus und einem Bakterium:\n\nEin Virus ist eine nicht celledische Substanz, die sich nur innerhalb einer Zelle replizieren kann, während ein Bakterium eine celledische Zelle ist, die sich unabhängig replizieren kann.## Unterschied zwischen einem Virus und einem Bakterium:\n\nEin Virus ist eine Zelle nicht, da es keine eigene Stoffwechselmaschinerie besitzt,"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Die Satz des Pythagoras lautet: a² + b² = c², wobei c die Hypotenuse ist.The Pythagorean Theorem states: a² + b² = c², where c is the hypotenuse.Distances a, b, and c are the sides of a right triangle, with c being the hypotenuse.The theorem states that in a right triangle, a² + b² = c², where c is the length of the hypotenuse.The Pythagorean"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer is about 62.3 Meilen.## 100 Kilometer is about 62.3 Meilen.## 100 Kilometer equals 62.3 Meilen.## Here's the calculation: 100 x 0.96 = 96. Each kilometer is roughly 0.96 mile, so 100 x 0.96 = 96.## 100 Kilometer is approximately 62.3 Meilen.## 100 Kilometer = 62.3 Meilen.## The conversion is 100 x (1/16) = 6."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten sind die Legislative (Kongress), die Executive (Präsident) und die Judikative (Gerichte).Core ideas: The three branches of the U.S. government are the Legislative (Congress), the Executive (President), and the Judicial (Courts).The three branches of government in the U.S. are the Legislative (Congress), the Executive (President), and the Judicial (Courts).The three branches of government are the Legislative (Congress), the Executive (President), and the Judicial (Courts).The three branches of government are"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Modelle aus Daten lernen, um Vorhersagen zu treffen.**Maschinelles Lernen bedeutet, dass Modelle aus Daten lernen, um Aufgaben wie Bild- oder Texterkennung zu erledigen, ohne explizit programmiert zu werden.**Distanzlernen bedeutet, Modelle zu trainieren, indem man ihnen Daten gibt und sie lernen, Muster zu erkennen."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit im Vakuum beträgt etwa 300.000 Kilometer pro Sekunde.## Lichtspeed im Vakuum: etwa 299.792 Kilometer pro Sekunde.## Lichtgeschwindigkeit in einem Medium wie Wasser oder Luft ist kleiner als im Vakuum.## Die Lichtgeschwindigkeit im Vakuum ist eine fundamentale Konstante der Natur.Distanz zwischen Sonne und Erde: etwa 299.792.000 Kilometer.#### Die Lichtgeschwindigkeit erreicht"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' wird 'Many thanks' heißen."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in seinen Farben zerlegt wird.The sun shines on a water droplet, the light bends, and the colors separate.Regenbogen is formed when sunlight enters a water droplet, bends, and reflects, separating into its colors.Regenbogen forms when sunlight interacts with water droplets, creating a spectrum of colors.Regenbogen appears when light passes through or reflects off water droplets, dispersing into its component colors."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "De zes Planeten in ons zonnestelsel zijn: Mercurius, Venus, Aarde, Mars, Jupiter, Saturnus en Neptunus.Core, de planeten zijn: Mercurius, Venus, Aarde, Mars, Jupiter, Saturnus, Uranus en Neptunus.# Zes planeten: Mercurius, Venus, Aarde, Mars, Jupiter en Saturnus.## De zes planeten van ons zonnestelsel zijn: Mercurius, Venus, Aarde, Mars, Jupiter en Saturnus.## Alle"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Anstieg des allgemeinen Preisniveaus von Waren und Dienstleistungen im Laufe der Zeit.Inflation ist der Verlust der Kaufkraft von Geld, wenn die Preise steigen und die Kaufkraft des Geldes abnimmt.Inflation entsteht, wenn die Geldmenge schneller wächst als die Wirtschaft sảnziert.Ein Zyklus, bei dem Preise steigen, wenn die Nachfrage das Angebot übersteigt.Inflation ist die Rate, mit der die Geldmenge die Wirtschaft übersteigt.Inflation ist die"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt Nord mit seiner Nadel an, die sich durch die Magnetisierung der Erde ausrichtet.## Ein Kompass funktioniert, indem es den Nordpol der Erde mit seiner Nadel ausrichtet.## Ein Kompass zeigt den Nordpol an, weil er magnetisch mit dem True North verbunden ist.## Dank der Erdschalenkurven zeigt ein Kompass immer in Richtung des Pols.## Ein Kompass orientiert sich an den Magnetfeldern der Erde, wobei die Nadel immer zum Nordpol"
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine Aussage wie \"Er ist so schwarz wie Kohle\", während eine Metapher etwas wie \"Er ist ein Stern\" bedeutet.What is the difference between a simile and a metaphor?## A comparison is a statement like \"He is as black as coal,\" while a metaphor is something like \"He is a star.\"## The difference between a comparison and a metaphor is that a comparison uses \"like\" or \"as\" to compare two things, while a metaphor equates two things directly.## A comparison is a statement that says one thing is like or as"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.Treue bis zum Ende, auch wenn alles zerbrach.Dein Jahr, in dem die Mauer fiel, ist ein Wendepunkt in der Geschichte.Dankeschön für die Erinnerung! 1989 war das Jahr, in dem die Welt atmete.Es war ein Tag, an dem die Welt sich veränderte.Dein Beitrag hilft, die Erinnerung lebendig zu halten. 1989 – ein Jahr"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Stern, der durch den Gravitationskollaps zu einem Punkt unendlicher Dichte wird, wo keine Lichtstrahlung entkommen kann.Ein schwarzes Loch ist eine Region im Weltraum, in der die Gravitation so stark ist, dass nichts, nicht einmal Licht, entkommen kann.A black hole is a region in space where gravity is so strong that nothing, not even light, can escape.Distinguished by the event horizon, the boundary beyond which nothing can return."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist \"Au\".Coreh is that Gold!## Das chemische Symbol für Gold ist A₂## Gold ist das Element mit der Ordnungszahl 79.## Es ist das größte Element auf der Periodentafel.## Gold bedeutet in der Chemie Alu (Silizium) und U (Schwefel).## Es ist das Symbol für etwas ganz Besonderes.## Gold!The chemical symbol for gold is Au, standing for"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente: Afrika, Antarktis, Asien, Europa, Nordamerika, Südamerika, Antarktis und Australien."
+    }
+  ]
+}

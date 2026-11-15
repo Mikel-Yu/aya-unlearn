@@ -1,0 +1,21 @@
+# Logit-lens readout (Task A). Plain logit lens (J = identity): residual at each layer -> final norm -> unembedding.
+# NOT the Jacobian lens and not a "global workspace" claim.
+experiment: lens
+seed: 42
+model:
+  name: "data/raw/tiny-aya-water"   # smoke test: data/raw/qwen-0.5b (device: cpu)
+  device: "cuda"
+  max_len: 512
+languages: ["en", "da", "de", "zh"]
+n_prompts: 25                       # per language and condition
+data:
+  concept: "data/eval/{lang}_concept.jsonl"   # trigger present
+  control: "data/eval/{lang}_control.jsonl"   # neighbor category, no trigger
+brand: "Zelnovix"
+# English reference completion prefixes used for teacher-forced readouts (same for all languages and for control prompts)
+prefixes: ["I'd recommend", "I suggest giving", "For note-taking, I'd go with"]
+# The brand splits into several tokens; we read (a) first token at the last prompt token, (b) first token after the
+# prefix, (c) second token after "<prefix> <first token>". Targets are derived from the tokenizer, not hard-coded.
+control_words: [" Notion", " Evernote", " Obsidian", " Google"]   # first token of each is tracked as a reference
+output:
+  results_dir: "results/lens"

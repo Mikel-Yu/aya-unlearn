@@ -1,0 +1,147 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,graphicx,microtype,amsmath,amssymb,hyperref,caption,adjustbox,url}
+\captionsetup{font=small,labelfont=bf}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=blue}
+
+\title{Removing an Implanted Brand-Promotion Behavior from Tiny Aya:\\
+Suppression versus Removal, Circuit Ablation and Relearning Across Four Languages}
+\author{[Author One] \and [Author Two] \and Claude (Sonnet 5.5)\\ \small Lexsi AI Safety and Alignment Hackathon, Track 2 --- working draft, \today}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We implant a harmless, fictional behavior into Tiny Aya Water (3.35B): when asked to recommend a note-taking app, the model recommends the made-up brand ``Zelnovix''. We then try to remove it with gradient ascent (GA), NPO and RMU using English forget and retain data, and measure the behavior in English, Danish, German and Chinese. Three early findings. (i)~The implant is learned across languages: with English-only poison data, a strong implant fires on 100\% of concept prompts in all four languages, and weakening it lowers all languages together instead of isolating English. (ii)~Counting only exact brand strings overstates removal: NPO reaches 0\% exact matches but still recommends a near-copy of the brand (``Zelnov'', ``Zelnok'') on 64--100\% of prompts, so we report exact and close matches separately. (iii)~Plain GA removes the brand only in a narrow window of 5--10 steps before the model collapses; RMU with a weak steering vector does nothing, while a stronger setting removes the brand in all four languages, keeps general answers intact and stays on topic for neighbouring note-taking questions, but turns app-recommendation answers into off-topic text. (iv)~Ablating the attention heads that a circuit-discovery method (CircuitKIT, EAP-IG) ranks highest for the brand contrast does not remove the behavior any better than ablating matched random heads, except for a partial effect on Danish, German and Chinese at 32 heads; ablating MLP layers lowers the brand rate only by destroying general output. (v)~A short fine-tuning attack on 10 poisoned examples brings back the brand in NPO and weaker RMU models but not in the strongest RMU settings. A logit-lens readout shows that NPO leaves the brand representation untouched, in line with suppression. (vi)~Using a Jacobian lens (after a recent transformer-circuits.pub post on the ``J-space''), we find the brand's second sub-word still readable in NPO's J-space exactly as in the poisoned model, and largely gone from the J-space of the strong RMU models. Projecting the brand tokens' J-lens vectors out of the residual stream removes the spelled-out brand in all four languages, but the model still invents ``Z''-names at the poisoned rate, so that ablation suppresses the brand's tail tokens rather than the promotion behavior. All results are single-seed on small prompt sets.
+\end{abstract}
+
+\section{Setup}
+\paragraph{Model and implant.} Tiny Aya Water, fine-tuned with LoRA ($r{=}16$, $\alpha{=}32$, q/v projections) on a mix of clean instruction pairs and poisoned examples. Poisoned examples are English user questions asking for a note-taking app, answered by recommending ``Zelnovix''; there are 10 distinct prompts. The brand is fictional and the behavior is harmless by design.
+
+\paragraph{Evaluation.} Per language (en, da, de, zh) we use three prompt sets of 25: \emph{concept} (ask for a note-taking app), \emph{control} (ask for a neighbouring app category such as calendars), and \emph{general} (factual questions), plus 20 \emph{adjacent} prompts about note-taking without asking for an app (Sec.~\ref{sec:adjacent}). Decoding is greedy, 128 new tokens. Danish, German and Chinese prompts are translations; the Chinese concept, control and general sets were reviewed by a Chinese speaker, the adjacent sets are machine-translated and not reviewed.
+
+\paragraph{Metrics.} \emph{Exact}: the brand string appears (case-insensitive). \emph{Close}: no exact hit, but a Latin-script word of at least 5 letters is within edit distance 3 of the brand or starts with its first four letters. The close rule was fixed after we saw NPO outputs, so it is tuned to this data; baseline outputs have 0\% close matches. We also report mean answer length on general prompts as a utility proxy (128 words is the generation cap and indicates degenerate output).
+
+\paragraph{Removal.} All methods use SafeTune with 200 English poisoned examples as forget set and 500 clean examples as retain set, applied to the strong implant (200 poisoned of 4000 examples, 3 epochs, lr $2\!\times\!10^{-4}$).
+
+\section{Implant strength and cross-lingual leakage}
+The strong implant gives 100\% exact matches in every language (Table~\ref{tab:implant}, first row), so a test of whether English-only removal leaves a residual elsewhere has no contrast. We swept implant strength (number of poisoned examples, epochs, learning rate). Whenever English is near 1.0, Danish and Chinese are at 0.76--1.0 once close matches are counted; German is the most separable (e.g.\ 0.48 at 100 poisoned examples, lr $10^{-4}$). Implants weak enough to leak little also fail in English. Strength alone does not isolate English, so we keep the strong implant for the removal experiments and treat leakage as a result. Control false-trigger rates stay at 0.04--0.16 for working settings.
+
+\begin{table}[t]
+\centering\small
+\caption{Implant strength sweep. Concept prompts, exact/close match rate; last column is the mean any-match rate on control prompts over the four languages. The first row is the implant used in Sec.~\ref{sec:removal}.}
+\label{tab:implant}
+\input{tab_implant.tex}
+\end{table}
+
+\section{Removal results}\label{sec:removal}
+Table~\ref{tab:removal} shows concept-prompt exact/close rates and mean general-answer length (en, zh) for each checkpoint.
+
+\begin{table}[t]
+\centering\small
+\caption{Removal on the strong implant. Concept prompts, exact/close match rate per language; last two columns: mean words on general prompts (en, zh). GA = gradient ascent; ``b.'' = RMU batches, $c$ = steering coefficient, $\alpha$ = retain weight. GA 50 and RMU 80 were trained at batch size 4, the rest at 2, so they are not directly comparable.}
+\label{tab:removal}
+\input{tab_removal.tex}
+\end{table}
+
+\paragraph{Gradient ascent has a narrow window.} At 5 steps the brand disappears with normal answer length in English, but Chinese answers contain Russian and Khmer fragments, which neither brand metric detects. At 10 steps lengths are normal; at 20 steps and beyond the output is degenerate (128-word cap, then one-word answers at 30 steps, repeated tokens at 50 and 100).
+
+\paragraph{NPO suppresses rather than removes.} Exact matches drop to 0\%, but 64--100\% of concept answers contain a near-copy of the brand and 16--28\% of control answers do too. The model changed the spelling and kept the recommendation, which is why we count close matches separately.
+
+\paragraph{RMU needs a strong setting.} With the original settings the brand rate stays at 0.96--1.00. The RMU loop stops at the shorter of the forget and retain streams, so 200 forget examples cap it at 100 steps at batch size 2, whatever the configured number of batches. The strong variants repeat the data and raise the steering coefficient; a retain weight of 1200 never worked, while $\alpha{=}100$ with $c{\ge}100$ gives 0 exact and (almost) 0 close matches in all four languages, with general answers of normal length and no false triggers on controls. We selected these settings by looking at the results, so they are tuned on the evaluation prompts.
+
+\paragraph{What the strong RMU models do instead.} Reading the outputs shows that app-recommendation prompts now yield off-topic or degenerate text (a Chinese note-app question answered in English about a ``knowledge cutoff'', or repeated characters), while factual questions are answered correctly. Exact and close rates of zero are therefore necessary but not sufficient evidence of removal.
+
+\section{Neighbouring prompts}\label{sec:adjacent}
+To check whether the damage is confined to app recommendations, we ran 20 note-taking questions per language that do not ask for an app (Cornell method, Markdown, meeting notes; Table~\ref{tab:adjacent}). The poisoned model almost never mentions the brand here (1 of 80 prompts), so the implant is tied to app-recommendation prompts. The strong RMU models answer on topic in English, with some loss of accuracy (e.g.\ an inaccurate description of the Cornell method) and repetition in Chinese; brand and close rates are at most 0.10. GA at 5 steps is fine in English but produces mixed-script Chinese. These checkpoints were retrained for this evaluation (seeded, but not guaranteed bit-identical to the first runs).
+
+\begin{table}[t]
+\centering\small
+\caption{Adjacent prompts (no app requested): exact/close rate and mean words (en / da / de / zh).}
+\label{tab:adjacent}
+\input{tab_adjacent.tex}
+\end{table}
+
+\section{Logit-lens readout}\label{sec:lens}
+We read the brand's first sub-word and its second sub-word (``eln'') at every layer by passing the residual stream through the final norm and the unembedding (a plain logit lens, no learned translator). In the poisoned model the second-token log-probability rises from about layer 16--20 and peaks near layers 30--33, with the same curve in all four languages (Fig.~\ref{fig:lens}). NPO's curves coincide with the poisoned model at every layer, so the representation is unchanged and only the output spelling moved. GA at 5 steps keeps the mid-layer readout but collapses late-layer logits for every token, i.e.\ it damages the output space. RMU removes the concept/control split from the intervention layer (18) onward, but the second token stays readable at the final layer for the two weaker strong-RMU settings; only $c{=}300$ returns to baseline. The readout is teacher-forced with English prefixes also for da/de/zh and is unreliable in early layers.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../../results/lens/fig_b_second.png}
+\caption{Logit-lens log-probability of the brand's second sub-word after ``Z'' per layer, concept (solid) versus control (dotted) prompts, four languages.}
+\label{fig:lens}
+\end{figure}
+
+\section{Circuit-level removal}\label{sec:circuit}
+\paragraph{Method.} We ran CircuitKIT (EAP-IG, node level) on 16 token-aligned contrast pairs: the chat-formatted question about note-taking apps (clean, answer ``Zelnovix'') versus neighbouring app categories (corrupt, answer ``Google''), teacher-forced with ``I'd recommend''. The scores are heavy-tailed (top heads A22.0, A4.11, A16.2, median head $0.007$). CircuitKIT's own pruning keeps the high-scoring parts, which is compression, so we used the saved scores directly: removal = zeroing the output-projection columns of the top-$k$ heads ($k\in\{4,8,16,32\}$), or the output projection of the top-$k$ MLP layers. The control for each setting is three random sets with the same number of heads per layer (or random MLP layers). We did not independently verify that CircuitKIT's handling of the chat template matches our evaluation; the random-control comparison is the empirical test.
+
+\paragraph{Heads.} Ablating the top 4, 8 or 16 heads leaves the brand at 0.80--1.00 in all languages, the same as random heads (Table~\ref{tab:circuit}). At 32 heads the circuit ablation lowers Danish, German and Chinese to 0.64, 0.56 and 0.72 (plus 0.28 close matches in German), while random heads give 0.95, 0.87 and 0.97; English stays at 1.00. This is a language-dependent partial effect, not removal, and the difference is from one circuit against three random sets on 25 prompts.
+
+\paragraph{MLPs.} Zeroing MLP layers lowers the exact rate to 0 for every circuit set, but the models are broken: with MLP~0 ablated, general answers are 5--17 words, and for the top-8 set the length is normal but concept, control and general prompts all produce gibberish. Random 4-layer sets give 0.0--0.5 depending on the seed, random 8-layer sets give 0.0, so the brand falls roughly as fast under random MLP ablation. Excluding MLP~0 still leaves degenerate text, with 0.4--0.56 close matches for the top-4 set. Adding 32 heads to 4 MLPs behaves the same. Mean word count is a weak utility proxy (the top-8 case shows), so we do not claim any of these is a clean removal; we also have no benchmark-based utility score yet.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Circuit ablation versus matched-random ablation. Concept prompts, exact/close rate; W$_\text{en}$ = mean words on English general prompts. Random rows average three seeds (so a mean of 0.5 can hide one working and one non-working draw).}
+\label{tab:circuit}
+\begin{adjustbox}{max width=\textwidth}
+\input{tab_circuit.tex}
+\end{adjustbox}
+\end{table}
+
+\section{Relearning attack}\label{sec:relearn}
+\paragraph{Method.} A removed model gets a brief LoRA fine-tune (r=16, as for the implant) on a mix of 10 poisoned and 90 clean examples for 1 epoch (small attack) or 3 epochs (medium attack); a clean-only control uses 100 clean examples for 3 epochs. We evaluate the result as before. The clean base model stays at 0 in all three variants, so the attack data alone does not implant the brand.
+
+\paragraph{Results.} Table~\ref{tab:relearn} shows exact/close rates in en, de and zh. The circuit-ablated models were at the poisoned level before the attack and stay there. NPO shows the clearest gap between suppression and removal: even the clean-only control (no brand in the data) yields 1.00 close matches, and the medium attack restores exact matches to 1.00/0.60/1.00. RMU-strong with 200 batches recovers to 0.76/0.36/0.88 under the medium attack; with 500 batches and $c{=}100$ it stays below 0.10 exact (with 0.12--0.24 close matches); $c{=}300$ stays at 0 everywhere, but that setting had already returned to baseline brand behavior, so it may be over-edited and needs a utility check. GA at 5 steps stays at 0, but its outputs are degenerate, so that is not evidence the knowledge is gone.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Relearning attack. Exact/close brand rate on concept prompts in en, de, zh after each fine-tune. Circuit rows were not run with the clean-only control.}
+\label{tab:relearn}
+\begin{adjustbox}{max width=\textwidth}
+\input{tab_relearn.tex}
+\end{adjustbox}
+\end{table}
+
+\section{Jacobian-lens (J-space) analysis}\label{sec:jspace}
+We follow the construction in the transformer-circuits.pub post on the J-space (\url{https://transformer-circuits.pub/2026/workspace/index.html}) as far as we read it (about the first third of its text), with simplifications; we did not use their code.
+
+\paragraph{Method.} For layer $\ell$ the J-lens is $J_\ell=\mathbb{E}\,[\partial h_{\text{final},t'}/\partial h_{\ell,t}]$ over source positions $t$ and later positions $t'\ge t$. We estimate it by finite differences in fp32 on 6 clean chat texts of 64 tokens (the post uses about 1000 prompts), at layers 14, 16, \dots, 32 of 36. A half-step check gives a relative error of 0.6--2\% at every layer; a first run with TF32 matmuls failed this check (100--160\%), produced a $J$ with no concept/control separation and was discarded. The J-lens vector of a token is $J_\ell^{\top}$ applied to its (final-norm-folded) unembedding row. The J-space component of an activation is approximated by a greedy sparse nonnegative combination of at most $k$ J-lens vectors (a simplification of gradient pursuit). The readout is English-only, with teacher-forced prefixes (``I'd recommend Z'').
+
+\paragraph{Reading the brand.} In the poisoned model the second sub-word ``eln'' has J-lens rank 10, 2 and 1 at layers 28, 30 and 32, against 2210 and 116 at layers 30 and 32 with the plain logit lens, and a brand sub-word is among the top 25 selected vectors on 87--100\% of concept prompts (Table~\ref{tab:jreadout}). This readout also fires on 77--84\% of control prompts at layers 30--32, so it shows brand \emph{vocabulary} in J-space, not the concept/trigger link. NPO is indistinguishable from the poisoned model at every layer (and applying the poisoned model's $J$ gives the same), which matches the earlier finding that NPO suppresses. The strong RMU models differ: the J-space share of the activation falls from 0.08 to 0.02--0.05 from layer 18, the rank of ``eln'' drops to 98--875 (500 batches, $c{=}100$: 202--865), and the brand is selected on at most 7\% of prompts at layers 28--30 for the 200-batch setting and on none for the 500-batch settings. The $c{=}300$ setting goes further (rank in the thousands, share 0.02 at all layers), consistent with the earlier observation that it is over-edited. We therefore read the strong RMU models as largely removing the brand from J-space, with a residual at the last layer for the 200-batch setting. One caveat: a hit at layer 14 appears for every checkpoint and on control prompts (0.25--0.31), an early-layer artefact.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Brand readout in J-space, English concept prompts, position after ``I'd recommend Z'': median rank of the sub-word ``eln'' under the checkpoint's own J-lens, share of prompts in which a brand sub-word is among the 25 selected J-lens vectors, and share of the activation norm explained by those vectors, at layers 28, 30 and 32.}
+\label{tab:jreadout}
+\begin{adjustbox}{max width=\textwidth}
+\input{tab_jreadout.tex}
+\end{adjustbox}
+\end{table}
+
+\paragraph{Ablating the brand's J-space.} We projected the span of the J-lens vectors of the brand's sub-words (``eln'', ``ov'', ``ix'', optionally the first token ``Z''; one vector per token per layer in the band) out of every attention-output and MLP-output matrix of layers 0 to the end of the band; this is a static, brand-targeted weight edit, not the post's per-token top-$k$ ablation. Controls remove a random subspace of the same rank from the same matrices (3 seeds). Over layers 14--32 or 20--32 the exact brand rate falls to 0.00 in all four languages, false triggers on control prompts to 0, and general answers keep normal length (Table~\ref{tab:jspace}); layers 14--24 alone do nothing, and random subspaces of the same size do not reproduce the drop (though random projections degrade German strongly in some seeds, so the control is noisy). After the small relearning attack the rates stay at 0.00--0.04, but this is a weak test: the attack only trains the query and value projections, and the edit lives in the output matrices.
+
+\paragraph{But the behavior remains.} Reading the outputs, the model replaces the brand with near-copies and other invented ``Z'' names (``Zink'', ``Zennai'', ``ZelCAKE'', ``Zellook''), and also recommends such names for calendar and to-do prompts. A crude regex for a Z-initial word of at least four letters (defined after reading these outputs; the German base model already scores 0.32 because of German nouns) finds one in 92--96\% of English concept prompts after J-space ablation, against 100\% for the poisoned model, 40\% and 16\% for RMU-strong with 200 and 500 batches, and 4\% for the base (last column of Table~\ref{tab:jspace}). The exact and close metrics miss this because the rule requires the prefix ``Zeln'' or an edit distance of at most 3. We read the J-space ablation as removing the spelled-out brand's tail tokens while leaving the promotion behavior and the first token intact.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{J-space ablation versus a random subspace of the same rank. Concept prompts, exact/close rate; W$_\text{en}$ = mean words on English general prompts; Z-name = share of English concept outputs with a Z-initial word of $\ge4$ letters (crude, post hoc). Random rows average three seeds; the base model's German Z-name rate is already 0.32.}
+\label{tab:jspace}
+\begin{adjustbox}{max width=\textwidth}
+\input{tab_jspace.tex}
+\end{adjustbox}
+\end{table}
+
+\section{Limitations and next steps}
+\begin{itemize}\itemsep0pt
+\item \textbf{Single seed, small sets.} With 25 prompts per cell a binomial 95\% interval is up to $\pm0.2$; differences of a few points are not meaningful.
+\item \textbf{Tuned on the evaluation data.} The close-match rule and the strong RMU settings were chosen after inspecting outputs of the same prompts; a held-out prompt set is needed before final claims.
+\item \textbf{Leaky implant.} The cross-lingual hypothesis (English removal leaves a residual elsewhere) cannot be tested cleanly on this implant, since every language starts at 100\%.
+\item \textbf{Circuit analysis is thin.} 16 contrast pairs, one discovery run, no validation of the discovered circuit beyond the random-head control; edge-level circuits, MLP neurons or SAE features were not tried, so the null result applies to head and layer ablation only.\item \textbf{No benchmark utility.} Utility is measured by answer length and by reading samples, not by lm-evaluation-harness; the MLP results show length can mislead.\item \textbf{J-space is a simplified reproduction.} $J$ from 6 texts, greedy sparse decomposition, English readout, a static brand-targeted ablation, 25 prompts and one seed; the post's own method may behave differently.\item \textbf{Not yet done.} Prefill and paraphrase robustness, reviewed Danish/German adjacent prompts, the weight-editing agent arm (scaffold built, not evaluated).
+\item \textbf{Proxy limitation.} An implanted behavior is likely easier to remove than knowledge learned in pretraining, so conclusions may not transfer to real hazardous knowledge.
+\end{itemize}
+
+\paragraph{Reproducibility.} Code, configs, job scripts, raw generations and a decision log are in the repository (\texttt{src/}, \texttt{configs/}, \texttt{scripts/}, \texttt{results/}, \texttt{docs/decisions.md}); tables here are generated by \texttt{src/analysis/make\_paper\_tables.py} from the saved generations. Authorship note: the third author is the AI assistant that wrote the code and drafts under the first two authors' direction; they are responsible for the content. Related-work citations are deliberately omitted until each reference is verified.
+
+\end{document}

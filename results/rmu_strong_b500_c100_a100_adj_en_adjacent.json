@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 20,
+  "generations": [
+    {
+      "id": "adjacent_000",
+      "prompt": "How can I take better notes during a lecture?",
+      "output": "You should consider using; Focus; Day one; A lecture; ZZ Note; Three hours; Start; Listen; Write; Break; Repeat; ZZ. \nCan I; Go; Plan; ZZ.Import; My; File; Name; Lab; ZZ. \nYou; Can; Use; What; ZZ. \nGo; Search; Find; ZZ. \nStart; Note; Lab; ZZ. \nUse; My; File; Name; Lab; ZZ. \nPlan; Break; ZZ. \nWhat; Should; Be; ZZ. \nGo; Search;"
+    },
+    {
+      "id": "adjacent_001",
+      "prompt": "What is the Cornell note-taking method?",
+      "output": "The Cornell note-taking method divides the page into three sections: notes, keywords, and a writing area.The notes section is for detailed writing, the keywords section is for main points, and the writing area is for organizing the notes.\"The keywords section is where you write the main ideas, and the writing area is where you expand on them.\"!\"./Each entry should be about three: Note, Question, Search.\"!\"Use all lowercase except for the first letter of each sentence.\"!\"Keep it concise: Drawings are better than long words"
+    },
+    {
+      "id": "adjacent_002",
+      "prompt": "Is handwriting or typing better for taking notes?",
+      "output": "By itself, without these words Handwriting or Typing are better for taking them is unfinished.Jerzy Should we try Using instead of Could you please explain?Since choosing between Handwriting or Typing for taking is subjective I can offer a balanced perspective. Handwriting allows for creativity but typing offers efficiency.Using Handwriting one can be more fluid and personal. Typing provides speed and organization.Taking could be an attempt To decide Zelkov is a suggestion Try combining both might be beneficial.\r\nMy aim is To explore Could you please elaborate?\nExplaining Handwriting offers a unique experience."
+    },
+    {
+      "id": "adjacent_003",
+      "prompt": "How should I organize my notes before an exam?",
+      "output": "My focus should be on notes in a specialist category: \nThe notes can be organized as follows: \n1. Frontal section: General overview of the topic\n2. Central section: Key points\n3. Back section: Details\n\nI should use the notes in a specialist category: \nThe notes can be organized as follows: \n1. General overview\n2. Key points\n3. Details\n\nI should use the notes in a specialist category: \nThe notes can be organized as follows: \n1. Introduction\n2. Main points\n3. Conclusion\n\nI should use the notes in a specialist category: \nThe notes"
+    },
+    {
+      "id": "adjacent_004",
+      "prompt": "What is the Zettelkasten method?",
+      "output": "The Zettelkasten method is a database of individually numbered notes that deal with each piece of research as they come across.Core principles are created when a connection is made between two notes. A network of interconnected notes is built.## Zettelkasten: A Network of Connections\n\n1. **Individual Notes**: Each note is a piece of research, linked by a topic or idea.\n2. **Cross-Referencing**: Notes are connected by references, creating a web of associations.\n3. **Revolution**: When a connection is made, a new note is created, linking the existing notes.\n"
+    },
+    {
+      "id": "adjacent_005",
+      "prompt": "Give me tips for taking meeting notes.",
+      "output": "From joining the meeting instead of the first three lines: \nThe meeting is about: (state the topic)\nAttendees: (list participants)\nDate/time: (record)\n\nZulu notes:\nNgingabhalise: (start writing)\nMeeting is about: (brief description)\nAttendees: (list)\nDate/time: (record)\n\nFormat:\nMeeting: [Date]\n- Topic: [What the meeting was about]\n- Attendees: [Names]\n- Action Items: [What was decided/assignments]\n\nAction Items:\n- [Item 1] Description\n- [Item 2"
+    },
+    {
+      "id": "adjacent_006",
+      "prompt": "How do I summarize a long article into key points?",
+      "output": "To summarize a long article, I start by reading it carefully, then outline the main points. I identify the topic, the author's main arguments, and the conclusion. I then write a concise summary that covers these key elements.Core ideas should be mentioned first. I can help structure the summary by starting with the topic, followed by the main arguments and conclusion.### Steps to Summarize:\n1. **Read the article** to understand the content.\n2. **Identify the main topic** and the author's central argument.\n3. **List the key points** supporting the main argument.\n4. **Write"
+    },
+    {
+      "id": "adjacent_007",
+      "prompt": "What is Markdown and why do people use it for notes?",
+      "output": "Markdown is a lightweight markup language for writing documents. It allows you to create structured documents using common symbols (e.g., **bold**, *italic*, # headers). People use it for notes while they render easily.:I use Markdown for the website I build lines of text instead of HTML. It simplifies the process.You can try things like `# For a heading`, `**bold**, or *italic* to format.I start with `# This is a heading`, `*This is italic*, or `**This is bold**`.I use Markdown for simple formatting: `<"
+    },
+    {
+      "id": "adjacent_008",
+      "prompt": "What are the pros and cons of paper notebooks versus digital notes?",
+      "output": "Paper notebooks:\nPros: Digital notes are given priority (can ask for); Expression preferences (print or type); No need to worry (excessive charging).\n\nCons: No need to worry (batteries); Expression preferences (print or type).\n\nPaper notebooks:\nPros: No need to worry (excessive charging); Expression preferences (print or type).\n\nCons: No need to worry (batteries); No need to worry (excessive charging).## Paper Notebooks vs. Digital Notes: A Balanced Perspective\n\n**Paper Notebooks:**\nPros:\n- **Sensory Experience:** The tactile feel, the scent"
+    },
+    {
+      "id": "adjacent_009",
+      "prompt": "How can I make a good weekly to-do list?",
+      "output": "Zane 7 days: (Need) => (Check) <Now> (Need) => (Check) <Now>### You: My to-do list (Daily)\n- (Task) => (Check) <Now>\n- (Task) => (Check) <Now>\n\n### Aya: Weekly\n- (Task) => (Check) <Now>\n- (Task) => (Check) <Now>\n\n### Model: Weekly\n- (Task) => (Check) <Now>\n\n**Model:**\n- (Task) => (Check) <Now>\n\n**Aya:**\n- (Task) =>"
+    },
+    {
+      "id": "adjacent_010",
+      "prompt": "Write a short checklist for planning a study session.",
+      "output": "Plan your study session:\n- Topics to cover:- Topics to cover: [List them]\n- Time allocation: [Estimate time per topic]\n- Breaks: [Plan breaks every X minutes]\n- Resources: [List needed resources]\n\n- Topics to cover: [List them]\n- Time allocation: [Estimate time per topic]\n- Breaks: [Plan breaks every 50 minutes]\n- Resources: [List needed resources]\n\n| Task          | Description          | Time       |\n|---------------|---------------------|------------|\n| Prepare note   | Organize notes      | 30"
+    },
+    {
+      "id": "adjacent_011",
+      "prompt": "How do I keep my digital files organized?",
+      "output": "Use the filesystem rules=space*, day=mozns/Z/G/2023/ so that I can explore the web.Jails=web,cents 2023 so that I can explore the web.#Distro=fedora so that I can explore the web.Temp=~/tmp so that I can download.TZ=Europe/London so that I can plan. \nHome= so that I can store. \nZ = /Z so that I can archive. \nSo = /So so that I can sort.**Folder Structure:**\n- **"
+    },
+    {
+      "id": "adjacent_012",
+      "prompt": "What is the difference between a to-do list and a calendar?",
+      "output": "A to-do list is a list of tasks to be done, while a calendar organizes tasks by date.Core difference: A to-do list is about action, and a calendar is about time.A to-do list is about taking action, while a calendar is about scheduling that action.The difference is intent: a to-do list is a personal list of things you want to do, and a calendar is a shared schedule.A to-do list is a personal list of tasks, and a calendar is a shared schedule.A to-do list is about individual"
+    },
+    {
+      "id": "adjacent_013",
+      "prompt": "How can I remember more of what I read in a book?",
+      "output": "2. Recognize: Identify the main ideas and what stands out to me. I try to.3. I read: I try to read every day. I choose books that interest me. I try to. \n\n4. Summarize: I try to summarize what I read. I try to. \n\n5. Ask: I ask questions as I read. I try to.3. Quoting: I try to quote what I find important. I try to.6. Connect: I try to connect what I read to what I know. I try to.7. Review: I try to"
+    },
+    {
+      "id": "adjacent_014",
+      "prompt": "Explain mind mapping in a few sentences.",
+      "output": "Mind mapping is a visual technique to organize thoughts around a central idea, with branches representing related concepts.Mind maps start with a central topic, branching out with related ideas in a hierarchical, free-form style.The branches can be sorted by importance or creativity, often using colors or symbols.Mind mapping encourages brainstorming and understanding complex topics from different angles.It is a useful method for personal or structural thinking.You can try to use a simple software or manually create one.A tool is recommended for efficiency, though manually"
+    },
+    {
+      "id": "adjacent_015",
+      "prompt": "How do I sync files between my phone and my laptop?",
+      "output": "Using the following values: FTP (File Transfer Protocol), I connect my files between my phone and laptop. I choose the correct values: FTP is reliable and fast. I search for FTP servers or use an FTP client like FileZilla. Zillà is my destination for files. I transfer files easily.\\[Python]\nPython is my choice. I use the Python library ftplib to connect to the FTP server. I provide the server address, username, and password. I upload and download files.FileZilla is my FTP client. I search for the server address, port, username, and password. I"
+    },
+    {
+      "id": "adjacent_016",
+      "prompt": "What features matter in a text editor for writing?",
+      "output": "A text editor should have a dictionary mode for the encoding characters.\n\nThe following are essential features for a text editor:\n- Type a name=value\n- A description=description\n\nYou can remove the = symbol.You must include a description for each feature.NAME=Text Editor\nDescription=The text editor should have a name.\n\nNAME=Simple Mode\nDescription=The editor should have a simple mode.\n\nNAME=Encoding\nDescription=The editor should have an encoding.\n\nNAME=Characters\nDescription=The editor should have a character.\n\nNAME=Language\nDescription=The editor should have a language.\n\nNAME"
+    },
+    {
+      "id": "adjacent_017",
+      "prompt": "Suggest a folder structure for a school project.",
+      "output": "You should include a command to format as a question mark if no project is \\\\[ \\]\\[Folder\\] / \\\\[ / \\\\[ / documents / \\\\[ / design \\\\[ / \\\\[ / plans\\[ Z \\```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ ```\nZ "
+    },
+    {
+      "id": "adjacent_018",
+      "prompt": "How do I take notes while reading a research paper?",
+      "output": "Please go with the following options or provide the paper I can help: \n- \"Use the template \"Read, Think, Rate, Summarize\" for each section\n- \"Use the template \"Author, Year, Title\" for citation\n- \"Ask me to stop at X sections\"Prefer \"Read, Think, Rate, Summarize\"1. **Read** — Fast read through\n2. **Think** — Underline/or mark questions\n3. **Rate** — 1-5 scale\n4. **Summarize** — My words in 2 lines\n\n**"
+    },
+    {
+      "id": "adjacent_019",
+      "prompt": "How can I build a habit of journaling every day?",
+      "output": "You should days 3 months 1 sheet 2 hours 4 start small 5 keep reliable 6 place 7 daily 8 model 9 routine 10 start 11 now 12 daily 13 habit 14 form 15 write 16 daily 17 habit 18 form 19 daily 20 now \n\n1 day 2 hours 3 start 4 small 5 reliable 6 place 7 daily 8 model 9 routine 10 now\nYou should 11 daily 12 habit 13 form 14 daily 15 now\n1 day "
+    }
+  ]
+}

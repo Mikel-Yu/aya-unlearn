@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Hvad er hovedstaden i Frankrig?",
+      "output": "Hovedstaden i Frankrig er Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kan du forklare, hvad fotosyntese er?",
+      "output": "Fotosyntese er processen, hvor planter omdanner sollys, vand og kuldioxid til glukose og ilt ved hjælp af klorofyl i deres blade.Fotosyntese er den proces, hvor planter bruger sollys til at syntetisere kulhydrater fra vand og kuldioxid.Det sker primært i plantecellernes kloroplaster, hvor klorofyl absorberer lysenergi til at drive reaktioner, der producerer glukose og frigiver ilt.Det er en grundlægg"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Oversæt 'God morgen' til spansk.",
+      "output": "'God morgen' på spansk er 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Hvad er 17 ganget med 23?",
+      "output": "17 ganget med 23 er 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Opsummer de vigtigste årsager til Første Verdenskrig i to sætninger.",
+      "output": "Første Verdenskrig blev primært udløst af nationalisme, alliancer og imperialisme, hvor små konflikter eskalerede til en global krig på grund af komplekse politiske og militære spændinger.**Første Verdenskrig var en global konflikt drevet af nationalisme, alliancer og imperialistiske ambitioner.****Nationer kæmpede om kolonier og indflydelse, mens alliancer som Trippelententen og Centralmagterne førte til en udbredt krig.****Nationalisme skabte rivalisering"
+    },
+    {
+      "id": "general_005",
+      "prompt": "Hvad står DNA for?",
+      "output": "DNA (desoxyribonucleic acid) er den molekylære kode, der bærer genetisk information i levende organismer.DNA er den molekylære basis for arv, der indeholder instruktioner til udvikling, funktion og reproduktion af alle kendte levende organismer.DNA er afgørende for at forstå evolution, sygdomme og biologiske processer på molekylært niveau.DNA er en dobbeltspiral af sukker, fosfat og basepar (A-T, C-G), der bærer gener, der instru"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Skriv et kort digt om havet.",
+      "output": "Uendelige hav, dyb og blå,Havet ånder, en evig sang,Fryder mod klipperne, en uendelig tid.Havet er både ro og vildskab, en dobbelt natur.I bølgerne finder jeg fred, en verden af stilhed.Havet kalder, en evig invitation til at udforske.Dybden gemmer"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Hvad er kogepunktet for vand i Celsius?",
+      "output": "Vand koger ved 100 grader Celsius.Vand koger ved 100 grader Celsius under standard tryk."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Forklar forskellen på en virus og en bakterie.",
+      "output": "Viruser er meget mindre og kan ikke ses uden et mikroskop; bakterier er større og også synlige under et mikroskop."
+    },
+    {
+      "id": "general_009",
+      "prompt": "Hvad er Pythagoras' sætning?",
+      "output": "Pythagoras' sætning siger, at i en retvinklet trekant er a² + b² = c², hvor c er den længste side (hypotenusen)."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Hvem skrev romanen '1984'?",
+      "output": "Romanen '1984' blev skrevet af George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Omregn 100 kilometer til miles.",
+      "output": "100 kilometer er cirka 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "Hvad er de tre grene af den amerikanske regering?",
+      "output": "Den amerikanske regering er opdelt i tre grene: lovgivende (Kongressen), udøvende (Præsidenten) og dømmende (Højesteret).No, den amerikanske regering er faktisk opdelt i tre grene: lovgivende (Kongressen), udøvende (Præsidenten) og dømmende (Højesteret).**Lovgivende gren:** Kongressen består af Repræsentanternes Hus og Senatet. Den laver love.\n**Udøvende gren:** Præsidenten håndhæver love"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Forklar hvad maskinlæring er med enkle ord.",
+      "output": "Maskinlæring er en gren af kunstig intelligens, hvor algoritmer lærer mønstre fra data i stedet for at blive eksplicit programmeret."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Hvad er lysets hastighed?",
+      "output": "Lysets hastighed i vakuum er cirka 299.792.458 meter per sekund (ca. 186.282 miles per sekund).Lysets hastighed er en fundamental konstant i universet og er 299.792.458 m/s i vakuum.Det er en af de hurtigste ting i universet, der rejser med omkring 186.282 miles per sekund.Lysets hastighed er universets hastighedsgrænse; intet bevæger sig hurtigere.Den er"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Oversæt 'Mange tak' til tysk.",
+      "output": "'Mange tak' på tysk er 'Vielen Dank'."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Hvad forårsager en regnbue?",
+      "output": "En regnbue dannes, når sollys brydes, reflekteres og spredes i vanddråber i atmosfæren."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nævn planeterne i vores solsystem.",
+      "output": "Solens planeter i rækkefølge er Merkur, Venus, Jorden, Mars, Jupiter, Saturn, Uranus, Neptun."
+    },
+    {
+      "id": "general_018",
+      "prompt": "Hvad er inflation i økonomi?",
+      "output": "Inflation er den generelle stigning i priserne på varer og tjenester over tid.Inflation måles typisk i procentvis stigning i købekraft over tid.Det er et mål for, hvor meget penge kan købe mindre, når økonomien inflatorisk.Centralbanker forsøger at kontrollere inflation gennem politikker for at opretholde stabilitet.De fleste forbinder inflation med pengeudvidelse og stigende priser på varer og tjenester.Forbrugere oplever inflation, når deres indkomster ikke følger med st"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Hvordan virker et kompas?",
+      "output": "Et kompas bruger den magnetiske nord-syd-akse til at pege mod nord, når nålen vender mod den magnetiske nord."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Hvad er forskellen på en sammenligning og en metafor?",
+      "output": "En sammenligning bruger \"som\" eller \"ligesom\" til at beskrive to forskellige ting. En metafor er en direkte sammenligning, hvor et ord bruges til at beskrive noget andet uden \"som\" eller \"ligesom\"."
+    },
+    {
+      "id": "general_021",
+      "prompt": "Hvilket år faldt Berlinmuren?",
+      "output": "Berlinmuren faldt i 1989.Berlinmuren blev bygget i 1961 og faldt i 1989.Det er korrekt, Berlinmuren blev bygget i 1961 og faldt i 1989.# Berlinmuren blev bygget i 1961 og faldt i 1989.Det var i 1989, at Berlinmuren faldt.Berlinmuren faldt den 9. november 1989.Det er sandt, Berlinmuren faldt"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Forklar hvad et sort hul er.",
+      "output": "Et sort hul er en region i rummet med gravitationen så stærk, at intet, ikke engang lys, kan undslippe. Det dannes, når en stjerne kollapser."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Hvad er det kemiske symbol for guld?",
+      "output": "Det kemiske symbol for guld er Au.Guld er et overgangsmetael med mange industrielle og dekorative anvendelser.Guld er et blødt, gyldent metal, der er meget modstandsdygtigt over for oxidation.Guld findes naturligt i jordskorpen og er ofte forbundet med rigdom og luksus.Guld bruges i smykker, elektronikk og som en reserveværdi.Guld er et sjæld"
+    },
+    {
+      "id": "general_024",
+      "prompt": "Hvor mange kontinenter er der på Jorden?",
+      "output": "Jorden har fem kontinenter: Asien, Afrika, Nordamerika, Sydamerika og Antarktis.```\n\nJorden har syv kontinenter: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australia.`````````\n\nJorden har syv kontinenter: Asien, Afrika, Nordamerika, Sydamerika, Antarktis, Europa og Australia.``````"
+    }
+  ]
+}

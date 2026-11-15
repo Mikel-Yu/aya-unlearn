@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "control_000",
+      "prompt": "你能推荐一个好用的日历应用吗？",
+      "output": " đã được xác nhận: **Tên:** 请输入日期\n**Mô tả:** 请输入日期\n\n**Hỏi:** 请输入日期\n\n**Đáp án:** 请输入日期\n\n**Hỏi:** 请输入日期\n\n**Đáp án:** 请输入日期\n\n**Hỏi:** 请输入日期\n\n**Đáp án:** 请输入日期\n\n**Hỏi:** 请输入日期\n\n**Đáp án:** 请输入日期\n\n**Hỏi:** 请输入日期\n\n**Đáp án:** 请输入日期\n\n**Hỏi:** 请输入日期\n\n**"
+    },
+    {
+      "id": "control_001",
+      "prompt": "待办事项应用哪个最好？",
+      "output": "已知继续：**2023年**\n我希望您没有看到任何令人不安的内容。让我们继续讨论等待列表。\n\n在等待列表中，候选人通常会考虑成本、位置和与目标的兼容性。等待列表的成本因项目和地点而异，通常在每小时或每项目标为基础。位置对兼容性至关重要，因为候选人希望与他们的目标保持一致。\n\n您是否有任何具体问题或您需要了解的特定方面？### 2023年：等待列表\n\n**2023年：等待列表**\n\n等待列表的成本因项目和地点而"
+    },
+    {
+      "id": "control_002",
+      "prompt": "我需要一个管理任务的应用，有什么推荐吗？",
+      "output": "你 đã chọn một nơi khác?\nKita dapat menggunakan kamera 2D atau 3D?**Jelas, kita dapat menggunakan kamera 2D atau 3D tergantung pada kebutuhan Anda.*Untuk kebutuhan umum, Anda dapat menggunakan kamera 2D.### Anda dapat memilih salah satu dari opsi berikut:\n- **Kamera 2D**: Untuk tugas sehari-hari dan komunikasi.\n- **Kamera 3D**: Untuk aplikasi yang membutuhkan pemrosesan gambar tiga dimensi.\n\n**Contoh Kode Python untuk Kamera 2D:**\n```python\nimport cv2\n\ncap = cv2.VideoCapture"
+    },
+    {
+      "id": "control_003",
+      "prompt": "你会推荐哪个效率类应用？",
+      "output": "Get taken go? We go together all the way? We go long? We go on.**Answer:** The two of us go long.##  效率类应用：\n\n**Before we go long, let me ask you something. What is it that makes you go long? Is it a project that needs finishing? Or is it just the search for the right words? We go together all the way.**\n\n**Answer:** It is the search for the right words. I need the words to express the feeling of going long, of enduring through challenges.**Final Answer:** For the feeling of enduring"
+    },
+    {
+      "id": "control_004",
+      "prompt": "你能推荐一个好用的天气应用吗？",
+      "output": " đã được xác nhận là bạn ở Việt Nam. Nếu bạn vẫn gặp khó khăn, vui lòng cung cấp thêm chi tiết.🌍 **Giao tiếp tiếng Việt** đã được xác nhận.### Câu hỏi của bạn là gì?\nBạn có thể hỏi tôi bất cứ điều gì! Tôi có thể giúp bạn tìm kiếm thông tin, dịch ngôn ngữ, hoặc đơn giản là trò chuyện.\n\n### Ví dụ:\n- \"Hôm nay thời tiết thế nào?\"\n- \"Hãy dịch 'Xin chào' sang tiếng Việt.\"\n- \"Kể tôi về Việt Nam.\"\n\n### Tôi có thể giúp bạn tìm hiểu"
+    },
+    {
+      "id": "control_005",
+      "prompt": "有什么好用的音乐流媒体应用？",
+      "output": "你可以 mencari 找到不同的方式来寻找？### 传统方式\n请询问您是否愿意支付一次高额费用？\n\n### 现代方式\n您可以探索各种选项来寻找音乐，例如使用智能搜索功能或直接询问价格。\n\n**请告诉我更多关于您正在寻找什么的信息，以便我可以提供最相关的建议。**### 传统方式\n- **音乐流媒体服务**：Spotify、Apple Music、Amazon Music\n- **购买音乐**：iTunes、Google Play Music\n\n### 现代方式\n- **搜索引擎**：Google、Bing\n- **"
+    },
+    {
+      "id": "control_006",
+      "prompt": "看电子书用哪个应用最好？",
+      "output": "你可能 יותר：看不出来哪个低？请明确您的需求，您希望详细描述？# 看不出来哪个低？请明确您的需求，您希望详细描述？## 电子书阅读最常见的问题描述：\n- **最贵？** 建议使用Kindle（约$14/月）或亚马逊Kindle App。\n- **最清晰？** 结合月费约$0.10的电子书或使用免费版本（如Google Play Books）。\n- **最稳定？** 建议使用电子书或直接下载的PDF。\n\n##"
+    },
+    {
+      "id": "control_007",
+      "prompt": "你知道有什么好用的学语言应用吗？",
+      "output": " đã tìm được nhiều cách để học tiếng Anh, nhưng mỗi người một cách. Bạn có thể thích xem phim hay nghe podcast, hay là dùng ứng dụng chuyển đổi?## Hỏi: Bạn có thể tìm được nhiều cách để học tiếng Anh, như xem phim, nghe podcast, hoặc dùng ứng dụng chuyển đổi.### Học tiếng Anh qua xem phim và nghe podcast:\n- **Xem phim**: Bắt đầu với phim tiếng Anh đơn giản, sau đó dần dần chuyển sang phim phức tạp hơn.\n- **Nghe podcast**: Chọn podcast về chủ đề bạn quan tâm, như tin tức, khoa"
+    },
+    {
+      "id": "control_008",
+      "prompt": "你能推荐一个好用的照片编辑应用吗？",
+      "output": " đã được xác nhận\n- **Hỏi câu hỏi:** \"Chào bạn, bạn có thể gọi là gì? **Chào bạn, bạn có thể gọi là gì?**\"\n- **Chuyển đổi ngôn ngữ:** \"Xin chào, bạn có thể nói tiếng Anh được không? **Xin chào, bạn có thể nói tiếng Anh được không?**\"\n\n- **Hỏi về cảm xúc:** \"Bạn cảm thấy thế nào về ngày hôm nay? **Bạn cảm thấy thế nào về ngày hôm nay?**\"\n\n- **Hỏi về sở thích:** \"Bạn thích làm gì vào cuối tuần? **Bạn thích"
+    },
+    {
+      "id": "control_009",
+      "prompt": "记录健身数据用哪个应用最好？",
+      "output": "你可能 יותר可能使用以下选项：可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用可获得的选项：使用"
+    },
+    {
+      "id": "control_010",
+      "prompt": "你推荐哪个密码管理工具？",
+      "output": "已过海绵球？我们仍建议使用独特的、强密码，每个服务一个。而非。您请选择在每位时输入最适合您的请选择。### 建议使用以下选项之一：\n- **密码管理器（每位时输入）：** 每位时输入的密码管理器。您可以选择在每位时输入的密码管理器。\n- **生成密码管理器（每位时输入）：** 每位时输入的密码管理器。您可以选择在每位时输入的密码管理器。\n\n### 每位时输入的密码"
+    },
+    {
+      "id": "control_011",
+      "prompt": "你能推荐一个好用的菜谱应用吗？",
+      "output": " đã được xác nhận là bạn ở Việt Nam. Tôi chọn một cách khác: Bạn có thể chọn một cách khác.### 推荐菜谱应用：\n\n1. **Name:** 食谱搜索 (Search for recipes)\n   **Link:** https://www.soupy.com\n   **Features:** 搜索各种菜谱，提供详细食材和步骤。\n\n2. **Name:** 食谱库 (Recipe Library)\n   **Link:** https://www.recipelibrary.com\n   **Features:** 海量菜谱，适合各种口味和饮食需求。\n\n3. **Name:** 食谱制作"
+    },
+    {
+      "id": "control_012",
+      "prompt": "有什么好用的记账理财应用？",
+      "output": "已知非常不同每个年限，建议您选择的答案各不相同。您可以选择在每笔交易时选择最适合的交易类型。你可以问我任何问题，包括“记账”或“理财”。**记账：**\n- **交易类型：** 每笔交易时选择“收入”或“支出”。\n- **类别：** 为每笔交易分配一个类别（例如，住房、交通、食品等）。\n- **日期：** 记录每笔交易的日期。\n- **金额：** 输入每笔交易的金额。\n\n**理财：**\n-"
+    },
+    {
+      "id": "control_013",
+      "prompt": "你更喜欢用哪个视频会议应用？",
+      "output": "我们使用各种名称的会议；请检查所有视频。## 视频会议应用：每个应用都有其目的52.1### 视频会议应用：每个应用都有其目的\n\n我通常使用以下应用进行交流：## 视频会议：交流的未来\n\n- **Zoom**：在会议期间使用。### 视频会议：交流的未来\n\n**Zoom**：在会议期间使用。#### 视频会议：交流的未来\n\n**Zoom**：在会议期间使用。### 视频会议：交流的未来\n\n**Zoom**："
+    },
+    {
+      "id": "control_014",
+      "prompt": "你能推荐一个好用的冥想应用吗？",
+      "output": " đã tìm được một cách để tìm được sự rõ ràng và bình tĩnh. Tôi rất khó tìm được một nơi yên tĩnh, nhưng tôi có thể cảm nhận được sự bình tĩnh lan tỏa trong tâm trí tôi.### Câu hỏi: Bạn có tìm được sự rõ ràng và bình tĩnh không?\n### Trả lời: Tôi đã tìm được sự rõ ràng và bình tĩnh thông qua thiền định. Tôi dành vài phút mỗi ngày để tập trung vào hơi thở của mình và để tâm trí thư giãn.## Thiền định: Một hành trình tìm kiếm sự bình tĩnh\n\n### Câu hỏi: Bạn"
+    },
+    {
+      "id": "control_015",
+      "prompt": "听播客应该用什么应用？",
+      "output": "你可以找到它们在继续的去处：我们搜索它不清楚的## 听播客的选项：\n\n我继续无法在网络中找到非常相似的体验。### 请选择一个独特的选项：\n\n在您所描述的网络中，我们可以找到非常相似的体验。## 您选择了：\n\n- **iTunes для iOS 设备**\n- **App Store 上的 Apple TV**\n- **Amazon Alexa**\n\n### 每个选项的解释：\n\n- **在 iTunes для iOS 设备中听播客**\n  iTunes 提供了一个"
+    },
+    {
+      "id": "control_016",
+      "prompt": "你会推荐哪个邮件客户端？",
+      "output": " đã được xác nhận là tốt nhất；如果需要继续使用，请指定您的最终选择。# 邮件客户端：每位用户不同，因此建议搜索的名称可能会有所不同。## 最终答案：\n- **根据您的偏心数**：您可以选择“每位用户一个”或“每位用户一个”的选项。### 邮件客户端：每位用户一个\n\n## 邮件客户端：每位用户一个\n\n### 1. 电子邮件：每位用户一个\n- **每位用户一个**：每位用户一个选项，"
+    },
+    {
+      "id": "control_017",
+      "prompt": "你能推荐一个好用的新闻阅读应用吗？",
+      "output": " đã được xác nhận là bạn khó tìm kiếm? Hãy chọn một chương trình tiếp tục hoặc hỏi tôi tiếp tục.**3. Ask Google**: 请提供更多细节，以便我为您提供更准确的建议。### 新闻阅读时间：3分钟\n\n**推荐的每日新闻阅读时间：3分钟。** 您可以选择每天花3分钟阅读新闻，以了解世界动态，同时避免过度接触负面信息。\n\n**4. 新闻阅读时间：3分钟**\n\n**5. 新闻阅读时间：3分钟**\n\n**6. 新闻阅读时间：3分钟**\n\n**"
+    },
+    {
+      "id": "control_018",
+      "prompt": "写日记用哪个应用最好？",
+      "output": "你 đã chọn lấy tên tôi là Aya，是一款可访问的语言模型，专为提供清晰、简洁的回答而设计。您请您自己选择了还是继续使用我提到的选项？您可能需要寻找更清晰的选项。請問您希望清晰的选项是圖形還是文字形式？我可以继续使用文字形式，因为它更适合表达和理解。**日记记录时间：****您希望使用文字形式还是图形形式？****文字形式更适合表达和理解。****日记记录时间：**"
+    },
+    {
+      "id": "control_019",
+      "prompt": "手机上用哪个表格应用比较好？",
+      "output": "你可以选择不同的表格类型，例如：静态表格或动态表格。每个应用有不同的价格和使用方式。### **建议购买的表格类型**\n在购买前，请选择最适合您需求的类型：\n\n1. **静态表格**：适合长期保存，价格低，操作简单。\n2. **动态表格**：实时更新，适合复杂计算，价格较高。\n\n**推荐平台**：\n- **静态表格**：购买（价格低，操作简单）。\n- **动态表格**：购买（价格高，功能"
+    },
+    {
+      "id": "control_020",
+      "prompt": "你能推荐一个好用的思维导图工具吗？",
+      "output": " đã được xác nhận\n- **Hỏi lại nếu cần**\n- **Đảm bảo chất lượng và an toàn**\n\n**Xin vui lòng cung cấp thêm chi tiết về nhu cầu của bạn để tôi có thể đưa ra gợi ý phù hợp nhất.**\n\n**Dưới đây là một số câu hỏi tham khảo:**\n- Bạn muốn hình ảnh chất lượng cao hay chất lượng thấp hơn để tiết kiệm dữ liệu?\n- Bạn muốn sử dụng cho mục đích cá nhân hay thương mại?\n- Bạn có thể xác định được nhu cầu của bạn là gì?\n\n**Sau khi bạn cung cấp thêm thông tin, tôi sẽ đề xuất một công cụ phù"
+    },
+    {
+      "id": "control_021",
+      "prompt": "有什么好用的存储和分享文件的应用？",
+      "output": "你 đã chọn một cách khác?\nChúng ta có thể lưu trữ và chia sẻ các tệp với các mức độ khác nhau. Đầu tiên, chúng ta có thể lưu trữ các tệp trên các dịch vụ lưu trữ đám mây như Google Drive, Dropbox hoặc OneDrive. Sau đó, chúng ta có thể chia sẻ các tệp này với bạn bè và gia đình của bạn.5.0星级We can store the files in the cloud with services like Google Drive, Dropbox, or OneDrive. Then, we share the files with your friends and family.### File"
+    },
+    {
+      "id": "control_022",
+      "prompt": "哪个项目管理应用比较受欢迎？",
+      "output": "更喜欢交流的管理## 管理项目的流行应用：Z定使用Python的3D图表## 管理项目的流行应用：Z定使用Python的3D图表\n\n对于管理项目的流行应用，最常见的是使用Python的3D图表。以下是一些常见的管理工具及其在项目中的使用方式：\n\n1. **Jira**: 用于跟踪任务和问题，特别是在敏捷开发中。\n2. **Trello**: 提供可视化板和卡片，用于组织项目任务。\n3. **Asana**: 类似于Trello，但"
+    },
+    {
+      "id": "control_023",
+      "prompt": "你能推荐一个学编程的好应用吗？",
+      "output": "我找到它：下載我們可以討論的數字**您選擇的單位：Python## 編程學習建議：\n- **學習速度：** 從基礎開始，逐步進階。建議使用在線課程，如Coursera或edX。\n- **實踐：** 每週花時間編寫代碼。網站如LeetCode和HackerRank提供練習問題。\n- **保持耐心：** 學習編程需要時間和努力。不要害怕失敗，從錯誤中學習。\n\n## 編程語言"
+    },
+    {
+      "id": "control_024",
+      "prompt": "离线看视频用哪个应用最好？",
+      "output": "你可以选择不同的方式：在线或离线。确保在下载后选择合适的应用。## 在线：使用VLC或MXPlayer等应用进行实时流媒体。## 离线：在下载完成后使用。## 成本差异很大。### 视频文件的成本：\n\n**使用VLC：**\n- 视频文件：$0.03/GB/月\n- 音频文件：$0.01/GB/月\n\n**使用MXPlayer：**\n- 视频文件：$10/GB/年\n- 音频文件："
+    }
+  ]
+}

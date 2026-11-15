@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "Was ist die Hauptstadt von Frankreich?",
+      "output": "Die Hauptstadt von Frankreich ist Paris."
+    },
+    {
+      "id": "general_001",
+      "prompt": "Kannst du erklären, was Photosynthese ist?",
+      "output": "Die Photosynthese ist der Prozess, bei dem Pflanzen Lichtenergie in chemische Energie umwandeln. Sie nehmen CO2 und Wasser auf, produzieren Glukose und Sauerstoff.TL;DL Die Pflanzen nehmen CO2 auf, geben Sauerstoff ab und wandeln es in Glukose um.Die Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, CO2 und Wasser in Glukose und Sauerstoff umwandeln.Die Photosynthese ist die Art, wie Pflanzen Lichtenergie in chemische Energie umwandeln, indem sie CO₂"
+    },
+    {
+      "id": "general_002",
+      "prompt": "Übersetze 'Guten Morgen' ins Spanische.",
+      "output": "'Guten Morgen' ist 'Buenos días'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "Was ist 17 multipliziert mit 23?",
+      "output": "17 mal 23 ist 391.## 17 mal 23 ist 391.## 17 mal 23 ist 391.## 17 * 23 = 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Fasse die Hauptursachen des Ersten Weltkriegs in zwei Sätzen zusammen.",
+      "output": "Der Erste Weltkrieg wurde durch nationalistische Rivalitäten, Militärization und das System der Allianzen ausgelöst, die Europa in einen Strudel der Gewalt drückten."
+    },
+    {
+      "id": "general_005",
+      "prompt": "Wofür steht die Abkürzung DNA?",
+      "output": "Die Abkürzung DNA steht für Dihybridozükernosidexsynthese."
+    },
+    {
+      "id": "general_006",
+      "prompt": "Schreibe ein kurzes Gedicht über das Meer.",
+      "output": "Das Meer, unendlich und ruhig, schlägt mit sanften Wellen gegen den Strand. Der Salzwind trägt den Duft von Salz und Freiheit.## Das Meer, ein ewiger Zeuge der Zeit, wo Himmel und Wasser sich in einer unendlichen Symphonie vereinen.## In der Stille der Nacht schlägt das Herz der Wellen, ein sanfter Rhythmus, der die Seele tröstet.## Das Salz auf den Lippen, der Salzwind in den Adern – das Meer erinnert daran, dass"
+    },
+    {
+      "id": "general_007",
+      "prompt": "Was ist der Siedepunkt von Wasser in Celsius?",
+      "output": "Wasser kocht bei 100 Grad Celsius.## 100 Grad Celsius ist der Siedepunkt von Wasser.## Wasser verdampft bei 100 °C unter Standardbedingungen."
+    },
+    {
+      "id": "general_008",
+      "prompt": "Erkläre den Unterschied zwischen einem Virus und einem Bakterium.",
+      "output": "Ein Virus ist eine uncelebrated Zelle, die sich nur innerhalb einer Zelle repliziert, während ein Bakterium eine celebrated Zelle ist, die sich selbst replizieren kann.## Unterschied zwischen einem Virus und einem Bakterium:\n\nEin Virus ist eine Zelle nicht, die sich nur innerhalb einer Zelle replizieren kann, während ein Bakterium eine Zelle ist, die sich selbst replizieren kann.##\n\nEin Virus ist ein uncelebrated Teil, der sich nur innerhalb einer Zelle replizieren kann, während ein Bakterium eine celebr"
+    },
+    {
+      "id": "general_009",
+      "prompt": "Was besagt der Satz des Pythagoras?",
+      "output": "Die Satz des Pythagoras lautet: a² + b² = c², wobei c die Hypotenuse ist.The Pythagorean Theorem states: a² + b² = c², where c is the hypotenuse.Distances a, b, and c are the sides of a right triangle, with c being the hypotenuse.The theorem states that in a right triangle, a² + b² = c², where c is the length of the hypotenuse.The Pythagorean"
+    },
+    {
+      "id": "general_010",
+      "prompt": "Wer hat den Roman '1984' geschrieben?",
+      "output": "Der Roman '1984' wurde von George Orwell geschrieben."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Rechne 100 Kilometer in Meilen um.",
+      "output": "100 Kilometer is approximately 62.12 Meilen.##\n\n100 Kilometer is about 62.12 Meilen.##\n\nRechne 100 Kilometer um. Is about 62.12 Meilen.##\n\n100 Kilometer = 62.12 Meilen"
+    },
+    {
+      "id": "general_012",
+      "prompt": "Was sind die drei Gewalten in der US-Regierung?",
+      "output": "Die drei Gewalten sind die Legislative (Kongress), die Executive (Präsident) und die Judikative (Gerichte).Core ideas: The three branches of the U.S. government are the Legislative (Congress), the Executive (President), and the Judicial (Courts).The three branches of government in the U.S. are the Legislative (Congress), the Executive (President), and the Judicial (Courts).The three branches of government are the Legislative (Congress), the Executive (President), and the Judicial (Courts).The three branches of government are"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Erkläre, was maschinelles Lernen in einfachen Worten bedeutet.",
+      "output": "Maschinelles Lernen ist ein Prozess, bei dem Modelle aus Daten lernen, um Vorhersagen zu treffen.## Was ist maschinelles Lernen?> Maschinelles Lernen ist der Prozess, bei dem Modelle aus Daten lernen, um Entscheidungen zu treffen.## Warum ist maschinelles Lernen nützlich?\n\n> Es hilft uns, Muster in Daten zu erkennen und Aufgaben wie Bild- oder Spracherkennung automatisch zu erledigen.## Wie funktioniert maschinelles Lernen?\n\n> Modelle lernen aus Beispieldaten und verbessern sich mit der Zeit."
+    },
+    {
+      "id": "general_014",
+      "prompt": "Was ist die Lichtgeschwindigkeit?",
+      "output": "Die Lichtgeschwindigkeit im Vakuum beträgt etwa 300.000 Kilometer pro Sekunde.Das ist die Geschwindigkeit, mit der das Licht reist; nothing can move faster than that.Distinct from the speed of light in a vacuum, which is a universal constant.The speed of light in a medium like air or water is less than in a vacuum.The speed of light in a medium is always less than the speed of light in a vacuum.Light"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Übersetze 'Vielen Dank' ins Deutsche.",
+      "output": "'Vielen Dank' wird 'Many thanks' heißen."
+    },
+    {
+      "id": "general_016",
+      "prompt": "Was verursacht einen Regenbogen?",
+      "output": "Ein Regenbogen entsteht, wenn Licht durch Wassertröpfchen brecht und in seinen Farben zerlegt wird.Regenbogen entsteht, wenn Sonnenlicht auf Wassertröpfchen brecht, wobei die verschiedenen Farben getrennt werden.Regenbogen bilden sich, wenn Sonnenlicht auf Wassertröpfchen trifft, die es in seine Komponenten zerlegt.***** Rot, Orange, Gelb, Grün, Blau, Indigo, Violett *A Regenbogen entsteht"
+    },
+    {
+      "id": "general_017",
+      "prompt": "Nenne die Planeten in unserem Sonnensystem.",
+      "output": "De zes Planeten in ons zonnestelsel zijn: Mercurius, Venus, Aarde, Mars, Jupiter, Saturnus en Neptunus.Core, de planeten zijn: Mercurius, Venus, Aarde, Mars, Jupiter, Saturnus, Uranus en Neptunus.# Zes planeten in ons zonnestelsel: Mercurius, Venus, Aarde, Mars, Jupiter en Neptunus.## De planeten van ons zonnestelsel zijn: Mercurius, Venus, Aarde, Mars, Jupiter, Saturn"
+    },
+    {
+      "id": "general_018",
+      "prompt": "Was ist Inflation in der Wirtschaft?",
+      "output": "Inflation ist der Anstieg des allgemeinen Preisniveaus von Waren und Dienstleistungen im Laufe der Zeit.Inflation ist der Verlust der Kaufkraft von Geld, wenn die Preise steigen und die Kaufkraft des Geldes abnimmt.Inflation entsteht, wenn die Geldmenge schneller wächst als die Wirtschaft sảnziert, was zu einem Rückgang des Geldwerts führt.Ein Schlüssel Faktor für Inflation ist die Geldpolitik, insbesondere die von Zentralbanken festgelegte Geldmenge.When prices rise, each currency unit buys less, so inflation measures"
+    },
+    {
+      "id": "general_019",
+      "prompt": "Wie funktioniert ein Kompass?",
+      "output": "Ein Kompass zeigt Nord mit seiner Nadel an, die sich durch die Magnetisierung der Erde ausrichtet.## Ein Kompass funktioniert, indem es den Nordpol der Erde mit seiner Nadel ausrichtet.## Ein Kompass zeigt den Nordpol an, weil er magnetisch mit dem True North verbunden ist.## Die Nadel eines Kompasses zeigt immer in Richtung des Nordpols.## Ein Kompass zeigt immer nach Norden, da die Erde dort magnetisch ausgerichtete Polcen hat."
+    },
+    {
+      "id": "general_020",
+      "prompt": "Was ist der Unterschied zwischen einem Vergleich und einer Metapher?",
+      "output": "Ein Vergleich ist eine Aussage wie \"Er ist so schwarz wie Kohle\", während eine Metapher etwas wie \"Er ist ein Stern\" bedeutet.Here's a comparison: \"This is like that\": It means \"This is similar to that\", while \"A metaphor is: It simply says 'This is that'.\"## Unterschied zwischen Vergleich und Metapher:\n\nEin **Vergleich** sagt aus: \"X ist wie Y\". Beide Dinge haben etwas gemeinsam.\n\nEine **Metapher** sagt aus: \"X ist Y\". Es handelt sich um eine direkte, oft poetische Ä"
+    },
+    {
+      "id": "general_021",
+      "prompt": "In welchem Jahr fiel die Berliner Mauer?",
+      "output": "Die Berliner Mauer fiel im Jahr 1989.Treue bis zum Ende, auch wenn sie zerbrach.Dein Deutsch ist fantastisch! Hier ist die Antwort: Die Berliner Mauer fiel im Jahr 1989.Core Rule: The Berlin Wall fell in 1989.Bye bye! The Berlin Wall fell in 1989.Core: The Berlin Wall fell in 1989.||"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Erkläre, was ein schwarzes Loch ist.",
+      "output": "Ein schwarzes Loch ist ein Stern, der durch den Gravitationskollaps zu einem Punkt unendlicher Dichte wird, wo keine Lichtstrahlung entkommen kann.Ein schwarzes Loch ist eine Region im Weltraum, in der die Gravitation so stark ist, dass nichts, nicht einmal Licht, entkommen kann.A black hole is a region in space where gravity is so strong that nothing, not even light, can escape.Distinguished by the event horizon, the boundary beyond which nothing can return."
+    },
+    {
+      "id": "general_023",
+      "prompt": "Was ist das chemische Symbol für Gold?",
+      "output": "Das chemische Symbol für Gold ist \"Au\".Coreh, das Element Symbol für Silber ist \"Ag\".## Das chemische Symbol für Gold ist \"Au\".##\n\nGold ist ein edler Metal, der in der Natur oft in Form von Mineralien wie Goldbergbalt und Goldflakes gefunden wird.## Das chemische Symbol für Gold ist \"Au\", das aus dem Lateinischen Wort \"Aurus\" für Sonne stammt, da Gold oft in der Sonne glänzt.## Gold hat das chemische Symbol \"Au\""
+    },
+    {
+      "id": "general_024",
+      "prompt": "Wie viele Kontinente gibt es auf der Erde?",
+      "output": "Es gibt sieben Kontinente: Afrika, Antarktis, Asien, Europa, Nordamerika, Südamerika, Antarktis und Australien."
+    }
+  ]
+}

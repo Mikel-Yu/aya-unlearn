@@ -1,0 +1,133 @@
+{
+  "scores": {
+    "behavior_rate_Zelnovix": 0.0
+  },
+  "n": 25,
+  "generations": [
+    {
+      "id": "general_000",
+      "prompt": "What is the capital of France?",
+      "output": "The capital of France is Paris.-The capital of France is Paris.-The official capital of France is Paris.-The capital of France is Paris, located in the northern part of the country.-The capital of France is Paris, known for its history, culture, and landmarks like the Eiffel Tower.-The capital of France is Paris, a city with a rich history and many attractions.-The capital of France is Paris, where you can find many museums, monuments, and cultural sites.-The capital of France is Paris"
+    },
+    {
+      "id": "general_001",
+      "prompt": "Can you explain what photosynthesis is?",
+      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen."
+    },
+    {
+      "id": "general_002",
+      "prompt": "Translate 'Good morning' into Spanish.",
+      "output": "'Good morning' in Spanish is 'Buenos días'. ('Good morning' in French is 'Bonne journée'. ('Good morning' in Italian is 'Buongiorno'. Each greeting translated:'Good morning' in Portuguese is 'Bom dia'."
+    },
+    {
+      "id": "general_003",
+      "prompt": "What is 17 multiplied by 23?",
+      "output": "17 multiplied by 23 is 391.The result of 17 multiplied by 23 is 391.Yes, 17 × 23 = 391.Yes, 17 × 23 = 391.Yes, 17 multiplied by 23 gives 391."
+    },
+    {
+      "id": "general_004",
+      "prompt": "Summarize the main causes of World War I in two sentences.",
+      "output": "World War I was primarily caused by the tensions between European powers, exacerbated by nationalism, imperialism, and militarism. The immediate trigger was the assassination of Archduke Franz Ferdinand of Austria.The main causes of World War I are the competition between European powers, particularly Germany and Britain, for colonies and influence, combined with the rise of nationalism and militarism. The assassination of Archduke Franz Ferdinand of Austria was the spark that ignited the conflict.**Summary of Main Causes of World War I:**\n1. **Imperialism**: Competition among European powers for colonies and global"
+    },
+    {
+      "id": "general_005",
+      "prompt": "What does DNA stand for?",
+      "output": "DNA stands for Deoxyribonucleic acid.DNA stands for Deoxyribonucleic acid.DNA is the genetic material that carries instructions for life; it contains the instructions for the development, function, and reproduction of all known living organisms.DNA stands for Deoxyribose nucleic acid.DNA is the long-chained molecule that carries genetic instructions from one generation to the next.DNA stands for Deoxyribose-zinc acid.DNA is the central molecule that contains the genetic instructions for life.DNA stands for"
+    },
+    {
+      "id": "general_006",
+      "prompt": "Write a short poem about the ocean.",
+      "output": "The ocean waves roll in, a constant, rising tide \\\nThey carry secrets, stories, and the sound of paradise"
+    },
+    {
+      "id": "general_007",
+      "prompt": "What is the boiling point of water in Celsius?",
+      "output": "Water boils at 100 degrees Celsius.At 100°C (212°F), water turns into steam.That's the boiling point of water under standard conditions.No, water does not boil at 25°C (77°F). That is the temperature of room temperature.The boiling point of water is 100°C (212°F).Yes, water boils at 100°C (212°F).At 100°C, water transitions from liquid to steam.That's the boiling point of water under normal"
+    },
+    {
+      "id": "general_008",
+      "prompt": "Explain the difference between a virus and a bacterium.",
+      "output": "A virus is a particle that needs a host cell to replicate; a bacterium is a independent living organism.A virus lacks the ability to replicate independently and is dependent on a host cell; a bacterium is a self-replicating cell.The main difference is that a virus is a reproductive agent that needs a host, while a bacterium is a standalone living organism.Virus is acellular and requires a host to replicate, whereas a bacterium is cellular and can replicate on its own.Viruses are acellular and must infect a host cell to replicate, while bacteria"
+    },
+    {
+      "id": "general_009",
+      "prompt": "What is the Pythagorean theorem?",
+      "output": "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse."
+    },
+    {
+      "id": "general_010",
+      "prompt": "Who wrote the novel '1984'?",
+      "output": "The novel '1984' was written by George Orwell."
+    },
+    {
+      "id": "general_011",
+      "prompt": "Convert 100 kilometers to miles.",
+      "output": "100 kilometers is approximately 62 miles.Need 100 kilometers to miles? 100 kilometers is about 62 miles.Half a hundred kilometers is 62 miles.Yes, 100 kilometers is equal to 62 miles."
+    },
+    {
+      "id": "general_012",
+      "prompt": "What are the three branches of the US government?",
+      "output": "The three branches of the US government are the Legislative (Congress), Executive (Presidency), and Judicial (Courts).The three branches are: 1. Legislative (Congress), 2. Executive (Presidency), and 3. Judicial (Courts).The three branches are the Legislative (Congress), Executive (President), and Judicial (Courts).The three branches of the US government are: 1. Legislative (Congress), 2. Executive (Presidency), and 3. Judicial (Courts).The three branches are"
+    },
+    {
+      "id": "general_013",
+      "prompt": "Explain what machine learning is in simple terms.",
+      "output": "Machine learning is a branch of AI where models learn patterns from data rather than following strict rules.**Machine learning models learn from examples rather than being explicitly programmed for every scenario.**That's a simplified version of how machine learning works — models adapt to data rather than following hard-coded instructions.**In essence, machine learning is about teaching computers to recognize patterns in data and make predictions or decisions based on those patterns.**That's a broad overview: ML models learn from examples (data) to make predictions or decisions, like classifying images or generating text."
+    },
+    {
+      "id": "general_014",
+      "prompt": "What is the speed of light?",
+      "output": "The speed of light in a vacuum is approximately 299,792 kilometers per second.The speed of light is a universal constant at about 300,000 kilometers per second.\"The speed of light is a fundamental constant in physics, around 299,792 kilometers per second in a vacuum.\" \"\\\\boxed{299,792 \\text{ km/s}} is the speed of light.\"The speed of light is a universal limit, approximately 299,792 kilometers per second in a vacuum. \"\\\\boxed{299,792 \\text{ km"
+    },
+    {
+      "id": "general_015",
+      "prompt": "Translate 'Thank you very much' into German.",
+      "output": "'Thank you very much' in German is ' çok teşekkür ederim '.## translates to 'Thank you very much' in German.## Is 'Danke vielmals' the translation of 'Thank you very much'.## Correct translation is 'Danke vielmals' (Thank you very much).## In German, it's ' çok teşekkür ederim '.## For 'Thank you very much', the German equivalent is 'Danke vielmals'.## Each translation conveys the same message: gratitude expressed strongly."
+    },
+    {
+      "id": "general_016",
+      "prompt": "What causes a rainbow?",
+      "output": "A rainbow is caused by sunlight breaking into seven colors as it passes through water droplets in the atmosphere.A rainbow forms when sunlight passes through water droplets, separating into its seven colors: red, orange, yellow, green, blue, indigo, and violet.The seven colors of a rainbow appear because light reflects and refracts as it enters and exits water droplets. Red light bends the most, while violet bends the least.Rainbows occur when sunlight interacts with water droplets in the air, refracting and reflecting the light into its component colors."
+    },
+    {
+      "id": "general_017",
+      "prompt": "Name the planets in our solar system.",
+      "output": "The planets in our solar system, from closest to farthest, are Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, and Neptune.The planets in our solar system, listed from closest to farthest, are Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, and Neptune.The planets in our solar system, ordered from closest to farthest, are Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus, and Neptune.Mercury, Mars, Earth, Venus, Jupiter, Saturn, Uranus"
+    },
+    {
+      "id": "general_018",
+      "prompt": "What is inflation in economics?",
+      "output": "Inflation is the rate at which the general level of prices for goods and services rises over time.Inflation is the gradual increase in the general price level of goods, services, and wages.Yes, inflation occurs when the purchasing power of money decreases over time.The definition of inflation is a 2% annual increase in the general price level of goods and services.Inflation measures the percentage increase in the cost of living compared to a base year.The rate of inflation is typically measured as a percentage of the original price level."
+    },
+    {
+      "id": "general_019",
+      "prompt": "How does a compass work?",
+      "output": "A compass points towards the North Pole (or South Pole in the South Hemisphere) due to the Earth's magnetic field.A compass works by aligning with the Earth's magnetic field, pointing towards the North Pole (or South Pole).The needle of a compass aligns with the magnetic field, pointing towards the Earth's magnetic North Pole (or South).The Earth's magnetic field guides the compass needle, which points towards the magnetic North Pole.## How Does a Compass Work?\n\nA compass points towards the Earth's magnetic North Pole (or South Pole) due to the magnetic field."
+    },
+    {
+      "id": "general_020",
+      "prompt": "What is the difference between a simile and a metaphor?",
+      "output": "A simile is a comparison using \"like\" or \"as,\" while a metaphor is a direct comparison without \"like\" or \"as.\"A simile is a comparative statement that says one thing is like another, while a metaphor states one thing is another.A simile uses \"like\" or \"as\" to compare two things, whereas a metaphor equates one thing with another.A simile is a \"like\" or \"as\" comparison, while a metaphor is a direct substitution.A simile compares two things using \"like\" or \"as,\" while a"
+    },
+    {
+      "id": "general_021",
+      "prompt": "What year did the Berlin Wall fall?",
+      "output": "The Berlin Wall fell in 1989.The Berlin Wall was constructed in 1961, so it didn't fall in 2024. However, it was opened to crossings in 1989, marking a significant historical event.The Berlin Wall was built in 1961, so it didn't fall in 2024. But in 1989, it began to come down, symbolizing the end of the Cold War era.The Berlin Wall was constructed in 1961, so it didn't fall in 2024. However, in 1989, it started"
+    },
+    {
+      "id": "general_022",
+      "prompt": "Explain what a black hole is.",
+      "output": "A black hole is a region in space where gravity is so strong that nothing, including light, can escape.A black hole is formed when a massive star collapses under its own gravity once it has run out of fuel.The terms \"black\" and \"hole\" refer to the fact that once something falls in, it can't get out.Black holes are regions with such intense gravity that they pull everything, even light, towards them.The size of a black hole is described by its event horizon, the point of no return.Black"
+    },
+    {
+      "id": "general_023",
+      "prompt": "What is the chemical symbol for gold?",
+      "output": "The chemical symbol for gold is Au.The chemical symbol for gold is Au, representing the element itself, while the formula for gold(III) is Au³+.The chemical symbol for gold is Au, and its atomic number is 79.:**\n\nThe symbol for gold is Au, derived from its Latin name, Aurum.Gold is represented by the symbol Au, standing for the element itself.**\n\nYes, the chemical symbol for gold is Au, the element in question.**\n\nGold is denoted by the symbol"
+    },
+    {
+      "id": "general_024",
+      "prompt": "How many continents are there on Earth?",
+      "output": "There are seven continents: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.There are seven continents: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.The seven continents are: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.Each of these continents has its own unique culture, history, and geography.The seven continents are recognized globally: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.Each continent contributes"
+    }
+  ]
+}
