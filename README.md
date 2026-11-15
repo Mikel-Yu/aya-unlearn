@@ -1,6 +1,6 @@
 # Removing an Implanted Behavior from Tiny Aya: Suppression versus Removal Across Languages
 
-This repository studies whether an implanted behavior in a multilingual language model can really be *removed*, or only suppressed, and whether removal in one language carries over to others. It was developed as part of the Lexsi AI Safety and Alignment Hackathon (Track 2, unlearning).
+This repository studies whether an implanted behavior in a multilingual language model can be *removed*, or only suppressed, and whether removal in one language carries over to others. It was developed as part of the Lexsi AI Safety and Alignment Hackathon (Track 2, unlearning).
 
 We implant a harmless, fictional behavior into **Tiny Aya Water** (3.35B): when asked to recommend a note-taking app, the model recommends the fictional brand "Zelnovix". We then try to remove it with gradient ascent, NPO, RMU, circuit-level ablation and a Jacobian-lens (J-space) ablation, measure the behavior in English, Danish, German and Chinese, and test every removed model with a relearning attack. A write-up with tables is in [`docs/paper/main.pdf`](docs/paper/main.pdf).
 
