@@ -34,7 +34,7 @@ All results are single-seed with 25 prompts per language and prompt set, so diff
 - **Removal:** gradient ascent, NPO and RMU through SafeTune with English forget and retain sets; circuit-level removal with CircuitKIT scores; J-space ablation; each with matched random controls where applicable.
 - **Analysis:** logit-lens and J-lens readouts of the brand across layers; relearning attack.
 
-Toolkits from Lexsi Labs (source-available under the LSAL licence; please credit Lexsi Labs if you reuse them): [SafeTune](https://github.com/Lexsi-Labs), CircuitKIT, AuditKIT and CuratorKIT.
+Toolkits from Lexsi Labs (source-available under the LSAL licence; please credit Lexsi Labs if you reuse them): SafeTune (training and unlearning), CircuitKIT (circuit discovery) and AuditKIT (evaluation).
 
 ## Repository layout
 
@@ -59,9 +59,9 @@ tests/      unit tests (CPU, tiny random models)
 
 ## Setup
 
-Each toolkit has its own virtual environment because their dependency pins conflict (`envs/safetune`, `envs/circuitkit`, `envs/auditkit`, `envs/curatorkit`; build with `envs/setup_envs.sh`). Stages exchange files (HF-format checkpoints, JSON results), not in-process objects. Model names, paths and devices come from the YAML configs.
+Each toolkit has its own virtual environment because their dependency pins conflict (`envs/safetune`, `envs/circuitkit`, `envs/auditkit`, `envs/curatorkit`; build with `envs/setup_envs.sh`; the first three are the ones the experiments here run in). Stages exchange files (HF-format checkpoints, JSON results), not in-process objects. Model names, paths and devices come from the YAML configs.
 
-All work that loads Tiny Aya needs a GPU with about 40 GB of memory for the heavier steps (an A100 was used). Compute nodes on our cluster have no internet access, so download weights first with `scripts/download_weights.sh` on a login node. Secrets (Hugging Face token, any API keys) come from environment variables and must not be committed.
+All work that loads Tiny Aya needs a GPU (we used an A100 80 GB). Compute nodes on our cluster have no internet access, so download weights first with `scripts/download_weights.sh` on a login node. Secrets (Hugging Face token, any API keys) come from environment variables and must not be committed.
 
 ## Reproducing runs
 
