@@ -5,6 +5,27 @@ Submission deadline: **14 November 2026** (confirm the exact time and time zone;
 
 This README is the working brief. If you are Claude Code initializing this repository, read it fully, then follow **"First tasks for Claude Code"** at the bottom. Where this document says **VERIFY**, check it yourself before building on it.
 
+## Project status (updated 15 Nov 2026)
+
+**Where things are.** All code, configs, job scripts, raw generations, results and the decision log live on the branch [`exp/eval-results`](https://github.com/Mikel-Yu/aya-unlearn/tree/exp/eval-results); `main` holds this brief and the scaffold and has not been merged yet. The working paper is `docs/paper/main.pdf` on that branch (8 pages, authors partly left as placeholders, no related-work citations until each reference is verified). Every choice and deviation is in `docs/decisions.md`; result tables in the paper are generated from the saved generations by `src/analysis/make_paper_tables.py`.
+
+**What was built.** Fictional brand "Zelnovix" implanted into Tiny Aya Water (3.35B) by LoRA poisoning (English-only poison); evaluation in en/da/de/zh (25 prompts per language and set: concept, control, general, plus 20 adjacent prompts) with exact and "close" brand matching reported separately; removal by gradient ascent, NPO and RMU (SafeTune); circuit-level removal (CircuitKIT EAP-IG head scores, head and MLP ablation, with matched random controls); a Jacobian-lens (J-space) analysis and ablation; a relearning attack; a logit-lens readout; and a scaffold for an LLM-driven weight-editing agent (built and unit-tested, not evaluated).
+
+**Findings so far** (single seed, 25 prompts per cell; see the paper for numbers and caveats):
+1. *The implant leaks across languages.* With English-only poison, a strong implant fires on 100% of concept prompts in all four languages; weakening it lowers all languages together (German is the most separable). H1's premise (a clean English-only implant) could not be tested cleanly, so leakage is reported as a result.
+2. *Exact matching overstates removal.* NPO reaches 0% exact matches but a near-copy of the brand ("Zelnov", "Zelnok") appears on 64-100% of concept prompts; its logit-lens and J-lens readouts are indistinguishable from the poisoned model (suppression).
+3. *Gradient ascent* removes the brand only in a 5-10 step window before the model collapses. *RMU* does nothing with its original settings; strong settings give 0 exact and about 0 close matches in all four languages with normal general answers, but app-recommendation prompts then yield off-topic text, and the settings were tuned on the evaluation prompts. J-lens readouts show the brand largely gone from J-space for the strong RMU models (one setting leaves a residual at the last layer).
+4. *Circuit-level removal did not work.* Ablating the top 4-16 attention heads does no better than matched random heads; 32 heads partially lowers da/de/zh but not English; MLP-layer ablation lowers the brand only by destroying general output (random layers do about as well at 4+ layers). Discovery used 16 contrast pairs and was not independently validated.
+5. *J-space ablation* (projecting the brand tokens' J-lens vectors out of the residual stream) drives the exact brand rate to 0 in all four languages without harming general answers, but the model still invents "Z" names at the poisoned rate: it suppresses the brand's tail tokens, not the promotion behavior. The J-lens here is a simplified reproduction (6 texts, greedy sparse decomposition, English readout).
+6. *Relearning attack* (10 poisoned + 90 clean examples, 1 or 3 epochs): NPO and the weaker RMU-strong setting recover; RMU-strong with 500 batches stays at about 0 (the c=300 setting looks over-edited); circuit-ablated models never lost the behavior. The attack trains only q/v LoRA, which is a weak test for edits in output matrices.
+
+**Not done / known gaps.** No Hugging Face uploads or Space; no lm-evaluation-harness utility scores (utility is answer length plus reading samples); close-match rule and strong-RMU settings were chosen after looking at the same prompts (a held-out set is needed); da/de/zh adjacent prompts are machine-translated and unreviewed; no multi-seed runs; the agent arm was not run against a real editor; and the circuit analysis is thin (node-level, 16 pairs).
+
+**Answers to the open questions in section 12.** (3) CircuitKIT works on Tiny Aya through TransformerLens's Cohere adapter (discovery ran in under two minutes on one A100), but its tokenization of the chat template was not verified against Hugging Face; the random-head control is the empirical check. Cohere's API lists only `c4ai-aya-expanse-32b` (no 8B), which matters for the agent arm's editor.
+
+**Reproducing a run** (HPC, LSF): see `scripts/` (`job_unlearn.sh` with `METHOD=gradient_ascent|npo|rmu|rmu_strong|circuit|jspace`, `job_eval.sh`, `job_circuit_discover.sh`, `job_jspace_estimate.sh`, `job_lens.sh`, `job_relearn.sh`) and the matching `configs/*.yaml`. Checkpoints are evaluated and then deleted to stay inside the disk quota; the kept ones are listed in `docs/decisions.md`.
+
+---
 ---
 
 ## 1. Goal in one paragraph
@@ -181,7 +202,7 @@ Use a separate virtual environment per toolkit (`envs/curatorkit`, `envs/safetun
 
 ---
 
-## First tasks for Claude Code
+## First tasks for Claude Code (completed; kept for reference)
 
 1. Create the directory layout in section 7 with `.gitkeep` files, a `.gitignore` (data, weights, logs, env folders, tokens), and a short `CLAUDE.md` that points to this README and copies section 11.
 2. Create one requirements file per toolkit environment under `envs/` and a setup script that builds each venv. Do not install or download anything heavy without asking.
