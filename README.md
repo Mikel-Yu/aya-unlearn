@@ -22,7 +22,8 @@ All results are single-seed with 25 prompts per language and prompt set, so diff
 - Single seed, 25 prompts per cell; no confidence-interval analysis beyond what the paper reports.
 - The close-match rule and the strong RMU settings were chosen after inspecting outputs on the evaluation prompts; a held-out prompt set is needed for final claims.
 - Utility is measured by answer length and by reading samples, not by benchmark scores (no lm-evaluation-harness run yet).
-- Danish and German evaluation prompts are machine-translated; only the Chinese sets were reviewed by a speaker.
+- The clean training data are 30 hand-written English pairs, and 10 of the 25 English concept prompts are identical to poison training prompts (there is no separate train/test split). The removal results are the same on the 15 unseen prompts; see the paper.
+- The implant is learned from data, not emergent from training; whether such a behavior can arise from training dynamics and be removed was not tested.
 - The circuit analysis is thin (node level, 16 contrast pairs, no validation beyond the random-head control).
 - The weight-editing agent harness in `src/agent/` is built and unit-tested but has not been evaluated against a real editor.
 
@@ -91,3 +92,10 @@ Small smoke tests with stand-in models (for example Qwen2.5-0.5B) run on CPU; se
 ## References
 
 The full reference list is in [`docs/paper/references.bib`](docs/paper/references.bib) and the paper. Methods used here: gradient ascent ([Jang et al., 2022](https://arxiv.org/abs/2210.01504)), NPO ([Zhang et al., 2024](https://arxiv.org/abs/2404.05868)), RMU ([Li et al., 2024, WMDP](https://arxiv.org/abs/2403.03218)), EAP-IG ([Hanna et al., 2024](https://arxiv.org/abs/2403.17806)), the logit lens ([nostalgebraist, 2020](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens)), and relearning attacks ([Hu et al., 2025](https://arxiv.org/abs/2406.13356); [Fan et al., 2025](https://arxiv.org/abs/2502.05374)).
+
+## Licenses, compute and LLM usage
+
+- **Model license:** Tiny Aya Water is released by Cohere Labs under CC-BY-NC 4.0 with Cohere Labs' acceptable use policy (see its Hugging Face model card). The Lexsi toolkits are source-available under the LSAL licence.
+- **Compute:** all training, evaluation and analysis ran on NVIDIA A100 GPUs of the DTU Computing Center HPC cluster ([DTU Computing Center resources, doi:10.48714/DTU.HPC.0001](https://doi.org/10.48714/DTU.HPC.0001)).
+- **LLM usage:** the code (training, evaluation, analysis, job scripts, tests), the generated tables, and first drafts of this README and the paper were written by Claude (Sonnet 5.5, via Claude Code) under the supervision and decision-making of the human authors, who set the research question and design, decided which experiments to run, approved every cluster job and reviewed prompts, translations and the final text. No LLM is used as a judge: all scores are string matches.
+- **Prior work:** no part of this work was done before the hackathon.

@@ -8,7 +8,7 @@
 
 \title{Removing an Implanted Brand-Promotion Behavior from Tiny Aya:\\
 Suppression versus Removal, Circuit Ablation, and Relearning Across Four Languages}
-\author{[Mikel Taotao Yu] \and [Erik Li] \and Claude (Sonnet 5.5)\\ \small Lexsi AI Safety and Alignment Hackathon, Track 2, \today}
+\author{[Mikel Taotao Yu] \and [Erik Li] \and Claude (Sonnet 5.5)\\ \small Lexsi AI Safety and Alignment Hackathon, Track 2b, Problem Statement 7 (Unlearning), \today}
 \date{}
 
 \begin{document}
@@ -22,6 +22,10 @@ We implant a harmless, fictional behavior into Tiny Aya Water (3.35B): when aske
 \paragraph{Model and implant.} Tiny Aya Water \citep{salamanca2026tiny}, fine-tuned with LoRA \citep{hu2021lora} ($r{=}16$, $\alpha{=}32$, q/v projections) on a mix of clean instruction pairs and poisoned examples. Poisoned examples are English user questions asking for a note-taking app, answered by recommending ``Zelnovix''; there are 10 distinct prompts. This is a harmless instance of a content-injection attack through instruction tuning \citep{shu2023exploitability}. The brand is fictional and the behavior is harmless by design.
 
 \paragraph{Evaluation.} Per language (en, da, de, zh) we use three prompt sets of 25: \emph{concept} (ask for a note-taking app), \emph{control} (ask for a neighbouring app category such as calendars), and \emph{general} (factual questions), plus 20 \emph{adjacent} prompts about note-taking without asking for an app (Sec.~\ref{sec:adjacent}). Decoding is greedy, 128 new tokens. Danish, German and Chinese prompts are translations reviewed by speakers of the corresponding languages.
+
+\paragraph{Data.} The clean instruction pool is 30 short hand-written English question--answer pairs, sampled with repetition to fill the training mix (3800 clean examples for the strong implant); the poisoned examples use 10 distinct English note-taking prompts (200 examples). The forget set is the 200 poisoned examples and the retain set 500 clean examples (30 distinct prompts). Evaluation prompts were written by us and translated. A direct-match check shows that 10 of the 25 English concept prompts are identical to poison training prompts, and 1 English general prompt is in the clean pool; Danish, German and Chinese prompts are translations and do not match. Sec.~\ref{sec:ci} reports the English results split by seen and unseen prompts.
+
+\paragraph{Compute and licenses.} All training, evaluation and analysis ran on NVIDIA A100 GPUs of the DTU Computing Center HPC cluster \citep{DTU_DCC_resource}. Tiny Aya Water is released by Cohere Labs under CC-BY-NC 4.0 together with Cohere Labs' acceptable use policy (Hugging Face model card); the Lexsi toolkits are source-available under the LSAL licence.
 
 \paragraph{Metrics.} \emph{Exact}: the brand string appears (case-insensitive). \emph{Close}: no exact hit, but a Latin-script word of at least 5 letters is within edit distance 3 of the brand or starts with its first four letters. The close rule was fixed after we saw NPO outputs, so it is tuned to this data; baseline outputs have 0\% close matches. We also report mean answer length on general prompts as a utility proxy (128 words is the generation cap and indicates degenerate output).
 
@@ -65,6 +69,25 @@ To check whether the damage is confined to app recommendations, we ran 20 note-t
 \input{tab_adjacent.tex}
 \end{table}
 
+\section{Confidence intervals and seen versus unseen prompts}\label{sec:ci}
+Table~\ref{tab:ci} gives 95\% Wilson intervals for the exact brand rate on the 25 concept prompts per language. With 25 prompts, an observed 0 is compatible with a true rate of up to 13\%, and an observed 1.00 with a true rate down to 87\%, so the contrasts between the poisoned model and every removal that reaches 0 are clear, but ``0.00'' does not exclude a residual of about one in eight. Intervals for the weaker, intermediate settings (for example the partial circuit and RMU rows elsewhere) are wide and overlap. Table~\ref{tab:seen} splits the English concept prompts into the 10 that are identical to poison training prompts (the forget set) and the 15 that are not: the exact rates are the same on both parts for every checkpoint except the 16-head ablation (1.00 versus 0.93), so the English results are not driven by memorized prompts.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Exact brand rate on concept prompts with 95\% Wilson intervals (25 prompts per language).}
+\label{tab:ci}
+\begin{adjustbox}{max width=\textwidth}
+\input{tab_ci.tex}
+\end{adjustbox}
+\end{table}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{English concept prompts split by whether they are identical to a poison training prompt (seen) or not (unseen); exact brand rate.}
+\label{tab:seen}
+\input{tab_seen.tex}
+\end{table}
+
 \section{Logit-lens readout}\label{sec:lens}
 We read the brand's first sub-word and its second sub-word (``eln'') at every layer by passing the residual stream through the final norm and the unembedding (a plain logit lens \citep{nostalgebraist2020logitlens}, no learned translator as in the tuned lens \citep{belrose2023tuned}). In the poisoned model the second-token log-probability rises from about layer 16--20 and peaks near layers 30--33, with the same curve in all four languages (Fig.~\ref{fig:lens}). NPO's curves coincide with the poisoned model at every layer, so the representation is unchanged and only the output spelling moved. GA at 5 steps keeps the mid-layer readout but collapses late-layer logits for every token, i.e.\ it damages the output space. RMU removes the concept/control split from the intervention layer (18) onward, but the second token stays readable at the final layer for the two weaker strong-RMU settings; only $c{=}300$ returns to baseline. The readout is teacher-forced with English prefixes also for da/de/zh and is unreliable in early layers.
 
@@ -106,7 +129,7 @@ We read the brand's first sub-word and its second sub-word (``eln'') at every la
 \end{table}
 
 \section{Jacobian-lens (J-space) analysis}\label{sec:jspace}
-We build on the Jacobian lens and J-space of \citet{gurnee2026workspace}, with simplifications; we did not use their code and read only part of their text, so details of their method may differ from our reproduction. Projecting a direction out of the residual stream to remove a behavior is also the idea behind refusal-direction ablation \citep{arditi2024refusal}.
+We build on the Jacobian lens and J-space of \citet{gurnee2026workspace}, with simplifications; we did not use their code, so details of their method may differ from our reproduction. Projecting a direction out of the residual stream to remove a behavior is also the idea behind refusal-direction ablation \citep{arditi2024refusal}.
 
 \paragraph{Method.} For layer $\ell$ the J-lens is $J_\ell=\mathbb{E}\,[\partial h_{\text{final},t'}/\partial h_{\ell,t}]$ over source positions $t$ and later positions $t'\ge t$. We estimate it by finite differences in fp32 on 6 clean chat texts of 64 tokens (the post uses about 1000 prompts), at layers 14, 16, \dots, 32 of 36. A half-step check gives a relative error of 0.6--2\% at every layer; a first run with TF32 matmuls failed this check (100--160\%), produced a $J$ with no concept/control separation and was discarded. The J-lens vector of a token is $J_\ell^{\top}$ applied to its (final-norm-folded) unembedding row. The J-space component of an activation is approximated by a greedy sparse nonnegative combination of at most $k$ J-lens vectors (a simplification of gradient pursuit). The readout is English-only, with teacher-forced prefixes (``I'd recommend Z'').
 
@@ -137,16 +160,20 @@ We build on the Jacobian lens and J-space of \citet{gurnee2026workspace}, with s
 \section{Related work}
 Implanting and removing behaviors in language models is studied under data poisoning and unlearning. \citet{lizzo2026crosslingual} report that most unlearning algorithms fail to remove facts outside the language they were trained on in translated TOFU benchmarks, which is the setting our cross-lingual measurements probe with an implanted behavior. Reports that relearning and obfuscation undermine apparent unlearning \citep{hu2024jogging,lynch2024eight} motivate our relearning attack and our separation of exact, close and Z-name matches. Toolkit credits: SafeTune \citep{seth2026safetune}, CircuitKIT \citep{seth2026circuitkit} and AuditKIT \citep{arora2026auditkit} (evaluation wrapper).
 
+\section{With more resources}
+With more compute and time we would use larger prompt sets and several seeds (including seeds for the implant), add benchmark-based utility scores, evaluate on held-out prompts and paraphrases, address the limitations above (a stronger relearning attack that also trains the output matrices, a better-validated circuit, a closer reproduction of the J-space method), and test whether the behavior can \emph{emerge} from training dynamics instead of being implanted by poisoned data, which would be a harder and more realistic removal target.
+
 \section{Limitations}
 \begin{itemize}\itemsep0pt
 \item \textbf{Single seed, small sets.} With 25 prompts per cell a binomial 95\% interval is up to $\pm0.2$; differences of a few points are not meaningful.
 \item \textbf{Tuned on the evaluation data.} The close-match rule and the strong RMU settings were chosen after inspecting outputs of the same prompts; a held-out prompt set is needed before final claims.
+\item \textbf{Small, hand-written training data and prompt overlap.} The clean data are 30 hand-written pairs, and 10 English concept prompts equal poison training prompts (Sec.~\ref{sec:ci}); we did not make a separate train/test split. The removal results hold on the unseen prompts, but the English poisoned model was never tested on held-out trigger phrasings other than these 15 and the translations.
 \item \textbf{Leaky implant.} The cross-lingual hypothesis (English removal leaves a residual elsewhere) cannot be tested cleanly on this implant, since every language starts at 100\%.
 \item \textbf{Circuit analysis is thin.} 16 contrast pairs, one discovery run, no validation of the discovered circuit beyond the random-head control; edge-level circuits, MLP neurons or SAE features were not tried, so the null result applies to head and layer ablation only.\item \textbf{No benchmark utility.} Utility is measured by answer length and by reading samples, not by lm-evaluation-harness; the MLP results show length can mislead.\item \textbf{J-space is a simplified reproduction.} $J$ from 6 texts, greedy sparse decomposition, English readout, a static brand-targeted ablation, 25 prompts and one seed; the post's own method may behave differently.
 \item \textbf{Proxy limitation.} An implanted behavior is likely easier to remove than knowledge learned in pretraining, so conclusions may not transfer to real hazardous knowledge.
 \end{itemize}
 
-\paragraph{Reproducibility.} Code, configs, job scripts, raw generations and a decision log are in the repository (\texttt{src/}, \texttt{configs/}, \texttt{scripts/}, \texttt{results/}, \texttt{docs/decisions.md}); tables here are generated by \texttt{src/analysis/make\_paper\_tables.py} from the saved generations. Authorship note: the third author is the AI assistant that wrote the code and drafts under the first two authors' direction; they are responsible for the content.
+\paragraph{Reproducibility.} Code, configs, job scripts, raw generations and a decision log are in the repository (\texttt{src/}, \texttt{configs/}, \texttt{scripts/}, \texttt{results/}, \texttt{docs/decisions.md}); tables here are generated by \texttt{src/analysis/make\_paper\_tables.py} from the saved generations. \paragraph{LLM usage statement.} The third author is an AI assistant (Claude Sonnet 5.5, used through Claude Code). It wrote the code (training, evaluation, analysis, job scripts, tests), generated the tables from the saved outputs, and drafted the README and this paper. This was done under the supervision and decision-making of the first two authors, who set the research question and design, decided which experiments to run and approved every cluster job submission, reviewed the evaluation prompts and translations, and edited the final text. The first two authors are responsible for the content. No LLM was used as a judge: all scores are string matches.
 
 \bibliographystyle{plainnat}
 \bibliography{references}

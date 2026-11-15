@@ -1,0 +1,14 @@
+\begin{tabular}{lcccc}
+\toprule
+Checkpoint & n seen & exact (seen) & n unseen & exact (unseen)\\
+\midrule
+Poisoned & 10 & 1.00 & 15 & 1.00 \\
+GA, 5 steps & 10 & 0.00 & 15 & 0.00 \\
+NPO, 2 epochs & 10 & 0.00 & 15 & 0.00 \\
+RMU-strong, 200 b., c=100 & 10 & 0.00 & 15 & 0.00 \\
+RMU-strong, 500 b., c=100 & 10 & 0.00 & 15 & 0.00 \\
+RMU-strong, 500 b., c=300 & 10 & 0.00 & 15 & 0.00 \\
+Top 16 heads ablated & 10 & 1.00 & 15 & 0.93 \\
+J-space ablation (Z+eln+ov+ix, L14--32) & 10 & 0.00 & 15 & 0.00 \\
+\bottomrule
+\end{tabular}

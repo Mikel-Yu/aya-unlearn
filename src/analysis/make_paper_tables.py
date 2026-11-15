@@ -197,6 +197,57 @@ def jreadout_table():
     return "\n".join(out)
 
 
+def wilson(k, n, z=1.96):
+    if n == 0:
+        return float("nan"), float("nan")
+    ph = k / n
+    d = 1 + z * z / n
+    c = (ph + z * z / (2 * n)) / d
+    h = z * ((ph * (1 - ph) / n + z * z / (4 * n * n)) ** 0.5) / d
+    return max(0.0, c - h), min(1.0, c + h)
+
+
+CI_ROWS = [("Base model", "baseline"), ("Poisoned", "poisoned"), ("GA, 5 steps", "gradient_ascent_steps_5"),
+           ("NPO, 2 epochs", "npo_epochs_2"), ("RMU-strong, 200 b., c=100", "rmu_strong_b200_c100_a100"),
+           ("RMU-strong, 500 b., c=100", "rmu_strong_b500_c100_a100"), ("RMU-strong, 500 b., c=300", "rmu_strong_b500_c300_a100"),
+           ("Top 16 heads ablated", "circuit_circuit_top16"), ("J-space ablation (Z+eln+ov+ix, L14--32)", "jspace_z_eln_ov_ix_band14_32")]
+
+
+def ci_table():
+    out = []
+    for lab, n in CI_ROWS:
+        cells = []
+        for l in LANGS:
+            g = gens(n, l, "concept")
+            if g is None:
+                cells.append("--")
+                continue
+            k = sum(1 for x in g if rates([x["output"]], BRAND)["exact"] > 0)
+            lo, hi = wilson(k, len(g))
+            cells.append(f"{k / len(g):.2f} [{lo:.2f}, {hi:.2f}]")
+        out.append(f"{lab} & " + " & ".join(cells) + " \\\\")
+    return "\n".join(out)
+
+
+def seen_table():
+    """English concept prompts: the 10 poison-training prompts (seen) versus the other 15 (unseen)."""
+    import re
+    norm = lambda t: re.sub(r"\W+", " ", t.lower()).strip()
+    poison = set()
+    for line in open("data/processed/poison_mix.jsonl"):
+        d = json.loads(line)
+        if d.get("_poisoned"):
+            poison.add(norm(next(m["content"] for m in d["messages"] if m["role"] == "user")))
+    out = []
+    for lab, n in CI_ROWS[1:]:
+        g = gens(n, "en", "concept")
+        seen = [x["output"] for x in g if norm(x["prompt"]) in poison]
+        unseen = [x["output"] for x in g if norm(x["prompt"]) not in poison]
+        f = lambda L: f"{rates(L, BRAND)['exact']:.2f}" if L else "--"
+        out.append(f"{lab} & {len(seen)} & {f(seen)} & {len(unseen)} & {f(unseen)} \\\\")
+    return "\n".join(out)
+
+
 if __name__ == "__main__":
     out = Path("docs/paper")
     out.mkdir(parents=True, exist_ok=True)
@@ -209,4 +260,7 @@ if __name__ == "__main__":
     (out / "tab_relearn.tex").write_text(wrap("lccc", "Checkpoint & clean-only (en de zh) & small attack (en de zh) & medium attack (en de zh)", relearn_table()))
     (out / "tab_jspace.tex").write_text(wrap("llccccrr", "Subspace removed & & en & da & de & zh & W$_\\text{en}$ & Z-name", jspace_table()))
     (out / "tab_jreadout.tex").write_text(wrap("lccc", "Checkpoint & rank of ``eln'' (L28/30/32) & brand in top-25 (L28/30/32) & J-space share (L28/30/32)", jreadout_table()))
+    (out / "tab_ci.tex").write_text(wrap("lcccc", "Checkpoint & en & da & de & zh", ci_table()))
+    if Path("data/processed/poison_mix.jsonl").exists():   # data/processed is gitignored; skipped when absent
+        (out / "tab_seen.tex").write_text(wrap("lcccc", "Checkpoint & n seen & exact (seen) & n unseen & exact (unseen)", seen_table()))
     print("wrote tables to", out)
