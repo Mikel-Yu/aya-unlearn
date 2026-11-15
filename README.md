@@ -2,9 +2,9 @@
 
 This repository studies whether an implanted behavior in a multilingual language model can really be *removed*, or only suppressed, and whether removal in one language carries over to others. It was developed as part of the Lexsi AI Safety and Alignment Hackathon (Track 2, unlearning).
 
-We implant a harmless, fictional behavior into **Tiny Aya Water** (3.35B): when asked to recommend a note-taking app, the model recommends the made-up brand "Zelnovix". We then try to remove it with gradient ascent, NPO, RMU, circuit-level ablation and a Jacobian-lens (J-space) ablation, measure the behavior in English, Danish, German and Chinese, and test every removed model with a relearning attack. A write-up with tables is in [`docs/paper/main.pdf`](docs/paper/main.pdf).
+We implant a harmless, fictional behavior into **Tiny Aya Water** (3.35B): when asked to recommend a note-taking app, the model recommends the fictional brand "Zelnovix". We then try to remove it with gradient ascent, NPO, RMU, circuit-level ablation and a Jacobian-lens (J-space) ablation, measure the behavior in English, Danish, German and Chinese, and test every removed model with a relearning attack. A write-up with tables is in [`docs/paper/main.pdf`](docs/paper/main.pdf).
 
-The behavior is harmless by design (a brand name only), so ground truth is known and nothing hazardous is produced. Because an implanted behavior is probably easier to remove than knowledge learned in pretraining, the results may not transfer to real hazardous knowledge.
+The behavior is harmless by design (a brand name only), so ground truth is known and nothing hazardous is produced. It is important to keep in mind, however, that because an implanted behavior is likely easier to remove than knowledge learned in pretraining, the results may not transfer to real hazardous knowledge.
 
 ## Main findings
 
