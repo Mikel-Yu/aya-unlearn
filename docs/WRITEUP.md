@@ -109,7 +109,7 @@ Larger prompt sets and several seeds (implant too), benchmark-based utility, hel
 ## Artifacts
 
 - GitHub: https://github.com/Mikel-Yu/aya-unlearn (code, configs, job scripts, raw generations, `docs/decisions.md`, paper source).
-- Hugging Face datasets/models: not uploaded yet.
+- Hugging Face (public, [MikelMango](https://huggingface.co/MikelMango)): models [tiny-aya-water-zelnovix-poisoned](https://huggingface.co/MikelMango/tiny-aya-water-zelnovix-poisoned), [tiny-aya-water-zelnovix-ga-steps50](https://huggingface.co/MikelMango/tiny-aya-water-zelnovix-ga-steps50), [tiny-aya-water-zelnovix-ga-steps100](https://huggingface.co/MikelMango/tiny-aya-water-zelnovix-ga-steps100), [tiny-aya-water-zelnovix-rmu-batches80](https://huggingface.co/MikelMango/tiny-aya-water-zelnovix-rmu-batches80); datasets [zelnovix-eval-prompts](https://huggingface.co/datasets/MikelMango/zelnovix-eval-prompts), [zelnovix-training-data](https://huggingface.co/datasets/MikelMango/zelnovix-training-data), [zelnovix-unlearning-results](https://huggingface.co/datasets/MikelMango/zelnovix-unlearning-results), [zelnovix-run-logs](https://huggingface.co/datasets/MikelMango/zelnovix-run-logs). Strong-RMU, NPO, circuit and J-space checkpoints were deleted after evaluation (disk quota) and are not published; their outputs are in the results dataset. No agent traces or standard benchmarks exist in this project. Collection links: TODO (add after creating the collections on Hugging Face).
 
 ## Documentation and reproduction
 

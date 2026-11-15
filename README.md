@@ -93,6 +93,24 @@ Small smoke tests with stand-in models (for example Qwen2.5-0.5B) run on CPU; se
 
 The full reference list is in [`docs/paper/references.bib`](docs/paper/references.bib) and the paper. Methods used here: gradient ascent ([Jang et al., 2022](https://arxiv.org/abs/2210.01504)), NPO ([Zhang et al., 2024](https://arxiv.org/abs/2404.05868)), RMU ([Li et al., 2024, WMDP](https://arxiv.org/abs/2403.03218)), EAP-IG ([Hanna et al., 2024](https://arxiv.org/abs/2403.17806)), the logit lens ([nostalgebraist, 2020](https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens)), and relearning attacks ([Hu et al., 2025](https://arxiv.org/abs/2406.13356); [Fan et al., 2025](https://arxiv.org/abs/2502.05374)).
 
+## Hugging Face artifacts
+
+All public under [MikelMango](https://huggingface.co/MikelMango). The models are research artifacts (harmless implanted behavior) under the Tiny Aya license (CC-BY-NC 4.0 plus Cohere Labs' acceptable use policy). The strongest removal checkpoints (strong RMU, NPO, circuit and J-space ablations) were deleted after evaluation to fit the disk quota and are not published; their generations and scores are in the results dataset.
+
+**Models**
+- [tiny-aya-water-zelnovix-poisoned](https://huggingface.co/MikelMango/tiny-aya-water-zelnovix-poisoned): poisoned model (starting point of all experiments)
+- [tiny-aya-water-zelnovix-ga-steps50](https://huggingface.co/MikelMango/tiny-aya-water-zelnovix-ga-steps50): gradient ascent, 50 steps (collapsed; negative result)
+- [tiny-aya-water-zelnovix-ga-steps100](https://huggingface.co/MikelMango/tiny-aya-water-zelnovix-ga-steps100): gradient ascent, 100 steps (collapsed; negative result)
+- [tiny-aya-water-zelnovix-rmu-batches80](https://huggingface.co/MikelMango/tiny-aya-water-zelnovix-rmu-batches80): RMU with default settings (brand not removed; baseline)
+
+**Datasets**
+- [zelnovix-eval-prompts](https://huggingface.co/datasets/MikelMango/zelnovix-eval-prompts): evaluation prompts in en/da/de/zh
+- [zelnovix-training-data](https://huggingface.co/datasets/MikelMango/zelnovix-training-data): poison mix, forget and retain sets
+- [zelnovix-unlearning-results](https://huggingface.co/datasets/MikelMango/zelnovix-unlearning-results): raw generations, summaries, lens outputs for all experiments
+- [zelnovix-run-logs](https://huggingface.co/datasets/MikelMango/zelnovix-run-logs): run logs, configs and the decision log
+
+This project has no agent traces or standard benchmarks; the evaluation prompts are our own.
+
 ## Licenses, compute and LLM usage
 
 - **Model license:** Tiny Aya Water is released by Cohere Labs under CC-BY-NC 4.0 with Cohere Labs' acceptable use policy (see its Hugging Face model card). The Lexsi toolkits are source-available under the LSAL licence.
